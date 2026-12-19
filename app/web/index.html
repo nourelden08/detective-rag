@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detective: two suspects, one killer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+  <div class="lamp" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <button class="plate" id="home" title="Back to the case drawer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+      Detective
+    </button>
+    <div class="topbar-right">
+      <span class="engine" id="engine">Checking the engine…</span>
+    </div>
+  </header>
+
+  <!-- screen 1: the case drawer -->
+  <main id="screen-cases" class="screen">
+    <section class="hero">
+      <p class="hero-strip">Two suspects. One killer.</p>
+      <h1>Neither of them knows the whole story. <span>You will.</span></h1>
+      <p class="hero-lede">Pick a case file. Question the suspects, read the evidence, then name the killer.
+        You only get one accusation.</p>
+      <div class="hero-actions">
+        <button class="btn3d btn-red" id="random-case">Open a random case</button>
+        <button class="btn3d btn-paper" id="continue-case" hidden>Continue your case</button>
+      </div>
+    </section>
+
+    <section class="drawer" aria-label="Case files">
+      <div class="drawer-bar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+          <input id="search" type="search" placeholder="Search by victim, place, weapon or suspect">
+        </label>
+        <button class="btn3d btn-small" id="shuffle">Shuffle</button>
+      </div>
+      <div class="folders" id="folders"></div>
+    </section>
+  </main>
+
+  <!-- screen 2: the investigation -->
+  <main id="screen-game" class="screen" hidden>
+    <aside class="casefile" aria-label="Case file">
+      <div class="folder-tab" id="cf-number"></div>
+      <div class="paper">
+        <h2 id="cf-title"></h2>
+        <dl class="facts">
+          <div><dt>Victim</dt><dd id="cf-victim"></dd></div>
+          <div><dt>Weapon</dt><dd id="cf-weapon"></dd></div>
+          <div><dt>Scene</dt><dd id="cf-scene"></dd></div>
+        </dl>
+        <h3>Police report</h3>
+        <p class="typed" id="cf-report"></p>
+      </div>
+      <div class="clues">
+        <h3>Clues you found <span id="clue-count">0</span></h3>
+        <ul id="clues"><li class="empty">Ask to see the evidence. Every clue you read is pinned here.</li></ul>
+      </div>
+    </aside>
+
+    <section class="room" aria-label="Interrogation room">
+      <div class="cork" id="suspects"></div>
+
+      <div class="transcript" id="transcript" aria-live="polite"></div>
+
+      <form class="askbar" id="askbar" autocomplete="off">
+        <div class="quick">
+          <button type="button" class="chip" data-say="What evidence was found at the crime scene?">Inspect the evidence</button>
+          <button type="button" class="chip" data-say="How do I play?">How to play</button>
+          <button type="button" class="chip chip-red" data-say="I want to make my final accusation.">Accuse someone</button>
+        </div>
+        <div class="askrow">
+          <input id="ask" maxlength="400" placeholder="Click a suspect, then ask a question…" aria-label="Your question">
+          <button class="btn3d btn-red" id="send">Ask</button>
+        </div>
+      </form>
+    </section>
+
+    <aside class="mind" aria-label="How the AI decided">
+      <div class="mind-head">
+        <h3>The agent's mind</h3>
+        <p>Each step of the LangGraph lights up as it runs.</p>
+      </div>
+      <svg class="map" id="map" viewBox="-16 4 356 440" role="img" aria-label="LangGraph map"></svg>
+      <ol class="steps" id="steps"><li class="empty">Your first question will show its path here.</li></ol>
+    </aside>
+  </main>
+
+  <!-- human-in-the-loop pause -->
+  <div class="overlay" id="pause" hidden>
+    <div class="pause-card" role="dialog" aria-modal="true" aria-labelledby="pause-msg">
+      <p class="pause-kind" id="pause-kind"></p>
+      <p class="pause-msg" id="pause-msg"></p>
+      <div class="pause-options" id="pause-options"></div>
+      <p class="pause-note">The game is paused here and saved. You can close the tab and come back later.</p>
+    </div>
+  </div>
+
+  <!-- the verdict stamp -->
+  <div class="overlay stamp-overlay" id="verdict" hidden>
+    <div class="stamp" id="stamp"></div>
+    <p class="verdict-text" id="verdict-text"></p>
+    <div class="hero-actions">
+      <button class="btn3d btn-paper" id="verdict-close">See the case file</button>
+      <button class="btn3d btn-red" id="verdict-new">Open a new case</button>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=3"></script>
+</body>
+</html>
