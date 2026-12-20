@@ -1,0 +1,53 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	router(router)
+	clarify(clarify)
+	retrieve(retrieve)
+	grade_docs(grade_docs)
+	rewrite_query(rewrite_query)
+	generate(generate)
+	leak_guard(leak_guard)
+	fallback(fallback)
+	finalize(finalize)
+	confirm_accusation(confirm_accusation)
+	judge_accusation(judge_accusation)
+	cancel_accusation(cancel_accusation)
+	general_chat(general_chat)
+	refuse(refuse)
+	game_over(game_over)
+	__end__([<p>__end__</p>]):::last
+	__start__ -.-> game_over;
+	__start__ -.-> router;
+	clarify -.-> confirm_accusation;
+	clarify -.-> retrieve;
+	confirm_accusation -.-> cancel_accusation;
+	confirm_accusation -.-> judge_accusation;
+	fallback --> finalize;
+	generate --> leak_guard;
+	grade_docs -.-> generate;
+	grade_docs -.-> rewrite_query;
+	leak_guard -.-> fallback;
+	leak_guard -.-> finalize;
+	leak_guard -.-> generate;
+	retrieve --> grade_docs;
+	rewrite_query --> retrieve;
+	router -.-> clarify;
+	router -.-> confirm_accusation;
+	router -.-> general_chat;
+	router -.-> refuse;
+	router -.-> retrieve;
+	cancel_accusation --> __end__;
+	finalize --> __end__;
+	game_over --> __end__;
+	general_chat --> __end__;
+	judge_accusation --> __end__;
+	refuse --> __end__;
+	clarify -.-> clarify;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
