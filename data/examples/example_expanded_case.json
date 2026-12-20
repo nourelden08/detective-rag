@@ -1,0 +1,80 @@
+{
+  "case_id": "mm_000",
+  "_note": "Hand-written EXAMPLE of what expand_cases.py should produce. Based on a practice story, not on MuSR. Use it to check the format and the chunk builder.",
+  "suspects_order": ["Clara", "Victor"],
+  "victim": "Arthur",
+  "weapon": "garden shears",
+  "crime_scene": "the greenhouse of Bellwood Manor",
+  "police_report": "Arthur, owner of Bellwood Manor, was found dead in the manor greenhouse at around 9:30 pm. He died from wounds caused by a pair of garden shears. Two people with ties to the victim were present on the estate that evening: Clara and Victor.",
+  "suspects": [
+    {
+      "name": "Clara",
+      "role": "head gardener",
+      "public_statement": "I've tended that greenhouse for twelve years. Arthur and I had our differences, everyone does, but I was in the village all evening. I took the bus down around nine.",
+      "alibi_claim": "In the village, having taken the evening bus at about nine.",
+      "private_knowledge": [
+        "Clara knows the garden shears are normally stored in the tool shed.",
+        "Clara knows Arthur often visited the greenhouse in the evening."
+      ],
+      "secrets": [
+        "Clara argued loudly with Arthur that morning because he was dismissing her.",
+        "Clara holds the only key to the tool shed where the shears are kept.",
+        "Clara never boarded the evening bus."
+      ]
+    },
+    {
+      "name": "Victor",
+      "role": "Arthur's nephew",
+      "public_statement": "Uncle Arthur and I weren't close, I'll admit that. But I spent the whole evening in the library playing cards. Ask anyone who was there.",
+      "alibi_claim": "Playing cards in the library until about ten.",
+      "private_knowledge": [
+        "Victor knows three guests played cards with him in the library until ten."
+      ],
+      "secrets": [
+        "Victor stands to inherit Bellwood Manor now that Arthur is dead."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Bus driver's statement",
+      "description": "The driver of the nine o'clock bus to the village says the head gardener did not board the bus that evening.",
+      "implicates": "Clara",
+      "how_found": "interviewing the bus driver",
+      "spoiler_level": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Tool shed key log",
+      "description": "Only one key to the tool shed exists. It is registered to the head gardener.",
+      "implicates": "Clara",
+      "how_found": "checking the estate records",
+      "spoiler_level": 2
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Guests' testimony",
+      "description": "Three guests state that Victor was playing cards with them in the library until ten.",
+      "implicates": "Victor",
+      "how_found": "interviewing the guests",
+      "spoiler_level": 1
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Arthur's will",
+      "description": "Arthur's will names his nephew Victor as heir to Bellwood Manor.",
+      "implicates": "Victor",
+      "how_found": "reading the family solicitor's file",
+      "spoiler_level": 1
+    }
+  ],
+  "timeline": [
+    {"time": "Morning", "event": "Clara and Arthur argue loudly about her dismissal.", "witnesses": ["Clara"]},
+    {"time": "About 9:00 pm", "event": "The evening bus leaves for the village without the head gardener.", "witnesses": []},
+    {"time": "Evening until 10:00 pm", "event": "Victor plays cards with three guests in the library.", "witnesses": ["Victor"]},
+    {"time": "About 9:30 pm", "event": "Arthur is found dead in the greenhouse.", "witnesses": []}
+  ],
+  "model": "hand-written example",
+  "source": "practice story written for this project"
+}
