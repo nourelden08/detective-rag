@@ -1,0 +1,339 @@
+{
+  "case_id": "mm_249",
+  "suspects_order": [
+    "Marianne",
+    "Sidney"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Wendy",
+  "weapon": "pickaxe",
+  "crime_scene": "glimmering lights and pulsating bass of the local roller rink",
+  "police_report": "In the glimmering lights and pulsating bass of the local roller rink, Wendy met her brutal end with a pickaxe, leaving Detective Winston the unenviable task of untangling suspect stories from Marianne and Sidney. Wendy was found dead at the glimmering lights and pulsating bass of the local roller rink; the weapon was pickaxe.",
+  "suspects": [
+    {
+      "name": "Marianne",
+      "role": "Marianne",
+      "public_statement": "I assure you, Detective, I was at home with my family all night. There's no way I could have been anywhere near where Wendy was last seen.",
+      "alibi_claim": "I have receipts from the grocery store and my children can vouch for me. I was preparing dinner and helping them with their homework until bedtime.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Marianne had a criminal record, it revealed a past fraught with moments of explosion, of violence - including an assault arrest five years prior.",
+        "The Marianne on the screen, the Marianne in these documents had been caught in the wrong before.",
+        "It came as no surprise since she had spent several years working in the mines before her marriage."
+      ],
+      "secrets": [
+        "She was there at the roller rink, on the night poor Wendy met her end.",
+        "Not only was Marianne there - she was seen shouting at Wendy, their voices escalating until they pierced the rhythmic hum of the skating wheels.",
+        "She was seen using her pickaxe for numerous tasks such as chopping firewood or loosening soil in her garden.",
+        "Marianne was seen cleaning her well-worn mining equipment that she'd kept stored in an easily accessible tool-shed next to her house in clear sight.",
+        "It seemed she wasn't shy about flaunting her past or the tools she used while in the mines.",
+        "Despite the public dispute that took place earlier between Wendy and Marianne, this location seemed isolated, uncanny for such a busy locale.",
+        "Her mining equipment was never far from reach, and Marian's cacophony on the night of Wendy's murder was caught on tape.",
+        "Pieces started falling into place; too many strings tethered Marianne to the night Wendy was murdered."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          12
+        ],
+        "secrets": [
+          3,
+          4,
+          13,
+          15,
+          16,
+          19,
+          21,
+          22
+        ]
+      }
+    },
+    {
+      "name": "Sidney",
+      "role": "Sidney",
+      "public_statement": "I was at the roller rink last night, as usual. I go there to unwind after work. The barista can confirm I was there, and I was just leaving when the incident happened.",
+      "alibi_claim": "I was at the roller rink with Wendy. We were just enjoying some music and having a good time. I can't believe this is happening.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The roller rink, a place that normally buzzed with the rejuvenating sounds of retro music and flashing lights, had become her death place.",
+        "Sidney, who was a geologist, had been seen with Wendy at the roller rink multiple times.",
+        "According to the staff, Sidney was even a regular here.",
+        "It was a curious detail but not unusual, people had hobbies apart from their professions.",
+        "The barista nodded, nervously biting his lower lip. \"Yes, Detective. Sidney was here.",
+        "His gaze lingered over Sidney's station where he parked his geologist equipment when he visited."
+      ],
+      "secrets": [
+        "Poor Wendy was murdered between 7 to 9 pm, coinciding perfectly with the time Sidney usually spent at the rink.",
+        "Checking his notes from the previous conversation with Sidney, his eyebrows knitted slightly at the desperation he had sensed from Sidney.",
+        "It revolved around Wendy, who apparently knew something he coveted as a secret.",
+        "She apparently had been sharing this secret with her friends, and it seemed it held the power to publicly humiliate Sidney if it ever came to light.",
+        "Sidney, for his part, vehemently denied any secret of such scale.",
+        "While waiting for his order, he asked, “Did you notice Sidney here during the time of the incident?”",
+        "I remember seeing him from 7 to 9 pm, during the time that Wendy was murdered.\"",
+        "Taking down notes, Winston silently queued the information; that very pickaxe might have been used for the murder.",
+        "He had to confirm if Wendy was indeed telling the truth about that secret or Sidney was just an innocent geologist who loved rollerblading and hated gossip."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          30,
+          31,
+          39,
+          42
+        ],
+        "secrets": [
+          27,
+          32,
+          33,
+          34,
+          35,
+          38,
+          40,
+          44,
+          48
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Marianne",
+      "description": "It projected grainy CCTV footage of his suspect - Marianne.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Marianne",
+      "description": "The timestamp of the argument, and subsequent footage of Marianne lingering, suggested she was there for quite some time after her dispute with Wendy.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Marianne",
+      "description": "The pictures were snapshots of Marianne: caught in the midst of her day-to-day, widely recognized by the community - not just for her nature but for her frequent use of an old pickaxe.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "The crime-scene analyst reported the murder took place in some remote corner of the roller rink.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Sidney",
+      "description": "He noticed the stains of regular wear and tear and a freshly cleaned pickaxe leaning against the wall. Nothing unusual for a geologist.",
+      "implicates": "Sidney",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "It projected grainy CCTV footage of his suspect - Marianne.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "She was there at the roller rink, on the night poor Wendy met her end.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "Not only was Marianne there - she was seen shouting at Wendy, their voices escalating until they pierced the rhythmic hum of the skating wheels.",
+      "about": "Marianne",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "The timestamp of the argument, and subsequent footage of Marianne lingering, suggested she was there for quite some time after her dispute with Wendy.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Marianne had a criminal record, it revealed a past fraught with moments of explosion, of violence - including an assault arrest five years prior.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "The Marianne on the screen, the Marianne in these documents had been caught in the wrong before.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "The pictures were snapshots of Marianne: caught in the midst of her day-to-day, widely recognized by the community - not just for her nature but for her frequent use of an old pickaxe.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "It came as no surprise since she had spent several years working in the mines before her marriage.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "She was seen using her pickaxe for numerous tasks such as chopping firewood or loosening soil in her garden.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Marianne was seen cleaning her well-worn mining equipment that she'd kept stored in an easily accessible tool-shed next to her house in clear sight.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "It seemed she wasn't shy about flaunting her past or the tools she used while in the mines.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "The crime-scene analyst reported the murder took place in some remote corner of the roller rink.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Despite the public dispute that took place earlier between Wendy and Marianne, this location seemed isolated, uncanny for such a busy locale.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "Her mining equipment was never far from reach, and Marian's cacophony on the night of Wendy's murder was caught on tape.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "Pieces started falling into place; too many strings tethered Marianne to the night Wendy was murdered.",
+      "about": "Marianne",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Poor Wendy was murdered between 7 to 9 pm, coinciding perfectly with the time Sidney usually spent at the rink.",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "The roller rink, a place that normally buzzed with the rejuvenating sounds of retro music and flashing lights, had become her death place.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Sidney, who was a geologist, had been seen with Wendy at the roller rink multiple times.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "According to the staff, Sidney was even a regular here.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "It was a curious detail but not unusual, people had hobbies apart from their professions.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Checking his notes from the previous conversation with Sidney, his eyebrows knitted slightly at the desperation he had sensed from Sidney.",
+      "about": "Sidney",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "It revolved around Wendy, who apparently knew something he coveted as a secret.",
+      "about": "Sidney",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "She apparently had been sharing this secret with her friends, and it seemed it held the power to publicly humiliate Sidney if it ever came to light.",
+      "about": "Sidney",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Sidney, for his part, vehemently denied any secret of such scale.",
+      "about": "Sidney",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "While waiting for his order, he asked, “Did you notice Sidney here during the time of the incident?”",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "The barista nodded, nervously biting his lower lip. \"Yes, Detective. Sidney was here.",
+      "about": "Sidney",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "I remember seeing him from 7 to 9 pm, during the time that Wendy was murdered.\"",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "His gaze lingered over Sidney's station where he parked his geologist equipment when he visited.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "He noticed the stains of regular wear and tear and a freshly cleaned pickaxe leaning against the wall. Nothing unusual for a geologist.",
+      "about": "Sidney",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "Taking down notes, Winston silently queued the information; that very pickaxe might have been used for the murder.",
+      "about": "Sidney",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "He had to confirm if Wendy was indeed telling the truth about that secret or Sidney was just an innocent geologist who loved rollerblading and hated gossip.",
+      "about": "Sidney",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

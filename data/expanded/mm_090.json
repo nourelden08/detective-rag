@@ -1,0 +1,356 @@
+{
+  "case_id": "mm_090",
+  "suspects_order": [
+    "Lucy",
+    "Clara"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Julian",
+  "weapon": "crowbar",
+  "crime_scene": "popular scuba diving site",
+  "police_report": "In the shimmering depths of a popular scuba diving site, Julian's life was brutally extinguished with a crowbar; now, it's up to Detective Winston to dive into the murky secrets of suspects Lucy and Clara. Julian was found dead at the popular scuba diving site; the weapon was crowbar.",
+  "suspects": [
+    {
+      "name": "Lucy",
+      "role": "Lucy",
+      "public_statement": "I've always been a bit of a jack-of-all-trades, you know? I've worked on construction sites, helped out at the docks, and even took a boat maintenance course. But diving... Julian and I just had a special bond for it. We'd dive together, but usually with someone we knew well. I can't imagine why anyone would think I'd do something like this.",
+      "alibi_claim": "I was out on the water with Julian, but I didn't recognize the other person on the boat. We were just out for a casual dive, nothing more. I can't believe anyone would suspect me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The dive was a secluded affair, intended just for a small, close-knit group of divers which included Lucy and Julian, often dive partners.",
+        "Derailing his thoughts, he flicked through his notes, focusing on Lucy's background - the woman had a varied history, from construction sites to docks, her hand attending to many trades.",
+        "She'd even taken a boat maintenance course somewhere along the way.",
+        "She looked out of place in the cold, steel-colored room, her complexion still holding on to the sun-kissed hue from the sail.",
+        "I've been told you two dive together frequently,\" he watched her face for any signs of reaction.",
+        "\"Yes...with someone I didn't recognize,\" she admitted.",
+        "\"You shared the same boat, is that correct?\"",
+        "\"Yes,\" Lucy admitted, looking rather bewildered by the question."
+      ],
+      "secrets": [
+        "A crowbar tool was commonly used in both professions.",
+        "\"Lucy,\" Winston began, his tone neutral. \"You and Julian.",
+        "\"Yes,\" she confirmed curtly. \"Julian and I...we were friends,\" she added before a tight swallow.",
+        "\"He betrayed my trust though, caused me significant trouble.\"",
+        "That drew his attention. He decided to delve into the more intimate details, \"You were managing the tools for this trip?\"",
+        "I've always taken care of the gear, packed the crowbar too. Just a precaution...\"",
+        "Catching her eye, he questioned further, \"Lucy, did you overhear Julian discussing this betrayal?\""
+      ],
+      "refs": {
+        "knowledge": [
+          24,
+          25,
+          26,
+          31,
+          33,
+          42,
+          46,
+          47
+        ],
+        "secrets": [
+          27,
+          32,
+          34,
+          35,
+          36,
+          38,
+          40
+        ]
+      }
+    },
+    {
+      "name": "Clara",
+      "role": "Clara",
+      "public_statement": "I was at work during the time of the incident. I was in the metal workshop, working on a project that required a lot of focus and concentration.",
+      "alibi_claim": "I can confirm that I was at the company's metal workshop from 12:30 PM to 2:00 PM, and I was working on a custom metal sculpture. My colleagues can verify my presence and the nature of my work.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She was frequently engrossed in conversations about infamous serial killers, delving into their modus operandi with unsettling accuracy without any need for references.",
+        "During her lunch breaks, she could always be found pouring over one of her many true crime books.",
+        "Her craftsmanship was distinct and always earned her respect amongst her peers.",
+        "The crowbar didn't seem out of place, what with her being a metal worker and competitively acknowledged for her unique metalwork.",
+        "Her performance at work had been nothing short of outstanding, and she had been putting in long, overtime hours.",
+        "Julian and Clara both worked at the same company, and both had been in the running for the same promotion.",
+        "A metal worker who had been putting in long hours for an impressive performance.",
+        "Clara was also a part of the diving team on the day Julian was murdered."
+      ],
+      "secrets": [
+        "He was about to dive into the world of their main suspect, Clara.",
+        "Clara, a skilled metal worker, had a specific niche in crafting a variety of unique crowbars, which had become her signature work.",
+        "Going through a surveillance tape, he watched as Clara loaded her uniquely crafted crowbar into her vehicle before heading out to the diving site.",
+        "She was highly dedicated to her work and never missed an opportunity to express her ambition for a promotion.",
+        "During the office water cooler chats, he'd heard Clara express her keen interest in the promotion, and her evident disappointment when Julian became a potential contender.",
+        "All that tied with the delicate balance of coworkers both competing for the same promotion."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          9,
+          11,
+          12,
+          14,
+          17,
+          20
+        ],
+        "secrets": [
+          4,
+          8,
+          10,
+          13,
+          15,
+          18
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the shimmering depths of a popular scuba diving site, Julian's life was brutally extinguished with a crowbar; now, it's up to Detective Winston to dive into the murky secrets of suspects Lucy and Clara.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Clara",
+      "description": "The evidence was laid in front of him: a woman with an enthusiastic interest in killers, always reading her crime books even on her lunch breaks, a craftsman with a signature touch on uniquely crafted crowbars, and seen with one on the day of Julian's infamous dive.",
+      "implicates": "Clara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Lucy",
+      "description": "Another clue. He asked, \"Lucy, did you find any evidence in Julian's belongings?\"",
+      "implicates": "Lucy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Lucy",
+      "description": "\"I... I found some documents in his gear locker...which I always thought only I could access,\" she confessed.",
+      "implicates": "Lucy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    }
+  ],
+  "case_notes": [
+    "Beneath the bubbles, the crime scene lay at the bottom of the ocean, a place that was supposed to be a sanctuary for divers like Julian."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the shimmering depths of a popular scuba diving site, Julian's life was brutally extinguished with a crowbar; now, it's up to Detective Winston to dive into the murky secrets of suspects Lucy and Clara.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Beneath the bubbles, the crime scene lay at the bottom of the ocean, a place that was supposed to be a sanctuary for divers like Julian.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He was about to dive into the world of their main suspect, Clara.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "She was frequently engrossed in conversations about infamous serial killers, delving into their modus operandi with unsettling accuracy without any need for references.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "During her lunch breaks, she could always be found pouring over one of her many true crime books.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Clara, a skilled metal worker, had a specific niche in crafting a variety of unique crowbars, which had become her signature work.",
+      "about": "Clara",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Her craftsmanship was distinct and always earned her respect amongst her peers.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Going through a surveillance tape, he watched as Clara loaded her uniquely crafted crowbar into her vehicle before heading out to the diving site.",
+      "about": "Clara",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "The crowbar didn't seem out of place, what with her being a metal worker and competitively acknowledged for her unique metalwork.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Her performance at work had been nothing short of outstanding, and she had been putting in long, overtime hours.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "She was highly dedicated to her work and never missed an opportunity to express her ambition for a promotion.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Julian and Clara both worked at the same company, and both had been in the running for the same promotion.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "During the office water cooler chats, he'd heard Clara express her keen interest in the promotion, and her evident disappointment when Julian became a potential contender.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "The evidence was laid in front of him: a woman with an enthusiastic interest in killers, always reading her crime books even on her lunch breaks, a craftsman with a signature touch on uniquely crafted crowbars, and seen with one on the day of Julian's infamous dive.",
+      "about": "Clara",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "A metal worker who had been putting in long hours for an impressive performance.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "All that tied with the delicate balance of coworkers both competing for the same promotion.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Clara was also a part of the diving team on the day Julian was murdered.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "The dive was a secluded affair, intended just for a small, close-knit group of divers which included Lucy and Julian, often dive partners.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Derailing his thoughts, he flicked through his notes, focusing on Lucy's background - the woman had a varied history, from construction sites to docks, her hand attending to many trades.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "She'd even taken a boat maintenance course somewhere along the way.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "A crowbar tool was commonly used in both professions.",
+      "about": "Lucy",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "She looked out of place in the cold, steel-colored room, her complexion still holding on to the sun-kissed hue from the sail.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"Lucy,\" Winston began, his tone neutral. \"You and Julian.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "I've been told you two dive together frequently,\" he watched her face for any signs of reaction.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"Yes,\" she confirmed curtly. \"Julian and I...we were friends,\" she added before a tight swallow.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "\"He betrayed my trust though, caused me significant trouble.\"",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "That drew his attention. He decided to delve into the more intimate details, \"You were managing the tools for this trip?\"",
+      "about": "Lucy",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "I've always taken care of the gear, packed the crowbar too. Just a precaution...\"",
+      "about": "Lucy",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Catching her eye, he questioned further, \"Lucy, did you overhear Julian discussing this betrayal?\"",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"Yes...with someone I didn't recognize,\" she admitted.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Another clue. He asked, \"Lucy, did you find any evidence in Julian's belongings?\"",
+      "about": "Lucy",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "\"I... I found some documents in his gear locker...which I always thought only I could access,\" she confessed.",
+      "about": "Lucy",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "\"You shared the same boat, is that correct?\"",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"Yes,\" Lucy admitted, looking rather bewildered by the question.",
+      "about": "Lucy",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,456 @@
+{
+  "case_id": "mm_121",
+  "suspects_order": [
+    "Mack",
+    "Taylor"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Clyde",
+  "weapon": "snake venom",
+  "crime_scene": "secluded chalet",
+  "police_report": "In the tranquil solitude of a secluded chalet, Clyde meets an untimely death from snake venom; a case which sees the sharp mind of Detective Winston matching wits with two elusive suspects, Mack and Taylor. Clyde was found dead at the secluded chalet; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Mack",
+      "role": "Mack",
+      "public_statement": "That's not your concern, detective.",
+      "alibi_claim": "I was here in the studio all day, working on my designs and taking care of the snakes. I don't get out much.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston's gaze wandered to the vast array of receipts adorning the studio desk, most of them marked for snake food and terrarium equipment.",
+        "It was evident then; Mack wasn’t one to let others take control of the conversation.",
+        "As the detective prepared to leave, Mack added, “I don't get out much.",
+        "A lot of work crammed here, keeps me pinned down.\"",
+        "He found Mack to be a complex subject, snakes, design, and all.",
+        "The circumstances around Mack and his relation to Clyde evidently needed a more in-depth look."
+      ],
+      "secrets": [
+        "Mack, the man responsible for the rich interior designs was engrossed in sketching a new collection, his exotic reptile sculptures reflecting his extensive knowledge of reptile anatomy and he was known for keeping up with the latest snake discoveries as part of his hobby.",
+        "Winston was about to ask about the intriguing designs, instead, Mack strode across the room to a glass terrarium.",
+        "He sifted his way through a mess of receipts on the barren desk to pull out a small, clear plastic box.",
+        "\"I've a hobby that keeps me distracted from work sometimes. Reptiles... snakes, to be precise.",
+        "A passion I picked up in college,\" he said.",
+        "He chuckled a little as he offered some snake food to the terrifying critter, its vibrant colors making one's blood run cold.",
+        "On noticing the detective's curiosity regarding the terrarium and the snake held within, Mack revealed, \"Ah, she's a recent purchase.",
+        "A gorgeous specimen of venomous elegance,\" a peculiar gleam in Mack's eyes as he stared back at the snake, locked in an uncanny understanding.",
+        "\"I confronted him about his threats to my sister, and that's when Clyde audaciously admitted to them,\" Mack bravely confessed.",
+        "He further added that he reported the assault immediately after it happened, one he unfortunately happened to witness.",
+        "It had been a long day, and the recent news of Clyde's death hadn't provided any form of convenience."
+      ],
+      "refs": {
+        "knowledge": [
+          15,
+          19,
+          20,
+          21,
+          28,
+          29
+        ],
+        "secrets": [
+          2,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          25,
+          26,
+          31
+        ]
+      }
+    },
+    {
+      "name": "Taylor",
+      "role": "Taylor",
+      "public_statement": "I always tried to stay safe. Most of my work is behind the glass. Of course, I've had to explain to him before... How the venom works. Why it's dangerous. Even how it's administered if mishandled... But the fear... Clyde was terrifying.",
+      "alibi_claim": "Just chance... We always planned mother-son days. He loved that chalet.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He fixated his attention on his prime suspect, Taylor, the adoptive mother of the victim.",
+        "Her profession as a snake specialist had always struck him as odd, especially now, in a case involving snake venom.",
+        "Taylor nodded softly, her voice was barely above a whisper. \"Just chance... We always planned mother-son days. He loved that chalet.",
+        "We spent long periods alone there, just us.",
+        "But things were different that day... I was... scared.\"",
+        "In the hours Winston spent with Taylor, he noted how she seemed on edge.",
+        "I always tried to stay safe.",
+        "Most of my work is behind the glass.",
+        "\"Of course,\" Taylor replied. \"I've had to explain to him before... How the venom works. Why it's dangerous.",
+        "Even how it's administered if mishandled... But the fear... Clyde was terrifying.\"",
+        "Through her narrative, Winston realized how comfortable she was around venomous snakes, a fact that only heightened his suspicion.",
+        "Further interviews with Clyde's friends confirmed Taylor's account of his violent tendencies.",
+        "In fact, Clyde had confided his plans of spending the day with his mother at the chalet only to these friends.",
+        "He reassured Taylor one final time before exiting."
+      ],
+      "secrets": [
+        "“So, you had a day scheduled with Clyde at his chalet, the day of his... incident?",
+        "A whole day alone with him according to this...”",
+        "\"In public, Clyde wasn't any easier either.",
+        "\"Clyde... He got angry often, and I was always the target,\" Taylor admitted when Winston confronted her with the records.",
+        "\"He sometimes had violent outbursts in public too, but he was my son. I stayed.",
+        "You know, handling snakes only under controlled circumstances. Some are venomous, yes.\"",
+        "He always found such risky professions unnerving.",
+        "Other than Taylor, nobody else was seen at the chalet during the time of the incident.",
+        "As he left Taylor's abode, he took one last glance at her.",
+        "He noticed the fear in her eyes, and he knew, her trauma was far from over."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          33,
+          37,
+          38,
+          39,
+          42,
+          47,
+          48,
+          52,
+          53,
+          54,
+          56,
+          57,
+          60
+        ],
+        "secrets": [
+          35,
+          36,
+          40,
+          45,
+          46,
+          49,
+          55,
+          58,
+          62,
+          63
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Mack",
+      "description": "His eyes darted towards a letter, one discovered amongst a pile of threatening letters.",
+      "implicates": "Mack",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mack",
+      "description": "All unmistakably written in Clyde’s handwriting rightly threatening Mack’s sister.",
+      "implicates": "Mack",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Taylor",
+      "description": "Her eyes darted around the room, clothing neatly arranged, concealing what he suspected might be the aftermath of several violent confrontations.",
+      "implicates": "Taylor",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Taylor",
+      "description": "His suspicion was soon confirmed when he found a stack of hospital records tucked away at Taylor’s home detailing her prior injury treatments.",
+      "implicates": "Taylor",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the tranquil solitude of a secluded chalet, Clyde meets an untimely death from snake venom; a case which sees the sharp mind of Detective Winston matching wits with two elusive suspects, Mack and Taylor.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "Mack, the man responsible for the rich interior designs was engrossed in sketching a new collection, his exotic reptile sculptures reflecting his extensive knowledge of reptile anatomy and he was known for keeping up with the latest snake discoveries as part of his hobby.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "Winston was about to ask about the intriguing designs, instead, Mack strode across the room to a glass terrarium.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "He sifted his way through a mess of receipts on the barren desk to pull out a small, clear plastic box.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "\"I've a hobby that keeps me distracted from work sometimes. Reptiles... snakes, to be precise.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "A passion I picked up in college,\" he said.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "He chuckled a little as he offered some snake food to the terrifying critter, its vibrant colors making one's blood run cold.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "On noticing the detective's curiosity regarding the terrarium and the snake held within, Mack revealed, \"Ah, she's a recent purchase.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "A gorgeous specimen of venomous elegance,\" a peculiar gleam in Mack's eyes as he stared back at the snake, locked in an uncanny understanding.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Winston's gaze wandered to the vast array of receipts adorning the studio desk, most of them marked for snake food and terrarium equipment.",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "It was evident then; Mack wasn’t one to let others take control of the conversation.",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "As the detective prepared to leave, Mack added, “I don't get out much.",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "A lot of work crammed here, keeps me pinned down.\"",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "His eyes darted towards a letter, one discovered amongst a pile of threatening letters.",
+      "about": "Mack",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "All unmistakably written in Clyde’s handwriting rightly threatening Mack’s sister.",
+      "about": "Mack",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "\"I confronted him about his threats to my sister, and that's when Clyde audaciously admitted to them,\" Mack bravely confessed.",
+      "about": "Mack",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "He further added that he reported the assault immediately after it happened, one he unfortunately happened to witness.",
+      "about": "Mack",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "He found Mack to be a complex subject, snakes, design, and all.",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "The circumstances around Mack and his relation to Clyde evidently needed a more in-depth look.",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "It had been a long day, and the recent news of Clyde's death hadn't provided any form of convenience.",
+      "about": "Mack",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "He fixated his attention on his prime suspect, Taylor, the adoptive mother of the victim.",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "Her profession as a snake specialist had always struck him as odd, especially now, in a case involving snake venom.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "“So, you had a day scheduled with Clyde at his chalet, the day of his... incident?",
+      "about": "Taylor",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "A whole day alone with him according to this...”",
+      "about": "Taylor",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Taylor nodded softly, her voice was barely above a whisper. \"Just chance... We always planned mother-son days. He loved that chalet.",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "We spent long periods alone there, just us.",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "But things were different that day... I was... scared.\"",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "\"In public, Clyde wasn't any easier either.",
+      "about": "Taylor",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "In the hours Winston spent with Taylor, he noted how she seemed on edge.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Her eyes darted around the room, clothing neatly arranged, concealing what he suspected might be the aftermath of several violent confrontations.",
+      "about": "Taylor",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "His suspicion was soon confirmed when he found a stack of hospital records tucked away at Taylor’s home detailing her prior injury treatments.",
+      "about": "Taylor",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "\"Clyde... He got angry often, and I was always the target,\" Taylor admitted when Winston confronted her with the records.",
+      "about": "Taylor",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"He sometimes had violent outbursts in public too, but he was my son. I stayed.",
+      "about": "Taylor",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "I always tried to stay safe.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Most of my work is behind the glass.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "You know, handling snakes only under controlled circumstances. Some are venomous, yes.\"",
+      "about": "Taylor",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "\"Was Clyde aware of the risks in dealing with venomous snakes?\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "\"Of course,\" Taylor replied. \"I've had to explain to him before... How the venom works. Why it's dangerous.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Even how it's administered if mishandled... But the fear... Clyde was terrifying.\"",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Through her narrative, Winston realized how comfortable she was around venomous snakes, a fact that only heightened his suspicion.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "He always found such risky professions unnerving.",
+      "about": "Taylor",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "Further interviews with Clyde's friends confirmed Taylor's account of his violent tendencies.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "In fact, Clyde had confided his plans of spending the day with his mother at the chalet only to these friends.",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 58,
+      "text": "Other than Taylor, nobody else was seen at the chalet during the time of the incident.",
+      "about": "Taylor",
+      "kind": "opportunity"
+    },
+    {
+      "id": 60,
+      "text": "He reassured Taylor one final time before exiting.",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 62,
+      "text": "As he left Taylor's abode, he took one last glance at her.",
+      "about": "Taylor",
+      "kind": "opportunity"
+    },
+    {
+      "id": 63,
+      "text": "He noticed the fear in her eyes, and he knew, her trauma was far from over.",
+      "about": "Taylor",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

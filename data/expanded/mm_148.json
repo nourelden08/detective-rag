@@ -1,0 +1,558 @@
+{
+  "case_id": "mm_148",
+  "suspects_order": [
+    "Sophia",
+    "Virgil"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Mackenzie",
+  "weapon": "flamethrower",
+  "crime_scene": "home office",
+  "police_report": "In the quiet of a home office, Mackenzie met a fiery end via a flamethrower, leaving Detective Winston tasked with questioning the two unlikely suspects, Sophia and Virgil. Mackenzie was found dead at the home office; the weapon was flamethrower.",
+  "suspects": [
+    {
+      "name": "Sophia",
+      "role": "Sophia",
+      "public_statement": "I can't believe this is happening. I've always been a responsible person, and I never would have hurt Mackenzie. We were just going through a tough time, but I was trying to get through it the best way I could.",
+      "alibi_claim": "On the night in question, I was at a gallery opening downtown. I have receipts and witnesses who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "In the secluded quiet of his office, Winston nursed his scotch as he pored over the case file for Sophia, the prolific art collector.",
+        "Contacting Mackenzie, Winston discovered her involvement in Sophia's struggle with substances.",
+        "This grim scene painted a clear picture of Sophia's financial desperation and her fiendish need for drugs.",
+        "Sophia's living arrangements reflected her financial ruin.",
+        "Mackenzie was more to Sophia than just a client, she was her de facto financier, the backbone to her irresponsible indulgence.",
+        "His mission was to discover and present the facts, navigating through the labyrinthine maze of lies."
+      ],
+      "secrets": [
+        "As dawn broke over the city, Winston observed Sophia's art studio, pinpointing comings and goings.",
+        "Indeed, Sophia was handling a flamethrower, a tool he learned was frequently featured in her work.",
+        "Her signature piece was a charred wooden structure, only achievable through the extensive use of a flamethrower.",
+        "Mackenzie threatened to sever the financial lifeline she provided for Sophia's art unless Sophia sought recovery.",
+        "In fact, Mackenzie warned of public disgrace if Sophia didn't get help, wanting the world to know of her addiction unless cured."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          43,
+          50,
+          53,
+          57,
+          60
+        ],
+        "secrets": [
+          40,
+          41,
+          42,
+          46,
+          47
+        ]
+      }
+    },
+    {
+      "name": "Virgil",
+      "role": "Virgil",
+      "public_statement": "I've been helping Mackenzie move heavy furniture in her home office. We were working on that yesterday afternoon.",
+      "alibi_claim": "I was at Mackenzie's place, helping her rearrange her office furniture from about 2 PM to around 5 PM. I can confirm this with her.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She often asks me to move around some of her heavy furniture in her home office.\"",
+        "There was a separate room full of neatly categorized shelves crammed with documentaries and notebooks tagged with the names of the documentaries.",
+        "The notebooks contained detailed diagrams, timelines and highlights of key events in the documentaries.",
+        "It confirmed Winston's previous report that Virgil was quite into the True Crime genre.",
+        "The facts were like an incomplete jigsaw puzzle."
+      ],
+      "secrets": [
+        "Winston eyed the offensively ostentatious Ferrari parked in front of Virgil's house as he walked up the driveway.",
+        "Virgil himself was standing in the front yard, admiring his Adonis-like physique in the car's reflective paint.",
+        "His obscenely large biceps rippled as he flexed, each one larger than Winston's head.",
+        "Winston called out, causing Virgil to jump and spin around.",
+        "Upon seeing Winston, a man of authority, Virgil noticeably tensed.",
+        "His nostrils flaring, Virgil responded, \"Alright, Detective. What's this about?\"",
+        "He admitted, \"Yes, I was there.",
+        "Virgil bristled at the mention of Mackenzie's name, a flicker of something passing over his face.",
+        "\"That empty spot used to be occupied by my bodybuilding trophy, an achievement that required countless hours in the gym and disciplined nutrition,\" Virgil said with a hard edge to his voice, \"then Mackenzie took it, belittled my effort and sold it.\"",
+        "As he was leaving, Winston briefly considered the muscle-bound man.",
+        "Mackenzie's mockery and theft of his prized bodybuilding trophy."
+      ],
+      "refs": {
+        "knowledge": [
+          12,
+          16,
+          17,
+          18,
+          29
+        ],
+        "secrets": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          11,
+          14,
+          21,
+          26,
+          28
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Virgil",
+      "description": "Witnesses who had seen him at Mackenzie's house on the day of the incident... his collection of true crime documentaries...",
+      "implicates": "Virgil",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Sophia",
+      "description": "His investigation took a deep dive into the CCTV footage from the home of Mackenzie, Sophia's benefactor.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Sophia",
+      "description": "As he studied the video, he noticed Sophia, a recurring figure, found on the grainy footage both at the foot of a local dealer’s four-story warehouse and Mackenzie's home, the same dealer who supplied Mackenzie's esteemed art collection.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Sophia",
+      "description": "“I’ve seen her around,” said Mackenzie’s neighbor on the shaky video clip, which Winston obtained from the CCTV mounted on Mackenzie's front porch.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Sophia",
+      "description": "“She was here, at Mackenzie’s house.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Sophia",
+      "description": "She comes by now and then to show off her new art pieces.”",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Sophia",
+      "description": "During his late-night surveillance, Winston had footage of Sophia transporting flamethrowers into her art studio, an arresting sight, but less so when considering her chosen artistic medium.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Sophia",
+      "description": "Mackenzie confessed to finding Sophia's hidden stash inside her own house during a visit from Sophia.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Sophia",
+      "description": "Inside Sophia's studio, Winston found sculptures that contained charred elements, hues possible only by the flame's lick.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Sophia",
+      "description": "He also discovered stacks of unpaid bills, a barren bank account ledger, and tell-tale drug paraphernalia.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E11",
+      "title": "Finding about Sophia",
+      "description": "Mackenzie was interested in buying a certain piece - Sophia had agreed to this transaction, as evidenced by Mackenzie's name tacked on one of the art pieces.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 52
+    },
+    {
+      "evidence_id": "E12",
+      "title": "Finding about Sophia",
+      "description": "A note from Mackenzie, garishly displayed on her wall, hinted at the ultimatum over art funds unless Sophia cleaned up her act, a common maneuver in attempts at addiction intervention.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    },
+    {
+      "evidence_id": "E13",
+      "title": "Finding about Sophia",
+      "description": "In the sanctuary of Mackenzie's home office, Winston unearthed documents revealing Mackenzie's heavy financial involvement in Sophia's life.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    },
+    {
+      "evidence_id": "E14",
+      "title": "Finding about Sophia",
+      "description": "Her contributions extended to Sophia's seemingly exorbitant rent, endless supply of canvases, paint, and even the shadowy corners of her addiction - her drugs.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    },
+    {
+      "evidence_id": "E15",
+      "title": "Finding about Sophia",
+      "description": "With this newfound perspective of the complexities of Sophia's life, Winston discovered evidence of newly discovered drug stash tucked away in an unassuming plastic bag marked with Sophia’s initials, found in Mackenzie's office.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 58
+    }
+  ],
+  "case_notes": [
+    "Winston watched as his gaze flicked back to the Ferrari and began, \"I believe you know Mackenzie?",
+    "The most surprising feature in his house was a giant glass case, empty and dust-free.",
+    "It was obviously a place for something too valued to be manhandled.",
+    "Winston's gaze flickered between the muscular man and the empty cabinet briefly before responding, \"A champion bodybuilder, impressive.",
+    "I heard about your hardship and dedication.",
+    "Shame about the trophy, though, they're hard to replace.\""
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the quiet of a home office, Mackenzie met a fiery end via a flamethrower, leaving Detective Winston tasked with questioning the two unlikely suspects, Sophia and Virgil.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 1,
+      "text": "Winston eyed the offensively ostentatious Ferrari parked in front of Virgil's house as he walked up the driveway.",
+      "about": "Virgil",
+      "kind": "means"
+    },
+    {
+      "id": 2,
+      "text": "Virgil himself was standing in the front yard, admiring his Adonis-like physique in the car's reflective paint.",
+      "about": "Virgil",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "His obscenely large biceps rippled as he flexed, each one larger than Winston's head.",
+      "about": "Virgil",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Winston called out, causing Virgil to jump and spin around.",
+      "about": "Virgil",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Upon seeing Winston, a man of authority, Virgil noticeably tensed.",
+      "about": "Virgil",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "His nostrils flaring, Virgil responded, \"Alright, Detective. What's this about?\"",
+      "about": "Virgil",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Winston watched as his gaze flicked back to the Ferrari and began, \"I believe you know Mackenzie?",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "You were seen at her house the day she was killed.\"",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "He admitted, \"Yes, I was there.",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "She often asks me to move around some of her heavy furniture in her home office.\"",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"I heard a rumor Mackenzie mocked your achievement in bodybuilding and eventually sold your trophy,\" Winston added.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Virgil bristled at the mention of Mackenzie's name, a flicker of something passing over his face.",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "There was a separate room full of neatly categorized shelves crammed with documentaries and notebooks tagged with the names of the documentaries.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "The notebooks contained detailed diagrams, timelines and highlights of key events in the documentaries.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "It confirmed Winston's previous report that Virgil was quite into the True Crime genre.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "The most surprising feature in his house was a giant glass case, empty and dust-free.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "It was obviously a place for something too valued to be manhandled.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "\"That empty spot used to be occupied by my bodybuilding trophy, an achievement that required countless hours in the gym and disciplined nutrition,\" Virgil said with a hard edge to his voice, \"then Mackenzie took it, belittled my effort and sold it.\"",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Winston's gaze flickered between the muscular man and the empty cabinet briefly before responding, \"A champion bodybuilder, impressive.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "I heard about your hardship and dedication.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Shame about the trophy, though, they're hard to replace.\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "As he was leaving, Winston briefly considered the muscle-bound man.",
+      "about": "Virgil",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "Witnesses who had seen him at Mackenzie's house on the day of the incident... his collection of true crime documentaries...",
+      "about": "Virgil",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Mackenzie's mockery and theft of his prized bodybuilding trophy.",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "The facts were like an incomplete jigsaw puzzle.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "In the secluded quiet of his office, Winston nursed his scotch as he pored over the case file for Sophia, the prolific art collector.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "His investigation took a deep dive into the CCTV footage from the home of Mackenzie, Sophia's benefactor.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "As he studied the video, he noticed Sophia, a recurring figure, found on the grainy footage both at the foot of a local dealer’s four-story warehouse and Mackenzie's home, the same dealer who supplied Mackenzie's esteemed art collection.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "“I’ve seen her around,” said Mackenzie’s neighbor on the shaky video clip, which Winston obtained from the CCTV mounted on Mackenzie's front porch.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "“She was here, at Mackenzie’s house.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "She comes by now and then to show off her new art pieces.”",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "During his late-night surveillance, Winston had footage of Sophia transporting flamethrowers into her art studio, an arresting sight, but less so when considering her chosen artistic medium.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "As dawn broke over the city, Winston observed Sophia's art studio, pinpointing comings and goings.",
+      "about": "Sophia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 41,
+      "text": "Indeed, Sophia was handling a flamethrower, a tool he learned was frequently featured in her work.",
+      "about": "Sophia",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Her signature piece was a charred wooden structure, only achievable through the extensive use of a flamethrower.",
+      "about": "Sophia",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "Contacting Mackenzie, Winston discovered her involvement in Sophia's struggle with substances.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Mackenzie confessed to finding Sophia's hidden stash inside her own house during a visit from Sophia.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Mackenzie threatened to sever the financial lifeline she provided for Sophia's art unless Sophia sought recovery.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "In fact, Mackenzie warned of public disgrace if Sophia didn't get help, wanting the world to know of her addiction unless cured.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Inside Sophia's studio, Winston found sculptures that contained charred elements, hues possible only by the flame's lick.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "He also discovered stacks of unpaid bills, a barren bank account ledger, and tell-tale drug paraphernalia.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "This grim scene painted a clear picture of Sophia's financial desperation and her fiendish need for drugs.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Mackenzie was interested in buying a certain piece - Sophia had agreed to this transaction, as evidenced by Mackenzie's name tacked on one of the art pieces.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "Sophia's living arrangements reflected her financial ruin.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "A note from Mackenzie, garishly displayed on her wall, hinted at the ultimatum over art funds unless Sophia cleaned up her act, a common maneuver in attempts at addiction intervention.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 55,
+      "text": "In the sanctuary of Mackenzie's home office, Winston unearthed documents revealing Mackenzie's heavy financial involvement in Sophia's life.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "Her contributions extended to Sophia's seemingly exorbitant rent, endless supply of canvases, paint, and even the shadowy corners of her addiction - her drugs.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 57,
+      "text": "Mackenzie was more to Sophia than just a client, she was her de facto financier, the backbone to her irresponsible indulgence.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "With this newfound perspective of the complexities of Sophia's life, Winston discovered evidence of newly discovered drug stash tucked away in an unassuming plastic bag marked with Sophia’s initials, found in Mackenzie's office.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 60,
+      "text": "His mission was to discover and present the facts, navigating through the labyrinthine maze of lies.",
+      "about": "Sophia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

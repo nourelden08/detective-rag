@@ -1,0 +1,379 @@
+{
+  "case_id": "mm_167",
+  "suspects_order": [
+    "Chris",
+    "Gloria"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Murray",
+  "weapon": "bottle of bleach",
+  "crime_scene": "bustling office",
+  "police_report": "In a bustling office, a mundane bottle of bleach becomes a lethal weapon, leading to the chilling murder of Murray; it's up to the sharp-minded Detective Winston to navigate through a web of deceit spun by Chris and Gloria, the enigmatic suspects. Murray was found dead at the bustling office; the weapon was bottle of bleach.",
+  "suspects": [
+    {
+      "name": "Chris",
+      "role": "Chris",
+      "public_statement": "I was at the park today, as I often do, to check on the equipment and supplies. I spoke with a woman who saw me there, and then I went into the woods to inspect the area. I didn't see Murray after that.",
+      "alibi_claim": "I was at the park inspecting equipment and supplies, and I last saw Murray near the water fountain before I went into the woods. I was just doing my job.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The report confirmed that Chris was the coach at the time of the incident.",
+        "Chris's knowledge of health and wellness was also apparent from the motivational posters in the gym area, an area which happened to include an office for Chris and a cabinet holding various coaching supplies, including cleaning products such as bleach.",
+        "They were Chris's, the receptionist confirmed.",
+        "He found an elderly woman sitting on a park bench, who recounted witnessing Chris in the park earlier.",
+        "The woman, however, had lost sight of him near the water fountain.",
+        "He then went on to speak with a local ice cream seller who confirmed seeing Chris heading into a dense, wooded area within the park.",
+        "Heading back to his car, Winston ran into a group of tourists who claimed to have seen Chris earlier.",
+        "One of them confirmed that they had seen Chris before he disappeared.",
+        "In addition to his coaching duties, Chris was responsible for equipment and supply maintenance."
+      ],
+      "secrets": [
+        "\"Awful thing,\" he said, \"Murray... poisoned in his office like this, during office hours.\"",
+        "Winston nodded, thinking of Chris's coaching duties operating during the same hours.",
+        "He usually operated during office hours, was familiar with cleaning products including bleach, and his office was located in the same building as Murray's."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          37,
+          40,
+          42,
+          43,
+          45,
+          46,
+          47,
+          49
+        ],
+        "secrets": [
+          35,
+          36,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Gloria",
+      "role": "Gloria",
+      "public_statement": "In this line of work, detective, there isn't much of a choice. I was still working in the office when the incident occurred. I was focused on the rehearsals that ran late into the night, ensuring the costumes were clean and ready for the performance.",
+      "alibi_claim": "I was in the office building, working on the final touches for the upcoming show. I was the last one there, and I left around midnight to head home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He confirmed with one of the stagehands that it belonged to Gloria, the Choreographer.",
+        "He remembered Gloria once mentioning in passing how dangerous bleach could be if ingested.",
+        "She also was known to often research on various chemicals for special effects in her choreography sets.",
+        "A bizarre comment to make about bleach, but in her line of work meticulous hygiene was important.",
+        "The costumes worn by the dancers were often delicate and required careful cleaning.",
+        "Gloria was known among the troupe for her attention to the sanitation of their attire.",
+        "She often held late practices and rehearsals in the office building.",
+        "And those rehearsals often ran over time.",
+        "He found Gloria still hard at work in the office.",
+        "She looked up and he could see disappointment and frustration etched on her lined face.",
+        "\"Work hard, but don't work yourself into the ground,\" Winston commented mildly.",
+        "Gloria smiled ruefully, fingers splayed across scattered scripts and documents, \"In this line of work, detective, there isn't much of a choice\"."
+      ],
+      "secrets": [
+        "As Winston considered this, a light flicked on in the office upstairs, an indication that Gloria was still there.",
+        "Murray, the victim, had frequently been in the office late at night. Alone. Even secretive at times.",
+        "Winston remembered spotting Murray meeting behind the stage with members of a rival dance group.",
+        "Winston recollected a heated quarrel between Gloria and Murray.",
+        "Gloria was upset that Murray had leaked her proprietary choreography to the rival dance troupe.",
+        "Her unique, innovative work was out in the open, her career was taking a steep plunge.",
+        "Winston stood up and glanced around once more before moving toward the office stairs."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          22,
+          23,
+          24,
+          25
+        ],
+        "secrets": [
+          9,
+          13,
+          14,
+          16,
+          17,
+          19,
+          20
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Just on the edge of the stage, among the sparsely placed chairs and costume racks, he noticed a small bottle of bleach.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Gloria",
+      "description": "Notably, the rehearsal space had no security cameras - no direct way to monitor or record any unusual activities.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "From the dusty files sitting on top of a filing cabinet he picked up an incident report dated three years ago.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "A player had accidentally ingested cleaning fluid during a practice session and had fallen ill.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Among the pile of assorted items, a pair of sunglasses caught his eye.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Just on the edge of the stage, among the sparsely placed chairs and costume racks, he noticed a small bottle of bleach.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "He confirmed with one of the stagehands that it belonged to Gloria, the Choreographer.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He remembered Gloria once mentioning in passing how dangerous bleach could be if ingested.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "She also was known to often research on various chemicals for special effects in her choreography sets.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "A bizarre comment to make about bleach, but in her line of work meticulous hygiene was important.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "The costumes worn by the dancers were often delicate and required careful cleaning.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Gloria was known among the troupe for her attention to the sanitation of their attire.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "As Winston considered this, a light flicked on in the office upstairs, an indication that Gloria was still there.",
+      "about": "Gloria",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "She often held late practices and rehearsals in the office building.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "And those rehearsals often ran over time.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Murray, the victim, had frequently been in the office late at night. Alone. Even secretive at times.",
+      "about": "Gloria",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "Winston remembered spotting Murray meeting behind the stage with members of a rival dance group.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Winston recollected a heated quarrel between Gloria and Murray.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Gloria was upset that Murray had leaked her proprietary choreography to the rival dance troupe.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Her unique, innovative work was out in the open, her career was taking a steep plunge.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Winston stood up and glanced around once more before moving toward the office stairs.",
+      "about": "Gloria",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "Notably, the rehearsal space had no security cameras - no direct way to monitor or record any unusual activities.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "He found Gloria still hard at work in the office.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "She looked up and he could see disappointment and frustration etched on her lined face.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "\"Work hard, but don't work yourself into the ground,\" Winston commented mildly.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Gloria smiled ruefully, fingers splayed across scattered scripts and documents, \"In this line of work, detective, there isn't much of a choice\".",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "From the dusty files sitting on top of a filing cabinet he picked up an incident report dated three years ago.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "A player had accidentally ingested cleaning fluid during a practice session and had fallen ill.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "The report confirmed that Chris was the coach at the time of the incident.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "\"Awful thing,\" he said, \"Murray... poisoned in his office like this, during office hours.\"",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "Winston nodded, thinking of Chris's coaching duties operating during the same hours.",
+      "about": "Chris",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Chris's knowledge of health and wellness was also apparent from the motivational posters in the gym area, an area which happened to include an office for Chris and a cabinet holding various coaching supplies, including cleaning products such as bleach.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Among the pile of assorted items, a pair of sunglasses caught his eye.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "They were Chris's, the receptionist confirmed.",
+      "about": "Chris",
+      "kind": "alibi"
+    },
+    {
+      "id": 42,
+      "text": "He found an elderly woman sitting on a park bench, who recounted witnessing Chris in the park earlier.",
+      "about": "Chris",
+      "kind": "alibi"
+    },
+    {
+      "id": 43,
+      "text": "The woman, however, had lost sight of him near the water fountain.",
+      "about": "Chris",
+      "kind": "alibi"
+    },
+    {
+      "id": 45,
+      "text": "He then went on to speak with a local ice cream seller who confirmed seeing Chris heading into a dense, wooded area within the park.",
+      "about": "Chris",
+      "kind": "alibi"
+    },
+    {
+      "id": 46,
+      "text": "Heading back to his car, Winston ran into a group of tourists who claimed to have seen Chris earlier.",
+      "about": "Chris",
+      "kind": "alibi"
+    },
+    {
+      "id": 47,
+      "text": "One of them confirmed that they had seen Chris before he disappeared.",
+      "about": "Chris",
+      "kind": "alibi"
+    },
+    {
+      "id": 49,
+      "text": "In addition to his coaching duties, Chris was responsible for equipment and supply maintenance.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "He usually operated during office hours, was familiar with cleaning products including bleach, and his office was located in the same building as Murray's.",
+      "about": "Chris",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

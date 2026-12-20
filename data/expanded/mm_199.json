@@ -1,0 +1,421 @@
+{
+  "case_id": "mm_199",
+  "suspects_order": [
+    "Priscilla",
+    "Xenia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Charlotte",
+  "weapon": "barbed wire",
+  "crime_scene": "temple",
+  "police_report": "In the tranquil sphere of the temple, Charlotte's demise by barbed wire disrupts the serenity, drawing Detective Winston into a puzzling web woven by suspects Priscilla and Xenia. Charlotte was found dead at the temple; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Priscilla",
+      "role": "Priscilla",
+      "public_statement": "I've always been passionate about hiking, and I was out on one of my regular treks when Charlotte was found. I was in the mountains, far from the city, and I have all the records to prove it.",
+      "alibi_claim": "I was hiking in the Andes mountains when the incident occurred. I have GPS data and photos from my trek to support my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Police records confirmed it: Priscilla was no stranger to gang activities.",
+        "As Winston dug deeper into Priscilla's hiking expeditions, he realized these weren't just pleasure trips.",
+        "Spanning the Andes to the Himalayas, Priscilla put herself through some of the world's most treacherous terrains.",
+        "Winston watched her walk away, he needed to iron out the creases in this case, pondering his next move."
+      ],
+      "secrets": [
+        "The top of his suspect list was Priscilla, a hiker of some renown.",
+        "She was reported to have hiked treacherous terrains like the Andes and the Himalayas.",
+        "Winston made his way to one of Priscilla’s regular weekend trekking sites.",
+        "He found that his observations were true: Priscilla did own all the gears required for hiking.",
+        "On the trail, barbed wire fences seemed to be a sight as common as the rocks under his feet.",
+        "He knew that Priscilla had learned a number of survival skills, barbed wire defense being on the list.",
+        "\"Priscilla, you hike here every weekend, don’t you?\"",
+        "Winston asked when he had a chance to confront her.",
+        "\"Yes, sir. It's my escape,\" Priscilla replied, a subtle glint in her eyes.",
+        "\"Interesting choice of gear you have there.\"",
+        "\"Every item here is vital for my survival,\" she retorted as she turned her gaze away from him.",
+        "\"Even the wire cutters?\" he pushed."
+      ],
+      "refs": {
+        "knowledge": [
+          42,
+          43,
+          44,
+          52
+        ],
+        "secrets": [
+          31,
+          32,
+          34,
+          35,
+          36,
+          40,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Xenia",
+      "role": "person of interest",
+      "public_statement": "I have questions about the wedding you had planned for Charlotte. It was going to be one of a kind, you see, it had a rustic theme. I've worked very hard to establish my business,",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "story_quotes",
+      "private_knowledge": [
+        "After examining the temple, Winston found himself in the office of Xenia, a well-known wedding planner for the local community.",
+        "She sat nervously behind her desk, strands of red hair falling into her face as she busied herself with hastily checking the details of an upcoming event on her computer.",
+        "\"Ms. Xenia, I'm detective Winston\", he introduced himself and continued with the reason for his visit, \"I have questions about the wedding you had planned for Charlotte.\"",
+        "Xenia paused and nodded, \"It was going to be one of a kind, you see, it had a rustic theme.\"",
+        "\"And would that require distinctive materials for decoration?” Winston asked casually.",
+        "\"Certainly,\" Xenia replied, beginning to look a little more at ease.",
+        "\"Every event is a reflection of the couple getting married.",
+        "“As a wedding planner, I need to manage all the details and stay at the event location from the setup until the breakdown of the decorations.",
+        "\"I've worked very hard to establish my business,\" Xenia replied.",
+        "“The wedding venue was a temple, wasn’t it?” asked Winston.",
+        "“Yes, Charlotte’s wish was to get married in that temple,\" Xenia confirmed.",
+        "This time around, the victim was Charlotte, a member of a rival gang.",
+        "It seemed to Winston, he had ended up in a crime novel where even the picturesque setting of an old temple was marred with blood and brutality. The murder weapon? Barbed wire."
+      ],
+      "secrets": [
+        "For Charlotte and her groom, I purchased and suggested burlap, barn wood, mason jars... and barbed wire, of course.\"",
+        "Winston changed the topic, \"The wedding was scheduled to happen around the time of Charlotte's murder at the same venue.",
+        "As the wedding planner, you must have been there during that time.\"",
+        "“You've been in this business for quite some time, your reputation is built on trust, isn't it?\" Winston inquired.",
+        "“And Charlotte was going to confess something on her wedding day,” Winston stated plainly.",
+        "The color quickly drained from Xenia's face, \"She was going to reveal that I had advised her to keep her past relationship with my partner a secret.",
+        "She threatened to ruin my relationship.",
+        "She claimed she had a past with my partner, saying she was going to expose that in front of everyone at the wedding.\"",
+        "Xenia's voice trembled with a mix of anger and hurt as she concluded, \"She just couldn’t let me be happy.",
+        "She was going to destroy everything.\""
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          12,
+          15,
+          16,
+          17,
+          29,
+          30
+        ],
+        "secrets": [
+          8,
+          9,
+          10,
+          14,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "While scanning her gear, he spotted something curious: a set of wire snips. Now, that was interesting.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "These weren't typically part of usual hiking kits.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Could she be cutting the barbed wires for her personal use?",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    }
+  ],
+  "case_notes": [
+    "In the tranquil sphere of the temple, Charlotte's demise by barbed wire disrupts the serenity, drawing Detective Winston into a puzzling web woven by suspects Priscilla and Xenia."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the tranquil sphere of the temple, Charlotte's demise by barbed wire disrupts the serenity, drawing Detective Winston into a puzzling web woven by suspects Priscilla and Xenia.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "After examining the temple, Winston found himself in the office of Xenia, a well-known wedding planner for the local community.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "She sat nervously behind her desk, strands of red hair falling into her face as she busied herself with hastily checking the details of an upcoming event on her computer.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "\"Ms. Xenia, I'm detective Winston\", he introduced himself and continued with the reason for his visit, \"I have questions about the wedding you had planned for Charlotte.\"",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Xenia paused and nodded, \"It was going to be one of a kind, you see, it had a rustic theme.\"",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "\"And would that require distinctive materials for decoration?” Winston asked casually.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"Certainly,\" Xenia replied, beginning to look a little more at ease.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "\"Every event is a reflection of the couple getting married.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "For Charlotte and her groom, I purchased and suggested burlap, barn wood, mason jars... and barbed wire, of course.\"",
+      "about": "Xenia",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston changed the topic, \"The wedding was scheduled to happen around the time of Charlotte's murder at the same venue.",
+      "about": "Xenia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "As the wedding planner, you must have been there during that time.\"",
+      "about": "Xenia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "“As a wedding planner, I need to manage all the details and stay at the event location from the setup until the breakdown of the decorations.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "“You've been in this business for quite some time, your reputation is built on trust, isn't it?\" Winston inquired.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "\"I've worked very hard to establish my business,\" Xenia replied.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "“The wedding venue was a temple, wasn’t it?” asked Winston.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "“Yes, Charlotte’s wish was to get married in that temple,\" Xenia confirmed.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "“And Charlotte was going to confess something on her wedding day,” Winston stated plainly.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "The color quickly drained from Xenia's face, \"She was going to reveal that I had advised her to keep her past relationship with my partner a secret.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "She threatened to ruin my relationship.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "She claimed she had a past with my partner, saying she was going to expose that in front of everyone at the wedding.\"",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Xenia's voice trembled with a mix of anger and hurt as she concluded, \"She just couldn’t let me be happy.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "She was going to destroy everything.\"",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "This time around, the victim was Charlotte, a member of a rival gang.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "It seemed to Winston, he had ended up in a crime novel where even the picturesque setting of an old temple was marred with blood and brutality. The murder weapon? Barbed wire.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "The top of his suspect list was Priscilla, a hiker of some renown.",
+      "about": "Priscilla",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "She was reported to have hiked treacherous terrains like the Andes and the Himalayas.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "Winston made his way to one of Priscilla’s regular weekend trekking sites.",
+      "about": "Priscilla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "He found that his observations were true: Priscilla did own all the gears required for hiking.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "On the trail, barbed wire fences seemed to be a sight as common as the rocks under his feet.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "While scanning her gear, he spotted something curious: a set of wire snips. Now, that was interesting.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "These weren't typically part of usual hiking kits.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Could she be cutting the barbed wires for her personal use?",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "He knew that Priscilla had learned a number of survival skills, barbed wire defense being on the list.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Police records confirmed it: Priscilla was no stranger to gang activities.",
+      "about": "Priscilla",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "As Winston dug deeper into Priscilla's hiking expeditions, he realized these weren't just pleasure trips.",
+      "about": "Priscilla",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Spanning the Andes to the Himalayas, Priscilla put herself through some of the world's most treacherous terrains.",
+      "about": "Priscilla",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"Priscilla, you hike here every weekend, don’t you?\"",
+      "about": "Priscilla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 46,
+      "text": "Winston asked when he had a chance to confront her.",
+      "about": "Priscilla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "\"Yes, sir. It's my escape,\" Priscilla replied, a subtle glint in her eyes.",
+      "about": "Priscilla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 48,
+      "text": "\"Interesting choice of gear you have there.\"",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "\"Every item here is vital for my survival,\" she retorted as she turned her gaze away from him.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "\"Even the wire cutters?\" he pushed.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "Winston watched her walk away, he needed to iron out the creases in this case, pondering his next move.",
+      "about": "Priscilla",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

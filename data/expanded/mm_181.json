@@ -1,0 +1,381 @@
+{
+  "case_id": "mm_181",
+  "suspects_order": [
+    "Homer",
+    "Clara"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Nathaniel",
+  "weapon": "blowgun dart",
+  "crime_scene": "studio",
+  "police_report": "When renowned dancer Nathaniel is found dead, struck by a blowgun dart in his own studio, it's up to Detective Winston to interrogate the only two suspects: Homer the janitor and Clara, Nathaniel’s star pupil. Nathaniel was found dead at the studio; the weapon was blowgun dart.",
+  "suspects": [
+    {
+      "name": "Homer",
+      "role": "Homer",
+      "public_statement": "I was at the gym from 7 PM to 9 PM on the night of the incident. I was there for my usual workout routine.",
+      "alibi_claim": "I can provide the gym staff as a reference. They can confirm my presence and the time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Homer was a perplexing personality. Winston remembered him asking about his dietary preferences during their first encounter.",
+        "With a nonchalant shrug, Homer didn't have much to say about meat or vegetables.",
+        "This didn't surprise Winston given Homer's past in the special forces, where he'd been trained to use such exotic weapons."
+      ],
+      "secrets": [
+        "His mind kept circling back to Homer, the victim's financial advisor, who owned an impressive collection of various hunting equipment that intriguingly enough, included multiple blowguns.",
+        "Nathaniel had found some suspicious discrepancies in his accounts and was bold enough to confront Homer about it.",
+        "He'd seen Homer practice his blowgun skills.",
+        "His neighbors had reported hearing nocturnal hunting noises from Homer's home.",
+        "Homer refused to elaborate on them, much as he hadn't provided any reasoning for the financial discrepancies Nathaniel had discovered.",
+        "He'd leave it up to others to decide if Homer was just an eccentric hunter or whether the venom was from his blowgun. His job here was done."
+      ],
+      "refs": {
+        "knowledge": [
+          38,
+          39,
+          44
+        ],
+        "secrets": [
+          34,
+          35,
+          42,
+          43,
+          50,
+          54
+        ]
+      }
+    },
+    {
+      "name": "Clara",
+      "role": "Clara",
+      "public_statement": "I love dancing, my favourite pastime. I was at the dance studio rehearsing for a performance. You're quite good then, Winston said I was hitting the bulls-eye every time. All part of the family, really, I was just visiting my cousin the hunter at his place that day. I had to pick up a few things, but I assure you, I had no idea what happened to Nathaniel.",
+      "alibi_claim": "I was at the dance studio rehearsing for a performance and later visited my cousin the hunter's house to pick up some items. I was there all day and can confirm with my dart game accuracy that I was hitting the bulls-eye consistently.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Nathaniel and Clara; cousins by parental lineage, contrasting dramatically by nature.",
+        "While Clara was reserved, she carried a fervour for dancing.",
+        "A known face at the dance studios.",
+        "Reaching her apartment, Winston knocked and Clara greeted him.",
+        "“My favourite pastime,” Clara replied, the faintest light dancing in her eyes.",
+        "Winston recalled her reputation of playing dart games in the locale, consistently hitting bulls-eye.",
+        "The conversation veered towards charities, with a quick detour to a mention about her cousin, the hunter.",
+        "She confided in Winston about a fraudulent charity she’d invested heavily in.",
+        "She later found out Nathaniel operated the charity.",
+        "Winston took this opportunity to broach the subject of her sighting at her cousin the hunter’s house on the murder day.",
+        "“All part of the family,” Clara replied.",
+        "Clara and her lost pearl necklace, her surprising accuracy with darts, her visit to the hunter’s house and her being in close vicinity of the dance studio where Nathaniel was found dead."
+      ],
+      "secrets": [
+        "Heck, she was last seen near the studio just before the mishap unfolded.",
+        "Clara gave him a curt nod and recounted the time she caught Nathaniel sporting her missing necklace. \"I was outraged!\"",
+        "A glint of vulnerability in Clara’s eyes didn’t escape Winston’s scrutiny.",
+        "His gaze rested on the bullseyes and then fleetingly on an antique blowgun displayed above the nearby mantelpiece."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          9,
+          12,
+          15,
+          17,
+          21,
+          22,
+          23,
+          24,
+          29,
+          31
+        ],
+        "secrets": [
+          10,
+          19,
+          20,
+          27
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Most of them bore information about Nathaniel's untimely demise in a local dance studio.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Clara",
+      "description": "Of note was Clara’s valuable pearl necklace, which he was rumoured to be in possession of.",
+      "implicates": "Clara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Clara",
+      "description": "He noticed a throwing dart board in the hallway with clusters of darts piercing the centre.",
+      "implicates": "Clara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Homer",
+      "description": "Winston had had some surveillance on Homer and saw him, on one occasion, purchasing what looked astonishingly like a blowgun in a local hunting store.",
+      "implicates": "Homer",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "There were also those mysterious letters.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "They'd been signed off anonymously but were traced back to Nathaniel.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Scene finding",
+      "description": "The letters were cloyingly demanding, asking for large sums of money.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "Winston changed the subject, \"Your cousin was rumoured to have your pearl necklace. Is that correct?\""
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Most of them bore information about Nathaniel's untimely demise in a local dance studio.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Nathaniel, an outgoing character with a dubious financial psyche, earned people's ire quite often.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "He apparently had it big for stealing shiny things.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Of note was Clara’s valuable pearl necklace, which he was rumoured to be in possession of.",
+      "about": "Clara",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Nathaniel and Clara; cousins by parental lineage, contrasting dramatically by nature.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "While Clara was reserved, she carried a fervour for dancing.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "A known face at the dance studios.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Heck, she was last seen near the studio just before the mishap unfolded.",
+      "about": "Clara",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "Reaching her apartment, Winston knocked and Clara greeted him.",
+      "about": "Clara",
+      "kind": "alibi"
+    },
+    {
+      "id": 13,
+      "text": "He noticed a throwing dart board in the hallway with clusters of darts piercing the centre.",
+      "about": "Clara",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "“My favourite pastime,” Clara replied, the faintest light dancing in her eyes.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Winston recalled her reputation of playing dart games in the locale, consistently hitting bulls-eye.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Winston changed the subject, \"Your cousin was rumoured to have your pearl necklace. Is that correct?\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Clara gave him a curt nod and recounted the time she caught Nathaniel sporting her missing necklace. \"I was outraged!\"",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "A glint of vulnerability in Clara’s eyes didn’t escape Winston’s scrutiny.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "The conversation veered towards charities, with a quick detour to a mention about her cousin, the hunter.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "She confided in Winston about a fraudulent charity she’d invested heavily in.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "She later found out Nathaniel operated the charity.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Winston took this opportunity to broach the subject of her sighting at her cousin the hunter’s house on the murder day.",
+      "about": "Clara",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "His gaze rested on the bullseyes and then fleetingly on an antique blowgun displayed above the nearby mantelpiece.",
+      "about": "Clara",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "“All part of the family,” Clara replied.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Clara and her lost pearl necklace, her surprising accuracy with darts, her visit to the hunter’s house and her being in close vicinity of the dance studio where Nathaniel was found dead.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "His mind kept circling back to Homer, the victim's financial advisor, who owned an impressive collection of various hunting equipment that intriguingly enough, included multiple blowguns.",
+      "about": "Homer",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "Nathaniel had found some suspicious discrepancies in his accounts and was bold enough to confront Homer about it.",
+      "about": "Homer",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "Homer was a perplexing personality. Winston remembered him asking about his dietary preferences during their first encounter.",
+      "about": "Homer",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "With a nonchalant shrug, Homer didn't have much to say about meat or vegetables.",
+      "about": "Homer",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "He'd seen Homer practice his blowgun skills.",
+      "about": "Homer",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "His neighbors had reported hearing nocturnal hunting noises from Homer's home.",
+      "about": "Homer",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "This didn't surprise Winston given Homer's past in the special forces, where he'd been trained to use such exotic weapons.",
+      "about": "Homer",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Winston had had some surveillance on Homer and saw him, on one occasion, purchasing what looked astonishingly like a blowgun in a local hunting store.",
+      "about": "Homer",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "There were also those mysterious letters.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "They'd been signed off anonymously but were traced back to Nathaniel.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "The letters were cloyingly demanding, asking for large sums of money.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "Homer refused to elaborate on them, much as he hadn't provided any reasoning for the financial discrepancies Nathaniel had discovered.",
+      "about": "Homer",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "He'd leave it up to others to decide if Homer was just an eccentric hunter or whether the venom was from his blowgun. His job here was done.",
+      "about": "Homer",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

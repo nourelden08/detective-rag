@@ -1,0 +1,405 @@
+{
+  "case_id": "mm_033",
+  "suspects_order": [
+    "Hugo",
+    "Maria"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Philip",
+  "weapon": "barbed wire",
+  "crime_scene": "local library",
+  "police_report": "In the quiet solitude of a local library, Philip is found shockingly murdered with a barbed wire, leaving Detective Winston with the arduous task of sifting truth from alibis of the two main suspects, Hugo and Maria. Philip was found dead at the local library; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Hugo",
+      "role": "Hugo",
+      "public_statement": "Winston called for my attention, 'I just like to keep my wire knowledge versatile,' I shrugged. 'Yeah. Conferences are not my cup of tea, too much show and too little know.' I prefer focusing on the actual job, here in my studio.",
+      "alibi_claim": "I was in my studio all evening, working on my projects. I prefer focusing on the actual job, here in my studio.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The detectives at the precinct were all a twitter about the eccentric sound technician, Hugo.",
+        "The professional layout of Hugo's studio stood testament to his skills.",
+        "\"Hugo,\" Winston called for his attention, \"This is some impressive collection.",
+        "Hugo's smile was gentle, \"I just like to keep my wire knowledge versatile,\" he shrugged.",
+        "\"I heard you missed out on this year's industry conference,\" Winston inquired casually.",
+        "\"Yeah. Conferences are not my cup of tea,\" Hugo chuckled, \"Too much show and too little know.",
+        "I prefer focusing on the actual job, here in my studio.\"",
+        "Hugo's brother owed a significant amount to Philip, everyone and their nephew knew that.",
+        "It had complicated Hugo's personal dynamics, certainly."
+      ],
+      "secrets": [
+        "Out of all potential suspects they'd drawn in, one thing about Hugo was blinking on Winston's radar.",
+        "Not once had any colleague, friend or customer ever been invited to his personal studio where Hugo spent most of his time.",
+        "The man was protective of his private space, it seemed.",
+        "\"I'm detouring to Hugo's office,\" Winston informed his partner as he made a left turn.",
+        "Winston noticed the different categories of wires neatly stowed away, labeled by type.",
+        "Spools of common wires were neatly packed, then his gaze floated towards an unusual collection of unique wires, barbed wire included, labeled 'personal collection'.",
+        "He stroked one with his gloved fingers, lost in thought.",
+        "Not everyone works with barbed wire in a sound system, huh?\"",
+        "Hugo's rifle through a box of cables paused, \"No direct confrontation, sir, but I was an unfortunate audience to threats he made to my brother over a phone call. Nastiest conversation ever.\"",
+        "Especially so since no one saw Hugo at the annual company holiday party.",
+        "Duty kept Hugo traveling between different venues for sound gigs, with a vast array of tools tagging all along, wires included, also, wires very similar to the ones found at Philip's crime scene."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          38,
+          42,
+          44,
+          45,
+          46,
+          47,
+          52,
+          54
+        ],
+        "secrets": [
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          41,
+          43,
+          50,
+          55,
+          57
+        ]
+      }
+    },
+    {
+      "name": "Maria",
+      "role": "Maria",
+      "public_statement": "Yes, I remember Philip coming in. We talked about the wedding, and we also brought up some old memories, you know, to make sure we were on the same page.",
+      "alibi_claim": "I was working at the salon all afternoon. I can verify this with the other clients I had appointments with.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As he walked into the salon, he saw a middle-aged woman, Maria with a multitude of barbed hairpins reflecting ominously under the lights.",
+        "She was working away with a pair of scissors, her nimble fingers managing both the razor and the various hairpins with the dexterity of an artist.",
+        "\"Maria?\" Winston asked.",
+        "Caught off guard, Maria looked up, her eyes wide in surprise.",
+        "\"Yes, detective, can I help you with something?\" she answered, never pausing her delicate dance of grooming.",
+        "She clicked her scissors, moved on to her razor, then her infamous collection of barbed hairpins, all with the practiced ease of someone in her profession for a long time.",
+        "\"You ever do hair for a fellow called Philip?\"",
+        "Maria swallowed and cleared her throat, stepping away from her customer to face Winston. \"Yes, he came... to talk.\"",
+        "\"To talk about the wedding, or about that time in high school where you confessed your love to him before he proposed to Philip?\" Winston probed.",
+        "Maria averted her eyes, \"About the wedding... but, yes, we also brought up the past."
+      ],
+      "secrets": [
+        "I even have a key, just in case I lose track of time and it's closing,\" Maria disclosed.",
+        "\"I see. How about Robert? Phillip's fiance. He been here, recently?\" Winston changed the subject.",
+        "I've been in love with Robert since high school, and I've been secretly carrying that love for years, you know.\"",
+        "The fact that the time of Philip's death aligned eerily with Maria's usual library visit was an added layer of unease.",
+        "\"Well, Robert's supposed to marry Philip soon, isn't he?\"",
+        "Maria's voice held an edge as she responded, her gaze being both hurt yet defiant, hinting at a deeper tale yet to unravel.",
+        "Known for his capacity for violence to get what he wanted, Philip had a reputation; ironically, barbed wire, his common form of conflict resolution, had been the weapon."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          22,
+          23,
+          24
+        ],
+        "secrets": [
+          20,
+          21,
+          25,
+          27,
+          28,
+          30,
+          32
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The weapon, a coil of barbed wire, unusual for sure.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Maria",
+      "description": "\"Yes, I did his hair once.",
+      "implicates": "Maria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Maria",
+      "description": "He's the one found in the library, right?\"",
+      "implicates": "Maria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    }
+  ],
+  "case_notes": [
+    "Philip, a library frequenter, was dead, with dire circumstances suggesting a gruesome murder."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Philip, a library frequenter, was dead, with dire circumstances suggesting a gruesome murder.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The weapon, a coil of barbed wire, unusual for sure.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "As he walked into the salon, he saw a middle-aged woman, Maria with a multitude of barbed hairpins reflecting ominously under the lights.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "She was working away with a pair of scissors, her nimble fingers managing both the razor and the various hairpins with the dexterity of an artist.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"Maria?\" Winston asked.",
+      "about": "Maria",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "Caught off guard, Maria looked up, her eyes wide in surprise.",
+      "about": "Maria",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "\"Yes, detective, can I help you with something?\" she answered, never pausing her delicate dance of grooming.",
+      "about": "Maria",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "She clicked her scissors, moved on to her razor, then her infamous collection of barbed hairpins, all with the practiced ease of someone in her profession for a long time.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"You ever do hair for a fellow called Philip?\"",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"Yes, I did his hair once.",
+      "about": "Maria",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "He's the one found in the library, right?\"",
+      "about": "Maria",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "I even have a key, just in case I lose track of time and it's closing,\" Maria disclosed.",
+      "about": "Maria",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "\"I see. How about Robert? Phillip's fiance. He been here, recently?\" Winston changed the subject.",
+      "about": "Maria",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Maria swallowed and cleared her throat, stepping away from her customer to face Winston. \"Yes, he came... to talk.\"",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"To talk about the wedding, or about that time in high school where you confessed your love to him before he proposed to Philip?\" Winston probed.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Maria averted her eyes, \"About the wedding... but, yes, we also brought up the past.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "I've been in love with Robert since high school, and I've been secretly carrying that love for years, you know.\"",
+      "about": "Maria",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "The fact that the time of Philip's death aligned eerily with Maria's usual library visit was an added layer of unease.",
+      "about": "Maria",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "\"Well, Robert's supposed to marry Philip soon, isn't he?\"",
+      "about": "Maria",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "Maria's voice held an edge as she responded, her gaze being both hurt yet defiant, hinting at a deeper tale yet to unravel.",
+      "about": "Maria",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Known for his capacity for violence to get what he wanted, Philip had a reputation; ironically, barbed wire, his common form of conflict resolution, had been the weapon.",
+      "about": "Maria",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "The detectives at the precinct were all a twitter about the eccentric sound technician, Hugo.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Out of all potential suspects they'd drawn in, one thing about Hugo was blinking on Winston's radar.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "Not once had any colleague, friend or customer ever been invited to his personal studio where Hugo spent most of his time.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "The man was protective of his private space, it seemed.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "\"I'm detouring to Hugo's office,\" Winston informed his partner as he made a left turn.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "The professional layout of Hugo's studio stood testament to his skills.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Winston noticed the different categories of wires neatly stowed away, labeled by type.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Spools of common wires were neatly packed, then his gaze floated towards an unusual collection of unique wires, barbed wire included, labeled 'personal collection'.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "He stroked one with his gloved fingers, lost in thought.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "\"Hugo,\" Winston called for his attention, \"This is some impressive collection.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Not everyone works with barbed wire in a sound system, huh?\"",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "Hugo's smile was gentle, \"I just like to keep my wire knowledge versatile,\" he shrugged.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"I heard you missed out on this year's industry conference,\" Winston inquired casually.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"Yeah. Conferences are not my cup of tea,\" Hugo chuckled, \"Too much show and too little know.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "I prefer focusing on the actual job, here in my studio.\"",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Hugo's rifle through a box of cables paused, \"No direct confrontation, sir, but I was an unfortunate audience to threats he made to my brother over a phone call. Nastiest conversation ever.\"",
+      "about": "Hugo",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Hugo's brother owed a significant amount to Philip, everyone and their nephew knew that.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "It had complicated Hugo's personal dynamics, certainly.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Especially so since no one saw Hugo at the annual company holiday party.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 57,
+      "text": "Duty kept Hugo traveling between different venues for sound gigs, with a vast array of tools tagging all along, wires included, also, wires very similar to the ones found at Philip's crime scene.",
+      "about": "Hugo",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

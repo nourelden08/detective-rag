@@ -1,0 +1,338 @@
+{
+  "case_id": "mm_028",
+  "suspects_order": [
+    "Xochitl",
+    "Martin"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "corkscrew",
+  "crime_scene": "ancient temple",
+  "police_report": "In the hushed sanctity of an ancient temple, the seemingly innocuous corkscrew turns deadly, plunging Detective Winston into a maze of deceit with only two suspects - Xochitl and Martin.",
+  "suspects": [
+    {
+      "name": "Xochitl",
+      "role": "Xochitl",
+      "public_statement": "Today was like any other day. Olivia attended my tarot reading as usual. The tarot did warn of a danger, but nothing unusual happened. The only room disturbed was the small, private chamber where I conducted my readings. I can’t understand what happened. This case is far from clear, and every fact has to be combed again.",
+      "alibi_claim": "I was in the small, private chamber conducting tarot readings all day. The tarot warned of danger, but nothing out of the ordinary occurred. I can’t believe anyone would think I did this to Olivia.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The only room disturbed was the small, private chamber, where Xochitl conducted her tarot readings.",
+        "Olivia attended Xochitl's tarot reading the day she was murdered.",
+        "She was regarded as the temple's best tarot reader and she wore it like a badge, conducting her readings with sincerity and attention to detail.",
+        "Yet Xochitl loved her sister deeply.",
+        "Her protector, her safe harbor, her friend.",
+        "A disturbing element in the peaceful temple environment.",
+        "Wine helped, they said; it added an element of relaxation to the readings.",
+        "\"Today was like any other day.",
+        "\"The tarot did warn of a danger...",
+        "This case was far from clear, and every fact had to be combed ain."
+      ],
+      "secrets": [
+        "Olivia had always been a consistent presence, never missing a session, always there, purposefully disturbing Xochitl and her sister... a fact which Winston had been made aware of.",
+        "Wouldn’t let anything hurt her sister.",
+        "But I found her notebook... she was actually planning to destroy my sister,\" said Xochitl, her voice sullen.",
+        "The day Olivia was murdered, Xochitl and her sister had had an argument with Olivia. At the temple.",
+        "Spiteful words thrown around like daggers.",
+        "There was always a corkscrew on the table. It was just... there.",
+        "Always tried to disturb us, hurt my sister,\" her voice filled with sorrow and worry."
+      ],
+      "refs": {
+        "knowledge": [
+          19,
+          21,
+          25,
+          29,
+          31,
+          36,
+          37,
+          39,
+          42,
+          45
+        ],
+        "secrets": [
+          22,
+          30,
+          33,
+          34,
+          35,
+          38,
+          41
+        ]
+      }
+    },
+    {
+      "name": "Martin",
+      "role": "Martin",
+      "public_statement": "Yes, that's true, I was already at the meeting point when Olivia arrived. I was just waiting for the others to join.",
+      "alibi_claim": "I was there, at the meeting point, waiting for the team to arrive. That's all I can say.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Martin, equally known for his solitary nature and his keen avoidance of social gatherings after office hours, was already waiting at the meeting point.",
+        "His previous interactions with law enforcement had accustomed him to this type of meeting.",
+        "Martin, preferring solitary tasks at work and overlapping his lunch hours with the team's break time, seemed at ease with the solitude.",
+        "Olivia bore a striking resemblance to his previous victims, which made Winston wonder if this was indeed the work of the same suspect."
+      ],
+      "secrets": [
+        "He was there to have another interview with Martin who, under more normal circumstances, would be found reading alone during his breaks at work.",
+        "Standing just inside the entrance, Winston looked at Martin, the solitude seeking man currently immersed in a book, a common sight both at the temple during his regular visits for deliveries and at his workplace.",
+        "On the day of Olivia's murder, you were making a delivery to the temple.\"",
+        "“Olivia’s package was in my load,\" he admitted, his voice controlled and steady.",
+        "It started to sink in for Winston that Martin was the only person here at the temple when Olivia was murdered, and the circumstances made him look like more than just a delivery man due to do his rounds.",
+        "His continuous composure, even in face of a murder investigation, gave cause to unease."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          7,
+          16
+        ],
+        "secrets": [
+          2,
+          6,
+          9,
+          11,
+          13,
+          15
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston found himself outside the temple where Olivia's body was discovered.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Xochitl",
+      "description": "The place was still thick with incense and wine, the latter spilled and sour.",
+      "implicates": "Xochitl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 20
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Xochitl",
+      "description": "Heard about the threats. Even more, Xochitl had found evidence of Olivia's plans.",
+      "implicates": "Xochitl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 28
+    }
+  ],
+  "case_notes": [
+    "In the hushed sanctity of an ancient temple, the seemingly innocuous corkscrew turns deadly, plunging Detective Winston into a maze of deceit with only two suspects - Xochitl and Martin.",
+    "Detective Winston strolled into the ancient temple, a hallowed ground gone silent."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the hushed sanctity of an ancient temple, the seemingly innocuous corkscrew turns deadly, plunging Detective Winston into a maze of deceit with only two suspects - Xochitl and Martin.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston found himself outside the temple where Olivia's body was discovered.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "He was there to have another interview with Martin who, under more normal circumstances, would be found reading alone during his breaks at work.",
+      "about": "Martin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "Martin, equally known for his solitary nature and his keen avoidance of social gatherings after office hours, was already waiting at the meeting point.",
+      "about": "Martin",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "His previous interactions with law enforcement had accustomed him to this type of meeting.",
+      "about": "Martin",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Standing just inside the entrance, Winston looked at Martin, the solitude seeking man currently immersed in a book, a common sight both at the temple during his regular visits for deliveries and at his workplace.",
+      "about": "Martin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Martin, preferring solitary tasks at work and overlapping his lunch hours with the team's break time, seemed at ease with the solitude.",
+      "about": "Martin",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "On the day of Olivia's murder, you were making a delivery to the temple.\"",
+      "about": "Martin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "“Olivia’s package was in my load,\" he admitted, his voice controlled and steady.",
+      "about": "Martin",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "It started to sink in for Winston that Martin was the only person here at the temple when Olivia was murdered, and the circumstances made him look like more than just a delivery man due to do his rounds.",
+      "about": "Martin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "His continuous composure, even in face of a murder investigation, gave cause to unease.",
+      "about": "Martin",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Olivia bore a striking resemblance to his previous victims, which made Winston wonder if this was indeed the work of the same suspect.",
+      "about": "Martin",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Detective Winston strolled into the ancient temple, a hallowed ground gone silent.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "The only room disturbed was the small, private chamber, where Xochitl conducted her tarot readings.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "The place was still thick with incense and wine, the latter spilled and sour.",
+      "about": "Xochitl",
+      "kind": "evidence"
+    },
+    {
+      "id": 21,
+      "text": "Olivia attended Xochitl's tarot reading the day she was murdered.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Olivia had always been a consistent presence, never missing a session, always there, purposefully disturbing Xochitl and her sister... a fact which Winston had been made aware of.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "She was regarded as the temple's best tarot reader and she wore it like a badge, conducting her readings with sincerity and attention to detail.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "\"Detective, Olivia did always say she'd ruin my sister's life...\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Heard about the threats. Even more, Xochitl had found evidence of Olivia's plans.",
+      "about": "Xochitl",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "Yet Xochitl loved her sister deeply.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Wouldn’t let anything hurt her sister.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Her protector, her safe harbor, her friend.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "But I found her notebook... she was actually planning to destroy my sister,\" said Xochitl, her voice sullen.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "The day Olivia was murdered, Xochitl and her sister had had an argument with Olivia. At the temple.",
+      "about": "Xochitl",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "Spiteful words thrown around like daggers.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "A disturbing element in the peaceful temple environment.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Wine helped, they said; it added an element of relaxation to the readings.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "There was always a corkscrew on the table. It was just... there.",
+      "about": "Xochitl",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "\"Today was like any other day.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Always tried to disturb us, hurt my sister,\" her voice filled with sorrow and worry.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"The tarot did warn of a danger...",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "This case was far from clear, and every fact had to be combed ain.",
+      "about": "Xochitl",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

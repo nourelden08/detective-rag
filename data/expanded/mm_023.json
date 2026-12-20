@@ -1,0 +1,362 @@
+{
+  "case_id": "mm_023",
+  "suspects_order": [
+    "Oscar",
+    "Brianna"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Roderick",
+  "weapon": "pistol",
+  "crime_scene": "luxury restaurant",
+  "police_report": "In the shimmering opulence of a luxury restaurant, Roderick's life was abruptly ended by a pistol's merciless blow; now Detective Winston must untangle the web of Oscar and Brianna's testimonies. Roderick was found dead at the luxury restaurant; the weapon was pistol.",
+  "suspects": [
+    {
+      "name": "Oscar",
+      "role": "Oscar",
+      "public_statement": "I was at home when Roderick was killed. My son Josh called, excited about the summer ahead. He was just getting settled in for the break.",
+      "alibi_claim": "I was at home with my son Josh when the incident occurred. He can verify my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston's musings were interrupted by a phone call. It was Oscar's son, Josh.",
+        "He cheerfully announced his excitement about the languid summer that lay ahead of him, spent at home.",
+        "Oscar lived in a modest suburban home.",
+        "Oscar, on the other hand, looked like a shadow of his former self.",
+        "The sad fact that he had been forced to say goodbye to his job a month ago only added to his woe.",
+        "His therapist had been supporting him through the divorce-related depression, but with Roderick's sudden demise, things had taken a turn for the worse.",
+        "In this mess, a voice echoed in his head, 'Heard Oscar was in therapy. Depression, they said.'"
+      ],
+      "secrets": [
+        "Roderick had agreed to meet his husband, Oscar, to discuss their divorce plans on the day he died.",
+        "A note from a confidential source in the case file revealed that Oscar had heard from Roderick that he was planning to leave him.",
+        "Winston rubbed his eyes, cracked his back, and decided it was time to pay Oscar a visit.",
+        "His silver sedan with premium rims was parked in the driveway, just as Oscar's neighbor had mentioned.",
+        "Tired eyes, unkempt hair, and the flicker of sadness in his eyes confirmed his ongoing love for Roderick, despite everything.",
+        "Winston was offered a cup of coffee while he casually asked Oscar about the night of Roderick's death.",
+        "Oscar offered up the information that he had proposed a toast at the private party right before Roderick was shot, diverting everyone's attentions momentarily away from the man.",
+        "He drove away eventually, leaving Oscar in his rearview mirror, standing in the doorway."
+      ],
+      "refs": {
+        "knowledge": [
+          36,
+          37,
+          39,
+          45,
+          47,
+          48,
+          55
+        ],
+        "secrets": [
+          32,
+          35,
+          38,
+          41,
+          46,
+          49,
+          50,
+          53
+        ]
+      }
+    },
+    {
+      "name": "Brianna",
+      "role": "Brianna",
+      "public_statement": "I've always been a bit of a target for my frustrations, but I keep them in check. I go to the shooting range every so often to vent, and I'm a regular there.",
+      "alibi_claim": "I was at the shooting range, venting my frustrations, around the time of Roderick's disappearance.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Making his leave, Winston thought about all the pieces he had gathered and how they all seemed to point to Brianna."
+      ],
+      "secrets": [
+        "The list of facts pertaining to Brianna, a tenacious teacher suspected to be involved, seemed to be a never-ending stream of potential leads.",
+        "Sifting through stacks of evidence, he came across a statement from Roderick, Brianna's boss, refusing to consider her for a promotion at work.",
+        "According to the valet, not only did both Brianna and Roderick dine there on the night of the murder, but they were also both seen leaving the restaurant at the same time.",
+        "A police report detailed that a pistol Brianna recently purchased and practiced with here was identical to the one used to kill Roderick.",
+        "Winston was able to speak to the range officer, \"So, Brianna's been coming here often?\"",
+        "\"Yeah, she's really dedicated. You wouldn't believe it but she's won several competitions here,\" the range officer commented, leading Winston to the lanes where Brianna often practiced.",
+        "More evidence from his stack showed that Brianna had been ambitiously seeking the same promotion at the school she worked, the promotion Roderick instead received.",
+        "The valet, waitstaff, and even some kitchen staff all recalled seeing Brianna leave the restaurant around the same time as Roderick.",
+        "Most interestingly, they all bore witness to an argument that Brianna had with Roderick during dinner.",
+        "A fellow teacher revealed how deeply disappointed Brianna was when Roderick got the promotion instead of her.",
+        "With the collected evidence, Winston knew he needed to confront Brianna."
+      ],
+      "refs": {
+        "knowledge": [
+          29
+        ],
+        "secrets": [
+          3,
+          4,
+          7,
+          9,
+          11,
+          12,
+          14,
+          16,
+          17,
+          19,
+          20
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Brianna",
+      "description": "The next piece of evidence was a statement from a valet at the luxury restaurant.",
+      "implicates": "Brianna",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Brianna",
+      "description": "Within his stack of evidence, Winston found a copy of the restaurant's reservation list, confirming Brianna's presence at Classico's that night.",
+      "implicates": "Brianna",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Brianna",
+      "description": "\"We've talked to the range officer at the shooting range,\" said Winston, meeting Brianna in her classroom.",
+      "implicates": "Brianna",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Brianna",
+      "description": "\"I’m sure they recognized you the night Roderick was killed,\" Winston said, subtly sliding the copy of the reservations list across the desk.",
+      "implicates": "Brianna",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Oscar",
+      "description": "Upon inspection, Winston could see a receipt for a large, black suitcase on the passenger seat.",
+      "implicates": "Oscar",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    }
+  ],
+  "case_notes": [
+    "Next, Winston stopped by the school where Roderick worked.",
+    "The victim, Roderick, had been a stand-up entrepreneur before he caught a bullet."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "The list of facts pertaining to Brianna, a tenacious teacher suspected to be involved, seemed to be a never-ending stream of potential leads.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Sifting through stacks of evidence, he came across a statement from Roderick, Brianna's boss, refusing to consider her for a promotion at work.",
+      "about": "Brianna",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "The next piece of evidence was a statement from a valet at the luxury restaurant.",
+      "about": "Brianna",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "According to the valet, not only did both Brianna and Roderick dine there on the night of the murder, but they were also both seen leaving the restaurant at the same time.",
+      "about": "Brianna",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "A police report detailed that a pistol Brianna recently purchased and practiced with here was identical to the one used to kill Roderick.",
+      "about": "Brianna",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Winston was able to speak to the range officer, \"So, Brianna's been coming here often?\"",
+      "about": "Brianna",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "\"Yeah, she's really dedicated. You wouldn't believe it but she's won several competitions here,\" the range officer commented, leading Winston to the lanes where Brianna often practiced.",
+      "about": "Brianna",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Within his stack of evidence, Winston found a copy of the restaurant's reservation list, confirming Brianna's presence at Classico's that night.",
+      "about": "Brianna",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "More evidence from his stack showed that Brianna had been ambitiously seeking the same promotion at the school she worked, the promotion Roderick instead received.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "The valet, waitstaff, and even some kitchen staff all recalled seeing Brianna leave the restaurant around the same time as Roderick.",
+      "about": "Brianna",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "Most interestingly, they all bore witness to an argument that Brianna had with Roderick during dinner.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "Next, Winston stopped by the school where Roderick worked.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "A fellow teacher revealed how deeply disappointed Brianna was when Roderick got the promotion instead of her.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "With the collected evidence, Winston knew he needed to confront Brianna.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "\"We've talked to the range officer at the shooting range,\" said Winston, meeting Brianna in her classroom.",
+      "about": "Brianna",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "\"I’m sure they recognized you the night Roderick was killed,\" Winston said, subtly sliding the copy of the reservations list across the desk.",
+      "about": "Brianna",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "Making his leave, Winston thought about all the pieces he had gathered and how they all seemed to point to Brianna.",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "The victim, Roderick, had been a stand-up entrepreneur before he caught a bullet.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Roderick had agreed to meet his husband, Oscar, to discuss their divorce plans on the day he died.",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "A note from a confidential source in the case file revealed that Oscar had heard from Roderick that he was planning to leave him.",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "Winston's musings were interrupted by a phone call. It was Oscar's son, Josh.",
+      "about": "Oscar",
+      "kind": "alibi"
+    },
+    {
+      "id": 37,
+      "text": "He cheerfully announced his excitement about the languid summer that lay ahead of him, spent at home.",
+      "about": "Oscar",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "Winston rubbed his eyes, cracked his back, and decided it was time to pay Oscar a visit.",
+      "about": "Oscar",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Oscar lived in a modest suburban home.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "His silver sedan with premium rims was parked in the driveway, just as Oscar's neighbor had mentioned.",
+      "about": "Oscar",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "Upon inspection, Winston could see a receipt for a large, black suitcase on the passenger seat.",
+      "about": "Oscar",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "Oscar, on the other hand, looked like a shadow of his former self.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Tired eyes, unkempt hair, and the flicker of sadness in his eyes confirmed his ongoing love for Roderick, despite everything.",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "The sad fact that he had been forced to say goodbye to his job a month ago only added to his woe.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "His therapist had been supporting him through the divorce-related depression, but with Roderick's sudden demise, things had taken a turn for the worse.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Winston was offered a cup of coffee while he casually asked Oscar about the night of Roderick's death.",
+      "about": "Oscar",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "Oscar offered up the information that he had proposed a toast at the private party right before Roderick was shot, diverting everyone's attentions momentarily away from the man.",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "He drove away eventually, leaving Oscar in his rearview mirror, standing in the doorway.",
+      "about": "Oscar",
+      "kind": "opportunity"
+    },
+    {
+      "id": 55,
+      "text": "In this mess, a voice echoed in his head, 'Heard Oscar was in therapy. Depression, they said.'",
+      "about": "Oscar",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

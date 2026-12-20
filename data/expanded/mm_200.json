@@ -1,0 +1,389 @@
+{
+  "case_id": "mm_200",
+  "suspects_order": [
+    "Dexter",
+    "Gordon"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Harry",
+  "weapon": "bear trap",
+  "crime_scene": "snow-draped chalet",
+  "police_report": "In the serene isolation of a snow-draped chalet, Harry's life is abruptly ended by the vicious snap of a bear trap; now, it's up to the astute Detective Winston to unravel the deadly web spun by the questionable duo, Dexter and Gordon. Harry was found dead at the snow-draped chalet; the weapon was bear trap.",
+  "suspects": [
+    {
+      "name": "Dexter",
+      "role": "Dexter",
+      "public_statement": "The owner and I... we're close, see. Been hunting together for years. Learned a lot about traps and hunting methods in that time. He's generous too, lets me use the chalet pretty often.",
+      "alibi_claim": "I was just leaving the chalet when I saw Harry approaching. The sun was setting, and the shadows made everything look a bit eerie. We exchanged a few words, and he left. I was just heading back to my cabin.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He turned to see Dexter approaching him, his hulking silhouette cast in shadows by the setting sun.",
+        "\"The owner and I... we're close, see. Been hunting together for years.",
+        "Learned a lot about traps and hunting methods in that time.",
+        "He's generous too, lets me use the chalet pretty often.\"",
+        "\"We'll be in touch.\" Winston assured, nodding before he turned to leave, leaving Dexter standing by the chalet, the scarlet sunset painting a vibrant backdrop to the grim crime scene."
+      ],
+      "secrets": [
+        "\"I'm guessing you're here about Harry.\"",
+        "\"Did you often hunt around these parts?\"",
+        "\"Every chance I get.\" Dexter nodded, glancing back at the woods.",
+        "\"I keep quite the collection actually.\"",
+        "\"Did you and Harry have any bad blood?\"",
+        "His hands clenched as he added, \"Mocked my faith, right in front of everyone at a ceremony.\"",
+        "\"Faith defines me, Winston.\" Dexter said emphatically, \"It's everything to me.\""
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          38,
+          39,
+          40,
+          51
+        ],
+        "secrets": [
+          34,
+          36,
+          37,
+          44,
+          45,
+          48,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Gordon",
+      "role": "Gordon",
+      "public_statement": "I was at my farm, tending to the crops and animals. I was just going about my routine, and that's all I took from the situation.",
+      "alibi_claim": "I was working on the farm from 6 AM until 10 AM, and there were no one around to verify my presence, but that's all I took. I got no hard feelings.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston was sitting in his car, gazing at the misty country road that led to Gordon's farm.",
+        "Isolated, just like Gordon, its only neighbor who immigrated here with no known family.",
+        "Gordon had landed there, growing crops, breeding animals, keeping up a farm.",
+        "He was weathered from years of outdoor work and his eyes carried an unmistakable lonesome pain.",
+        "Gordon might be an immigrant here, but the cemetery and the isolation made him a local... and a person of interest."
+      ],
+      "secrets": [
+        "Bad news was often paired with a country farm, but today was particularly grave - A death at the chalet, a bear trap, and a farmer named Gordon.",
+        "Gordon was sitting on a rickety wooden stool as Winston made his approach.",
+        "His fists were gripped around a wooden handle, tapping rhythmically onto the dry farm soil. He was tense.",
+        "\"Gordon?\" Winston quietly asked. The man nodded in response keeping his gaze fixed intently on the horizons towards the cemetery.",
+        "Having heard about Gordon's regular evening walks towards the cemetery, Winston tried to carefully navigate the conversation towards Harry.",
+        "\"Heard you folks had quite a fuss at the farmer's market recently?\"",
+        "\"Took away your best customer, did he?\" added Winston, trying to draw Gordon out.",
+        "He was referring to the fact that their recent altercation was born out of Harry winning an award for his agricultural products - a feat that Gordon declared was a result of favoritism and had led to his sales dropping.",
+        "Minutes of silence passed before Gordon finally spoke haltingly, \"Harry cost me my sales, my livelihood...",
+        "Those people chose his products over mine.\""
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          5,
+          6,
+          12,
+          27
+        ],
+        "secrets": [
+          2,
+          11,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Gordon",
+      "description": "He walked up the pathway onto the farm, noticing the creaking wooden sign that read 'Gordon's Hunting Supplies'.",
+      "implicates": "Gordon",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Gordon",
+      "description": "It was evident that Gordon was more than just a standard farmer.",
+      "implicates": "Gordon",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Gordon",
+      "description": "The sign was riddled with buckshot.",
+      "implicates": "Gordon",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Gordon",
+      "description": "The last golden rays of the setting sun were piercing through the firs, illuminating the disturbingly peaceful crime scene where Harry met his end.",
+      "implicates": "Gordon",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Dexter",
+      "description": "\"This a bear trap?\" Winston gestured to the congealing pool of blood around the sprung trap.",
+      "implicates": "Dexter",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "\"Yeah, standard issue for anyone serious about hunting.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    }
+  ],
+  "case_notes": [
+    "Winston slowly climbed out of the car as he neared the farmhouse - a large wooden structure isolated in the distant country land, adjacent to a somber cemetery.",
+    "The only cemetery in town, he thought."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the serene isolation of a snow-draped chalet, Harry's life is abruptly ended by the vicious snap of a bear trap; now, it's up to the astute Detective Winston to unravel the deadly web spun by the questionable duo, Dexter and Gordon.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 1,
+      "text": "Winston was sitting in his car, gazing at the misty country road that led to Gordon's farm.",
+      "about": "Gordon",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Bad news was often paired with a country farm, but today was particularly grave - A death at the chalet, a bear trap, and a farmer named Gordon.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Winston slowly climbed out of the car as he neared the farmhouse - a large wooden structure isolated in the distant country land, adjacent to a somber cemetery.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The only cemetery in town, he thought.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Isolated, just like Gordon, its only neighbor who immigrated here with no known family.",
+      "about": "Gordon",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Gordon had landed there, growing crops, breeding animals, keeping up a farm.",
+      "about": "Gordon",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "He walked up the pathway onto the farm, noticing the creaking wooden sign that read 'Gordon's Hunting Supplies'.",
+      "about": "Gordon",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "It was evident that Gordon was more than just a standard farmer.",
+      "about": "Gordon",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "The sign was riddled with buckshot.",
+      "about": "Gordon",
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "Gordon was sitting on a rickety wooden stool as Winston made his approach.",
+      "about": "Gordon",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "He was weathered from years of outdoor work and his eyes carried an unmistakable lonesome pain.",
+      "about": "Gordon",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "His fists were gripped around a wooden handle, tapping rhythmically onto the dry farm soil. He was tense.",
+      "about": "Gordon",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "\"Gordon?\" Winston quietly asked. The man nodded in response keeping his gaze fixed intently on the horizons towards the cemetery.",
+      "about": "Gordon",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "Having heard about Gordon's regular evening walks towards the cemetery, Winston tried to carefully navigate the conversation towards Harry.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "\"Heard you folks had quite a fuss at the farmer's market recently?\"",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "\"Took away your best customer, did he?\" added Winston, trying to draw Gordon out.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "He was referring to the fact that their recent altercation was born out of Harry winning an award for his agricultural products - a feat that Gordon declared was a result of favoritism and had led to his sales dropping.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Minutes of silence passed before Gordon finally spoke haltingly, \"Harry cost me my sales, my livelihood...",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Those people chose his products over mine.\"",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Gordon might be an immigrant here, but the cemetery and the isolation made him a local... and a person of interest.",
+      "about": "Gordon",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "The last golden rays of the setting sun were piercing through the firs, illuminating the disturbingly peaceful crime scene where Harry met his end.",
+      "about": "Gordon",
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "He turned to see Dexter approaching him, his hulking silhouette cast in shadows by the setting sun.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"I'm guessing you're here about Harry.\"",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "\"Did you often hunt around these parts?\"",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "\"Every chance I get.\" Dexter nodded, glancing back at the woods.",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "\"The owner and I... we're close, see. Been hunting together for years.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Learned a lot about traps and hunting methods in that time.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "He's generous too, lets me use the chalet pretty often.\"",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"This a bear trap?\" Winston gestured to the congealing pool of blood around the sprung trap.",
+      "about": "Dexter",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "\"Yeah, standard issue for anyone serious about hunting.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "\"I keep quite the collection actually.\"",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "\"Did you and Harry have any bad blood?\"",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"He disrespected me... but that's public knowledge.\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "His hands clenched as he added, \"Mocked my faith, right in front of everyone at a ceremony.\"",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "\"Faith defines me, Winston.\" Dexter said emphatically, \"It's everything to me.\"",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "\"We'll be in touch.\" Winston assured, nodding before he turned to leave, leaving Dexter standing by the chalet, the scarlet sunset painting a vibrant backdrop to the grim crime scene.",
+      "about": "Dexter",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,443 @@
+{
+  "case_id": "mm_246",
+  "suspects_order": [
+    "Van",
+    "Wilfred"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Xenia",
+  "weapon": "nail gun",
+  "crime_scene": "city mall",
+  "police_report": "In the bustling labyrinth of a city mall, a grisly murder sends shockwaves as Xenia is killed with a nail gun, leaving Detective Winston with two perplexing suspects: Van and Wilfred. Xenia was found dead at the city mall; the weapon was nail gun.",
+  "suspects": [
+    {
+      "name": "Van",
+      "role": "Van",
+      "public_statement": "Xenia was here almost every day. She loved this place, loved shopping. Sad thing what happened.",
+      "alibi_claim": "I was unloading boxes from the service entrance when I saw a muscular man with a nametag huffing and puffing as he went. I didn't see Xenia, but I was working hard and keeping an eye on things.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He spotted a muscular man with a nametag was unloading boxes from a service entrance, huffing and puffing as he went.",
+        "Winston did, and before he even opened his mouth, Van was speaking, \"You know, Xenia was here almost every day.",
+        "She loved this place, loved shopping. Sad thing what happened.\"",
+        "\"What does your job entail?\" Winston asked, changing the subject.",
+        "\"Your hobbies, Van?\"",
+        "\"Used to build furniture for a living,\" He admitted, \"It was a bit of an obsession for a while."
+      ],
+      "secrets": [
+        "He was looking for Van, who had been on shift when Xenia was killed.",
+        "\"Looks like our guy,\" he mumbled into his headset.",
+        "\"I've been expecting you,\" said Van, the bodybuilder, wiping his sweat-drenched forehead with a well-charred sleeve.",
+        "Winston, not one for small talk, started grilling Van, \"You were on shift when she was killed, right Van?\"",
+        "Lock, stock and barrel, I can move about as I please,” Van said, directing an intense look at Winston's face.",
+        "Even took a safety course from the local construction company.\"",
+        "“Bought one recently, yes,” Van said, as casually as if he were talking about the weather.",
+        "\"Thanks for sharing. Are you aware that Xenia recently updated her will?”",
+        "“Heard about it, yes,\" Van answered, Winston could see him struggling with the weight of his own words.",
+        "\"She made me the sole beneficiary.",
+        "At the same time, she also had me change her life insurance policy.”",
+        "He remembered the mail they found at Van’s house: confirmation from the hardware store of buying a nail gun the same model as the murder weapon. It added up.",
+        "Before leaving, Winston couldn't help but casually ask, \"The insurance payout, that a large sum?\"",
+        "\"God-awful massive,\" Van answered after a moment of hesitation, \"And here I am buried under... well, a heap of bills, I'd rather not disclose.\""
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          41,
+          42,
+          45,
+          48,
+          49
+        ],
+        "secrets": [
+          36,
+          38,
+          39,
+          43,
+          47,
+          50,
+          52,
+          54,
+          56,
+          57,
+          58,
+          60,
+          61,
+          62
+        ]
+      }
+    },
+    {
+      "name": "Wilfred",
+      "role": "Wilfred",
+      "public_statement": "I was at my office, working on a construction project, when the incident occurred. I can't account for my whereabouts during the exact time of the pilferage, but I was not on the construction site at the time.",
+      "alibi_claim": "I was at my office, working on a construction project, when the incident occurred.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Wilfred, was that his name?\" Winston murmured to himself as the figure can be seen entering the mall, donning polished shoes speckled with a fine white powder, now known to be bakery flour... an overlooked piece of evidence that would probably be overlooked in the courtroom.",
+        "Curious about it later, Winston discovered off-the-record, there was a good explanation for Wilfred's mysteriously maintained freshness.",
+        "An odd office setup, no doubt, but useful for freshening up after strenuous court sessions, Winston figured.",
+        "\"Wilfred,\" Winston introduced himself as they settled onto the plush leather armchairs of Wilfred's quirky office.",
+        "\"Winston, homicide, right?\" Wilfred responded, his voice steady, unruffled.",
+        "\"Construction project of yours,\" Winston probed, \"is it on track?\"",
+        "Wilfred flinched, \"How did you find out?\"",
+        "\"And your whereabouts during this pilferage incident, can you account for them?\"",
+        "\"No, I can't... wasn’t on site at the time.”",
+        "\"I wouldn't know about that, detective.\""
+      ],
+      "secrets": [
+        "On the tape, there was a twenty-five minute period when Wilfred was inexplicably out of the view of any mall security cameras.",
+        "It was exactly during this window that Xenia fatal incident occurred.",
+        "Winston took this as an opportunity to observe and wait for him.",
+        "Tucked away in his office was a bathroom equipped with a shower.",
+        "Winston nodded before dropping his inquiry, \"Among the missing, was the nail gun?\"",
+        "\"Part of my job,\" Winston shrugged, \"You know how to use one of those, don't you?\"",
+        "I was the one who taught the crew how to use it.\" Wilfred responded a bit defensively.",
+        "Winston paused, locking his gaze on Wilfred, \"And you know the missing tools incident happened around Xenia's time of death, right?\""
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          13,
+          15,
+          16,
+          17,
+          18,
+          21,
+          26,
+          27,
+          30
+        ],
+        "secrets": [
+          5,
+          6,
+          9,
+          14,
+          20,
+          22,
+          24,
+          28
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the gritty city detective office, Winston repeatedly reviewed the security footage from the shopping mall for what seemed like the hundredth time.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "There was Xenia; dead in the middle of the bustling shoppers.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Wilfred",
+      "description": "As he exited the office, his glance fell on the CCTV footage still playing on his laptop.",
+      "implicates": "Wilfred",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Van",
+      "description": "\"Did you now,\" Winston nodded, “Do you happen to own a nail gun?”",
+      "implicates": "Van",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Van",
+      "description": "“Receipt’s right here in my wallet.”",
+      "implicates": "Van",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    }
+  ],
+  "case_notes": [
+    "\"Yes, we use it all the time on the site."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "In the gritty city detective office, Winston repeatedly reviewed the security footage from the shopping mall for what seemed like the hundredth time.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "There was Xenia; dead in the middle of the bustling shoppers.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "\"Wilfred, was that his name?\" Winston murmured to himself as the figure can be seen entering the mall, donning polished shoes speckled with a fine white powder, now known to be bakery flour... an overlooked piece of evidence that would probably be overlooked in the courtroom.",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "On the tape, there was a twenty-five minute period when Wilfred was inexplicably out of the view of any mall security cameras.",
+      "about": "Wilfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "It was exactly during this window that Xenia fatal incident occurred.",
+      "about": "Wilfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Winston took this as an opportunity to observe and wait for him.",
+      "about": "Wilfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Curious about it later, Winston discovered off-the-record, there was a good explanation for Wilfred's mysteriously maintained freshness.",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Tucked away in his office was a bathroom equipped with a shower.",
+      "about": "Wilfred",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "An odd office setup, no doubt, but useful for freshening up after strenuous court sessions, Winston figured.",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"Wilfred,\" Winston introduced himself as they settled onto the plush leather armchairs of Wilfred's quirky office.",
+      "about": "Wilfred",
+      "kind": "alibi"
+    },
+    {
+      "id": 17,
+      "text": "\"Winston, homicide, right?\" Wilfred responded, his voice steady, unruffled.",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"Construction project of yours,\" Winston probed, \"is it on track?\"",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Winston nodded before dropping his inquiry, \"Among the missing, was the nail gun?\"",
+      "about": "Wilfred",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Wilfred flinched, \"How did you find out?\"",
+      "about": "Wilfred",
+      "kind": "alibi"
+    },
+    {
+      "id": 22,
+      "text": "\"Part of my job,\" Winston shrugged, \"You know how to use one of those, don't you?\"",
+      "about": "Wilfred",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "\"Yes, we use it all the time on the site.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "I was the one who taught the crew how to use it.\" Wilfred responded a bit defensively.",
+      "about": "Wilfred",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "\"And your whereabouts during this pilferage incident, can you account for them?\"",
+      "about": "Wilfred",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "\"No, I can't... wasn’t on site at the time.”",
+      "about": "Wilfred",
+      "kind": "alibi"
+    },
+    {
+      "id": 28,
+      "text": "Winston paused, locking his gaze on Wilfred, \"And you know the missing tools incident happened around Xenia's time of death, right?\"",
+      "about": "Wilfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "\"I wouldn't know about that, detective.\"",
+      "about": "Wilfred",
+      "kind": "alibi"
+    },
+    {
+      "id": 32,
+      "text": "As he exited the office, his glance fell on the CCTV footage still playing on his laptop.",
+      "about": "Wilfred",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "He was looking for Van, who had been on shift when Xenia was killed.",
+      "about": "Van",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "He spotted a muscular man with a nametag was unloading boxes from a service entrance, huffing and puffing as he went.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"Looks like our guy,\" he mumbled into his headset.",
+      "about": "Van",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "\"I've been expecting you,\" said Van, the bodybuilder, wiping his sweat-drenched forehead with a well-charred sleeve.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Winston did, and before he even opened his mouth, Van was speaking, \"You know, Xenia was here almost every day.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "She loved this place, loved shopping. Sad thing what happened.\"",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Winston, not one for small talk, started grilling Van, \"You were on shift when she was killed, right Van?\"",
+      "about": "Van",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "\"What does your job entail?\" Winston asked, changing the subject.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Lock, stock and barrel, I can move about as I please,” Van said, directing an intense look at Winston's face.",
+      "about": "Van",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "\"Your hobbies, Van?\"",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "\"Used to build furniture for a living,\" He admitted, \"It was a bit of an obsession for a while.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Even took a safety course from the local construction company.\"",
+      "about": "Van",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "\"Did you now,\" Winston nodded, “Do you happen to own a nail gun?”",
+      "about": "Van",
+      "kind": "evidence"
+    },
+    {
+      "id": 52,
+      "text": "“Bought one recently, yes,” Van said, as casually as if he were talking about the weather.",
+      "about": "Van",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "“Receipt’s right here in my wallet.”",
+      "about": "Van",
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "\"Thanks for sharing. Are you aware that Xenia recently updated her will?”",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "“Heard about it, yes,\" Van answered, Winston could see him struggling with the weight of his own words.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "\"She made me the sole beneficiary.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 58,
+      "text": "At the same time, she also had me change her life insurance policy.”",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "He remembered the mail they found at Van’s house: confirmation from the hardware store of buying a nail gun the same model as the murder weapon. It added up.",
+      "about": "Van",
+      "kind": "means"
+    },
+    {
+      "id": 61,
+      "text": "Before leaving, Winston couldn't help but casually ask, \"The insurance payout, that a large sum?\"",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 62,
+      "text": "\"God-awful massive,\" Van answered after a moment of hesitation, \"And here I am buried under... well, a heap of bills, I'd rather not disclose.\"",
+      "about": "Van",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

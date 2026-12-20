@@ -1,0 +1,413 @@
+{
+  "case_id": "mm_213",
+  "suspects_order": [
+    "Sophia",
+    "Larry"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "flamethrower",
+  "crime_scene": "gruesome flamethrower murder at a local soccer field",
+  "police_report": "In the wake of a gruesome flamethrower murder at a local soccer field, seasoned detective Winston steps up to investigate, with suspects Sophia and Larry under his watchful eye.",
+  "suspects": [
+    {
+      "name": "Sophia",
+      "role": "Sophia",
+      "public_statement": "I am a journalist dedicated to uncovering the truth, and I take my job seriously. I was at the mayor's house for a dinner party last month, where I was asked about some scars. That's all I can say.",
+      "alibi_claim": "I was at the mayor's house for a dinner party last month and can provide witnesses.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Under the harsh whiteness of the police station lights, Winston eyed the smartly dressed woman with a critical gaze. Sophia, they called her. A journalist.",
+        "She was a fine-boned woman, older, maybe late forties, with a reputation for relentless pursuit of stories.",
+        "And not just that, she had a remarkable reputation of not lying or hiding truths, even under the most severe pressures.",
+        "\"Sophia, you worked on coverage of the military exhibition last month, right?\" he started, watching her eyes carefully for subtle reactions.",
+        "\"I am entrusted with sometimes sensitive information.",
+        "I take my job quite seriously.\"",
+        "She was invested in her career, in truth-seeking, more than most.",
+        "But her career, it seemed to Winston, was teetering on the edge.",
+        "His notes said something about job stability issues.",
+        "\"Every job carries elements of risk and taking risks is crucial for growth, detective,\" she replied firmly.",
+        "A defiant posture, not backing down easily, but then that's what made her good at her job, the detective reasoned.",
+        "\"Sophia, you were asked about some... scars? At a dinner party?\"",
+        "Suddenly, all of Sophia's poise seemed to wither away.",
+        "\"If you’re referring to the dinner at the mayor's house, yes, I was asked about them,\" she answered evasively.",
+        "Then she stood up in alarm, eyes flashing with a mix of fear, defiance and something Winston couldn't quite place.",
+        "The chapter with Sophia wasn't over yet. Not by a long shot.",
+        "He admired her relentless pursuit of the truth, of not dodging or lying."
+      ],
+      "secrets": [
+        "\"I heard from various sources that your job as a journalist could be at risk, Sophia.\"",
+        "\"Is it true that you managed to keep a flamethrower from the exhibition?\"",
+        "A pause. Then a nod. \"I did keep a flamethrower... to study it further for my report.",
+        "Winston asked, trying not to flinch at the sudden stiffness that came over Sophia's features.",
+        "\"She knew you had a secret source, didn't she, Sophia?\"",
+        "Again, a pause, then a pointed glance before she finally said, \"Yes, she did... and she threatened to jeopardize the whole thing by revealing it publicly.\"",
+        "The bitterness in her voice betrayed the gravity of that threat."
+      ],
+      "refs": {
+        "knowledge": [
+          24,
+          25,
+          26,
+          27,
+          30,
+          32,
+          34,
+          35,
+          36,
+          39,
+          44,
+          51,
+          52,
+          53,
+          54,
+          58,
+          59
+        ],
+        "secrets": [
+          37,
+          41,
+          42,
+          46,
+          47,
+          48,
+          49
+        ]
+      }
+    },
+    {
+      "name": "Larry",
+      "role": "Larry",
+      "public_statement": "Thank you for your service, officer. I've always been proud of my work in the community. I was at my camp today, making sure everything was in order for the next rally. Whatever it takes, right?",
+      "alibi_claim": "I was at my camp all day, ensuring the setup was perfect for the upcoming event. I can't imagine why anyone would think otherwise.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Flipping open his notebook, Winston noted that Larry was a war veteran who had gone to significant lengths campaigning himself.",
+        "Posters of Larry bearing the tagline \"Whatever it takes\" dotted the town too.",
+        "Winston decided to pay a visit to Larry to know more about him and his involvement in the race.",
+        "They met at Larry's camp, a spit-and-polish place that reflected Larry's military background.",
+        "Crisp flags snapped in the wind and the entire setting was punctuated by the distinct scent of gun oil.",
+        "Larry preferred to attend every rally personally."
+      ],
+      "secrets": [
+        "Larry, the man he was looking to question, was apparently active in a local survivalist group.",
+        "Winston watched as Larry scrutinized each one with such intensity that it seemed like his entire identity was tied to the outcome of this election.",
+        "The survivalist meetings took place in Larry's private property, which he had converted into a fortified camp after pumping his entire fortune into his campaign.",
+        "It's well-known that war veterans like Larry are experienced with various forms of weaponry, including flamethrowers.",
+        "As they chatted, Winston learned that Larry and Savannah were political rivals.",
+        "In fact, even though they stood on opposing political platforms, Larry never missed any of Savannah's rallies.",
+        "\"I respect my opponent,\" said Larry, his gaze distant.",
+        "\"It's her policies I have a problem with.\"",
+        "As he left Larry's camp, the veteran-turned-politician watched with a grim smile that left Winston looking back at Savannah's campaign poster with a different perspective."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          10,
+          11,
+          12,
+          18
+        ],
+        "secrets": [
+          5,
+          8,
+          9,
+          14,
+          17,
+          19,
+          20,
+          21,
+          23
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Larry",
+      "description": "True to this, an errant flamethrower was left out in the open at his camp, catching Winston's eye.",
+      "implicates": "Larry",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Larry",
+      "description": "A flame thrower, not entirely strange for a survivalist's camp, was an interesting detail, considering the bizarre circumstances of Savannah's death.",
+      "implicates": "Larry",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    }
+  ],
+  "case_notes": [
+    "Savannah, who was leading in the polls, was clearly the people's choice for the election.",
+    "The upcoming political rally had been plastered about town for weeks, making it an inevitability known to all."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Savannah, who was leading in the polls, was clearly the people's choice for the election.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The upcoming political rally had been plastered about town for weeks, making it an inevitability known to all.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Larry, the man he was looking to question, was apparently active in a local survivalist group.",
+      "about": "Larry",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Flipping open his notebook, Winston noted that Larry was a war veteran who had gone to significant lengths campaigning himself.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Posters of Larry bearing the tagline \"Whatever it takes\" dotted the town too.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Winston watched as Larry scrutinized each one with such intensity that it seemed like his entire identity was tied to the outcome of this election.",
+      "about": "Larry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "The survivalist meetings took place in Larry's private property, which he had converted into a fortified camp after pumping his entire fortune into his campaign.",
+      "about": "Larry",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Winston decided to pay a visit to Larry to know more about him and his involvement in the race.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "They met at Larry's camp, a spit-and-polish place that reflected Larry's military background.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Crisp flags snapped in the wind and the entire setting was punctuated by the distinct scent of gun oil.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "It's well-known that war veterans like Larry are experienced with various forms of weaponry, including flamethrowers.",
+      "about": "Larry",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "True to this, an errant flamethrower was left out in the open at his camp, catching Winston's eye.",
+      "about": "Larry",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "A flame thrower, not entirely strange for a survivalist's camp, was an interesting detail, considering the bizarre circumstances of Savannah's death.",
+      "about": "Larry",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "As they chatted, Winston learned that Larry and Savannah were political rivals.",
+      "about": "Larry",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "Larry preferred to attend every rally personally.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "In fact, even though they stood on opposing political platforms, Larry never missed any of Savannah's rallies.",
+      "about": "Larry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "\"I respect my opponent,\" said Larry, his gaze distant.",
+      "about": "Larry",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "\"It's her policies I have a problem with.\"",
+      "about": "Larry",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "As he left Larry's camp, the veteran-turned-politician watched with a grim smile that left Winston looking back at Savannah's campaign poster with a different perspective.",
+      "about": "Larry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 24,
+      "text": "Under the harsh whiteness of the police station lights, Winston eyed the smartly dressed woman with a critical gaze. Sophia, they called her. A journalist.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "She was a fine-boned woman, older, maybe late forties, with a reputation for relentless pursuit of stories.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "And not just that, she had a remarkable reputation of not lying or hiding truths, even under the most severe pressures.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "\"Sophia, you worked on coverage of the military exhibition last month, right?\" he started, watching her eyes carefully for subtle reactions.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "\"I am entrusted with sometimes sensitive information.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "I take my job quite seriously.\"",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "She was invested in her career, in truth-seeking, more than most.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "But her career, it seemed to Winston, was teetering on the edge.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "His notes said something about job stability issues.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "\"I heard from various sources that your job as a journalist could be at risk, Sophia.\"",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "\"Every job carries elements of risk and taking risks is crucial for growth, detective,\" she replied firmly.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"Is it true that you managed to keep a flamethrower from the exhibition?\"",
+      "about": "Sophia",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "A pause. Then a nod. \"I did keep a flamethrower... to study it further for my report.",
+      "about": "Sophia",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "A defiant posture, not backing down easily, but then that's what made her good at her job, the detective reasoned.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Winston asked, trying not to flinch at the sudden stiffness that came over Sophia's features.",
+      "about": "Sophia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "\"She knew you had a secret source, didn't she, Sophia?\"",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Again, a pause, then a pointed glance before she finally said, \"Yes, she did... and she threatened to jeopardize the whole thing by revealing it publicly.\"",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "The bitterness in her voice betrayed the gravity of that threat.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "\"Sophia, you were asked about some... scars? At a dinner party?\"",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Suddenly, all of Sophia's poise seemed to wither away.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "\"If you’re referring to the dinner at the mayor's house, yes, I was asked about them,\" she answered evasively.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Then she stood up in alarm, eyes flashing with a mix of fear, defiance and something Winston couldn't quite place.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "The chapter with Sophia wasn't over yet. Not by a long shot.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 59,
+      "text": "He admired her relentless pursuit of the truth, of not dodging or lying.",
+      "about": "Sophia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

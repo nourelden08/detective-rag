@@ -1,0 +1,519 @@
+{
+  "case_id": "mm_077",
+  "suspects_order": [
+    "Zara",
+    "Catherine"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Floyd",
+  "weapon": "shiv",
+  "crime_scene": "library",
+  "police_report": "In the hushed silence of the library, Floyd lay dead with a shiv protruding from his chest, prompting Detective Winston to weave through the labyrinth of books and suspicion, targeting his primary suspects, Zara and Catherine. Floyd was found dead at the library; the weapon was shiv.",
+  "suspects": [
+    {
+      "name": "Zara",
+      "role": "Zara",
+      "public_statement": "I assure you, I was at the library working on my latest collection from three to five this afternoon. I have a regular routine there, and the librarians can verify my presence.",
+      "alibi_claim": "I was at the library from 3 PM to 5 PM, working on my fashion designs. The librarians can confirm my presence.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She had a fairly regular routine, according to the library personnel.",
+        "Who was Zara, besides the latest burning face of the fashion industry?",
+        "The neighbor, a night owl of sorts, spent most of his time binge-watching on Netflix.",
+        "He had always been proud of his knack for precision-perfect timing.",
+        "He had another reliable source too - Zara's older brother."
+      ],
+      "secrets": [
+        "It showed Zara entering the library during the day.",
+        "Winston also caught a glimpse of her re-emerging later, her steps were quick and purposeful.",
+        "Her social media was a cascade of her embracing scissors, needles and other sharp filaments in her ostensible designs.",
+        "Objects that, considering enough technique, can be reshaped into a dangerous weapon like a shiv.",
+        "There was a toolkit - an array of sharp, glimmering instruments specifically designed for crafting fashion.",
+        "From here he could clearly see it, the neighbor's living room window faced directly onto Zara's driveway.",
+        "Often, due to an insomniac streak, he would visit Zara at night to check up on her."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          10,
+          18,
+          19,
+          20
+        ],
+        "secrets": [
+          6,
+          8,
+          11,
+          12,
+          14,
+          17,
+          21
+        ]
+      }
+    },
+    {
+      "name": "Catherine",
+      "role": "Catherine",
+      "public_statement": "I was supposed to meet him there. About my debts to him. We were discussing the mortgage, and he mentioned he needed to sell his airplane to cover some expenses.",
+      "alibi_claim": "I was at the rendezvous point, talking about financial matters with Winston. We were just discussing my past debts and the sale of his airplane.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "After a long day of gathering information and different pieces of evidence, Winston found himself heading towards the residence of a pilot named Catherine.",
+        "Catherine shrugged. \"I was supposed to meet him there. About my debts to him.\"",
+        "\"I'd been missing a lot of mortgage payments. Had to sell my airplane.",
+        "With an unsettling chuckle, he switched the topic \"I heard you were in the military?\"",
+        "Catherine nodded. \"Yes, I was.\"",
+        "They spent a couple more minutes talking aimlessly about life, the military, and Catherine's days in the air."
+      ],
+      "secrets": [
+        "Detailed research unclosed particulars about Catherine's time in the military where she learned to use a unique blade like a shiv.",
+        "Catherine admitted that after her military days, she continued to feel safer practicing using her shiv which she always carried with her.",
+        "Winston said, \"Our investigation revealed that he was continuously asking you for the money you owed him.\"",
+        "Upon hearing this, Catherine responded, \"Yes, he was putting me under a lot of pressure to pay back.”",
+        "\"Not much to say detective,\" shrugged Catherine, \"I owed him money... wasn't able to pay.\"",
+        "Just haven't been able to make ends meet...\"",
+        "\"The military - where we learn a lot, including how to use a shiv I am assuming?”",
+        "Catherine chuckled lightly. \"Well, yes. And as you can see,\" she pointed towards her bag on her desk, wherein upon casual inspection Winston found the shiv, \"I never stopped practicing.",
+        "It makes me feel safe to have it with me.\"",
+        "It was the perfect weapon for a practiced hand to use quickly and quietly in a crowded library.",
+        "But finally, Winston stood, getting ready to leave."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          43,
+          49,
+          56,
+          57,
+          64
+        ],
+        "secrets": [
+          31,
+          32,
+          38,
+          40,
+          46,
+          50,
+          58,
+          59,
+          60,
+          62,
+          65
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the hushed silence of the library, Floyd lay dead with a shiv protruding from his chest, prompting Detective Winston to weave through the labyrinth of books and suspicion, targeting his primary suspects, Zara and Catherine.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "The forensic team had found punctured wounds on Floyd's body, a mixture of peculiar cuts and punches, that were oddly similar to those that could be inflicted with a shiv; the kind that could easily be improvised with sharp tools.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Zara",
+      "description": "He flipped through the photos of Zara's workspace.",
+      "implicates": "Zara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Zara",
+      "description": "They also gave Winston a hint of a chilling familiarity with the puncture evidence.",
+      "implicates": "Zara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Zara",
+      "description": "Each time, he noticed the room light would go off, followed soon by the faint hum of her car starting.",
+      "implicates": "Zara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Zara",
+      "description": "Evidently, Floyd the book lover's final day, a day spent around books, had an unexpected visitor - Zara.",
+      "implicates": "Zara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Catherine",
+      "description": "Floyd, the victim, was found dead in the library with obvious signs he was attacked with a sharp object, possibly a shiv.",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Catherine",
+      "description": "He further added, “He was planning to take legal action if you didn’t pay, proof of which we found in his office.\"",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Catherine",
+      "description": "She then pointed towards her busy calendar placed on her desk and revealed, \"We had a meeting scheduled today at the library to discuss the matter, it's right there in the calendar.\"",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Catherine",
+      "description": "Confirming Floyd's attendance at the meeting Winston adds, \"Yes, we've checked the library's sign-in book and confirmed that Floyd did check in for the meeting.\"",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E11",
+      "title": "Finding about Catherine",
+      "description": "That would explain why her fingerprints were all over the books.",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    },
+    {
+      "evidence_id": "E12",
+      "title": "Finding about Catherine",
+      "description": "Winston smirked lightly. \"And the librarian confirmed seeing you there, around the time of Floyd’s murder.”",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    },
+    {
+      "evidence_id": "E13",
+      "title": "Finding about Catherine",
+      "description": "The shiv perfectly fit the description of the blade used in the murder of Floyd.",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 61
+    },
+    {
+      "evidence_id": "E14",
+      "title": "Finding about Catherine",
+      "description": "As Winston drove away, his mind replayed back the facts he had collected throughout the day; Catherine's debts, her financial struggles, Floyd's continuous pressure for the money Catherine owed, Floyd's plan to take legal action, their planned meeting at the library, her continued practice with the blade, the missed mortgage payments, Catherine’s military background, the identified shiv in her bag, her bold admission of always feeling safer with her shiv and possibly most incriminating, the librarian’s testimony...",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 67
+    }
+  ],
+  "case_notes": [
+    "After the news of Floyd's death, Winston found himself surrounded by books, cameras, and whispers.",
+    "Libraries were supposed to bring tranquility, but now, this one seemed to echo with the whispers of a crime."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the hushed silence of the library, Floyd lay dead with a shiv protruding from his chest, prompting Detective Winston to weave through the labyrinth of books and suspicion, targeting his primary suspects, Zara and Catherine.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "After the news of Floyd's death, Winston found himself surrounded by books, cameras, and whispers.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Libraries were supposed to bring tranquility, but now, this one seemed to echo with the whispers of a crime.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The forensic team had found punctured wounds on Floyd's body, a mixture of peculiar cuts and punches, that were oddly similar to those that could be inflicted with a shiv; the kind that could easily be improvised with sharp tools.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "He had just visited Floyd's library, shifting through the catalogue of CCTV feed.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "It showed Zara entering the library during the day.",
+      "about": "Zara",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "She had a fairly regular routine, according to the library personnel.",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Winston also caught a glimpse of her re-emerging later, her steps were quick and purposeful.",
+      "about": "Zara",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Who was Zara, besides the latest burning face of the fashion industry?",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Her social media was a cascade of her embracing scissors, needles and other sharp filaments in her ostensible designs.",
+      "about": "Zara",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Objects that, considering enough technique, can be reshaped into a dangerous weapon like a shiv.",
+      "about": "Zara",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "He flipped through the photos of Zara's workspace.",
+      "about": "Zara",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "There was a toolkit - an array of sharp, glimmering instruments specifically designed for crafting fashion.",
+      "about": "Zara",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "They also gave Winston a hint of a chilling familiarity with the puncture evidence.",
+      "about": "Zara",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "From here he could clearly see it, the neighbor's living room window faced directly onto Zara's driveway.",
+      "about": "Zara",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "The neighbor, a night owl of sorts, spent most of his time binge-watching on Netflix.",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "He had always been proud of his knack for precision-perfect timing.",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "He had another reliable source too - Zara's older brother.",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Often, due to an insomniac streak, he would visit Zara at night to check up on her.",
+      "about": "Zara",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "Each time, he noticed the room light would go off, followed soon by the faint hum of her car starting.",
+      "about": "Zara",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "Evidently, Floyd the book lover's final day, a day spent around books, had an unexpected visitor - Zara.",
+      "about": "Zara",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "After a long day of gathering information and different pieces of evidence, Winston found himself heading towards the residence of a pilot named Catherine.",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Floyd, the victim, was found dead in the library with obvious signs he was attacked with a sharp object, possibly a shiv.",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "Detailed research unclosed particulars about Catherine's time in the military where she learned to use a unique blade like a shiv.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "Catherine admitted that after her military days, she continued to feel safer practicing using her shiv which she always carried with her.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "Winston said, \"Our investigation revealed that he was continuously asking you for the money you owed him.\"",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "He further added, “He was planning to take legal action if you didn’t pay, proof of which we found in his office.\"",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "Upon hearing this, Catherine responded, \"Yes, he was putting me under a lot of pressure to pay back.”",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "She then pointed towards her busy calendar placed on her desk and revealed, \"We had a meeting scheduled today at the library to discuss the matter, it's right there in the calendar.\"",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "Confirming Floyd's attendance at the meeting Winston adds, \"Yes, we've checked the library's sign-in book and confirmed that Floyd did check in for the meeting.\"",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Catherine shrugged. \"I was supposed to meet him there. About my debts to him.\"",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"Not much to say detective,\" shrugged Catherine, \"I owed him money... wasn't able to pay.\"",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"I'd been missing a lot of mortgage payments. Had to sell my airplane.",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Just haven't been able to make ends meet...\"",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "That would explain why her fingerprints were all over the books.",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 55,
+      "text": "Winston smirked lightly. \"And the librarian confirmed seeing you there, around the time of Floyd’s murder.”",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "With an unsettling chuckle, he switched the topic \"I heard you were in the military?\"",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "Catherine nodded. \"Yes, I was.\"",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "\"The military - where we learn a lot, including how to use a shiv I am assuming?”",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 59,
+      "text": "Catherine chuckled lightly. \"Well, yes. And as you can see,\" she pointed towards her bag on her desk, wherein upon casual inspection Winston found the shiv, \"I never stopped practicing.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 60,
+      "text": "It makes me feel safe to have it with me.\"",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 61,
+      "text": "The shiv perfectly fit the description of the blade used in the murder of Floyd.",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 62,
+      "text": "It was the perfect weapon for a practiced hand to use quickly and quietly in a crowded library.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 64,
+      "text": "They spent a couple more minutes talking aimlessly about life, the military, and Catherine's days in the air.",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 65,
+      "text": "But finally, Winston stood, getting ready to leave.",
+      "about": "Catherine",
+      "kind": "opportunity"
+    },
+    {
+      "id": 67,
+      "text": "As Winston drove away, his mind replayed back the facts he had collected throughout the day; Catherine's debts, her financial struggles, Floyd's continuous pressure for the money Catherine owed, Floyd's plan to take legal action, their planned meeting at the library, her continued practice with the blade, the missed mortgage payments, Catherine’s military background, the identified shiv in her bag, her bold admission of always feeling safer with her shiv and possibly most incriminating, the librarian’s testimony...",
+      "about": "Catherine",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

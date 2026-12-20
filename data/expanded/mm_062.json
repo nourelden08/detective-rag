@@ -1,0 +1,401 @@
+{
+  "case_id": "mm_062",
+  "suspects_order": [
+    "Penelope",
+    "Melody"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Tessa",
+  "weapon": "deadly gas",
+  "crime_scene": "impeccably polished kitchen where Tessa met her fatal end through a deadly gas",
+  "police_report": "In the impeccably polished kitchen where Tessa met her fatal end through a deadly gas, Detective Winston starts his journey of dark secrets, questioning Penelope and Melody, the two prime suspects. Tessa was found dead at the impeccably polished kitchen where Tessa met her fatal end through a deadly gas; the weapon was deadly gas.",
+  "suspects": [
+    {
+      "name": "Penelope",
+      "role": "Penelope",
+      "public_statement": "I... I was there to read Tessa's tarot that evening. I had an appointment with her, and I was just leaving when... when it happened.",
+      "alibi_claim": "The CT-TV camera at the end of the street caught me leaving just before the estimated time of Tessa's death. It's unusual, but Tessa and I had a friendly relationship, and she often invited me over for readings.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A photograph on the fridge captured his attention - an image of Tessa, alongside a tall, dark-haired woman who he recognized as Penelope, a local tarot reader.",
+        "Despite this, a CT-TV camera at the end of Tessa's street had picked up Penelope leaving just before the estimated time of Tessa's death, something that felt unusual given Tessa's friendly, social neighborhood ethos.",
+        "Her decor smacked of a dark gothic undertone, featuring cherubs and pentagrams.",
+        "The display left no doubt about Penelope’s approximation towards medieval tarot readers and alchemists which was further solidified by her quirky ornaments and stacks of intimidating books.",
+        "\"Well, I... I was there to read her tarot that evening.",
+        "As he left, he caught a glimpse of a chemistry degree hanging by the door - a degree that censured the name Penelope on its title.",
+        "This discovery validated the suspicions about her in-depth knowledge of chemistry and alchemy - fields possibly employed for darker purposes."
+      ],
+      "secrets": [
+        "The incident was also marked by Penelope's unanticipated visit to Tessa's place during which no witness was there to mark her departure.",
+        "Winston began, only to be interrupted mid-sentence as Penelope braced herself.",
+        "\"She did confront me, yes. Said something about me having been involved in past crimes.",
+        "I did not...,\" her voice quivered, trailing off.",
+        "\"You were seen arriving at Tessa's place that evening.",
+        "But, oddly enough, nobody actually saw you leave...why do you suppose that is?\"",
+        "I was alone in the kitchen while she was getting us some wine.\"",
+        "\"But still, no sightings of your departure?\" Winston pressed."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          6,
+          8,
+          9,
+          26,
+          31,
+          32
+        ],
+        "secrets": [
+          5,
+          20,
+          21,
+          22,
+          23,
+          24,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Melody",
+      "role": "Melody",
+      "public_statement": "Sure, we all have. Necessary for emergency situations.",
+      "alibi_claim": "Officer, we frequently meet up at my place to discuss the latest thrillers. I was there with a few friends, mostly talking about books and emergency procedures.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Melody nodded. \"Sure, we all have. Necessary for emergency situations.\"",
+        "Melody raised her eyebrows, almost startled. \"Different stuff. But mostly thrillers, murder mysteries...\"",
+        "\"Well...yes,\" Melody admitted, nearly blushing. \"We frequently meet up at my place to discuss the latest thriller.\"",
+        "\"Well, Officer Melody,\" he said, pulling on his weathered leather jacket."
+      ],
+      "secrets": [
+        "\"So, Tessa's bakery... it was right smack in the middle of the expansion you proposed for your patrol zone, wasn't it?\"",
+        "Winston asked, pausing to lean back on his chair, \"To my understanding, all other businesses in the area were highly cooperative.",
+        "Was Tessa the only one resisting the expansion?\"",
+        "\"Yes, sir.\" Melody said, her tone defensive.",
+        "\"And every time I tried to talk to Tessa about it, maybe cut a deal, she wasn't having it.",
+        "She was the only stubborn holdout against my proposals.\"",
+        "\"Dealing with hazardous materials... that's part of police training, right? You've taken classes for that?\"",
+        "\"Hmm. Have access to any of these dangerous substances?\"",
+        "We have a secure storage for them. For certain operations.\"",
+        "Melody hesitated and then nodded, a flicker of apprehension crossing her face.",
+        "He left Melody sitting in the cold interrogation room, her mind whirling."
+      ],
+      "refs": {
+        "knowledge": [
+          43,
+          54,
+          58,
+          60
+        ],
+        "secrets": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          44,
+          47,
+          49,
+          62
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston swept through Tessa's starkly white yet crimson-stained kitchen, pausing over the various chemicals laid across her dining table.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Penelope",
+      "description": "Later on, his investigations led him to the drains where he suspected Penelope's large chemical purchase from the day before had been dumped. The local authorities confirmed it.",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Penelope",
+      "description": "Winston pointed out a book lying open on a nearby table, which displayed disturbing diagrams and descriptions of different poisonous gases.",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "\"A crime that might... involve poisonous gas?\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "\"It appears that Tessa had found letters linking you with past offenses...\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "\"Like poisonous gas,\" Winston said, as if discussing the weather.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [
+    "In the impeccably polished kitchen where Tessa met her fatal end through a deadly gas, Detective Winston starts his journey of dark secrets, questioning Penelope and Melody, the two prime suspects.",
+    "Read them at your house too, for a book club, don't you?\""
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the impeccably polished kitchen where Tessa met her fatal end through a deadly gas, Detective Winston starts his journey of dark secrets, questioning Penelope and Melody, the two prime suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston swept through Tessa's starkly white yet crimson-stained kitchen, pausing over the various chemicals laid across her dining table.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "A photograph on the fridge captured his attention - an image of Tessa, alongside a tall, dark-haired woman who he recognized as Penelope, a local tarot reader.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Later on, his investigations led him to the drains where he suspected Penelope's large chemical purchase from the day before had been dumped. The local authorities confirmed it.",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "The incident was also marked by Penelope's unanticipated visit to Tessa's place during which no witness was there to mark her departure.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Despite this, a CT-TV camera at the end of Tessa's street had picked up Penelope leaving just before the estimated time of Tessa's death, something that felt unusual given Tessa's friendly, social neighborhood ethos.",
+      "about": "Penelope",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "Her decor smacked of a dark gothic undertone, featuring cherubs and pentagrams.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "The display left no doubt about Penelope’s approximation towards medieval tarot readers and alchemists which was further solidified by her quirky ornaments and stacks of intimidating books.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Winston pointed out a book lying open on a nearby table, which displayed disturbing diagrams and descriptions of different poisonous gases.",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "\"A crime that might... involve poisonous gas?\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "\"It appears that Tessa had found letters linking you with past offenses...\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "Winston began, only to be interrupted mid-sentence as Penelope braced herself.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "\"She did confront me, yes. Said something about me having been involved in past crimes.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "I did not...,\" her voice quivered, trailing off.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "\"You were seen arriving at Tessa's place that evening.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 24,
+      "text": "But, oddly enough, nobody actually saw you leave...why do you suppose that is?\"",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "\"Well, I... I was there to read her tarot that evening.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "I was alone in the kitchen while she was getting us some wine.\"",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "\"But still, no sightings of your departure?\" Winston pressed.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "As he left, he caught a glimpse of a chemistry degree hanging by the door - a degree that censured the name Penelope on its title.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "This discovery validated the suspicions about her in-depth knowledge of chemistry and alchemy - fields possibly employed for darker purposes.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "\"So, Tessa's bakery... it was right smack in the middle of the expansion you proposed for your patrol zone, wasn't it?\"",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "Winston asked, pausing to lean back on his chair, \"To my understanding, all other businesses in the area were highly cooperative.",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "Was Tessa the only one resisting the expansion?\"",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "\"Yes, sir.\" Melody said, her tone defensive.",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "\"And every time I tried to talk to Tessa about it, maybe cut a deal, she wasn't having it.",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "She was the only stubborn holdout against my proposals.\"",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"Dealing with hazardous materials... that's part of police training, right? You've taken classes for that?\"",
+      "about": "Melody",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "Melody nodded. \"Sure, we all have. Necessary for emergency situations.\"",
+      "about": "Melody",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"Hmm. Have access to any of these dangerous substances?\"",
+      "about": "Melody",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "We have a secure storage for them. For certain operations.\"",
+      "about": "Melody",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "\"Like poisonous gas,\" Winston said, as if discussing the weather.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Melody hesitated and then nodded, a flicker of apprehension crossing her face.",
+      "about": "Melody",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "Melody raised her eyebrows, almost startled. \"Different stuff. But mostly thrillers, murder mysteries...\"",
+      "about": "Melody",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "Read them at your house too, for a book club, don't you?\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "\"Well...yes,\" Melody admitted, nearly blushing. \"We frequently meet up at my place to discuss the latest thriller.\"",
+      "about": "Melody",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "\"Well, Officer Melody,\" he said, pulling on his weathered leather jacket.",
+      "about": "Melody",
+      "kind": "alibi"
+    },
+    {
+      "id": 62,
+      "text": "He left Melody sitting in the cold interrogation room, her mind whirling.",
+      "about": "Melody",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

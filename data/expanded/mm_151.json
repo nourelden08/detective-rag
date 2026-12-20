@@ -1,0 +1,294 @@
+{
+  "case_id": "mm_151",
+  "suspects_order": [
+    "Bruce",
+    "Norris"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Peyton",
+  "weapon": "hatchet",
+  "crime_scene": "rainforest",
+  "police_report": "In the heart of a rainforest, Peyton's life was brutally ended with a hatchet, pulling grizzled Detective Winston into a twisted web of deceit featuring suspects Bruce and Norris. Peyton was found dead at the rainforest; the weapon was hatchet.",
+  "suspects": [
+    {
+      "name": "Bruce",
+      "role": "Bruce",
+      "public_statement": "I was in the rainforest all day. Nobody saw me leave.",
+      "alibi_claim": "I was alone in the rainforest. Winston greeted me as he approached our usual table, but I had already left by then.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston knew him to spend most of his time in the rainforest, mostly alone.",
+        "Peyton, Bruce's father, was found in the rainforest with a hatchet wound.",
+        "\"Did anyone see you leave the forest that day?\"",
+        "\"No, nobody did. I was alone,\" Bruce replied, his voice barely audible amongst the chorus of rainforest creatures."
+      ],
+      "secrets": [
+        "In fact, he was out there alone on the time of the dreadful incident.",
+        "In their conversation, Winston learned about Bruce's handyman skills, and his special affection towards his hatchet.",
+        "He used his hatchet to do most of his chores in the rainforest, and it was maintained admirably.",
+        "Unfortunately, it was reported to be missing on the day his father was found dead."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          6,
+          20,
+          22
+        ],
+        "secrets": [
+          5,
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "name": "Norris",
+      "role": "Norris",
+      "public_statement": "Aye, sir. Many years. Through sun, rain and storm, the waters are like my backyard.",
+      "alibi_claim": "I was on the ferry dock when it started raining heavily. I just checked the schedule and saw that the next ferry to the rainforest was scheduled for later that evening.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston put down the photos of the murder scene and decided it was time to converse with Norris.",
+        "The rainforest, where Peyton was found, was still drenched from the heavy rains just as Winston pulled into the wharf.",
+        "Looking at the lineup of ferries floating lazily against the dock, he saw that only one sign pointed towards the rainforest - “Norris’s Ferry”.",
+        "“Norris, is it? You’ve been a ferry captain for quite some time now?”",
+        "“Aye, sir. Many years. Through sun, rain and storm, the waters are like my backyard,” Norris replied.",
+        "“And Peyton. I understand he crossed these waters with you just recently?”",
+        "I don't keep track of them. Peyton was one of them.”",
+        "“Well, thank you for your time, Norris.” Winston handed him his card."
+      ],
+      "secrets": [
+        "“Hello, detective,” Norris hailed Winston from the deck, setting down a heavily used hatchet and a wooden board he was working on.",
+        "“Yeah. On the day of...the incident,” Norris replied, looking inconsolable as he confirmed Winston's words, “We had a bit of an argument.”",
+        "He opened it revealing a various assortment of tools including the hatchet.",
+        "Norris took a moment before confessing, “Peyton accused me of a past I’d rather forget.",
+        "Told everyone on the ferry about my old fraud cases.",
+        "A harsh reminder of a time I’d long left behind.”",
+        "It looked like Peyton's accusations had stung Norris.",
+        "“Said I wasn’t the man people here thought I was. He tarnished my reputation. Made me a laughing stock.”",
+        "“The last time anyone saw Peyton was on your ferry. Do you recall anything unusual?”",
+        "Said he wanted to step away for a bit and enjoy the rainforest. I didn't see him again.”",
+        "“And you’re the only ferryman to the rainforest?”",
+        "Once again the sound of the hatchet echoed off the water, a solemn reminder of the grim nature of his visit."
+      ],
+      "refs": {
+        "knowledge": [
+          24,
+          26,
+          27,
+          29,
+          30,
+          31,
+          49,
+          50
+        ],
+        "secrets": [
+          28,
+          32,
+          35,
+          36,
+          37,
+          38,
+          40,
+          43,
+          44,
+          46,
+          47,
+          53
+        ]
+      }
+    }
+  ],
+  "evidence": [],
+  "case_notes": [
+    "In the heart of a rainforest, Peyton's life was brutally ended with a hatchet, pulling grizzled Detective Winston into a twisted web of deceit featuring suspects Bruce and Norris.",
+    "He liked to familiarise himself with the locals and their routines, it often helped him with his cases."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of a rainforest, Peyton's life was brutally ended with a hatchet, pulling grizzled Detective Winston into a twisted web of deceit featuring suspects Bruce and Norris.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "He liked to familiarise himself with the locals and their routines, it often helped him with his cases.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Winston knew him to spend most of his time in the rainforest, mostly alone.",
+      "about": "Bruce",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "In fact, he was out there alone on the time of the dreadful incident.",
+      "about": "Bruce",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Peyton, Bruce's father, was found in the rainforest with a hatchet wound.",
+      "about": "Bruce",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "In their conversation, Winston learned about Bruce's handyman skills, and his special affection towards his hatchet.",
+      "about": "Bruce",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "He used his hatchet to do most of his chores in the rainforest, and it was maintained admirably.",
+      "about": "Bruce",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Unfortunately, it was reported to be missing on the day his father was found dead.",
+      "about": "Bruce",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "\"Did anyone see you leave the forest that day?\"",
+      "about": "Bruce",
+      "kind": "alibi"
+    },
+    {
+      "id": 22,
+      "text": "\"No, nobody did. I was alone,\" Bruce replied, his voice barely audible amongst the chorus of rainforest creatures.",
+      "about": "Bruce",
+      "kind": "alibi"
+    },
+    {
+      "id": 24,
+      "text": "Winston put down the photos of the murder scene and decided it was time to converse with Norris.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "The rainforest, where Peyton was found, was still drenched from the heavy rains just as Winston pulled into the wharf.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Looking at the lineup of ferries floating lazily against the dock, he saw that only one sign pointed towards the rainforest - “Norris’s Ferry”.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "“Hello, detective,” Norris hailed Winston from the deck, setting down a heavily used hatchet and a wooden board he was working on.",
+      "about": "Norris",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "“Norris, is it? You’ve been a ferry captain for quite some time now?”",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "“Aye, sir. Many years. Through sun, rain and storm, the waters are like my backyard,” Norris replied.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "“And Peyton. I understand he crossed these waters with you just recently?”",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "“Yeah. On the day of...the incident,” Norris replied, looking inconsolable as he confirmed Winston's words, “We had a bit of an argument.”",
+      "about": "Norris",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "He opened it revealing a various assortment of tools including the hatchet.",
+      "about": "Norris",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "Norris took a moment before confessing, “Peyton accused me of a past I’d rather forget.",
+      "about": "Norris",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "Told everyone on the ferry about my old fraud cases.",
+      "about": "Norris",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "A harsh reminder of a time I’d long left behind.”",
+      "about": "Norris",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "It looked like Peyton's accusations had stung Norris.",
+      "about": "Norris",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "“Said I wasn’t the man people here thought I was. He tarnished my reputation. Made me a laughing stock.”",
+      "about": "Norris",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "“The last time anyone saw Peyton was on your ferry. Do you recall anything unusual?”",
+      "about": "Norris",
+      "kind": "opportunity"
+    },
+    {
+      "id": 46,
+      "text": "Said he wanted to step away for a bit and enjoy the rainforest. I didn't see him again.”",
+      "about": "Norris",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "“And you’re the only ferryman to the rainforest?”",
+      "about": "Norris",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "I don't keep track of them. Peyton was one of them.”",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "“Well, thank you for your time, Norris.” Winston handed him his card.",
+      "about": "Norris",
+      "kind": "alibi"
+    },
+    {
+      "id": 53,
+      "text": "Once again the sound of the hatchet echoed off the water, a solemn reminder of the grim nature of his visit.",
+      "about": "Norris",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

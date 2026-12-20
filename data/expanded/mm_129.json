@@ -1,0 +1,450 @@
+{
+  "case_id": "mm_129",
+  "suspects_order": [
+    "Orville",
+    "Troy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Santiago",
+  "weapon": "pistol",
+  "crime_scene": "mountain cabin",
+  "police_report": "In the remote chill of the mountain cabin, Santiago lay lifeless with the trace of a pistol shot piercing the silence, introducing Detective Winston's daunting task of discerning guilt between Orville and Troy. Santiago was found dead at the mountain cabin; the weapon was pistol.",
+  "suspects": [
+    {
+      "name": "Orville",
+      "role": "Orville",
+      "public_statement": "I can confirm that I was in my apartment working on a project for the astrophysics conference in Denver on the night of Santiago's murder. I have no motive to harm him, as we barely interacted outside of professional settings.",
+      "alibi_claim": "I have receipts and emails from the conference center as proof of my whereabouts. I was there presenting my research until late that night.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Turning his attention to Orville, Winston saw a deeply ambitious man.",
+        "Yes, he maintained a secretive nature.",
+        "We tried asking him about it, but he... he just wouldn't respond.\"",
+        "Santiago, a key figure in the world of astrophysics, and much to his dislike, the sole decider of the prestigious astrophysicist award, was brutally murdered in the isolation of his mountain cabin, a remote retreat far beyond the interference of city lights."
+      ],
+      "secrets": [
+        "He was drawn particularly by an old letter from Santiago, unequivocally stating his refusal to sell his mountain territory to anyone, especially Orville, regardless of the offered price.",
+        "Santiago's deep love for his expansive land wouldn't allow it to change hands.",
+        "His particular appreciation for nature was unmatched, even a confirmed legend of hidden treasure located somewhere in its vast landscapes did not sway him to sell.",
+        "That hidden treasure surely was captivating, but it didn't stop others from having an interest in the land though...",
+        "One name kept appearing on Winston’s radar - Orville.",
+        "An orthodontist by trade, he had a strangely intense interest in Santiago’s mountain territory with its hidden treasure.",
+        "His colleagues at the office had even noticed some tools missing after he'd left for the weekend.",
+        "Winston also recalled Orville had made a new purchase recently – a pistol similar to the one used for the murder happened a week before Santiago's untimely end.",
+        "As he further delved into Santiago's records, Winston found rejected letters from Orville proposing to buy the property, revealing that Santiago was indeed aware of Orville's avid interest in his property.",
+        "Moreover, he’d been observed planning a camping trip over the weekend, although he always answered in vagaries about the nature of his trips when questioned by coworkers.",
+        "Orville... he had planned a camping trip this weekend.",
+        "All he needed now was to speak with Orville himself.",
+        "The cold echo of an unseen pistol carried away by the wind - a chilling phantom of the night."
+      ],
+      "refs": {
+        "knowledge": [
+          12,
+          13,
+          19,
+          25
+        ],
+        "secrets": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          14,
+          18,
+          22,
+          26
+        ]
+      }
+    },
+    {
+      "name": "Troy",
+      "role": "Troy",
+      "public_statement": "I was at the observatory all night, working on my latest project. I can confirm I was there until the early hours of the morning, and I have no idea what happened to Santiago. We were colleagues, but we never had any issues. I was just focused on my work.",
+      "alibi_claim": "I have the security camera footage from the observatory to prove I was there until 3 AM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "With a clear picture of the crime scene in his mind, Winston decided to pay the astrophysicist Troy a visit.",
+        "From what he gathered from his notes, Troy wasn't just any astrophysicist.",
+        "He frequently reminisced about his days at service.",
+        "The pieces were there, but the puzzle wasn’t yet solved."
+      ],
+      "secrets": [
+        "He was a man shaped by discipline and challenge, forged in the unforgiving inferno of military service where he honed his firearm expertise.",
+        "His precision wasn’t confined to science alone.",
+        "\"You have a familiarity with guns, from your service days, right Troy?” Winston asked.",
+        "\"Firearm expertise was a specialty of mine once. It’s not something you forget...",
+        "And let's not forget the ammunition needed which is also as important as the gun itself,\" His words hung heavily in the quiet night air.",
+        "“There was quite a kerfuffle over the award this year.",
+        "Isn't it true that Santiago chose another candidate over you?”",
+        "At the mention of the award, Troy’s face hardened momentarily. \"Santiago, that snake.",
+        "He uses my research, puts his name on my work, conveniently wins and even had the audacity to choose someone else over me.\"",
+        "Troy’s voice held an all too familiar bitterness.",
+        "Winston filed the comment away mentally, moving on to the gun purchase caught on the store’s surveillance.",
+        "I bought a pistol and got ammunition too.",
+        "Nothing wrong in owning a gun and enough shells, especially when you know your way around them.\"",
+        "Santiago's murder, Troy’s frustration and the gun purchase were all there.",
+        "But he also knew that the isolated cabin’s single point of access has been under camera surveillance that fateful night.",
+        "Its cold, unblinking eye caught every movement, every shadow. It offered no escape.",
+        "But again, Santiago's name on Troy's publication, the glaring imbalance of power within the research award committee... it all lingered at the back of his mind."
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          28,
+          31,
+          55
+        ],
+        "secrets": [
+          29,
+          30,
+          33,
+          35,
+          36,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          47,
+          48,
+          49,
+          51,
+          52,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Hanging on the wall of his clinic were several pistols on display, including one that remarkably resembled the murder weapon.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "\"Detective Winston,\" she began nervously, \"We've just found out something.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Troy",
+      "description": "“Someone told me they saw you in the gun shop recently.",
+      "implicates": "Troy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Troy",
+      "description": "Buying a new piece and loading on ammunition?”",
+      "implicates": "Troy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Troy",
+      "description": "Troy locked eyes with Winston, neither flinching nor stammering as he confirmed, \"Yeah.",
+      "implicates": "Troy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "The timestamp on the camera feed matched the coroner's estimated time of death, leaving no room for error.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "He was drawn particularly by an old letter from Santiago, unequivocally stating his refusal to sell his mountain territory to anyone, especially Orville, regardless of the offered price.",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Santiago's deep love for his expansive land wouldn't allow it to change hands.",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "His particular appreciation for nature was unmatched, even a confirmed legend of hidden treasure located somewhere in its vast landscapes did not sway him to sell.",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "That hidden treasure surely was captivating, but it didn't stop others from having an interest in the land though...",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "One name kept appearing on Winston’s radar - Orville.",
+      "about": "Orville",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "An orthodontist by trade, he had a strangely intense interest in Santiago’s mountain territory with its hidden treasure.",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "His colleagues at the office had even noticed some tools missing after he'd left for the weekend.",
+      "about": "Orville",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Hanging on the wall of his clinic were several pistols on display, including one that remarkably resembled the murder weapon.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "Winston also recalled Orville had made a new purchase recently – a pistol similar to the one used for the murder happened a week before Santiago's untimely end.",
+      "about": "Orville",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "As he further delved into Santiago's records, Winston found rejected letters from Orville proposing to buy the property, revealing that Santiago was indeed aware of Orville's avid interest in his property.",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Turning his attention to Orville, Winston saw a deeply ambitious man.",
+      "about": "Orville",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Yes, he maintained a secretive nature.",
+      "about": "Orville",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Moreover, he’d been observed planning a camping trip over the weekend, although he always answered in vagaries about the nature of his trips when questioned by coworkers.",
+      "about": "Orville",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "\"Detective Winston,\" she began nervously, \"We've just found out something.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Orville... he had planned a camping trip this weekend.",
+      "about": "Orville",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "We tried asking him about it, but he... he just wouldn't respond.\"",
+      "about": "Orville",
+      "kind": "alibi"
+    },
+    {
+      "id": 22,
+      "text": "All he needed now was to speak with Orville himself.",
+      "about": "Orville",
+      "kind": "opportunity"
+    },
+    {
+      "id": 25,
+      "text": "Santiago, a key figure in the world of astrophysics, and much to his dislike, the sole decider of the prestigious astrophysicist award, was brutally murdered in the isolation of his mountain cabin, a remote retreat far beyond the interference of city lights.",
+      "about": "Orville",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "The cold echo of an unseen pistol carried away by the wind - a chilling phantom of the night.",
+      "about": "Orville",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "With a clear picture of the crime scene in his mind, Winston decided to pay the astrophysicist Troy a visit.",
+      "about": "Troy",
+      "kind": "alibi"
+    },
+    {
+      "id": 28,
+      "text": "From what he gathered from his notes, Troy wasn't just any astrophysicist.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "He was a man shaped by discipline and challenge, forged in the unforgiving inferno of military service where he honed his firearm expertise.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "His precision wasn’t confined to science alone.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "He frequently reminisced about his days at service.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"You have a familiarity with guns, from your service days, right Troy?” Winston asked.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "\"Firearm expertise was a specialty of mine once. It’s not something you forget...",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "And let's not forget the ammunition needed which is also as important as the gun itself,\" His words hung heavily in the quiet night air.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "“There was quite a kerfuffle over the award this year.",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Isn't it true that Santiago chose another candidate over you?”",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "At the mention of the award, Troy’s face hardened momentarily. \"Santiago, that snake.",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "He uses my research, puts his name on my work, conveniently wins and even had the audacity to choose someone else over me.\"",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Troy’s voice held an all too familiar bitterness.",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Winston filed the comment away mentally, moving on to the gun purchase caught on the store’s surveillance.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "“Someone told me they saw you in the gun shop recently.",
+      "about": "Troy",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "Buying a new piece and loading on ammunition?”",
+      "about": "Troy",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Troy locked eyes with Winston, neither flinching nor stammering as he confirmed, \"Yeah.",
+      "about": "Troy",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "I bought a pistol and got ammunition too.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Nothing wrong in owning a gun and enough shells, especially when you know your way around them.\"",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "Santiago's murder, Troy’s frustration and the gun purchase were all there.",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "But he also knew that the isolated cabin’s single point of access has been under camera surveillance that fateful night.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "Its cold, unblinking eye caught every movement, every shadow. It offered no escape.",
+      "about": "Troy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 53,
+      "text": "The timestamp on the camera feed matched the coroner's estimated time of death, leaving no room for error.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "But again, Santiago's name on Troy's publication, the glaring imbalance of power within the research award committee... it all lingered at the back of his mind.",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "The pieces were there, but the puzzle wasn’t yet solved.",
+      "about": "Troy",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

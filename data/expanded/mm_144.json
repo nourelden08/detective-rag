@@ -1,0 +1,435 @@
+{
+  "case_id": "mm_144",
+  "suspects_order": [
+    "Charlotte",
+    "Rachel"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Samuel",
+  "weapon": "corkscrew",
+  "crime_scene": "labyrinth",
+  "police_report": "In the heart of a labyrinth, Samuel lay lifeless, a corkscrew marking his end, throwing Detective Winston into a twisted web of clues, suspects, and secrets. Samuel was found dead at the labyrinth; the weapon was corkscrew. Two people with ties to the victim are being questioned: Charlotte and Rachel.",
+  "suspects": [
+    {
+      "name": "Charlotte",
+      "role": "person of interest",
+      "public_statement": "I'm still shocked about what happened to Samuel. Ask me what you need to know.",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "neutral_template",
+      "private_knowledge": [
+        "The labyrinth had been under control of one person alone - Charlotte, choreographer extraordinaire.",
+        "Winston remembered the stories he'd heard about Charlotte's fierce protectiveness, even leading to physical confrontations when it came to defending her sister.",
+        "She ended her conversation and approached Winston, managing to smile warmly.",
+        "\"Detective,\" Charlotte said. \"Has there been any news?\"",
+        "\"Winston began, \"It's common knowledge that you're a regular at the local wine tasting events.\"",
+        "\"A significant budget went into its design, and it was my responsibility to get it right,\" she admitted.",
+        "The way the evidence piled up was unfolding like the carefully planned moves of a dance."
+      ],
+      "secrets": [
+        "Arriving at the rehearsal hall, he could see Charlotte on the phone, her eyes scanning over the latest set designs.",
+        "Immediately, Winston noticed the bottle of fine wine on the table, as well as opening tools, including a corkscrew Charlotte used to open boxes on the set.",
+        "\"And you had the labyrinth all to yourself?\" Winston asked.",
+        "\"I was alone in the labyrinth setting up for several hours.",
+        "It's where I was when... it happened.\"",
+        "Winston took note of Charlotte's reaction; silence could be the greatest revealer of subtleties.",
+        "In his notes, he knew Samuel had been troubling Charlotte's sister, a young lady who was often teary-eyed and visibly shaken by the consistent hounding of the victim.",
+        "\"I understand that Samuel had been causing much distress to your sister,\" Winston ventured gently, recalling the obvious pain and upset in the young lady's face every time Samuel's name was brought up.",
+        "\"He was a menace and a leech!\"",
+        "With her reputation of being a fierce protector, there was no doubt that Charlotte had the capacity to defend her sister at any cost.",
+        "His gaze flickered to the corkscrew once more."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          35,
+          39,
+          40,
+          44,
+          47,
+          59
+        ],
+        "secrets": [
+          38,
+          43,
+          46,
+          48,
+          49,
+          51,
+          52,
+          53,
+          54,
+          56,
+          57
+        ]
+      }
+    },
+    {
+      "name": "Rachel",
+      "role": "Rachel",
+      "public_statement": "I have served my time, detective. I've paid my dues in full.",
+      "alibi_claim": "When Samuel went missing, I was in my apartment. There were still boxes in the corner from when I moved in just a week ago.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The complicated storyline was becoming more obvious – a pattern that Winston had seen far too many times with Rachel.",
+        "According to the information gathered so far, hers was the last face he saw.",
+        "He knocked on the door of Rachel's apartment, a new tenant he'd been informed had only been living there for about a week.",
+        "Winston couldn't help but take note of the moving boxes still stacked high in one corner of the room.",
+        "Rachel’s nervous attempt to smile did nothing to conceal her past, which was strewn with brutal felonies.",
+        "\"Hello, I'm Detective Winston,\" he introduced himself, \"I'm here to discuss some matters regarding a missing person case.",
+        "The person in question is a man named Samuel.\"",
+        "Rachel chose to remain in a trance of nonchalance as his words lingered in the silence. Samuel matched a distinct pattern.",
+        "A profile of her victims, some of whom were found in the same labyrinth.",
+        "Bracing herself, she toyed with the cuffs on her shirt, “I have served my time, detective,\" she whispered, \"I've paid my dues in full.\"",
+        "Winston pinched the bridge of his nose, staring at the entailments of the crime scene."
+      ],
+      "secrets": [
+        "On the footage captured by a security camera in the building, he had seen the tenant, Rachel, entering her apartment with the missing man, Samuel.",
+        "He wondered how long it would take for her to eliminate evidence this time around.",
+        "Winston cast a studied gaze around the room.",
+        "\"Samuel was last seen on building surveillance entering the labyrinth,\" he started, \"It was also around the same time you were seen entering and leaving the labyrinth.",
+        "He hasn’t appeared on any other footage – which leads me to suspect you might know more than what you’ve admitted.”",
+        "She had murdered before, she was capable of murdering again.",
+        "\"That may be true, Rachel,\" he replied solemnly, \"But what about Samuel?",
+        "He never showed up in any footage after he was last seen with you.",
+        "Another labyrinth of lies, yet another familiar story."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          19,
+          20,
+          23,
+          32
+        ],
+        "secrets": [
+          3,
+          10,
+          14,
+          17,
+          18,
+          22,
+          25,
+          26,
+          30
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Rachel",
+      "description": "Senatorial informants had very recently reported finding traces of Samuel's belongings in her garbage.",
+      "implicates": "Rachel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Rachel",
+      "description": "She insisted on recycling habits, yet had carelessly tossed away valuable evidence.",
+      "implicates": "Rachel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Rachel",
+      "description": "Are we to believe it's another blend?\"",
+      "implicates": "Rachel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Rachel",
+      "description": "The lifeless body of Samuel lay sprawled in the center of the labyrinth, a chilling testament to the fatal promise of its twisted paths.",
+      "implicates": "Rachel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    }
+  ],
+  "case_notes": [
+    "In the heart of a labyrinth, Samuel lay lifeless, a corkscrew marking his end, throwing Detective Winston into a twisted web of clues, suspects, and secrets.",
+    "Torn between deciphering the eerie stills of labyrinth camera footage and diverting his attention to a potential suspect far too close at hand, he had seen a familiar sequence unfold before him."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of a labyrinth, Samuel lay lifeless, a corkscrew marking his end, throwing Detective Winston into a twisted web of clues, suspects, and secrets.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Torn between deciphering the eerie stills of labyrinth camera footage and diverting his attention to a potential suspect far too close at hand, he had seen a familiar sequence unfold before him.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "On the footage captured by a security camera in the building, he had seen the tenant, Rachel, entering her apartment with the missing man, Samuel.",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "The complicated storyline was becoming more obvious – a pattern that Winston had seen far too many times with Rachel.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "According to the information gathered so far, hers was the last face he saw.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "He knocked on the door of Rachel's apartment, a new tenant he'd been informed had only been living there for about a week.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Winston couldn't help but take note of the moving boxes still stacked high in one corner of the room.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Rachel’s nervous attempt to smile did nothing to conceal her past, which was strewn with brutal felonies.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Senatorial informants had very recently reported finding traces of Samuel's belongings in her garbage.",
+      "about": "Rachel",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "He wondered how long it would take for her to eliminate evidence this time around.",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "\"Hello, I'm Detective Winston,\" he introduced himself, \"I'm here to discuss some matters regarding a missing person case.",
+      "about": "Rachel",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "The person in question is a man named Samuel.\"",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Winston cast a studied gaze around the room.",
+      "about": "Rachel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "She insisted on recycling habits, yet had carelessly tossed away valuable evidence.",
+      "about": "Rachel",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "\"Samuel was last seen on building surveillance entering the labyrinth,\" he started, \"It was also around the same time you were seen entering and leaving the labyrinth.",
+      "about": "Rachel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "He hasn’t appeared on any other footage – which leads me to suspect you might know more than what you’ve admitted.”",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Rachel chose to remain in a trance of nonchalance as his words lingered in the silence. Samuel matched a distinct pattern.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "A profile of her victims, some of whom were found in the same labyrinth.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "She had murdered before, she was capable of murdering again.",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Bracing herself, she toyed with the cuffs on her shirt, “I have served my time, detective,\" she whispered, \"I've paid my dues in full.\"",
+      "about": "Rachel",
+      "kind": "alibi"
+    },
+    {
+      "id": 25,
+      "text": "\"That may be true, Rachel,\" he replied solemnly, \"But what about Samuel?",
+      "about": "Rachel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "He never showed up in any footage after he was last seen with you.",
+      "about": "Rachel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "Are we to believe it's another blend?\"",
+      "about": "Rachel",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "Another labyrinth of lies, yet another familiar story.",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Winston pinched the bridge of his nose, staring at the entailments of the crime scene.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "The lifeless body of Samuel lay sprawled in the center of the labyrinth, a chilling testament to the fatal promise of its twisted paths.",
+      "about": "Rachel",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "The labyrinth had been under control of one person alone - Charlotte, choreographer extraordinaire.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Winston remembered the stories he'd heard about Charlotte's fierce protectiveness, even leading to physical confrontations when it came to defending her sister.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Arriving at the rehearsal hall, he could see Charlotte on the phone, her eyes scanning over the latest set designs.",
+      "about": "Charlotte",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "She ended her conversation and approached Winston, managing to smile warmly.",
+      "about": "Charlotte",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "\"Detective,\" Charlotte said. \"Has there been any news?\"",
+      "about": "Charlotte",
+      "kind": "alibi"
+    },
+    {
+      "id": 43,
+      "text": "Immediately, Winston noticed the bottle of fine wine on the table, as well as opening tools, including a corkscrew Charlotte used to open boxes on the set.",
+      "about": "Charlotte",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "\"Winston began, \"It's common knowledge that you're a regular at the local wine tasting events.\"",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"And you had the labyrinth all to yourself?\" Winston asked.",
+      "about": "Charlotte",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "\"A significant budget went into its design, and it was my responsibility to get it right,\" she admitted.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "\"I was alone in the labyrinth setting up for several hours.",
+      "about": "Charlotte",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "It's where I was when... it happened.\"",
+      "about": "Charlotte",
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "Winston took note of Charlotte's reaction; silence could be the greatest revealer of subtleties.",
+      "about": "Charlotte",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "In his notes, he knew Samuel had been troubling Charlotte's sister, a young lady who was often teary-eyed and visibly shaken by the consistent hounding of the victim.",
+      "about": "Charlotte",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "\"I understand that Samuel had been causing much distress to your sister,\" Winston ventured gently, recalling the obvious pain and upset in the young lady's face every time Samuel's name was brought up.",
+      "about": "Charlotte",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "\"He was a menace and a leech!\"",
+      "about": "Charlotte",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "With her reputation of being a fierce protector, there was no doubt that Charlotte had the capacity to defend her sister at any cost.",
+      "about": "Charlotte",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "His gaze flickered to the corkscrew once more.",
+      "about": "Charlotte",
+      "kind": "means"
+    },
+    {
+      "id": 59,
+      "text": "The way the evidence piled up was unfolding like the carefully planned moves of a dance.",
+      "about": "Charlotte",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

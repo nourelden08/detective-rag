@@ -1,0 +1,481 @@
+{
+  "case_id": "mm_145",
+  "suspects_order": [
+    "Charlotte",
+    "Rachel"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Samuel",
+  "weapon": "corkscrew",
+  "crime_scene": "labyrinth",
+  "police_report": "In the heart of a labyrinth, Samuel lay lifeless, a corkscrew marking his end, throwing Detective Winston into a twisted web of clues, suspects, and secrets. Samuel was found dead at the labyrinth; the weapon was corkscrew. Two people with ties to the victim are being questioned: Charlotte and Rachel.",
+  "suspects": [
+    {
+      "name": "Charlotte",
+      "role": "Suspect",
+      "public_statement": "Detective, please do go ahead and sit. We have had this conversation before, Detective. I was in the studio, supervising the dancers and handling deliveries when Samuel requested a bottle of red wine for our next meeting. I was just getting back from observing people in the park and had notes to review. Nothing out of the ordinary.",
+      "alibi_claim": "I was in the dance studio, supervising rehearsals and handling deliveries when Samuel requested a bottle of red wine for our next meeting. I was just getting back from observing people in the park and had notes to review.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He had been told by his colleagues about Charlotte, the celebrated local choreographer.",
+        "She was reportedly seen distinctively in public places such as shopping malls and parks, with a notepad in her hand, staining the pages fervently as she observed the natural movements of the people around her.",
+        "She would practice her noted movements again and again until she perfected them for her choreographies.",
+        "She wasn't just famous in the artistic locale of the town, but also a known face in the numerous wine-tasting events around.",
+        "Her appreciation for fine wine, as was apparent by her regular visits to these soirees, added to her persona.",
+        "Many would see her, savoring the flavor, discussing the notes and delicacies of the fermented grapes.",
+        "That's what made her request for him to bring a bottle of red wine in their next meeting less surprising.",
+        "Charlotte was delicately supervising her dancers, commanding the room with a certain grace.",
+        "\"Detective, please do go ahead and sit,\" Charlotte gestured, quickly excusing herself to handle a delivery that had just arrived.",
+        "She opened boxes and packages with a certain familiarity, not unusual for someone who received ample parcels daily.",
+        "As Winston conversed with Charlotte, her defiant love for her sister became evident.",
+        "There was an uncomfortable history with Samuel where Charlotte's sister played the victim to his harassments.",
+        "Winston could see the furious protectiveness in Charlotte's eyes as she spoke about her sister's distress under Samuel's provocations",
+        "“Ah, that’s one of my favorite topics!”",
+        "She sighed happily, reminiscent of a fine wine savant in a tasting session.",
+        "\"I observe people's movements in different public places like malls, parks, and even wine-tasting events.",
+        "I take notes, try them out multiple times until they feel right and incorporate them into my routines.",
+        "It’s like I’m borrowing from the world and making something beautiful of it,” Her face glowed with dedication, shadowed by an uneasy sadness.",
+        "As Winston prepared to exit the studio, Charlotte requested him for a favor.",
+        "A smile painted her lips, gleaming eyes suggesting an implied twinship between the detective and the world of fine wine.",
+        "As Winston drove away, he remembered her passion carefully stored in the paper-notes, her love for movements and her wines, and her fiery protection towards her sister."
+      ],
+      "secrets": [
+        "What caught his attention; however, was that she was using a corkscrew to slice open the packages.",
+        "\"I confronted Samuel multiple times about his behavior, and I am not shy about arguing for my sister's protection.”"
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          38,
+          40,
+          41,
+          45,
+          46,
+          47,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          60,
+          62
+        ],
+        "secrets": [
+          42,
+          49
+        ]
+      }
+    },
+    {
+      "name": "Rachel",
+      "role": "Rachel",
+      "public_statement": "I can't believe this is happening. I've always been a peaceful person, and I have no idea what you're talking about. I was at the local wine shop, helping a customer with a selection, until closing time.",
+      "alibi_claim": "I was at the Wine Cellar until 9 PM, and I have a few customers who can verify my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "According to the intel he had received, Rachel was a tenant and he needed to dig deeper.",
+        "Later, as Winston requested an opportunity to talk, Rachel's past encounters with the law were addressed.",
+        "The isolation within the labyrinth had always made it a place of mystery and unease.",
+        "It was as if the labyrinth in itself was involved in the elaborate dance of death.",
+        "As he departed, Winston wondered why an otherwise forty-something pleasant woman like Rachel, a reputed sommelier, would resort to such chilling activities.",
+        "Detective Winston leaned against the marble labyrinth walls, picturing the lost Samuel stumbling through, only to find his demise.",
+        "There was always something eerie about labyrinths.",
+        "They were designed to lose you.",
+        "Now, they seemed to encapsulate the mystery that lay before him."
+      ],
+      "secrets": [
+        "His next lead, Rachel, had been seen here with the late Samuel not too long ago.",
+        "As he was led through the maze-like building, Rachel's familiarity with the structure was made clear to him.",
+        "She had free access, considering her status as a tenant.",
+        "The officer who had briefed him had mentioned Rachel's eclectic collection, her acknowledged ability to open wine bottles with one and her reputation as a sommelier; a mastery which requires a sophisticated expertise with corkscrews.",
+        "She had been in cuffs before on account of murder and the homicide detectives at the station had previously linked several victims to Rachel’s unique pattern of killing—using a corkscrew as a weapon, a pattern that was too specific to belong to anyone else but her.",
+        "It was confirmed - Samuel was on Rachel's list of confirmed victims that matched her cruel corkscrew method.",
+        "Among them was the undeniable likeness of poor Samuel to Rachel's former victims.",
+        "Matching to the tee, in fact, to the known victims, who all bore the mark of her corkscrew.",
+        "\"Samuel was last seen here, wasn't he?\" Winston asked, which Rachel confirmed.",
+        "She also admitted that they had entered the labyrinth together.",
+        "It was just them, Samuel and Rachel."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          9,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28
+        ],
+        "secrets": [
+          2,
+          5,
+          6,
+          8,
+          10,
+          13,
+          15,
+          16,
+          17,
+          18,
+          20
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the heart of a labyrinth, Samuel lay lifeless, a corkscrew marking his end, throwing Detective Winston into a twisted web of clues, suspects, and secrets.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "In the grand living room of the labyrinth, he spotted a collection of many intricate corkscrews casually displayed in a glass cabinet.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Rachel",
+      "description": "Just as Winston was about to cut through to the quick, he noticed a piece of paper in the corner of Rachel's otherwise neat room.",
+      "implicates": "Rachel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Rachel",
+      "description": "Peering closer, he spotted Samuel's name at the top of the list.",
+      "implicates": "Rachel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Charlotte",
+      "description": "“Detective, next time you come here, bring a bottle of red along?”",
+      "implicates": "Charlotte",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 59
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of a labyrinth, Samuel lay lifeless, a corkscrew marking his end, throwing Detective Winston into a twisted web of clues, suspects, and secrets.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "His next lead, Rachel, had been seen here with the late Samuel not too long ago.",
+      "about": "Rachel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "According to the intel he had received, Rachel was a tenant and he needed to dig deeper.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "As he was led through the maze-like building, Rachel's familiarity with the structure was made clear to him.",
+      "about": "Rachel",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "She had free access, considering her status as a tenant.",
+      "about": "Rachel",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "In the grand living room of the labyrinth, he spotted a collection of many intricate corkscrews casually displayed in a glass cabinet.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "The officer who had briefed him had mentioned Rachel's eclectic collection, her acknowledged ability to open wine bottles with one and her reputation as a sommelier; a mastery which requires a sophisticated expertise with corkscrews.",
+      "about": "Rachel",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Later, as Winston requested an opportunity to talk, Rachel's past encounters with the law were addressed.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "She had been in cuffs before on account of murder and the homicide detectives at the station had previously linked several victims to Rachel’s unique pattern of killing—using a corkscrew as a weapon, a pattern that was too specific to belong to anyone else but her.",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Just as Winston was about to cut through to the quick, he noticed a piece of paper in the corner of Rachel's otherwise neat room.",
+      "about": "Rachel",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "Peering closer, he spotted Samuel's name at the top of the list.",
+      "about": "Rachel",
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "It was confirmed - Samuel was on Rachel's list of confirmed victims that matched her cruel corkscrew method.",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Among them was the undeniable likeness of poor Samuel to Rachel's former victims.",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Matching to the tee, in fact, to the known victims, who all bore the mark of her corkscrew.",
+      "about": "Rachel",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "\"Samuel was last seen here, wasn't he?\" Winston asked, which Rachel confirmed.",
+      "about": "Rachel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "She also admitted that they had entered the labyrinth together.",
+      "about": "Rachel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "But the most chilling revelation for Winston was the fact that no one else was known to have been in the labyrinth.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "It was just them, Samuel and Rachel.",
+      "about": "Rachel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "The isolation within the labyrinth had always made it a place of mystery and unease.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "It was as if the labyrinth in itself was involved in the elaborate dance of death.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "As he departed, Winston wondered why an otherwise forty-something pleasant woman like Rachel, a reputed sommelier, would resort to such chilling activities.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Detective Winston leaned against the marble labyrinth walls, picturing the lost Samuel stumbling through, only to find his demise.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "There was always something eerie about labyrinths.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "They were designed to lose you.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Now, they seemed to encapsulate the mystery that lay before him.",
+      "about": "Rachel",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "He had been told by his colleagues about Charlotte, the celebrated local choreographer.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "She was reportedly seen distinctively in public places such as shopping malls and parks, with a notepad in her hand, staining the pages fervently as she observed the natural movements of the people around her.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "She would practice her noted movements again and again until she perfected them for her choreographies.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "She wasn't just famous in the artistic locale of the town, but also a known face in the numerous wine-tasting events around.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Her appreciation for fine wine, as was apparent by her regular visits to these soirees, added to her persona.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Many would see her, savoring the flavor, discussing the notes and delicacies of the fermented grapes.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "That's what made her request for him to bring a bottle of red wine in their next meeting less surprising.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Charlotte was delicately supervising her dancers, commanding the room with a certain grace.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Detective, please do go ahead and sit,\" Charlotte gestured, quickly excusing herself to handle a delivery that had just arrived.",
+      "about": "Charlotte",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "She opened boxes and packages with a certain familiarity, not unusual for someone who received ample parcels daily.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "What caught his attention; however, was that she was using a corkscrew to slice open the packages.",
+      "about": "Charlotte",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "As Winston conversed with Charlotte, her defiant love for her sister became evident.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "There was an uncomfortable history with Samuel where Charlotte's sister played the victim to his harassments.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Winston could see the furious protectiveness in Charlotte's eyes as she spoke about her sister's distress under Samuel's provocations",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "\"I confronted Samuel multiple times about his behavior, and I am not shy about arguing for my sister's protection.”",
+      "about": "Charlotte",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "“Ah, that’s one of my favorite topics!”",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "She sighed happily, reminiscent of a fine wine savant in a tasting session.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "\"I observe people's movements in different public places like malls, parks, and even wine-tasting events.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "I take notes, try them out multiple times until they feel right and incorporate them into my routines.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "It’s like I’m borrowing from the world and making something beautiful of it,” Her face glowed with dedication, shadowed by an uneasy sadness.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "As Winston prepared to exit the studio, Charlotte requested him for a favor.",
+      "about": "Charlotte",
+      "kind": "alibi"
+    },
+    {
+      "id": 59,
+      "text": "“Detective, next time you come here, bring a bottle of red along?”",
+      "about": "Charlotte",
+      "kind": "evidence"
+    },
+    {
+      "id": 60,
+      "text": "A smile painted her lips, gleaming eyes suggesting an implied twinship between the detective and the world of fine wine.",
+      "about": "Charlotte",
+      "kind": "background"
+    },
+    {
+      "id": 62,
+      "text": "As Winston drove away, he remembered her passion carefully stored in the paper-notes, her love for movements and her wines, and her fiery protection towards her sister.",
+      "about": "Charlotte",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

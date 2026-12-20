@@ -1,0 +1,398 @@
+{
+  "case_id": "mm_221",
+  "suspects_order": [
+    "Letti",
+    "Evelyn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Malaysia",
+  "weapon": "rifle",
+  "crime_scene": "chalet",
+  "police_report": "In the frost-kissed tranquility of a chalet, Malaysia meets a fatal end by a rifle's sinister call, hurling Detective Winston into a tense investigation with suspects Letti and Evelyn. Malaysia was found dead at the chalet; the weapon was rifle.",
+  "suspects": [
+    {
+      "name": "Letti",
+      "role": "Letti",
+      "public_statement": "I was at the chalet the night of the murder. A staff member even recognized my car there.",
+      "alibi_claim": "I stayed at the chalet overnight, and there's no way I could have been at the Malaysia incident. I was there the whole time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Letti,\" he said moving to the window, \"you said you were home the night of the murder, right?\"",
+        "\"Yeah,\" Letti answered, not meeting his eyes.",
+        "\"But you confirmed you stayed at the chalet the night before the murder, and a staff member even recognized your car parked there overnight.\" There was no immediate response.",
+        "He recalled a recent public event where Letti was a known presence.",
+        "There had been controversy swirling around racist comments she had made – it had even made the local news.",
+        "He brought it up, “And at that public event last month, you’ve made quite a spectacle with your racist comments.\"",
+        "A web of uncertainty was weaving itself, linking Letti to a nexus of unsavory activities."
+      ],
+      "secrets": [
+        "“She testified that you seemed unusually angered by Malaysia's new relationship.\"",
+        "He was getting word of it now, \"And what about the chaos you caused at the chalet just before Malaysia was killed?",
+        "He ended the conversation with no further comment from Letti, silently vowing to not let Malaysia’s death go unsolved."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          31,
+          36,
+          37,
+          38,
+          50
+        ],
+        "secrets": [
+          34,
+          40,
+          52
+        ]
+      }
+    },
+    {
+      "name": "Evelyn",
+      "role": "Evelyn",
+      "public_statement": "I won't deny that I was at Malaysia's place last week. We've been... close friends for years, and I was just stopping by to visit. Hunting is my... passion, and Malaysia has always been supportive of my interests.",
+      "alibi_claim": "I was at Malaysia's chalet on the 10th of October, spending the day and night there. We discussed my latest hunting trips and shared some tarot readings. Malaysia was the last person to see me before I went home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Evelyn, a well-known tarot reader in the town, and a frequent visitor at Malaysia's place for years, greeted him.",
+        "\"I see you've made yourself at home, Evelyn,\" Winston nodded towards her open suitcases, purposely ignoring her remark.",
+        "Evelyn, a decades-old hunter initially drawn to the chalet's by the lure of game larger than even a human being, stated defensively.",
+        "Her love for hunting and the thrill of pursuing such large game were known to all too well in town.",
+        "You've really been at it for years, haven't you?\"",
+        "Winston took a mental note of her surprise, before standing, \"Thanks for your time, Evelyn.",
+        "Evelyn appeared taken aback, \"Oh...um...if you need anything else...you know where to find me.\""
+      ],
+      "secrets": [
+        "Oddly, she was known to always bring Malaysia's spare set of chalet keys with her on each visit.",
+        "\"Ah, Detective Winston, so good of you to finally join us,\" she noted with bitterness.",
+        "Winston hinted, \"Always wanted a chalet of your own?\"",
+        "\"I'm sure. The gun shop just down the street told me you recently bought a new rifle that peculiarly matches the description of the murder weapon,\" stated Winston, trying to mask suspicion from his tone.",
+        "A flicker of surprise registered on Evelyn's face, \"Well, yes.",
+        "I had just bought a new one recently. But...but...\"",
+        "The chalet incident was a head-scratcher– it wasn’t often that he saw such crimes, especially not with a rifle."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          6,
+          13,
+          14,
+          16,
+          22,
+          24
+        ],
+        "secrets": [
+          4,
+          5,
+          10,
+          19,
+          20,
+          21,
+          28
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "\"It's been transferred to my name after...after Malaysia's...\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Evelyn",
+      "description": "\"Well, your card was drawn, I suppose.\"",
+      "implicates": "Evelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Evelyn",
+      "description": "As Winston sauntered back to his car, he recognized that his next task would be to double-check the gun shop's records and reclaim the security footage that links Evelyn’s purchasing transaction.",
+      "implicates": "Evelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Letti",
+      "description": "While he dealt with her in person, Winston thought back to the results of his earlier investigation, combing through Letti's open social media account.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Letti",
+      "description": "He found what he expected– consistent derogatory comments, racial slurs, and toxic language.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Letti",
+      "description": "“During one of those parties, we caught you having a conversation with a known criminal.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Letti",
+      "description": "One of our officers overheard you two discussing illegal activities.\"",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Letti",
+      "description": "In conclusion, he pointed out one last damning piece of evidence.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Letti",
+      "description": "“Let’s not forget your frequent visits to a bar whose owner has been convicted for illegal alcohol trading.”",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "In the frost-kissed tranquility of a chalet, Malaysia meets a fatal end by a rifle's sinister call, hurling Detective Winston into a tense investigation with suspects Letti and Evelyn.",
+    "Here he was at a vibrant chalet, which was recently the scene of a horrifying event."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the frost-kissed tranquility of a chalet, Malaysia meets a fatal end by a rifle's sinister call, hurling Detective Winston into a tense investigation with suspects Letti and Evelyn.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Here he was at a vibrant chalet, which was recently the scene of a horrifying event.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Evelyn, a well-known tarot reader in the town, and a frequent visitor at Malaysia's place for years, greeted him.",
+      "about": "Evelyn",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Oddly, she was known to always bring Malaysia's spare set of chalet keys with her on each visit.",
+      "about": "Evelyn",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "\"Ah, Detective Winston, so good of you to finally join us,\" she noted with bitterness.",
+      "about": "Evelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "\"I see you've made yourself at home, Evelyn,\" Winston nodded towards her open suitcases, purposely ignoring her remark.",
+      "about": "Evelyn",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "\"It's been transferred to my name after...after Malaysia's...\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "\"Well, your card was drawn, I suppose.\"",
+      "about": "Evelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "Winston hinted, \"Always wanted a chalet of your own?\"",
+      "about": "Evelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Evelyn, a decades-old hunter initially drawn to the chalet's by the lure of game larger than even a human being, stated defensively.",
+      "about": "Evelyn",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Her love for hunting and the thrill of pursuing such large game were known to all too well in town.",
+      "about": "Evelyn",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "You've really been at it for years, haven't you?\"",
+      "about": "Evelyn",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"I'm sure. The gun shop just down the street told me you recently bought a new rifle that peculiarly matches the description of the murder weapon,\" stated Winston, trying to mask suspicion from his tone.",
+      "about": "Evelyn",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "A flicker of surprise registered on Evelyn's face, \"Well, yes.",
+      "about": "Evelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "I had just bought a new one recently. But...but...\"",
+      "about": "Evelyn",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "Winston took a mental note of her surprise, before standing, \"Thanks for your time, Evelyn.",
+      "about": "Evelyn",
+      "kind": "alibi"
+    },
+    {
+      "id": 24,
+      "text": "Evelyn appeared taken aback, \"Oh...um...if you need anything else...you know where to find me.\"",
+      "about": "Evelyn",
+      "kind": "alibi"
+    },
+    {
+      "id": 25,
+      "text": "As Winston sauntered back to his car, he recognized that his next task would be to double-check the gun shop's records and reclaim the security footage that links Evelyn’s purchasing transaction.",
+      "about": "Evelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "The chalet incident was a head-scratcher– it wasn’t often that he saw such crimes, especially not with a rifle.",
+      "about": "Evelyn",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "\"Letti,\" he said moving to the window, \"you said you were home the night of the murder, right?\"",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 30,
+      "text": "\"Yeah,\" Letti answered, not meeting his eyes.",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 31,
+      "text": "\"But you confirmed you stayed at the chalet the night before the murder, and a staff member even recognized your car parked there overnight.\" There was no immediate response.",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 34,
+      "text": "“She testified that you seemed unusually angered by Malaysia's new relationship.\"",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "He recalled a recent public event where Letti was a known presence.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "There had been controversy swirling around racist comments she had made – it had even made the local news.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "He brought it up, “And at that public event last month, you’ve made quite a spectacle with your racist comments.\"",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "He was getting word of it now, \"And what about the chaos you caused at the chalet just before Malaysia was killed?",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "While he dealt with her in person, Winston thought back to the results of his earlier investigation, combing through Letti's open social media account.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "He found what he expected– consistent derogatory comments, racial slurs, and toxic language.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "“During one of those parties, we caught you having a conversation with a known criminal.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "One of our officers overheard you two discussing illegal activities.\"",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "In conclusion, he pointed out one last damning piece of evidence.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "“Let’s not forget your frequent visits to a bar whose owner has been convicted for illegal alcohol trading.”",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "A web of uncertainty was weaving itself, linking Letti to a nexus of unsavory activities.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "He ended the conversation with no further comment from Letti, silently vowing to not let Malaysia’s death go unsolved.",
+      "about": "Letti",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

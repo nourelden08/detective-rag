@@ -1,0 +1,356 @@
+{
+  "case_id": "mm_201",
+  "suspects_order": [
+    "Dexter",
+    "Gordon"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Harry",
+  "weapon": "bear trap",
+  "crime_scene": "snow-draped chalet",
+  "police_report": "In the serene isolation of a snow-draped chalet, Harry's life is abruptly ended by the vicious snap of a bear trap; now, it's up to the astute Detective Winston to unravel the deadly web spun by the questionable duo, Dexter and Gordon. Harry was found dead at the snow-draped chalet; the weapon was bear trap.",
+  "suspects": [
+    {
+      "name": "Dexter",
+      "role": "Dexter",
+      "public_statement": "I was at Tony's Place having dinner with Tony the Tooth. We've known each other for a while, and we both enjoy good food and good company.",
+      "alibi_claim": "I was at Tony's Place with Tony from 6 PM to 9 PM. I can confirm this with the staff there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston strolled over to Dexter, a known acquaintance of Harry's and an avid food enthusiast himself.",
+        "The man's love for fine cuisine was matched only by his fervour for his religion.",
+        "\"Dexter,\" Winston turned back to him, \"I noticed a photograph of you and Tony the Tooth having dinner together surfaced on social media.",
+        "\"I... I was there, having dinner with Tony, known to his friends as 'Tony the Tooth,' I've recently learned.\"",
+        "Dexter's association with him, especially in a photograph in a restaurant notoriously frequented by other criminals, only bred more suspicion.",
+        "Changing tactics, Winston delved into Dexter's rural interests.",
+        "Dexter's love for hunting was no secret to the community; he was often seen in the woods around the outskirts of the town."
+      ],
+      "secrets": [
+        "\"I heard Harry was very open about his thoughts on your religious beliefs,\" Winston continued.",
+        "Dexter sighed, \"Yes, he publicly mocked my faith during an event.",
+        "Disrespectful, but that was just Harry.\"",
+        "Where were you the night of Harry's death?\"",
+        "Dexter was not only known for his hobby of collecting hunting equipment but also for his knowledge of various hunting techniques.",
+        "One of the common pieces of equipment in his collection was bear traps, which he frequently used in the woods.",
+        "Dexter was often seen studying these traps, enhancing his understanding of them.",
+        "He led the way to a shed, where hunting equipment including rifles and the commonly used bear traps littered the floor and walls.",
+        "His head was awash with the evening's revelations, notably Dexter's disrespect and his surprising dinner partner."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          34,
+          41,
+          43,
+          47,
+          48,
+          49
+        ],
+        "secrets": [
+          38,
+          39,
+          40,
+          42,
+          50,
+          51,
+          52,
+          56,
+          59
+        ]
+      }
+    },
+    {
+      "name": "Gordon",
+      "role": "Gordon",
+      "public_statement": "Hello, Winston. Of course, we had words... But that was just business, you know. I was here at the farm all day. You can ask anyone around. I had important work to do, and I was just getting it done.",
+      "alibi_claim": "I was at the farm all day. You can ask anyone around.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston knew very well that the shop was run by Gordon, who was as good a supplier of hunting equipment as he was a farmer.",
+        "It was Gordon, the local farmer in question.",
+        "\"Hello, Gordon,\" - Winston greeted him.",
+        "The farmer dusted his hands, meeting Winston's gaze with defiance.",
+        "\"I was here, at the farm. All day. You can ask anyone around.\""
+      ],
+      "secrets": [
+        "The hunting shop sign creaking in the wind was a well-known fixture having Gordon's name inscribed in bold on the top.",
+        "These parts, we got some bear problems,\" - Gordon grunted in response.",
+        "\"I heard you had some form of disagreement with Harry at the farmer's market a while back.\"",
+        "I wasn't selling much, and he was selling everything.",
+        "Fella won an award recently for his agricultural products while the market for my products was going under.\"",
+        "\"Goddam right I do...\" - Gordon muttered, throwing a dirty sack onto a pile.",
+        "\"Where were you at the time Harry was killed, Gordon?\"",
+        "\"Nope. Quiet as a mouse that day, just the bears and me.\"",
+        "The victim, Harry, was a known critic within the food industry.",
+        "His sharp tongue had a penchant for landing him in a hot stew of trouble.",
+        "This time, it would seem, there was a rogue ingredient he just couldn't swallow."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          6,
+          7,
+          19,
+          20
+        ],
+        "secrets": [
+          2,
+          10,
+          12,
+          14,
+          15,
+          17,
+          18,
+          25,
+          30,
+          31,
+          32
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Gordon",
+      "description": "As the sheer size of the chalet murder scene could overwhelm a lesser detective, Winston, stood firm.",
+      "implicates": "Gordon",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    }
+  ],
+  "case_notes": [
+    "In the serene isolation of a snow-draped chalet, Harry's life is abruptly ended by the vicious snap of a bear trap; now, it's up to the astute Detective Winston to unravel the deadly web spun by the questionable duo, Dexter and Gordon.",
+    "Winston considered the facts, the countryside, farm, bears, the market, the struggling sales, it all called for further investigation.",
+    "Tony the Tooth’s reputation proceeded him.",
+    "Known as a racketeer and money launderer, his guilty verdict in a recent court case was infamous."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the serene isolation of a snow-draped chalet, Harry's life is abruptly ended by the vicious snap of a bear trap; now, it's up to the astute Detective Winston to unravel the deadly web spun by the questionable duo, Dexter and Gordon.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The hunting shop sign creaking in the wind was a well-known fixture having Gordon's name inscribed in bold on the top.",
+      "about": "Gordon",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "Winston knew very well that the shop was run by Gordon, who was as good a supplier of hunting equipment as he was a farmer.",
+      "about": "Gordon",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "It was Gordon, the local farmer in question.",
+      "about": "Gordon",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "\"Hello, Gordon,\" - Winston greeted him.",
+      "about": "Gordon",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "These parts, we got some bear problems,\" - Gordon grunted in response.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "\"I heard you had some form of disagreement with Harry at the farmer's market a while back.\"",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "I wasn't selling much, and he was selling everything.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Fella won an award recently for his agricultural products while the market for my products was going under.\"",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "\"Goddam right I do...\" - Gordon muttered, throwing a dirty sack onto a pile.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "\"Where were you at the time Harry was killed, Gordon?\"",
+      "about": "Gordon",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "The farmer dusted his hands, meeting Winston's gaze with defiance.",
+      "about": "Gordon",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "\"I was here, at the farm. All day. You can ask anyone around.\"",
+      "about": "Gordon",
+      "kind": "alibi"
+    },
+    {
+      "id": 25,
+      "text": "\"Nope. Quiet as a mouse that day, just the bears and me.\"",
+      "about": "Gordon",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "Winston considered the facts, the countryside, farm, bears, the market, the struggling sales, it all called for further investigation.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "As the sheer size of the chalet murder scene could overwhelm a lesser detective, Winston, stood firm.",
+      "about": "Gordon",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "The victim, Harry, was a known critic within the food industry.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "His sharp tongue had a penchant for landing him in a hot stew of trouble.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "This time, it would seem, there was a rogue ingredient he just couldn't swallow.",
+      "about": "Gordon",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Winston strolled over to Dexter, a known acquaintance of Harry's and an avid food enthusiast himself.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "The man's love for fine cuisine was matched only by his fervour for his religion.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"I heard Harry was very open about his thoughts on your religious beliefs,\" Winston continued.",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Dexter sighed, \"Yes, he publicly mocked my faith during an event.",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Disrespectful, but that was just Harry.\"",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "\"Dexter,\" Winston turned back to him, \"I noticed a photograph of you and Tony the Tooth having dinner together surfaced on social media.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Where were you the night of Harry's death?\"",
+      "about": "Dexter",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "\"I... I was there, having dinner with Tony, known to his friends as 'Tony the Tooth,' I've recently learned.\"",
+      "about": "Dexter",
+      "kind": "alibi"
+    },
+    {
+      "id": 45,
+      "text": "Tony the Tooth’s reputation proceeded him.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Known as a racketeer and money launderer, his guilty verdict in a recent court case was infamous.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Dexter's association with him, especially in a photograph in a restaurant notoriously frequented by other criminals, only bred more suspicion.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Changing tactics, Winston delved into Dexter's rural interests.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Dexter's love for hunting was no secret to the community; he was often seen in the woods around the outskirts of the town.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Dexter was not only known for his hobby of collecting hunting equipment but also for his knowledge of various hunting techniques.",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "One of the common pieces of equipment in his collection was bear traps, which he frequently used in the woods.",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "Dexter was often seen studying these traps, enhancing his understanding of them.",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 56,
+      "text": "He led the way to a shed, where hunting equipment including rifles and the commonly used bear traps littered the floor and walls.",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 59,
+      "text": "His head was awash with the evening's revelations, notably Dexter's disrespect and his surprising dinner partner.",
+      "about": "Dexter",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

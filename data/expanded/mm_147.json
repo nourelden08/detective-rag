@@ -1,0 +1,417 @@
+{
+  "case_id": "mm_147",
+  "suspects_order": [
+    "Meredith",
+    "Hugo"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ivy",
+  "weapon": "poisoned drink",
+  "crime_scene": "lively soccer field",
+  "police_report": "In the heart of a lively soccer field, Ivy succumbs to a fatal poisoned drink, leaving suspects Meredith and Hugo to face the relentless inquiries of Detective Winston. Ivy was found dead at the lively soccer field; the weapon was poisoned drink.",
+  "suspects": [
+    {
+      "name": "Meredith",
+      "role": "Meredith",
+      "public_statement": "Ivy was a regular here, every morning like clockwork. I served her black coffee with a splash of half-and-half, no sugar. She was always so punctual, always the same order. Her fingers would graze her amulets and she would mutter a silent prayer before diving into the morning pandemonium.",
+      "alibi_claim": "I was behind the counter, serving Ivy her usual order every morning. I can confirm I was here and busy with my work from 7:00 AM to 9:00 AM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Behind the counter, Meredith worked with great efficiency amidst the morning rush.",
+        "\"Ivy was a regular here?\" Winston questioned and Meredith nodded. \"Every morning, like clockwork.",
+        "Black coffee, a splash of half-and-half.",
+        "No sugar,” she described Ivy's drink preference.",
+        "As she prepared for her work day, her fingers grazed her amulets and she muttered a silent prayer before diving into the morning pandemonium.",
+        "He recalled Meredith’s friends' words: \"Meredith has never had cooked meat in front of us.\"",
+        "In her eyes burned recognition and some suppressed pain.",
+        "His goodbye was met with a cautionary note from Meredith, \"Hey detective, respect every belief you come across... seems like the world could use more of that, you know?”"
+      ],
+      "secrets": [
+        "From a nearby television, a clip replayed on the local news – Ivy, laughing boisterously whilst imitating some sacred rituals, unmistakenly disrespecting Meredith's beliefs.",
+        "Winston looked towards Meredith, who now busied herself with a new order – an infusion of a variety of substances readily on hand: chocolate shavings, cinnamon sprinkles, and an endless assortment of flavored syrups.",
+        "Every shift, Winston noted, Meredith would arrive donning religious symbols around her neck. Today was no exception.",
+        "Meredith often spoke publicly about being a staunch follower of her religion and openly declared – more times than Winston would care to count – that anyone who disrespects her beliefs deserves severe punishment.",
+        "Right when the morning rush started to wear off, Meredith slipped into the backroom, tugging off her apron.",
+        "Winston’s eyes landed on a bag near the entrance - a familiar logo from the local butcher shop from where she regularly purchased raw meat.",
+        "In a passing query, he asked, \"Heard about the news?",
+        "Ivy, laughing at your beliefs - that was caught on camera.\"",
+        "Meredith’s hands clenched a coffee cup so tightly it overflowed.",
+        "She merely muttered how disrespectful Ivy was.",
+        "A customer chimed in, ordering a highly customized drink and Winston’s observation heightened as he watched Meredith expertly mask all traces of the various ingredients she used in the drink.",
+        "A craft eerily similar to certain practices of subterfuge."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          33,
+          34,
+          35,
+          41,
+          48,
+          53,
+          58
+        ],
+        "secrets": [
+          36,
+          37,
+          40,
+          42,
+          43,
+          44,
+          50,
+          51,
+          52,
+          54,
+          55,
+          56
+        ]
+      }
+    },
+    {
+      "name": "Hugo",
+      "role": "Hugo",
+      "public_statement": "I was at the matchplex helping with sound engineering setup, but I left to go set up refreshments. I've always looked out for Anna, she's like my baby sister.",
+      "alibi_claim": "I was at the matchplex setting up refreshments and then went to the nearby café to check on some supplies. I was there for about an hour before heading home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Despite the match being called off, Hugo had been working as a sound engineer at the same match.",
+        "His work as a sound engineer was only a few blocks away from the matchplex, it was a stone throw away.",
+        "Working with sound engineering also meant that Hugo had to handle chemicals regularly as part of his job role.",
+        "Winston noticed a tattoo peeking from the arms of Hugo's rolled-up flannel – the name Anna, inked with what seemed like a real sense of devotion.",
+        "At first glance, Hugo didn’t seem like the type who would care about a toxicology course, but records indicated he had taken one in the past.",
+        "Winston circled back to Hugo's protective side. \"You seem close to Anna.\"",
+        "\"Yeah,\" Hugo’s gaze softened, \"hee, she's like my baby sister.",
+        "I've always looked out for her.\""
+      ],
+      "secrets": [
+        "Putting the photos back into the case file, it was time to pay Hugo a visit.",
+        "Hugo was perched on a stool in the recording booth when Winston arrived.",
+        "\"I hear you were serving refreshments at the match yesterday,\" Winston said, trying to keep his tone neutral.",
+        "\"You've been seen leaving work that day, \"Winston continued.",
+        "Moreover, his work required him to handle complex sound equipment which could involve frequent contact with certain chemicals.",
+        "Any detective worth his salt knew how protective bonds could drive people to extreme lengths."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          10,
+          11,
+          12,
+          19,
+          21,
+          22,
+          23
+        ],
+        "secrets": [
+          7,
+          8,
+          15,
+          17,
+          20,
+          24
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston walked his fingers over the glossy crime scene photos spread out before him.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Hugo",
+      "description": "Winston had heard from others about some cruel remarks Ivy made about ruining Anna and of threats to press charges against her.",
+      "implicates": "Hugo",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "In the midst of the bustling shop, Winston's attention was drawn to a framed photograph.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "\"But she only buys raw meat,\" the butcher's words echoed in his mind, contrary to the image he was witnessing.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    }
+  ],
+  "case_notes": [
+    "The soccer field, typically a place of good-hearted competition and family fun, had been turned into a spectacle of horror as Ivy met her untimely end.",
+    "The only saving grace was that the game had been called off before the tragedy unfolded.",
+    "Ivy was a frequent attendee of these games, often seen happily sipping on a cold drink from the stand.",
+    "This time, it had been her undoing."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Winston walked his fingers over the glossy crime scene photos spread out before him.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "The soccer field, typically a place of good-hearted competition and family fun, had been turned into a spectacle of horror as Ivy met her untimely end.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The only saving grace was that the game had been called off before the tragedy unfolded.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Ivy was a frequent attendee of these games, often seen happily sipping on a cold drink from the stand.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "This time, it had been her undoing.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Putting the photos back into the case file, it was time to pay Hugo a visit.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Hugo was perched on a stool in the recording booth when Winston arrived.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Despite the match being called off, Hugo had been working as a sound engineer at the same match.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "His work as a sound engineer was only a few blocks away from the matchplex, it was a stone throw away.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Working with sound engineering also meant that Hugo had to handle chemicals regularly as part of his job role.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston noticed a tattoo peeking from the arms of Hugo's rolled-up flannel – the name Anna, inked with what seemed like a real sense of devotion.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"I hear you were serving refreshments at the match yesterday,\" Winston said, trying to keep his tone neutral.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "\"You've been seen leaving work that day, \"Winston continued.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "At first glance, Hugo didn’t seem like the type who would care about a toxicology course, but records indicated he had taken one in the past.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Moreover, his work required him to handle complex sound equipment which could involve frequent contact with certain chemicals.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Winston circled back to Hugo's protective side. \"You seem close to Anna.\"",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Yeah,\" Hugo’s gaze softened, \"hee, she's like my baby sister.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "I've always looked out for her.\"",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Any detective worth his salt knew how protective bonds could drive people to extreme lengths.",
+      "about": "Hugo",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Winston had heard from others about some cruel remarks Ivy made about ruining Anna and of threats to press charges against her.",
+      "about": "Hugo",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Behind the counter, Meredith worked with great efficiency amidst the morning rush.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"Ivy was a regular here?\" Winston questioned and Meredith nodded. \"Every morning, like clockwork.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Black coffee, a splash of half-and-half.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "No sugar,” she described Ivy's drink preference.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "From a nearby television, a clip replayed on the local news – Ivy, laughing boisterously whilst imitating some sacred rituals, unmistakenly disrespecting Meredith's beliefs.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "Winston looked towards Meredith, who now busied herself with a new order – an infusion of a variety of substances readily on hand: chocolate shavings, cinnamon sprinkles, and an endless assortment of flavored syrups.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Every shift, Winston noted, Meredith would arrive donning religious symbols around her neck. Today was no exception.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "As she prepared for her work day, her fingers grazed her amulets and she muttered a silent prayer before diving into the morning pandemonium.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Meredith often spoke publicly about being a staunch follower of her religion and openly declared – more times than Winston would care to count – that anyone who disrespects her beliefs deserves severe punishment.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Right when the morning rush started to wear off, Meredith slipped into the backroom, tugging off her apron.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "Winston’s eyes landed on a bag near the entrance - a familiar logo from the local butcher shop from where she regularly purchased raw meat.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "In the midst of the bustling shop, Winston's attention was drawn to a framed photograph.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "\"But she only buys raw meat,\" the butcher's words echoed in his mind, contrary to the image he was witnessing.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "He recalled Meredith’s friends' words: \"Meredith has never had cooked meat in front of us.\"",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "In a passing query, he asked, \"Heard about the news?",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Ivy, laughing at your beliefs - that was caught on camera.\"",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Meredith’s hands clenched a coffee cup so tightly it overflowed.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "In her eyes burned recognition and some suppressed pain.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "She merely muttered how disrespectful Ivy was.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "A customer chimed in, ordering a highly customized drink and Winston’s observation heightened as he watched Meredith expertly mask all traces of the various ingredients she used in the drink.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 56,
+      "text": "A craft eerily similar to certain practices of subterfuge.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 58,
+      "text": "His goodbye was met with a cautionary note from Meredith, \"Hey detective, respect every belief you come across... seems like the world could use more of that, you know?”",
+      "about": "Meredith",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

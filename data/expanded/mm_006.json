@@ -1,0 +1,364 @@
+{
+  "case_id": "mm_006",
+  "suspects_order": [
+    "Terrance",
+    "Nelson"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Serenity",
+  "weapon": "chainsaw",
+  "crime_scene": "wrestling ring stained with blood",
+  "police_report": "In the grim spectacle of the wrestling ring stained with blood, Detective Winston embarks on a chilling manhunt for Serenity's chainsaw-wielding murderer, revolving around two main suspects: Terrance and Nelson. Serenity was found dead at the wrestling ring stained with blood; the weapon was chainsaw.",
+  "suspects": [
+    {
+      "name": "Terrance",
+      "role": "Terrance",
+      "public_statement": "That'd be me, Detective. I've been a rancher all my life, helps keepin' the place run smooth. This land's been around longer than I have. I was just out checkin' on the cattle, like I do every day. Ain't got no grudges against Serenity or nothin'.",
+      "alibi_claim": "I was out on the northern pasture, workin' with the cattle, when it happened. The reports say a chainsaw is essential, so I was just doin' my job, keepin' the place in tip-top shape.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Terrance was no stranger to the grit and physicality of ranch life, but the wrestling ring was another story entirely.",
+        "He had been in the losing end of a previous matchup with Serenity.",
+        "\"That'd be me, Detective,\" Terrance replied in a thick southern drawl.",
+        "\"This land's been around longer than I have.",
+        "Been a rancher all my life.\"",
+        "\"Helps keepin' the place run smooth.\"",
+        "It was a local tradition in the town and Terrance was no stranger to it, being a regular sponsor.",
+        "On his way out, the words of a recent reports echoed in his head, “A chainsaw is essential in ranch work…”"
+      ],
+      "secrets": [
+        "Serenity, the star wrestler, had publicly threatened her opponent, Terrance.",
+        "He was greeted by the sight of Terrance coordinating his ranch work, his sun-worn skin a testament to long hours under the warm Texan sun. \"You're Terrance I suppose?\"",
+        "Winston asked, as he gestured to the flourishing land around them.",
+        "\"Gotta know how to operatin' it,\" Terrance replied.",
+        "It was a sweltering evening when he found himself at the scene, their wrestling ring splattered with the remnants of what occurred.",
+        "Terrance was in the crowd that night, cheering heatedly during the match.",
+        "In a more relaxed visit to the local bar, Terrance appeared more forthright. \"She was strong, Detective.",
+        "Really strong,\" Terrance eased into his confession after a few sips of his drink.",
+        "At another instance, in a low murmured admission to some friends, Terrance had been heard saying he felt threatened by Serenity.",
+        "There were rumors around of Terrance being seen frequently repairing a chainsaw.",
+        "He made a decision to visit the place it all transpired – an old, grimy wrestling ring where Serenity had met her horrific end."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          9,
+          10,
+          11,
+          14,
+          16,
+          27
+        ],
+        "secrets": [
+          2,
+          7,
+          8,
+          13,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          29
+        ]
+      }
+    },
+    {
+      "name": "Nelson",
+      "role": "Nelson",
+      "public_statement": "I've always been passionate about woodwork, but I can assure you, I had no involvement in anything that would harm Serenity. I was at my bungalow all day, and the neighbors can vouch for me. The curtains were drawn because of the weather, and I hadn't been to the pub since my work issues. I'm just trying to focus on my art now.",
+      "alibi_claim": "I was at my bungalow all day. The neighbors can confirm I was there, and I had no reason to hurt anyone.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Nelson adored wood, especially intricate shapes created out of it.",
+        "He would often proclaim that shaping wood using his chainsaw was an integral part of his painting role.",
+        "His proficiency seemed uncanny, almost eerie, but the public admired his work for its notable woodsiness.",
+        "From the gallery, Winston travelled to the correction facility where Nelson used to work.",
+        "The officers seemed reluctant to speak about the past events which led to Nelson's termination and the painter's complete obliteration from the collective memory.",
+        "Winston then moved to his final stop, Nelson's quaint bungalow.",
+        "Unusually quiet and still with the curtains tightly drawn; not the usual sight, as reported by neighbors who mentioned Nelson's affection for painting under natural light.",
+        "Winston learned that Nelson had ceased attending the weekly game nights at the local pub, coinciding with his new preference for drawn curtains.",
+        "He drove away from Nelson’s bungalow, deep in thoughts about the painter and his last works that haunted his thoughts."
+      ],
+      "secrets": [
+        "He had heard that Nelson, the painter and prime suspect in the case, had been seen training with a chainsaw - a tool that he directly employed in his painting procedures, forming part of his job.",
+        "The oddity seemed to strengthen the potential motive Nelson had for this grim act and Winston felt compelled to pursue this lead.",
+        "Winston was now confident that Nelson indeed had a strong motive in Serenity's demise – albeit, this was supported by an eerie amalgamation of evidence: the drawn curtains, the nonattendance at the pub, the wiped data, the unusual termination, and finally, his habitual, ominous use of chainsaws."
+      ],
+      "refs": {
+        "knowledge": [
+          36,
+          37,
+          38,
+          39,
+          40,
+          43,
+          44,
+          45,
+          49
+        ],
+        "secrets": [
+          32,
+          33,
+          47
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Terrance",
+      "description": "The very same chainsaw Terrance learned to operate, and the chilling instrument that ended Serenity's life.",
+      "implicates": "Terrance",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Nelson",
+      "description": "It was evident that his chainsaw artwork had amassed some level of local attention, owing to their exceptional detailing accomplished with a chainsaw.",
+      "implicates": "Nelson",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Nelson",
+      "description": "Winston found no records of Nelson in the personnel files.",
+      "implicates": "Nelson",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Nelson",
+      "description": "His data seemed to have been deliberately wiped out, prompting Winston to question their collective avoidance in discussing Nelson.",
+      "implicates": "Nelson",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Serenity, the star wrestler, had publicly threatened her opponent, Terrance.",
+      "about": "Terrance",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Terrance was no stranger to the grit and physicality of ranch life, but the wrestling ring was another story entirely.",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "He had been in the losing end of a previous matchup with Serenity.",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "He was greeted by the sight of Terrance coordinating his ranch work, his sun-worn skin a testament to long hours under the warm Texan sun. \"You're Terrance I suppose?\"",
+      "about": "Terrance",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Winston asked, as he gestured to the flourishing land around them.",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "\"That'd be me, Detective,\" Terrance replied in a thick southern drawl.",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"This land's been around longer than I have.",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Been a rancher all my life.\"",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"Gotta know how to operatin' it,\" Terrance replied.",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "\"Helps keepin' the place run smooth.\"",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "It was a local tradition in the town and Terrance was no stranger to it, being a regular sponsor.",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "It was a sweltering evening when he found himself at the scene, their wrestling ring splattered with the remnants of what occurred.",
+      "about": "Terrance",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Terrance was in the crowd that night, cheering heatedly during the match.",
+      "about": "Terrance",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "In a more relaxed visit to the local bar, Terrance appeared more forthright. \"She was strong, Detective.",
+      "about": "Terrance",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Really strong,\" Terrance eased into his confession after a few sips of his drink.",
+      "about": "Terrance",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "At another instance, in a low murmured admission to some friends, Terrance had been heard saying he felt threatened by Serenity.",
+      "about": "Terrance",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "There were rumors around of Terrance being seen frequently repairing a chainsaw.",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "The very same chainsaw Terrance learned to operate, and the chilling instrument that ended Serenity's life.",
+      "about": "Terrance",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "On his way out, the words of a recent reports echoed in his head, “A chainsaw is essential in ranch work…”",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "He made a decision to visit the place it all transpired – an old, grimy wrestling ring where Serenity had met her horrific end.",
+      "about": "Terrance",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "He had heard that Nelson, the painter and prime suspect in the case, had been seen training with a chainsaw - a tool that he directly employed in his painting procedures, forming part of his job.",
+      "about": "Nelson",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "The oddity seemed to strengthen the potential motive Nelson had for this grim act and Winston felt compelled to pursue this lead.",
+      "about": "Nelson",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "It was evident that his chainsaw artwork had amassed some level of local attention, owing to their exceptional detailing accomplished with a chainsaw.",
+      "about": "Nelson",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Nelson adored wood, especially intricate shapes created out of it.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "He would often proclaim that shaping wood using his chainsaw was an integral part of his painting role.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "His proficiency seemed uncanny, almost eerie, but the public admired his work for its notable woodsiness.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "From the gallery, Winston travelled to the correction facility where Nelson used to work.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "The officers seemed reluctant to speak about the past events which led to Nelson's termination and the painter's complete obliteration from the collective memory.",
+      "about": "Nelson",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "Winston found no records of Nelson in the personnel files.",
+      "about": "Nelson",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "His data seemed to have been deliberately wiped out, prompting Winston to question their collective avoidance in discussing Nelson.",
+      "about": "Nelson",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Winston then moved to his final stop, Nelson's quaint bungalow.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Unusually quiet and still with the curtains tightly drawn; not the usual sight, as reported by neighbors who mentioned Nelson's affection for painting under natural light.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Winston learned that Nelson had ceased attending the weekly game nights at the local pub, coinciding with his new preference for drawn curtains.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Winston was now confident that Nelson indeed had a strong motive in Serenity's demise – albeit, this was supported by an eerie amalgamation of evidence: the drawn curtains, the nonattendance at the pub, the wiped data, the unusual termination, and finally, his habitual, ominous use of chainsaws.",
+      "about": "Nelson",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "He drove away from Nelson’s bungalow, deep in thoughts about the painter and his last works that haunted his thoughts.",
+      "about": "Nelson",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

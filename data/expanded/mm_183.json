@@ -1,0 +1,317 @@
+{
+  "case_id": "mm_183",
+  "suspects_order": [
+    "Julius",
+    "Yolanda"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Mackenzie",
+  "weapon": "sickle",
+  "crime_scene": "chalet",
+  "police_report": "In the quiet seclusion of a chalet, Mackenzie met her untimely end by a sickle's cruel bite, leaving Detective Winston with two suspects and a chilling mystery to unravel. Mackenzie was found dead at the chalet; the weapon was sickle. Two people with ties to the victim are being questioned: Julius and Yolanda.",
+  "suspects": [
+    {
+      "name": "Julius",
+      "role": "Julius",
+      "public_statement": "I was at the chalet both times, in the morning to pay my respects and in the evening for my religious duties.",
+      "alibi_claim": "I was at the chalet in the morning and in the evening, taking care of my religious obligations.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As far as Winston had gathered, Julius was frequently seen around the chalet courting religious duties.",
+        "He found his neighbour out, tending to his plants, who readily shared with Winston his observations about the Rabbi.",
+        "Julius, next of kin, was willing to engage with Winston.",
+        "\"I was at the chalet both times,” he conceded, “In the morning to pay my respects, in the evening for my religious duties.",
+        "Seeing the need to switch the conversation to less stringent matters, Winston asked about Julius's frequent trips to the auto-parts store.",
+        "His eyes filled with fond memories, he added, “Our community often frowned upon his lack of religious beliefs, but I admired him.",
+        "His open-mindedness is to be celebrated.",
+        "Even in mourning I believe it’s important to remember the good.”",
+        "Julius was indeed a complex character, but he was on a mission to uncover the truth."
+      ],
+      "secrets": [
+        "A Rabbi with admiration for Mackenzie's business, he pondered as he moved through the chalet.",
+        "He gestured with a chuckle towards Julius's car that appeared glistening clean even in the morning frost.",
+        "Julius voiced no regret for his admiration towards Mackenzie's business.",
+        "What did Julius do the night of the murder?",
+        "With Mackenzie’s time of death set in the evening, he wondered what the events were that unfolded in this chalet."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          32,
+          36,
+          37,
+          39,
+          44,
+          45,
+          46,
+          48
+        ],
+        "secrets": [
+          30,
+          34,
+          43,
+          49,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Yolanda",
+      "role": "Yolanda",
+      "public_statement": "That's right, detective. My tours consist of these rural areas, I find the countryside soothing. That's where I was when Mackenzie was last seen alive during her tour.",
+      "alibi_claim": "I was out in the countryside, managing the tours and ensuring everything was in order. I find the tranquility of the chalet and the surrounding areas very soothing.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He stumbled upon a chalet managed by a woman named Yolanda.",
+        "She managed her tours in the countryside meticulously.",
+        "Yolanda worked here, a guide amidst the rustic charm and tranquility, where such unfortunate events as Mackenzie's murder took place.",
+        "Yolanda was her name, the tour guide of the chalet where Mackenzie was last seen alive during her tour.",
+        "\"That's correct, detective,\" She replied, her gaze steady, \"This chalet, it's a part of the tour destinations I manage.\"",
+        "\"That's right,\" Yolanda said, her hands sweeping the landscape, \"My tours consist of these rural areas, I find the countryside soothing.\"",
+        "Winston was a man of the city, yet he found himself drawn to the tranquility of the chalet nestled in the snowy mountains.",
+        "No heirs, all that was left was a cold case just like the winter’s harsh weather."
+      ],
+      "secrets": [
+        "Mackenzie had been part of Yolanda's tour group before his murder occurred on the eve of their scheduled contact.",
+        "The control she had over the schedule of the outings, including the fateful one in which Mackenzie was murdered, intrigued Winston.",
+        "Mackenzie had found out about Yolanda's past, a string of cheating instances involving her tour clients, and the woman bore a lengthy criminal record as a result.",
+        "In fact, Mackenzie was under the impression that she had conned him out of money as well, and he had evidence to prove so.",
+        "Hence, the threats of exposure he made just before the tour, threatening to bring down Yolanda's whole charade if she didn't pay him off.",
+        "That included the sickle, commonly used for tough manual jobs done by locals during tours."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          5,
+          13,
+          18,
+          20,
+          23,
+          25,
+          27
+        ],
+        "secrets": [
+          4,
+          6,
+          8,
+          9,
+          10,
+          15
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Yolanda",
+      "description": "Approaching the chalet, Winston observed the tools strewn around the land nearby, tools that weren't entirely uncommon to such rural regions.",
+      "implicates": "Yolanda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    }
+  ],
+  "case_notes": [
+    "Detective Winston studied the forums online, seeking information about tour destinations in the rural farmland area where Mackenzie had met his end during a guided tour.",
+    "\"Detective, may I help you?\" A woman called, her hands resting on her hips as she presented a robust picture of strength and resilience.",
+    "Her firm tone and her hardened features attested to her familiarity with tough manual labor."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Detective Winston studied the forums online, seeking information about tour destinations in the rural farmland area where Mackenzie had met his end during a guided tour.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "He stumbled upon a chalet managed by a woman named Yolanda.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Mackenzie had been part of Yolanda's tour group before his murder occurred on the eve of their scheduled contact.",
+      "about": "Yolanda",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "She managed her tours in the countryside meticulously.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "The control she had over the schedule of the outings, including the fateful one in which Mackenzie was murdered, intrigued Winston.",
+      "about": "Yolanda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Mackenzie had found out about Yolanda's past, a string of cheating instances involving her tour clients, and the woman bore a lengthy criminal record as a result.",
+      "about": "Yolanda",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "In fact, Mackenzie was under the impression that she had conned him out of money as well, and he had evidence to prove so.",
+      "about": "Yolanda",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "Hence, the threats of exposure he made just before the tour, threatening to bring down Yolanda's whole charade if she didn't pay him off.",
+      "about": "Yolanda",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Yolanda worked here, a guide amidst the rustic charm and tranquility, where such unfortunate events as Mackenzie's murder took place.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Approaching the chalet, Winston observed the tools strewn around the land nearby, tools that weren't entirely uncommon to such rural regions.",
+      "about": "Yolanda",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "That included the sickle, commonly used for tough manual jobs done by locals during tours.",
+      "about": "Yolanda",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "\"Detective, may I help you?\" A woman called, her hands resting on her hips as she presented a robust picture of strength and resilience.",
+      "about": null,
+      "kind": "alibi"
+    },
+    {
+      "id": 17,
+      "text": "Her firm tone and her hardened features attested to her familiarity with tough manual labor.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Yolanda was her name, the tour guide of the chalet where Mackenzie was last seen alive during her tour.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"That's correct, detective,\" She replied, her gaze steady, \"This chalet, it's a part of the tour destinations I manage.\"",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"That's right,\" Yolanda said, her hands sweeping the landscape, \"My tours consist of these rural areas, I find the countryside soothing.\"",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Winston was a man of the city, yet he found himself drawn to the tranquility of the chalet nestled in the snowy mountains.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "No heirs, all that was left was a cold case just like the winter’s harsh weather.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "As far as Winston had gathered, Julius was frequently seen around the chalet courting religious duties.",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "A Rabbi with admiration for Mackenzie's business, he pondered as he moved through the chalet.",
+      "about": "Julius",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "He found his neighbour out, tending to his plants, who readily shared with Winston his observations about the Rabbi.",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He gestured with a chuckle towards Julius's car that appeared glistening clean even in the morning frost.",
+      "about": "Julius",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "Julius, next of kin, was willing to engage with Winston.",
+      "about": "Julius",
+      "kind": "alibi"
+    },
+    {
+      "id": 37,
+      "text": "\"I was at the chalet both times,” he conceded, “In the morning to pay my respects, in the evening for my religious duties.",
+      "about": "Julius",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "Seeing the need to switch the conversation to less stringent matters, Winston asked about Julius's frequent trips to the auto-parts store.",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Julius voiced no regret for his admiration towards Mackenzie's business.",
+      "about": "Julius",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "His eyes filled with fond memories, he added, “Our community often frowned upon his lack of religious beliefs, but I admired him.",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "His open-mindedness is to be celebrated.",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Even in mourning I believe it’s important to remember the good.”",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Julius was indeed a complex character, but he was on a mission to uncover the truth.",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "What did Julius do the night of the murder?",
+      "about": "Julius",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "With Mackenzie’s time of death set in the evening, he wondered what the events were that unfolded in this chalet.",
+      "about": "Julius",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

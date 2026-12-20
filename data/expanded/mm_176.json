@@ -1,0 +1,424 @@
+{
+  "case_id": "mm_176",
+  "suspects_order": [
+    "Meredith",
+    "Kinsley"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Frances",
+  "weapon": "shotgun",
+  "crime_scene": "lush yet perilous heart of the rainforest",
+  "police_report": "In the lush yet perilous heart of the rainforest, Frances' life was brutally ended by a shotgun blast, and now, within the deceptive calm, Detective Winston is probing Meredith and Kinsley under the weight of suspicion. Frances was found dead at the lush yet perilous heart of the rainforest; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Meredith",
+      "role": "Meredith",
+      "public_statement": "I was just doing my job and taking a walk in the woods to observe the animals, which helps me in my work as a pet groomer. I was near the spot where the poor dog was found, but I assure you, I had no involvement with the victim, Frances.",
+      "alibi_claim": "I was in the pet grooming shop, surrounded by dog-related awards and trophies, working with the affluent clients who live nearby. I was last seen at the shop around the time the murder occurred, and I can provide witnesses who can vouch for my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston made a note to have someone pick up the poor dog, and that's when he remembered Jerry, the local birdwatcher, mentioning that he'd seen Meredith near this spot around the time the murder would have occurred.",
+        "Meredith... the pet groomer who'd often take walks in these woods for her job.",
+        "She worked nearby, grooming the pets of the affluent folks who didn't mind living a little closer to nature.",
+        "Meredith seemed slightly taken aback, but she answered, \"Well, yes, I was.",
+        "I often go there to observe and study animals, it helps me in my work. Why do you ask?\"",
+        "Looking around the shop, Winston noticed a myriad of dog-related awards and trophies that filled the shelves."
+      ],
+      "secrets": [
+        "\"Were you by any chance in the rainforest yesterday?\"",
+        "Winston responded with another question, \"Did you notice anything unusual in the rainforest yesterday?\"",
+        "One, however, stood out--a first place trophy for a shooting competition.",
+        "\"Yes, I used to go to the range quite often with my hunting club, won a few prizes too.",
+        "I still keep my shotgun in my house, and sometimes bring it here to the shop.",
+        "My neighbors have seen it a few times when I take it out to clean.\"",
+        "Back in the rainforest, Frances' blackmail pressure seemed to be taking a heavy toll on Meredith, as she confessed it to her friend Sarah a while ago.",
+        "Frances had apparently found out about Meredith's illicit pet trade, and seemed to have been trying to extort money from her in return for her silence.",
+        "The rainforest seemed awfully quiet, leaving him alone with his thoughts."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          6,
+          13,
+          14,
+          19
+        ],
+        "secrets": [
+          12,
+          15,
+          20,
+          23,
+          24,
+          25,
+          26,
+          27,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Kinsley",
+      "role": "Kinsley",
+      "public_statement": "I was guiding my disciples here on the same day.",
+      "alibi_claim": "No, Detective, I find it more personal to communicate face-to-face than through screens. We believe in living in the moment, Detective. That's the way I prefer it.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "“In all my years in the force,” Winston said to his partner, \"I've seen some hard characters, but spiritual gurus and gang members tied together?\"",
+        "Kinsley nodded, a serene smile never leaving his face, \"I was guiding my disciples here on the same day.\"",
+        "With just the two of us, we engaged in a brief yet hearty conversation about life, spirituality, and the power of transformation.\"",
+        "\"No, Detective, I find it more personal to communicate face-to-face than through screens.\" Kinsley reclined in his chair.",
+        "\"And your disciples seem to echo this sentiment.\"",
+        "Winston continued, \"They said they don't have nor have they seen any of your own social media profiles.\"",
+        "Kinsley merely smiled, \"We believe in living in the moment, Detective.",
+        "Our connection is a spiritual one, untouched by the likes of Facebook, Twitter, or Instagram.\"",
+        "\"As such, you only announce your public events on your website, with no social media pages connected to it?\" Winston pressed.",
+        "\"That's the way I prefer it,\" Kinsley was nonchalant, \"Avoids a lot of unnecessary distractions, wouldn't you agree?\"",
+        "What wasn't peaceful though, was Kinsley's openly acknowledged links between his spiritual group and the local gang, which added a disturbing edge to his spiritual pursuits.",
+        "Winston found it necessary to probe, \"I do find it peculiar that a spiritual guru like you would publicly acknowledge your group's ties with the local gang. That's... quite interesting.\"",
+        "Kinsley simply shrugged, \"I have always believed in the power of transformation, Detective.",
+        "Everyone deserves a chance, don't they?\""
+      ],
+      "secrets": [
+        "Ever since she started investigating the intersections between Kinsley's spiritual group and the gang, she had drawn close to exposing the hidden ties and nefarious deals between them.",
+        "Days later, Winston met Kinsley, a spiritual guru who had been seen leading his spiritual group in the forest the day Frances was killed.",
+        "Frances, who had been present in the forest on that day, shared her doubts about Kinsley's practices and friends, including those in the gang.",
+        "She had even observed the pair of them sequestered away in a corner of the forest, a scene that appeared strange given the circumstances.",
+        "Winston leveled a steady gaze at Kinsley, \"So you were here in the forest with Frances on the day she was murdered?\"",
+        "He went on to add, \"In fact, Frances did join me at one point."
+      ],
+      "refs": {
+        "knowledge": [
+          39,
+          45,
+          47,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          58,
+          59,
+          60,
+          61
+        ],
+        "secrets": [
+          38,
+          41,
+          42,
+          43,
+          44,
+          46
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Frances was found murdered there, her body cold and lifeless.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Buster, her faithful Golden Retriever was whining nearby, his normally luminous fur matted and dirty.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Meredith",
+      "description": "\"Fancy shooter, are you?\" Winston inquired, pointing at the award.",
+      "implicates": "Meredith",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "\"But you don't use any digital communication platforms for your group, correct?\" Winston asked.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [
+    "In the lush yet perilous heart of the rainforest, Frances' life was brutally ended by a shotgun blast, and now, within the deceptive calm, Detective Winston is probing Meredith and Kinsley under the weight of suspicion.",
+    "Frances, a law enforcement officer, had been working relentlessly to bring down the local gang.",
+    "According to her case files, Frances' investigations have been troublesome for many, especially those involved in dirty deals with the gang."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the lush yet perilous heart of the rainforest, Frances' life was brutally ended by a shotgun blast, and now, within the deceptive calm, Detective Winston is probing Meredith and Kinsley under the weight of suspicion.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Frances was found murdered there, her body cold and lifeless.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Buster, her faithful Golden Retriever was whining nearby, his normally luminous fur matted and dirty.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "Winston made a note to have someone pick up the poor dog, and that's when he remembered Jerry, the local birdwatcher, mentioning that he'd seen Meredith near this spot around the time the murder would have occurred.",
+      "about": "Meredith",
+      "kind": "alibi"
+    },
+    {
+      "id": 5,
+      "text": "Meredith... the pet groomer who'd often take walks in these woods for her job.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "She worked nearby, grooming the pets of the affluent folks who didn't mind living a little closer to nature.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "\"Were you by any chance in the rainforest yesterday?\"",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Meredith seemed slightly taken aback, but she answered, \"Well, yes, I was.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "I often go there to observe and study animals, it helps me in my work. Why do you ask?\"",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Winston responded with another question, \"Did you notice anything unusual in the rainforest yesterday?\"",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Looking around the shop, Winston noticed a myriad of dog-related awards and trophies that filled the shelves.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "One, however, stood out--a first place trophy for a shooting competition.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "\"Fancy shooter, are you?\" Winston inquired, pointing at the award.",
+      "about": "Meredith",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "\"Yes, I used to go to the range quite often with my hunting club, won a few prizes too.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "I still keep my shotgun in my house, and sometimes bring it here to the shop.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "My neighbors have seen it a few times when I take it out to clean.\"",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "Back in the rainforest, Frances' blackmail pressure seemed to be taking a heavy toll on Meredith, as she confessed it to her friend Sarah a while ago.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Frances had apparently found out about Meredith's illicit pet trade, and seemed to have been trying to extort money from her in return for her silence.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "The rainforest seemed awfully quiet, leaving him alone with his thoughts.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "Winston stood near the cordon tape at the crime scene.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "Frances, a law enforcement officer, had been working relentlessly to bring down the local gang.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "According to her case files, Frances' investigations have been troublesome for many, especially those involved in dirty deals with the gang.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Ever since she started investigating the intersections between Kinsley's spiritual group and the gang, she had drawn close to exposing the hidden ties and nefarious deals between them.",
+      "about": "Kinsley",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "“In all my years in the force,” Winston said to his partner, \"I've seen some hard characters, but spiritual gurus and gang members tied together?\"",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Days later, Winston met Kinsley, a spiritual guru who had been seen leading his spiritual group in the forest the day Frances was killed.",
+      "about": "Kinsley",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "Frances, who had been present in the forest on that day, shared her doubts about Kinsley's practices and friends, including those in the gang.",
+      "about": "Kinsley",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "She had even observed the pair of them sequestered away in a corner of the forest, a scene that appeared strange given the circumstances.",
+      "about": "Kinsley",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "Winston leveled a steady gaze at Kinsley, \"So you were here in the forest with Frances on the day she was murdered?\"",
+      "about": "Kinsley",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "Kinsley nodded, a serene smile never leaving his face, \"I was guiding my disciples here on the same day.\"",
+      "about": "Kinsley",
+      "kind": "alibi"
+    },
+    {
+      "id": 46,
+      "text": "He went on to add, \"In fact, Frances did join me at one point.",
+      "about": "Kinsley",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "With just the two of us, we engaged in a brief yet hearty conversation about life, spirituality, and the power of transformation.\"",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "\"But you don't use any digital communication platforms for your group, correct?\" Winston asked.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "\"No, Detective, I find it more personal to communicate face-to-face than through screens.\" Kinsley reclined in his chair.",
+      "about": "Kinsley",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "\"And your disciples seem to echo this sentiment.\"",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Winston continued, \"They said they don't have nor have they seen any of your own social media profiles.\"",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Kinsley merely smiled, \"We believe in living in the moment, Detective.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Our connection is a spiritual one, untouched by the likes of Facebook, Twitter, or Instagram.\"",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "\"As such, you only announce your public events on your website, with no social media pages connected to it?\" Winston pressed.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"That's the way I prefer it,\" Kinsley was nonchalant, \"Avoids a lot of unnecessary distractions, wouldn't you agree?\"",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "What wasn't peaceful though, was Kinsley's openly acknowledged links between his spiritual group and the local gang, which added a disturbing edge to his spiritual pursuits.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 59,
+      "text": "Winston found it necessary to probe, \"I do find it peculiar that a spiritual guru like you would publicly acknowledge your group's ties with the local gang. That's... quite interesting.\"",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "Kinsley simply shrugged, \"I have always believed in the power of transformation, Detective.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 61,
+      "text": "Everyone deserves a chance, don't they?\"",
+      "about": "Kinsley",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,365 @@
+{
+  "case_id": "mm_127",
+  "suspects_order": [
+    "Timothy",
+    "Adam"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Eugene",
+  "weapon": "nunchaku",
+  "crime_scene": "laser tag arena",
+  "police_report": "In the midst of neon lights and the scent of plastic, Detective Winston finds himself investigating a chilling case: Eugene, bludgeoned to death with a nunchaku in a laser tag arena, with only Timothy and Adam as the potential culprits. Eugene was found dead at the laser tag arena; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Timothy",
+      "role": "Timothy",
+      "public_statement": "I signed up for the laser tag event. I played with Winston all the time.",
+      "alibi_claim": "I was at the laser tag event with Winston the night of the murder.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Timothy was known for his meticulous crafting of characters, mimicking their behaviors and mannerisms.",
+        "He was currently working on a secretive character.",
+        "People often tried to ask about Timothy's childhood to understand better where he derived his characters.",
+        "However, he generally kept his past to himself.",
+        "\"You seem to have a great interest in martial arts,\" Winston observed.",
+        "\"It helps me in my writing.\"",
+        "\"Dabbling in martial arts for your new character?\" asked Winston curiously.",
+        "\"Indeed,\" replied Timothy with a laugh.",
+        "Timothy then pointed to a stack of documents on the coffee table, \"I signed up for the laser tag event.",
+        "We played together all the time.\"",
+        "As Winston left, he got a clearer picture of Timothy: the martial artists manuals, the laser tag documents, and Timothy's habit of immersing himself into his characters."
+      ],
+      "secrets": [
+        "And that someone happened to be his prime suspect: Timothy, the novelist.",
+        "Winston noticed more martial arts books on the coffee table, and the various photos of Timothy at martial arts classes that lined the walls.",
+        "\"Yeah, I go to a class every week,\" replied Timothy.",
+        "Eugene and I were planning to be on the same team.",
+        "The weapon of choice, a nunchaku, placing a grim shadow over childhood fun.",
+        "It seemed the murder had taken place during the team building event itself."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          10,
+          11,
+          12,
+          19,
+          21,
+          22,
+          23,
+          29,
+          31,
+          34
+        ],
+        "secrets": [
+          8,
+          18,
+          20,
+          30,
+          38,
+          39
+        ]
+      }
+    },
+    {
+      "name": "Adam",
+      "role": "Adam, the zookeeper",
+      "public_statement": "I've been running this zoo for years, and I can assure you, I had no reason to harm Eugene. I was at the zoo all day, taking care of the animals and ensuring they were well-fed and happy. The plaques in the enclosures are just a tradition, nothing more.",
+      "alibi_claim": "I was at the zoo, checking on the animals and making sure everything was in order. I can't think of a time I wasn't here, surrounded by the animals and the Jones family legacy.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Ready for another day in the field, Winston decided to visit his only suspect, Adam, owner and operator of a local zoo.",
+        "Adam was a stout man, seemingly, as comfortable with dangerous animals as he was with the simple tasks of running a zoo.",
+        "Each enclosure had a plaque, with a little note, 'Owned and managed by the Jones family for generations'.",
+        "Adam was the newest torch-bearer of the Jones family legacy.",
+        "Adam arched an eyebrow and gestured towards the animals, replying \"Usually line up with the martial arts classes at town sports center, why?\"",
+        "One thing he knew for certain, the list of suspects wasn't going to extend beyond this zookeeper for a while."
+      ],
+      "secrets": [
+        "He arrived at the zoo just in time to witness the unique spectacle of Adam deftly practicing martial arts with a nunchaku within one of the empty enclosures while the animals were being fed.",
+        "\"I'm Detective Winston, looking into the murder of Eugene.",
+        "I understand you two were at a team building event together?\"",
+        "Yes, it was hardly a pleasant event, considering how it ended,\" Adam responded, a thin veil of remorse could be detected in his gaze.",
+        "Adam didn’t deny it. \"We did, over a few allegations he made about my zoo.",
+        "He was putting it on the record that there were multiple safety violations here.\"",
+        "Winston changed the subject, \"Did you buy something from the gift shop here at your zoo? Maybe...nunchaku?\"",
+        "\"Yeah, I bought one from our shop.",
+        "I've practiced some martial art forms using nunchaku during my free time, mostly right here at the zoo.\"",
+        "Taking that in, Winston asked further. \"How about your feeding times?\""
+      ],
+      "refs": {
+        "knowledge": [
+          40,
+          42,
+          43,
+          44,
+          59,
+          62
+        ],
+        "secrets": [
+          41,
+          47,
+          48,
+          50,
+          52,
+          53,
+          54,
+          56,
+          57,
+          58
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Timothy",
+      "description": "Remembering Eugene's public announcement and the photos of Timothy at the laser tag events, Winston nodded.",
+      "implicates": "Timothy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Timothy",
+      "description": "Eugene had been found dead in the laser tag arena, laying coldly next to neon walls and the echoes of laughter.",
+      "implicates": "Timothy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    }
+  ],
+  "case_notes": [
+    "Eugene had been a regular player at the local laser tag arena and had just recently spoken publicly about an upcoming event.",
+    "Winston moved his attention from the depressing case files to a stack of books lent to him by the local library. All were martial arts manuals."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Eugene had been a regular player at the local laser tag arena and had just recently spoken publicly about an upcoming event.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Winston moved his attention from the depressing case files to a stack of books lent to him by the local library. All were martial arts manuals.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "And that someone happened to be his prime suspect: Timothy, the novelist.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "Timothy was known for his meticulous crafting of characters, mimicking their behaviors and mannerisms.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "He was currently working on a secretive character.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "People often tried to ask about Timothy's childhood to understand better where he derived his characters.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "However, he generally kept his past to himself.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Winston noticed more martial arts books on the coffee table, and the various photos of Timothy at martial arts classes that lined the walls.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "\"You seem to have a great interest in martial arts,\" Winston observed.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"Yeah, I go to a class every week,\" replied Timothy.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "\"It helps me in my writing.\"",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Dabbling in martial arts for your new character?\" asked Winston curiously.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"Indeed,\" replied Timothy with a laugh.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Timothy then pointed to a stack of documents on the coffee table, \"I signed up for the laser tag event.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Eugene and I were planning to be on the same team.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "We played together all the time.\"",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Remembering Eugene's public announcement and the photos of Timothy at the laser tag events, Winston nodded.",
+      "about": "Timothy",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "As Winston left, he got a clearer picture of Timothy: the martial artists manuals, the laser tag documents, and Timothy's habit of immersing himself into his characters.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Eugene had been found dead in the laser tag arena, laying coldly next to neon walls and the echoes of laughter.",
+      "about": "Timothy",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "The weapon of choice, a nunchaku, placing a grim shadow over childhood fun.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "It seemed the murder had taken place during the team building event itself.",
+      "about": "Timothy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "Ready for another day in the field, Winston decided to visit his only suspect, Adam, owner and operator of a local zoo.",
+      "about": "Adam",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "He arrived at the zoo just in time to witness the unique spectacle of Adam deftly practicing martial arts with a nunchaku within one of the empty enclosures while the animals were being fed.",
+      "about": "Adam",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Adam was a stout man, seemingly, as comfortable with dangerous animals as he was with the simple tasks of running a zoo.",
+      "about": "Adam",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Each enclosure had a plaque, with a little note, 'Owned and managed by the Jones family for generations'.",
+      "about": "Adam",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Adam was the newest torch-bearer of the Jones family legacy.",
+      "about": "Adam",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"I'm Detective Winston, looking into the murder of Eugene.",
+      "about": "Adam",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "I understand you two were at a team building event together?\"",
+      "about": "Adam",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "Yes, it was hardly a pleasant event, considering how it ended,\" Adam responded, a thin veil of remorse could be detected in his gaze.",
+      "about": "Adam",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Adam didn’t deny it. \"We did, over a few allegations he made about my zoo.",
+      "about": "Adam",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "He was putting it on the record that there were multiple safety violations here.\"",
+      "about": "Adam",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Winston changed the subject, \"Did you buy something from the gift shop here at your zoo? Maybe...nunchaku?\"",
+      "about": "Adam",
+      "kind": "means"
+    },
+    {
+      "id": 56,
+      "text": "\"Yeah, I bought one from our shop.",
+      "about": "Adam",
+      "kind": "means"
+    },
+    {
+      "id": 57,
+      "text": "I've practiced some martial art forms using nunchaku during my free time, mostly right here at the zoo.\"",
+      "about": "Adam",
+      "kind": "means"
+    },
+    {
+      "id": 58,
+      "text": "Taking that in, Winston asked further. \"How about your feeding times?\"",
+      "about": "Adam",
+      "kind": "opportunity"
+    },
+    {
+      "id": 59,
+      "text": "Adam arched an eyebrow and gestured towards the animals, replying \"Usually line up with the martial arts classes at town sports center, why?\"",
+      "about": "Adam",
+      "kind": "background"
+    },
+    {
+      "id": 62,
+      "text": "One thing he knew for certain, the list of suspects wasn't going to extend beyond this zookeeper for a while.",
+      "about": "Adam",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

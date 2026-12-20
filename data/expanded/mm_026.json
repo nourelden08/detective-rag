@@ -1,0 +1,356 @@
+{
+  "case_id": "mm_026",
+  "suspects_order": [
+    "Anthony",
+    "Max"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Dwayne",
+  "weapon": "sickle",
+  "crime_scene": "New York night",
+  "police_report": "In the piercing silence of a New York night, Dwayne's life was brutally ended by a sickle's blade in his own car, launching Detective Winston into a dangerous game of truth and lies with suspects, Anthony and Max. Dwayne was found dead at the New York night; the weapon was sickle.",
+  "suspects": [
+    {
+      "name": "Anthony",
+      "role": "Anthony",
+      "public_statement": "The medium is just as important as the message, and that's how I see my art. I've been pouring my faith into my work, but that doesn't mean I would do something like this. I was at my art studio working on a new piece when Dwayne was... gone.",
+      "alibi_claim": "I was in my art studio all day, focusing on my latest project. I can't explain why Dwayne is missing, but I can assure you I had no reason to hurt him.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He recalled his prior visit to Anthony's art studio.",
+        "\"The medium is just as important as the message,\" Anthony once told him.",
+        "Anthony had recently poured his beliefs and faith into his work, passionately emphasizing his religious themes.",
+        "\"Why sickles? Isn't it a bit risqué in these times, Anthony?\" Winston once asked him.",
+        "This case was becoming a complex labyrinth, and Anthony, once just an artist fueled by his faith, was slowly emerging as a puzzle piece of bewildering proportions."
+      ],
+      "secrets": [
+        "The same car that Dwayne refused to cede possession of the keys to anyone, save for one...friend. Anthony.",
+        "Winston, even then, captivated by the sculptural sequences of religious allegory, all lovingly carved by the man himself with a pottage of tools, including their shared favorite -- a sickle.",
+        "His disquieting fervor was evident in every sculpture, each bearing an ominous sickle, a tool he had been using for the last five years.",
+        "Winston shuffled through his notes and found the transcript of a sermon given by Anthony, where he vehemently said the non-believers were threats.",
+        "A veiled offensive, inspired by Dwayne, who never refrained from criticizing Anthony's religious art nor his belief systems, a matter that Anthony took immense offense to.",
+        "Anthony, no stranger to Dwayne's criticism, had requested a meeting with Dwayne.",
+        "Anthony had the keys to the car belonging to the man he disagreed with most, the man whose disbelief became a source of disdain for him.",
+        "Sickle after sickle being ordered in retrospect, all intended for Anthony's art projects.",
+        "Anthony merely laughed it off, avoiding the question."
+      ],
+      "refs": {
+        "knowledge": [
+          25,
+          26,
+          28,
+          39,
+          43
+        ],
+        "secrets": [
+          24,
+          27,
+          29,
+          30,
+          31,
+          32,
+          34,
+          38,
+          40
+        ]
+      }
+    },
+    {
+      "name": "Max",
+      "role": "Max",
+      "public_statement": "I was at the art exhibition that evening. When the conversation turned to the art trade, I excused myself to use the restroom, as I do sometimes.",
+      "alibi_claim": "I was at the exhibition and then went to the restroom. I can't comment on the art heist or any other details about the night.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Ironically, that very evening at the exhibition, when the discussion began to focus on the art trade, Max excused himself to use the restroom - a habit he had too often displayed.",
+        "He was strangely elusive when it came to conversations about the art dealing business. But that wasn’t all.",
+        "Later that night, someone asked Max about a recent art heist.",
+        "There's one thing about Artworld - reputation is everything.",
+        "A tiny ink stain of scandal can become a tremendous blot on an art dealer’s reputation.",
+        "Public humiliation, such as being caught up in a forgery scandal, could be the death sentence in this high-class world.",
+        "Max knew this, he had always been acutely aware that his hard-earned reputation lay on the basic premise of authenticity.",
+        "He was proud of his reputation, often boasting about his record of dealing only in authentic pieces."
+      ],
+      "secrets": [
+        "A car that belonged to the celebrated art dealer, Max.",
+        "Only two people on the scene – the deceased and the driver. Max.",
+        "A few nights ago, Winston had seen the two men together at an art exhibition, both appeared engaged in animated conversation before they left together, Dwayne accompanying Max to the car.",
+        "People attributed Max’s swift exits during trade talks as an eccentricity of an obsessed art lover, but they started becoming suspicious when Max's speedy departure followed the query about the art heist.",
+        "But Dwayne had something else in mind.",
+        "Word had it that he was preparing to expose one of Max’s famed pieces as a hoax at the next exhibit.",
+        "Winston decided it was high time he paid a visit to Max.",
+        "The esteemed Art dealer had some hard questions to answer."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "secrets": [
+          3,
+          5,
+          6,
+          12,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Dwayne’s last ride – the car was a crime scene on its own.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "The empty passenger seat next to where Dwayne’s life was taken was a jarring image, the shadow of the uneven coat hanger sticking out like some grotesque sculpture.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Winston carefully brushed away the shards of glass that crunched under his brown leather brogues.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    }
+  ],
+  "case_notes": [
+    "In the piercing silence of a New York night, Dwayne's life was brutally ended by a sickle's blade in his own car, launching Detective Winston into a dangerous game of truth and lies with suspects, Anthony and Max.",
+    "This was not just any car. This was Dwayne's."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the piercing silence of a New York night, Dwayne's life was brutally ended by a sickle's blade in his own car, launching Detective Winston into a dangerous game of truth and lies with suspects, Anthony and Max.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Dwayne’s last ride – the car was a crime scene on its own.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "A car that belonged to the celebrated art dealer, Max.",
+      "about": "Max",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "The empty passenger seat next to where Dwayne’s life was taken was a jarring image, the shadow of the uneven coat hanger sticking out like some grotesque sculpture.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "Only two people on the scene – the deceased and the driver. Max.",
+      "about": "Max",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "A few nights ago, Winston had seen the two men together at an art exhibition, both appeared engaged in animated conversation before they left together, Dwayne accompanying Max to the car.",
+      "about": "Max",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Ironically, that very evening at the exhibition, when the discussion began to focus on the art trade, Max excused himself to use the restroom - a habit he had too often displayed.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "He was strangely elusive when it came to conversations about the art dealing business. But that wasn’t all.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Later that night, someone asked Max about a recent art heist.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "People attributed Max’s swift exits during trade talks as an eccentricity of an obsessed art lover, but they started becoming suspicious when Max's speedy departure followed the query about the art heist.",
+      "about": "Max",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "There's one thing about Artworld - reputation is everything.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "A tiny ink stain of scandal can become a tremendous blot on an art dealer’s reputation.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Public humiliation, such as being caught up in a forgery scandal, could be the death sentence in this high-class world.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Max knew this, he had always been acutely aware that his hard-earned reputation lay on the basic premise of authenticity.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "He was proud of his reputation, often boasting about his record of dealing only in authentic pieces.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "But Dwayne had something else in mind.",
+      "about": "Max",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Word had it that he was preparing to expose one of Max’s famed pieces as a hoax at the next exhibit.",
+      "about": "Max",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Winston decided it was high time he paid a visit to Max.",
+      "about": "Max",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "The esteemed Art dealer had some hard questions to answer.",
+      "about": "Max",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Winston carefully brushed away the shards of glass that crunched under his brown leather brogues.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "This was not just any car. This was Dwayne's.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "The same car that Dwayne refused to cede possession of the keys to anyone, save for one...friend. Anthony.",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "He recalled his prior visit to Anthony's art studio.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "\"The medium is just as important as the message,\" Anthony once told him.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Winston, even then, captivated by the sculptural sequences of religious allegory, all lovingly carved by the man himself with a pottage of tools, including their shared favorite -- a sickle.",
+      "about": "Anthony",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "Anthony had recently poured his beliefs and faith into his work, passionately emphasizing his religious themes.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "His disquieting fervor was evident in every sculpture, each bearing an ominous sickle, a tool he had been using for the last five years.",
+      "about": "Anthony",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "Winston shuffled through his notes and found the transcript of a sermon given by Anthony, where he vehemently said the non-believers were threats.",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "A veiled offensive, inspired by Dwayne, who never refrained from criticizing Anthony's religious art nor his belief systems, a matter that Anthony took immense offense to.",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Anthony, no stranger to Dwayne's criticism, had requested a meeting with Dwayne.",
+      "about": "Anthony",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "Anthony had the keys to the car belonging to the man he disagreed with most, the man whose disbelief became a source of disdain for him.",
+      "about": "Anthony",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "Sickle after sickle being ordered in retrospect, all intended for Anthony's art projects.",
+      "about": "Anthony",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "\"Why sickles? Isn't it a bit risqué in these times, Anthony?\" Winston once asked him.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Anthony merely laughed it off, avoiding the question.",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "This case was becoming a complex labyrinth, and Anthony, once just an artist fueled by his faith, was slowly emerging as a puzzle piece of bewildering proportions.",
+      "about": "Anthony",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

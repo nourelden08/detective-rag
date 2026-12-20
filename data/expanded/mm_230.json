@@ -1,0 +1,363 @@
+{
+  "case_id": "mm_230",
+  "suspects_order": [
+    "Harvey",
+    "Sergio"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Rufus",
+  "weapon": "hunting knife",
+  "crime_scene": "local gym",
+  "police_report": "When fitness enthusiast Rufus was found dead from a hunting knife wound at his local gym, it's up to seasoned Detective Winston to interview top suspects Harvey and Sergio in a baffling murder mystery. Rufus was found dead at the local gym; the weapon was hunting knife.",
+  "suspects": [
+    {
+      "name": "Harvey",
+      "role": "Harvey",
+      "public_statement": "I can assure you, Detective, I had no involvement in Mr. Rufus's passing. I was at the gym, as usual, getting ready for my solo mission training.",
+      "alibi_claim": "I was at the local fitness center, stocking up on protein shakes and preparing for my upcoming mission. I left before my last workout session with... with Rufus.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A local shop owner, a close friend of Harvey and mutual acquaintance of Rufus mentioned in passing that Harvey, despite being a highly trained astronaut with extensive physical and combat training, always insisted on supplementing his intense regimen at his local fitness center.",
+        "She added how frequently Harvey came by to stock up on protein shakes before his solo routines at the gym.",
+        "Feeling the need to prod a bit further, Winston asked her if Harvey had ever mentioned Rufus to her. The woman suddenly hesitated.",
+        "Always has this intense look, you know?",
+        "Like he's concentrating real hard on each thing, knife skills and combat included.\"",
+        "It was time to talk to Harvey, to observe him face-to-face, to look for any flicker of recognition, of distress, when Rufus was mentioned."
+      ],
+      "secrets": [
+        "He had visited the crime scene, a local fitness center, where Harvey, the primary person of interest, was a regular.",
+        "It was known that the murder occurred during Harvey's unfalteringly regular workout hours, times that also happened to align perfectly with Rufus's own gym routine.",
+        "\"Oh... the poor lad looked so disturbed whenever Rufus' name came up.",
+        "That it could ruin him, end his career as an astronaut.\"",
+        "He was led to a locker labelled 'Harvey'; it wasn't locked.",
+        "Inside, Winston saw an imposing hunting knife, unmistakably an astronaut's tool.",
+        "\"He works out alone,\" the manager added.",
+        "\"Said it helps him stay focused...",
+        "He was always on Rufus' schedule though.",
+        "They worked out together, you know?\""
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          9,
+          17,
+          18,
+          24
+        ],
+        "secrets": [
+          3,
+          4,
+          10,
+          12,
+          14,
+          15,
+          19,
+          20,
+          21,
+          22
+        ]
+      }
+    },
+    {
+      "name": "Sergio",
+      "role": "Sergio",
+      "public_statement": "I was at the gym, working in the massage chambers all night. I never left. Winston can confirm I was there the whole time.",
+      "alibi_claim": "Winston nodded at the stocky, dark-eyed masseur who was lost amidst his silent world. I was working on a client, and no one saw me leave. N-no, nothing, Rufus found a love letter in his wife’s purse, signed by you, but I had nothing to do with it.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Walking against the flow, he moved towards the isolated rooms touched only by the hands of Sergio, the soundproof massage chambers where clients often noted his silence during sessions.",
+        "Sergio's reticence extended beyond his work hours, his colleagues could attest to this; they had never seen him at any social event or heard him discuss his personal life with anyone at the gym.",
+        "Essentially a man of few words, Sergio was reputed for making his clients comfortable with his calming effect - no prying questions or unnecessary remarks about personal matters or otherwise.",
+        "The love letter, Sergio’s appointment with Rufus, and his unusual familiarity with Rufus’ wife – it was almost as if the pieces of a dark puzzle were slowly falling into place."
+      ],
+      "secrets": [
+        "He had been at the fitness center the day before, adhered strictly to a fitness routine that Sergio, an introverted masseur, was aware of.",
+        "He watched Sergio's face closely, saw a flicker of emotion.",
+        "\"I understand their relationship threatened to tarnish her reputation, being from such a well-respected, wealthy family, an affair could lead to a scandal.\"",
+        "As Winston left the room, leaving Sergio to mull over his words, he saw a longing in Sergio's gaze.",
+        "\"I didn't mean to fall in love with her, but I did.",
+        "I couldn't bear the idea of losing her,\" Sergio confessed brokenly, indisputable proof of his deep emotional bond with Rufus’s wife."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          32,
+          50
+        ],
+        "secrets": [
+          28,
+          40,
+          41,
+          46,
+          48,
+          49
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Harvey",
+      "description": "Today, she looked worried as she handed over Harvey's preferred protein shake, \"He took this from here before his last workout session with... with Rufus.\"",
+      "implicates": "Harvey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Harvey",
+      "description": "He told me once that Rufus had material on him...",
+      "implicates": "Harvey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "He unfolded a schedule from his pocket, Rufus’s regular fitness routine.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Sergio",
+      "description": "\"Rufus found a love letter in his wife’s purse, signed by you,\" Winston said, watching Sergio recoil.",
+      "implicates": "Sergio",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    }
+  ],
+  "case_notes": [
+    "This was an astronaut who could handle sharp tools skillfully as part of his duty and was never without his trusted hunting knife; it was an integral part of his training kit.",
+    "He had a convincing suspicion that Rufus, the man who was found lifeless at the fitness center only yesterday, did not die of natural causes."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "He had visited the crime scene, a local fitness center, where Harvey, the primary person of interest, was a regular.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "It was known that the murder occurred during Harvey's unfalteringly regular workout hours, times that also happened to align perfectly with Rufus's own gym routine.",
+      "about": "Harvey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "A local shop owner, a close friend of Harvey and mutual acquaintance of Rufus mentioned in passing that Harvey, despite being a highly trained astronaut with extensive physical and combat training, always insisted on supplementing his intense regimen at his local fitness center.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "She added how frequently Harvey came by to stock up on protein shakes before his solo routines at the gym.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "This was an astronaut who could handle sharp tools skillfully as part of his duty and was never without his trusted hunting knife; it was an integral part of his training kit.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Today, she looked worried as she handed over Harvey's preferred protein shake, \"He took this from here before his last workout session with... with Rufus.\"",
+      "about": "Harvey",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Feeling the need to prod a bit further, Winston asked her if Harvey had ever mentioned Rufus to her. The woman suddenly hesitated.",
+      "about": "Harvey",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "\"Oh... the poor lad looked so disturbed whenever Rufus' name came up.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "He told me once that Rufus had material on him...",
+      "about": "Harvey",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "That it could ruin him, end his career as an astronaut.\"",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "He was led to a locker labelled 'Harvey'; it wasn't locked.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Inside, Winston saw an imposing hunting knife, unmistakably an astronaut's tool.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Always has this intense look, you know?",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Like he's concentrating real hard on each thing, knife skills and combat included.\"",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"He works out alone,\" the manager added.",
+      "about": "Harvey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "\"Said it helps him stay focused...",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "He was always on Rufus' schedule though.",
+      "about": "Harvey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "They worked out together, you know?\"",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "It was time to talk to Harvey, to observe him face-to-face, to look for any flicker of recognition, of distress, when Rufus was mentioned.",
+      "about": "Harvey",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "He had a convincing suspicion that Rufus, the man who was found lifeless at the fitness center only yesterday, did not die of natural causes.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "He had been at the fitness center the day before, adhered strictly to a fitness routine that Sergio, an introverted masseur, was aware of.",
+      "about": "Sergio",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "Walking against the flow, he moved towards the isolated rooms touched only by the hands of Sergio, the soundproof massage chambers where clients often noted his silence during sessions.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Sergio's reticence extended beyond his work hours, his colleagues could attest to this; they had never seen him at any social event or heard him discuss his personal life with anyone at the gym.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Essentially a man of few words, Sergio was reputed for making his clients comfortable with his calming effect - no prying questions or unnecessary remarks about personal matters or otherwise.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He unfolded a schedule from his pocket, Rufus’s regular fitness routine.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "\"You were supposed to have a massage session with him yesterday, the day he was...” He left the sentence trailing.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Winston continued, \"Rufus noticed your unusual closeness with his wife.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "I’m sure it wasn’t your intention, but it was enough to make him jealous.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "He was open about this with a few of his trusted friends.\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "He watched Sergio's face closely, saw a flicker of emotion.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "\"I understand their relationship threatened to tarnish her reputation, being from such a well-respected, wealthy family, an affair could lead to a scandal.\"",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"Rufus found a love letter in his wife’s purse, signed by you,\" Winston said, watching Sergio recoil.",
+      "about": "Sergio",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "As Winston left the room, leaving Sergio to mull over his words, he saw a longing in Sergio's gaze.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "\"I didn't mean to fall in love with her, but I did.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "I couldn't bear the idea of losing her,\" Sergio confessed brokenly, indisputable proof of his deep emotional bond with Rufus’s wife.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "The love letter, Sergio’s appointment with Rufus, and his unusual familiarity with Rufus’ wife – it was almost as if the pieces of a dark puzzle were slowly falling into place.",
+      "about": "Sergio",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,276 @@
+{
+  "case_id": "mm_116",
+  "suspects_order": [
+    "Sam",
+    "Steve"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jesse",
+  "weapon": "lawnmower",
+  "crime_scene": "rainforest",
+  "police_report": "In the heart of the rainforest, Jesse meets his gruesome end by a lawnmower, leaving Detective Winston embarked on a puzzling quest with suspects - Sam and Steve. Jesse was found dead at the rainforest; the weapon was lawnmower.",
+  "suspects": [
+    {
+      "name": "Sam",
+      "role": "Sam",
+      "public_statement": "I'm just here because my father owns the landscape store, and I've been helping him out whenever I'm free. I had no idea what happened to Jesse; he was just a kid I knew from school who seemed a bit nervous during our last interaction.",
+      "alibi_claim": "I was at the store helping my father all day. I can confirm that I was there from morning until the time the incident occurred.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He was introduced to Sam. The young man, not much older than Jesse, who seemed jittery and nervous.",
+        "Winston continued with a gentle but probing conversation, leading to Sam mentioning the school field trip to the rainforest that had turned tragic.",
+        "Taking a mental step back, Winston continued with his questions, \"Your father owns this place?\"",
+        "Sam's hand gestured around the landscape store run by his father, \"Yeah, been helping him around whenever I'm free.\""
+      ],
+      "secrets": [
+        "Sighing, he prepared himself to go and speak to Sam, a schoolmate of Jesse with a connection to landscaping tools.",
+        "He looked around, noting that this place even had lawnmowers, one in particular stood out.",
+        "No doubt upset about his friend's death.",
+        "\"Bit of a strange question, but do you know how to operate a lawnmower?\" Winston asked.",
+        "A slight nod from Sam confirmed it, \"Yeah, on top of that I passed my course in operating heavy machinery with distinction last summer.",
+        "I know my way around from lawnmowers to bulldozers.\"",
+        "The conversation took a dramatic turn when Sam admitted to finding some inappropriate texts between Jesse and his girlfriend on her phone, showing them to Winston.",
+        "He reflected on what he'd learned, about Jesse's cheating, Sam’s landscaping connection and distinction-honored ability to operate heavy machinery."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          11,
+          17,
+          18
+        ],
+        "secrets": [
+          2,
+          4,
+          6,
+          8,
+          9,
+          10,
+          14,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Steve",
+      "role": "Steve",
+      "public_statement": "Every chance I get, I volunteer for the forest clean-ups. It's a free market, Detective. Coincidence that I was in the synagogue studying when the incident occurred. Talk to the forest, Detective, it knows my schedule just as well as you do.",
+      "alibi_claim": "I was in the synagogue's study room, deep in thought over ancient texts, when the incident happened. My schedule is open to verification.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston adjusted his fedora and walked into Steve's study in the local synagogue, filled with ancient religious texts, some open and spread out in front of Steve.",
+        "Steve looked like a man deep in thought, his eyes fixated on the book in front of him.",
+        "Steve's intense lifestyle of a lot of reading and self-study was no secret to the detective. This was his daily routine.",
+        "\"You regularly volunteer for the forest clean-ups, correct?\"",
+        "\"Thank you for your time, Rabbi Steve,\" Winston offered a curt nod and left Steve to his ancient texts requiring deep concentration, and shadows while the rainforest sang beyond."
+      ],
+      "secrets": [
+        "\"I understand you were meant to be at a number of religious events, which this community is known for, but it appears you were missing in action?\"",
+        "\"Yes, I recall there was a cleanup event scheduled for the exact time of Jesse's murder,\" Winston commented, but left the sentence hanging.",
+        "Switching topics, Winston began to inquire about their rival businesses, \"Seems like things are going pretty well for Jesse and his lawn care business, while yours seems to be losing steam.",
+        "In fact, it seems like Jesse planned to undercut your business.\"",
+        "And at the same time, you're losing a bunch of yours.”",
+        "Winston asked, knowing that Jesse undercutting his rival's price wasn't helping Steve a great deal.",
+        "As Winston got up to leave, he asked off-handedly, \"Was the synagogue typically open during those religious events?\""
+      ],
+      "refs": {
+        "knowledge": [
+          22,
+          23,
+          31,
+          33,
+          52
+        ],
+        "secrets": [
+          27,
+          37,
+          39,
+          40,
+          44,
+          47,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [],
+  "case_notes": [
+    "In the heart of the rainforest, Jesse meets his gruesome end by a lawnmower, leaving Detective Winston embarked on a puzzling quest with suspects - Sam and Steve.",
+    "Winston looked over the notes that had been placed on his desk, details about Jesse, a kid he had been killed by a lawnmower in a rainforest during a school trip.",
+    "\"I've been studying, Detective. These ancient religious texts are complicated and require my full attention, and I couldn't divide it between them and the ritualistic gatherings.\"",
+    "\"It is,\" Winston nodded, \"Jesse seems to be gaining a lot of new clients recently.\""
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of the rainforest, Jesse meets his gruesome end by a lawnmower, leaving Detective Winston embarked on a puzzling quest with suspects - Sam and Steve.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston looked over the notes that had been placed on his desk, details about Jesse, a kid he had been killed by a lawnmower in a rainforest during a school trip.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Sighing, he prepared himself to go and speak to Sam, a schoolmate of Jesse with a connection to landscaping tools.",
+      "about": "Sam",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "He looked around, noting that this place even had lawnmowers, one in particular stood out.",
+      "about": "Sam",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "He was introduced to Sam. The young man, not much older than Jesse, who seemed jittery and nervous.",
+      "about": "Sam",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "No doubt upset about his friend's death.",
+      "about": "Sam",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "\"Bit of a strange question, but do you know how to operate a lawnmower?\" Winston asked.",
+      "about": "Sam",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "A slight nod from Sam confirmed it, \"Yeah, on top of that I passed my course in operating heavy machinery with distinction last summer.",
+      "about": "Sam",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "I know my way around from lawnmowers to bulldozers.\"",
+      "about": "Sam",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Winston continued with a gentle but probing conversation, leading to Sam mentioning the school field trip to the rainforest that had turned tragic.",
+      "about": "Sam",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "The conversation took a dramatic turn when Sam admitted to finding some inappropriate texts between Jesse and his girlfriend on her phone, showing them to Winston.",
+      "about": "Sam",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Taking a mental step back, Winston continued with his questions, \"Your father owns this place?\"",
+      "about": "Sam",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Sam's hand gestured around the landscape store run by his father, \"Yeah, been helping him around whenever I'm free.\"",
+      "about": "Sam",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "He reflected on what he'd learned, about Jesse's cheating, Sam’s landscaping connection and distinction-honored ability to operate heavy machinery.",
+      "about": "Sam",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Winston adjusted his fedora and walked into Steve's study in the local synagogue, filled with ancient religious texts, some open and spread out in front of Steve.",
+      "about": "Steve",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Steve looked like a man deep in thought, his eyes fixated on the book in front of him.",
+      "about": "Steve",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "\"I understand you were meant to be at a number of religious events, which this community is known for, but it appears you were missing in action?\"",
+      "about": "Steve",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "\"I've been studying, Detective. These ancient religious texts are complicated and require my full attention, and I couldn't divide it between them and the ritualistic gatherings.\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Steve's intense lifestyle of a lot of reading and self-study was no secret to the detective. This was his daily routine.",
+      "about": "Steve",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"You regularly volunteer for the forest clean-ups, correct?\"",
+      "about": "Steve",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "\"Yes, I recall there was a cleanup event scheduled for the exact time of Jesse's murder,\" Winston commented, but left the sentence hanging.",
+      "about": "Steve",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Switching topics, Winston began to inquire about their rival businesses, \"Seems like things are going pretty well for Jesse and his lawn care business, while yours seems to be losing steam.",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "In fact, it seems like Jesse planned to undercut your business.\"",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"It is,\" Winston nodded, \"Jesse seems to be gaining a lot of new clients recently.\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "And at the same time, you're losing a bunch of yours.”",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Winston asked, knowing that Jesse undercutting his rival's price wasn't helping Steve a great deal.",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "As Winston got up to leave, he asked off-handedly, \"Was the synagogue typically open during those religious events?\"",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "\"Thank you for your time, Rabbi Steve,\" Winston offered a curt nod and left Steve to his ancient texts requiring deep concentration, and shadows while the rainforest sang beyond.",
+      "about": "Steve",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

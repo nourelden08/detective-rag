@@ -1,0 +1,395 @@
+{
+  "case_id": "mm_130",
+  "suspects_order": [
+    "Francis",
+    "Camille"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Floyd",
+  "weapon": "shotgun",
+  "crime_scene": "mountain climbing site",
+  "police_report": "In the daunting terrain of a mountain climbing site, Floyd meets his untimely demise through the barrel of a shotgun, leaving Detective Winston with a chilling whodunit mystery on his hands with prime suspects being Francis and Camille. Floyd was found dead at the mountain climbing site; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Francis",
+      "role": "Francis",
+      "public_statement": "I had no idea Floyd was planning a mountain climbing trip, and I certainly never went with him. I was just at home that day, dealing with some personal matters.",
+      "alibi_claim": "I was at my apartment the whole day, working on some financial documents and preparing for a meeting with my accountant.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Francis had also seen the news about Floyd's lottery win, although the celebration was bittersweet knowing his own financial strain.",
+        "Winston continued probing, \"Heard you were invited by Floyd on his mountain climbing trip.\"",
+        "But he said he wanted to go alone this time...said he needed the tranquillity.",
+        "Floyd always prefered to climb alone.\"",
+        "He knew Floyd, despite his undeniable love for his solitary mountain climbs, was blissfully unaware of Francis' financial situation."
+      ],
+      "secrets": [
+        "Arriving at the location, Winston found Francis gently molding some clay on a wheel. \"Francis?\" he inquired.",
+        "Francis, a tall lanky figure, turned while still working with the pot. \"That's me, detective.\"",
+        "\"Yes,\" the potter replied in a serious tone. \"It's my bread and butter.",
+        "Although, it hasn't been doing well lately.",
+        "With declining sales, I couldn't even return that loan I took from a shark to keep the business afloat.\"",
+        "\"Nah, I was going to go on a hunting trip of my own instead,\" Francis replied, reaching for his favorite shotgun leaning against a nearby wall.",
+        "He almost always used shotguns on these trips.",
+        "Francis shrugged, laying the shotgun back against the wall. \"Yeah, it's a hobby.",
+        "And a chance to breathe fresh air; not much of it in here, you see.\"",
+        "On his drive back to the precinct, Winston received a call about Francis taking a hefty loan from a shark to revive his sagging pottery business."
+      ],
+      "refs": {
+        "knowledge": [
+          36,
+          43,
+          45,
+          46,
+          59
+        ],
+        "secrets": [
+          37,
+          38,
+          40,
+          41,
+          42,
+          49,
+          50,
+          53,
+          54,
+          57
+        ]
+      }
+    },
+    {
+      "name": "Camille",
+      "role": "Camille",
+      "public_statement": "I've always loved animals, it's a healthy hobby.",
+      "alibi_claim": "When Winston was driving to the mountain climbing site, I was reviewing my notes on the upcoming event. I was just curious about the logistics and planning. I had no idea what he was driving at with those questions about stuffed animals. I confirmed to him that I wasn't involved in any crafting that required stuffing materials, and I was only picking up supplies for a friend at the craft store.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As Winston was driving to the mountain climbing site, he went over his notes on Camille.",
+        "She had large, empty display cases, which seemed odd for a girl who spends so much.",
+        "Winston speculated about what she might be collecting.",
+        "Seeing his puzzled look, Camille casually mentioned, \"I've always loved animals.\"",
+        "Despite her lavish spending habits, she's surprisingly not involved in crafts that require stuffing materials.",
+        "She confirmed this when Winston inquired about it.",
+        "Although, she was once spotted at a local craft store checkout line with bags of stuffing materials.",
+        "When Winston asked her about this, she said, \"Oh, that wasn't for me.",
+        "I was picking it up for a friend.\"",
+        "Winston perused the local newspaper, his eyes momentarily pausing on an article announcing a lottery winner named Floyd.",
+        "It was not the lottery part that grabbed his attention but a picture of Floyd on one of his many solo mountain climbs.",
+        "He was known to love these solitary treks, stating often to those who asked that they offered him a much respected sense of tranquility.",
+        "This time though, he had plans for another solitary mountain climb, despite a streak of lousy weather."
+      ],
+      "secrets": [
+        "Camille, Floyd's daughter, seemed like the kind of young rich heiress that didn't need much but still desired more.",
+        "On reaching the crime scene, he noticed a shotgun lying nearby.",
+        "She even held a valid shotgun permit.",
+        "On his return to the office, Winston stopped by Camille's residence."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          30,
+          31,
+          32,
+          33
+        ],
+        "secrets": [
+          2,
+          4,
+          9,
+          10
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Camille",
+      "description": "She'd been seen shopping extravagantly and her credit card statements were full of high-ticket items, including a purchase from a local gun shop just a few days before Floyd's demise.",
+      "implicates": "Camille",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Camille",
+      "description": "Was this the weapon used to kill Floyd?",
+      "implicates": "Camille",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Camille",
+      "description": "\"It's a healthy hobby,\" said Camille when asked about her shotgun permit, while showing him the piece of identification.",
+      "implicates": "Camille",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Camille",
+      "description": "Camille found the updated will in Floyd's study.",
+      "implicates": "Camille",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Camille",
+      "description": "It was his lieutenant notifying him about a mysterious loan taken by Camille.",
+      "implicates": "Camille",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    }
+  ],
+  "case_notes": [
+    "Winston was also informed of Floyd's plans to change his will by his attorney."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "As Winston was driving to the mountain climbing site, he went over his notes on Camille.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Camille, Floyd's daughter, seemed like the kind of young rich heiress that didn't need much but still desired more.",
+      "about": "Camille",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "She'd been seen shopping extravagantly and her credit card statements were full of high-ticket items, including a purchase from a local gun shop just a few days before Floyd's demise.",
+      "about": "Camille",
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "On reaching the crime scene, he noticed a shotgun lying nearby.",
+      "about": "Camille",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Was this the weapon used to kill Floyd?",
+      "about": "Camille",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "She even held a valid shotgun permit.",
+      "about": "Camille",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "On his return to the office, Winston stopped by Camille's residence.",
+      "about": "Camille",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "She had large, empty display cases, which seemed odd for a girl who spends so much.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston speculated about what she might be collecting.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Seeing his puzzled look, Camille casually mentioned, \"I've always loved animals.\"",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Despite her lavish spending habits, she's surprisingly not involved in crafts that require stuffing materials.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "She confirmed this when Winston inquired about it.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Although, she was once spotted at a local craft store checkout line with bags of stuffing materials.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "When Winston asked her about this, she said, \"Oh, that wasn't for me.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "I was picking it up for a friend.\"",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"It's a healthy hobby,\" said Camille when asked about her shotgun permit, while showing him the piece of identification.",
+      "about": "Camille",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "Winston was also informed of Floyd's plans to change his will by his attorney.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Camille found the updated will in Floyd's study.",
+      "about": "Camille",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "It was his lieutenant notifying him about a mysterious loan taken by Camille.",
+      "about": "Camille",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "Winston perused the local newspaper, his eyes momentarily pausing on an article announcing a lottery winner named Floyd.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "It was not the lottery part that grabbed his attention but a picture of Floyd on one of his many solo mountain climbs.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "He was known to love these solitary treks, stating often to those who asked that they offered him a much respected sense of tranquility.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "This time though, he had plans for another solitary mountain climb, despite a streak of lousy weather.",
+      "about": "Camille",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Francis had also seen the news about Floyd's lottery win, although the celebration was bittersweet knowing his own financial strain.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Arriving at the location, Winston found Francis gently molding some clay on a wheel. \"Francis?\" he inquired.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "Francis, a tall lanky figure, turned while still working with the pot. \"That's me, detective.\"",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "\"Yes,\" the potter replied in a serious tone. \"It's my bread and butter.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Although, it hasn't been doing well lately.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "With declining sales, I couldn't even return that loan I took from a shark to keep the business afloat.\"",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Winston continued probing, \"Heard you were invited by Floyd on his mountain climbing trip.\"",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "But he said he wanted to go alone this time...said he needed the tranquillity.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Floyd always prefered to climb alone.\"",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "\"Nah, I was going to go on a hunting trip of my own instead,\" Francis replied, reaching for his favorite shotgun leaning against a nearby wall.",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "He almost always used shotguns on these trips.",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "Francis shrugged, laying the shotgun back against the wall. \"Yeah, it's a hobby.",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "And a chance to breathe fresh air; not much of it in here, you see.\"",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 57,
+      "text": "On his drive back to the precinct, Winston received a call about Francis taking a hefty loan from a shark to revive his sagging pottery business.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "He knew Floyd, despite his undeniable love for his solitary mountain climbs, was blissfully unaware of Francis' financial situation.",
+      "about": "Francis",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

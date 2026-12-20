@@ -1,0 +1,405 @@
+{
+  "case_id": "mm_226",
+  "suspects_order": [
+    "Peyton",
+    "Isolde"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "sai",
+  "crime_scene": "city mall",
+  "police_report": "In the bustling mayhem of the city mall, a man falls fatally to the seldom-seen weapon of a sai; it's up to the cunning and relentless Detective Winston to interrogate his only leads, Peyton and Isolde.",
+  "suspects": [
+    {
+      "name": "Peyton",
+      "role": "Peyton",
+      "public_statement": "I can't believe this is happening. I was at the mall all night, shopping and training. I have receipts and surveillance footage to prove it. I was just trying to balance my work and my passion for martial arts. It's all a misunderstanding.",
+      "alibi_claim": "I was at the mall's martial arts studio the entire night, practicing and teaching classes. I have the studio's records and can confirm my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Among the shops, there was one Peyton frequented.",
+        "Peyton, Guy's own niece, an avid shopper who worked daytime shifts, always made it a point to visit the mall at night, and a martial artist.",
+        "It made sense; the mall was a perfect place to balance work and a passionate interest in martial arts whilst enjoying a harmless love for shopping.",
+        "Studying the family history, Winston found that Guy was about to confess something, something so significant that it would inevitably ruin Peyton's family, specifically her father.",
+        "Guy had unearthed evidence linking Peyton's father to numerous past criminal activities.",
+        "At Peyton's home, every corner of the room was adorned with mementos of her passion, martial arts.",
+        "While driving back, Winston repeatedly went over the facts in his head: Peyton’s profession with the sai, her uncovered collection, her father's looming scandal, and the murder scene that she frequented at night."
+      ],
+      "secrets": [
+        "Talking to one of Peyton’s martial arts instructors, he confirmed that Peyton was proficient in sai handling.",
+        "They certainly weren’t everyday weaponry, rather, they were often regarded as collectors’ items, a hobby that Peyton happened to pursue uncharacteristically.",
+        "\"Peyton works her daytime shifts and would be here in the evening, for her shopping sprees or fitness routines,\" the instructor said, recalling Peyton's routine.",
+        "\"Peyton always talks about protecting her family's reputation.",
+        "She said she would do anything for them,\" the instructor said, a faint hint of admiration in his eyes.",
+        "If he'd gone public, it would have led to a scandal that would shake the foundations of the pedigreed family.",
+        "Carefully preserved in glass cases were weapons of all sorts."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          12,
+          16,
+          17,
+          19,
+          22
+        ],
+        "secrets": [
+          9,
+          10,
+          11,
+          14,
+          15,
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Isolde",
+      "role": "Isolde",
+      "public_statement": "I was at 'Isolde's Spirits' all night, showing Winston some great action films. He was there for a while, mostly watching the DVDs I recommended, especially the martial arts ones.",
+      "alibi_claim": "I can confirm that Winston was at the bar for a few hours, looking at the DVDs. He was interested in the action films, and we had a good chat about them.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston slumped into a barstool at \"Isolde's Spirits\", a pint-sized dive nested in the rougher end of town.",
+        "Pointing to the DVDs, she said, \"These here are some real masterpieces, detective.",
+        "Exquisite plot twists, wouldn't you agree?\"",
+        "While directing Winston's attention to the action films, she wistfully added, \"I often recommend these to my customers, especially the martial arts ones. Excellent stuff.\"",
+        "Taking a moment to reflect, Winston remembered an official complaint request he had received about a week ago.",
+        "As the night aged and his senses became weighted with the notes of the narrative she wove drawn from the discourses of her beloved films, he became aware of the spider web that began to form around them - a delicate filigree wrought of details only a detective would fold in his case notebook."
+      ],
+      "secrets": [
+        "She was known to frequently reference these films in her speeches at the bar, sometimes mimicking the martial arts scenes with one of the sai daggers from her collection behind the counter.",
+        "A replacer behind the bar informed him that Guy, a member of his community, was extremely distressed by the racially insensitive remarks Isolde had made at the bar, hence, her decision to implement this policy.",
+        "Guy had brought up a case against Isolde for her consistent racial insults.",
+        "He had seen Isolde at her martial arts school, not far from this spot.",
+        "She held a high rank there - a black belt - and he specifically recalled seeing her practices involving a sai.",
+        "\"You train with a sai, black belt, right?\"",
+        "\"Rank matters less than experience, detective,\" Isolde replied, her attention briefly flickering to the gap in her weapon collection.",
+        "Suddenly, her recitation of lines from one of the martial arts dramas she played so often became chilling."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          30,
+          31,
+          33,
+          42,
+          52
+        ],
+        "secrets": [
+          32,
+          39,
+          43,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Peyton",
+      "description": "Among these were sais; eyes identical to the one found at the crime scene. Payton loved collecting these. They were her treasures.",
+      "implicates": "Peyton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Isolde",
+      "description": "The place was known for its assortment of DVDs showcasing a range of action films, expertly narrated by the bartender herself - Isolde.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Isolde",
+      "description": "Lined on the walls were rows of DVDs, each painstakingly organized by genre.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Isolde",
+      "description": "Winston remarked, while casually glancing at a missing spot on the wall with a DVD of a popular martial arts film.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "\"Must've lent it to someone, they love my recommendations.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Isolde",
+      "description": "High up on the wall, behind Isolde, the detective noticed a single sai dagger missing from a martial arts weapon set - the same set, he remembered, from which the murder weapon in Guy's case had been seized.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Isolde",
+      "description": "Winston was reminded of the CCTV footage from the shopping mall where Guy was murdered.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "As the evening wore on, Winston noticed a distinct lack of regulars from Guy's ethnicity, and a sign posted behind the counter sternly clarifying a 'no people of Guy's ethnicity' policy."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "But this was also where Guy was murdered, during the night.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "The murder weapon was unusual, a sai.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Among the shops, there was one Peyton frequented.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Peyton, Guy's own niece, an avid shopper who worked daytime shifts, always made it a point to visit the mall at night, and a martial artist.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Talking to one of Peyton’s martial arts instructors, he confirmed that Peyton was proficient in sai handling.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "They certainly weren’t everyday weaponry, rather, they were often regarded as collectors’ items, a hobby that Peyton happened to pursue uncharacteristically.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "\"Peyton works her daytime shifts and would be here in the evening, for her shopping sprees or fitness routines,\" the instructor said, recalling Peyton's routine.",
+      "about": "Peyton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "It made sense; the mall was a perfect place to balance work and a passionate interest in martial arts whilst enjoying a harmless love for shopping.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"Peyton always talks about protecting her family's reputation.",
+      "about": "Peyton",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "She said she would do anything for them,\" the instructor said, a faint hint of admiration in his eyes.",
+      "about": "Peyton",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Studying the family history, Winston found that Guy was about to confess something, something so significant that it would inevitably ruin Peyton's family, specifically her father.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Guy had unearthed evidence linking Peyton's father to numerous past criminal activities.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "If he'd gone public, it would have led to a scandal that would shake the foundations of the pedigreed family.",
+      "about": "Peyton",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "At Peyton's home, every corner of the room was adorned with mementos of her passion, martial arts.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Carefully preserved in glass cases were weapons of all sorts.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Among these were sais; eyes identical to the one found at the crime scene. Payton loved collecting these. They were her treasures.",
+      "about": "Peyton",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "While driving back, Winston repeatedly went over the facts in his head: Peyton’s profession with the sai, her uncovered collection, her father's looming scandal, and the murder scene that she frequented at night.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Winston slumped into a barstool at \"Isolde's Spirits\", a pint-sized dive nested in the rougher end of town.",
+      "about": "Isolde",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "The place was known for its assortment of DVDs showcasing a range of action films, expertly narrated by the bartender herself - Isolde.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "Lined on the walls were rows of DVDs, each painstakingly organized by genre.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "Pointing to the DVDs, she said, \"These here are some real masterpieces, detective.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Exquisite plot twists, wouldn't you agree?\"",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "She was known to frequently reference these films in her speeches at the bar, sometimes mimicking the martial arts scenes with one of the sai daggers from her collection behind the counter.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "While directing Winston's attention to the action films, she wistfully added, \"I often recommend these to my customers, especially the martial arts ones. Excellent stuff.\"",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Winston remarked, while casually glancing at a missing spot on the wall with a DVD of a popular martial arts film.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "\"Must've lent it to someone, they love my recommendations.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "As the evening wore on, Winston noticed a distinct lack of regulars from Guy's ethnicity, and a sign posted behind the counter sternly clarifying a 'no people of Guy's ethnicity' policy.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "A replacer behind the bar informed him that Guy, a member of his community, was extremely distressed by the racially insensitive remarks Isolde had made at the bar, hence, her decision to implement this policy.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Taking a moment to reflect, Winston remembered an official complaint request he had received about a week ago.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Guy had brought up a case against Isolde for her consistent racial insults.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "High up on the wall, behind Isolde, the detective noticed a single sai dagger missing from a martial arts weapon set - the same set, he remembered, from which the murder weapon in Guy's case had been seized.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "He had seen Isolde at her martial arts school, not far from this spot.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "She held a high rank there - a black belt - and he specifically recalled seeing her practices involving a sai.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "\"You train with a sai, black belt, right?\"",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "\"Rank matters less than experience, detective,\" Isolde replied, her attention briefly flickering to the gap in her weapon collection.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "Suddenly, her recitation of lines from one of the martial arts dramas she played so often became chilling.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Winston was reminded of the CCTV footage from the shopping mall where Guy was murdered.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 52,
+      "text": "As the night aged and his senses became weighted with the notes of the narrative she wove drawn from the discourses of her beloved films, he became aware of the spider web that began to form around them - a delicate filigree wrought of details only a detective would fold in his case notebook.",
+      "about": "Isolde",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

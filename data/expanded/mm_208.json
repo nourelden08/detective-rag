@@ -1,0 +1,305 @@
+{
+  "case_id": "mm_208",
+  "suspects_order": [
+    "Mark",
+    "Gerald"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jamal",
+  "weapon": "unknown",
+  "crime_scene": "once tranquil mosque",
+  "police_report": "In the once tranquil mosque, tragedy struck as Jamal was brutally shot dead, and now it's up to Detective Winston to weave through the tangled web of secrets Mark and Gerald are entwined in.",
+  "suspects": [
+    {
+      "name": "Mark",
+      "role": "Mark",
+      "public_statement": "I was at the mosque for Friday prayers that day. I always go there on Fridays, and the security footage proves it.",
+      "alibi_claim": "The mosque's security cameras clearly show my presence throughout the time frame when the incident is said to have occurred.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Mark was a regular attendee at the mosque for Friday prayers, and the timestamped security footage reinforced that this day was no different.",
+        "It wasn’t out of place for Mark, known for his involvement with a myriad of firearm-related cases.",
+        "The attorney was an influential figure in the community and often worked on cases involving firearm charges.",
+        "His knowledge amassed from representing law enforcement personnel showed in his knowledgeable chatter about firearms."
+      ],
+      "secrets": [
+        "The footage showed Mark, a well-known local lawyer, clearly entering the mosque before the murder.",
+        "It stemmed from Jamal, the victim, who openly expressed extremist beliefs to the community, causing unease.",
+        "He recalled at the time of the incident, Mark was present at the mosque, taking part in prayers along with the others. And Jamal… was Jamal afraid? Thought Winston."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          8,
+          10,
+          11
+        ],
+        "secrets": [
+          3,
+          13,
+          16
+        ]
+      }
+    },
+    {
+      "name": "Gerald",
+      "role": "Gerald",
+      "public_statement": "Yes, that's me. I regularly come here for my prayers around this time. Profession. It consumes a lot of my time but I wouldn't trade it away for anything else, I frequent this place often to practice my violin. Why yes, Detective, it's open to all - centerpiece of this quaint little library corner, It's perfect for uninterrupted reading.",
+      "alibi_claim": "I was here in the library, practicing my violin and reading about the lives of famous violinists. I was here alone, no one else was with me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The wind threatened to dishevel his hair as he made his way inside, crossing paths with Gerald, a violinist who frequented the same religious establishment.",
+        "\"Yes, that's me.\" Gerald nodded, inspecting his violin case as though he could see through it to its contoured resident within.",
+        "\"Profession. It consumes a lot of my time but I wouldn't trade it away for anything else,” Gerald responded, traces of pride crossing his features, as his fingers brushed lightly across the case.",
+        "This was the first time in a long time anyone had invoked curiosity in Winston, a pleasant change amidst the tragedy.",
+        "\"Why yes, Detective, it's open to all - centerpiece of this quaint little library corner,\" Gerald explained, before whispering in a reverential tone, \"It's perfect for uninterrupted reading.\"",
+        "\"Well, I have been immersing myself in the lives of some outstanding violinists who passed away recently.",
+        "I find a kind of fascination in death, you know.\""
+      ],
+      "secrets": [
+        "Nodding, Winston eyed the violin case again, \"This—a hobby for you or profession?\"",
+        "\"Oh, anything that requires intricate finger movements I suppose.”",
+        "Casually resting his hand on Gerald’s shoulder, Winston asked, “Gerald, do you by chance ever go to the shooting range?”",
+        "“Funny you should ask,\" he answered casually, \"I just bought a shotgun last week.”"
+      ],
+      "refs": {
+        "knowledge": [
+          20,
+          22,
+          27,
+          32,
+          35,
+          37,
+          38
+        ],
+        "secrets": [
+          26,
+          31,
+          40,
+          41
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston lingered at the fringes of the mosque's gates, studying the CCTV footage on his portable monitor.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mark",
+      "description": "He'd heard from the community that the quiet lawyer had been seen buying ammunition there.",
+      "implicates": "Mark",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mark",
+      "description": "The clerks confirmed it. Yes, Mark had been to the store to buy shotgun shells.",
+      "implicates": "Mark",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Winston found himself parked outside the confines of a building overflowing with culture and history - a Mosque, that now is stained with the gruesome murder of Jamal.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Gerald",
+      "description": "\"You were seen entering the Mosque at an interesting time by the security tapes, Gerald.\"",
+      "implicates": "Gerald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Gerald",
+      "description": "“Is that public?” Winston inclined his head towards the computer.",
+      "implicates": "Gerald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Gerald",
+      "description": "\"Reading anything interesting?\"",
+      "implicates": "Gerald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Winston lingered at the fringes of the mosque's gates, studying the CCTV footage on his portable monitor.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "The footage showed Mark, a well-known local lawyer, clearly entering the mosque before the murder.",
+      "about": "Mark",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "Mark was a regular attendee at the mosque for Friday prayers, and the timestamped security footage reinforced that this day was no different.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "He'd heard from the community that the quiet lawyer had been seen buying ammunition there.",
+      "about": "Mark",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "The clerks confirmed it. Yes, Mark had been to the store to buy shotgun shells.",
+      "about": "Mark",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "It wasn’t out of place for Mark, known for his involvement with a myriad of firearm-related cases.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "The attorney was an influential figure in the community and often worked on cases involving firearm charges.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "His knowledge amassed from representing law enforcement personnel showed in his knowledgeable chatter about firearms.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "It stemmed from Jamal, the victim, who openly expressed extremist beliefs to the community, causing unease.",
+      "about": "Mark",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "He recalled at the time of the incident, Mark was present at the mosque, taking part in prayers along with the others. And Jamal… was Jamal afraid? Thought Winston.",
+      "about": "Mark",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Winston found himself parked outside the confines of a building overflowing with culture and history - a Mosque, that now is stained with the gruesome murder of Jamal.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "The wind threatened to dishevel his hair as he made his way inside, crossing paths with Gerald, a violinist who frequented the same religious establishment.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Yes, that's me.\" Gerald nodded, inspecting his violin case as though he could see through it to its contoured resident within.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"You were seen entering the Mosque at an interesting time by the security tapes, Gerald.\"",
+      "about": "Gerald",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Nodding, Winston eyed the violin case again, \"This—a hobby for you or profession?\"",
+      "about": "Gerald",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "\"Profession. It consumes a lot of my time but I wouldn't trade it away for anything else,” Gerald responded, traces of pride crossing his features, as his fingers brushed lightly across the case.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "\"Oh, anything that requires intricate finger movements I suppose.”",
+      "about": "Gerald",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "This was the first time in a long time anyone had invoked curiosity in Winston, a pleasant change amidst the tragedy.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "“Is that public?” Winston inclined his head towards the computer.",
+      "about": "Gerald",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "\"Why yes, Detective, it's open to all - centerpiece of this quaint little library corner,\" Gerald explained, before whispering in a reverential tone, \"It's perfect for uninterrupted reading.\"",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "\"Reading anything interesting?\"",
+      "about": "Gerald",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "\"Well, I have been immersing myself in the lives of some outstanding violinists who passed away recently.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "I find a kind of fascination in death, you know.\"",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Casually resting his hand on Gerald’s shoulder, Winston asked, “Gerald, do you by chance ever go to the shooting range?”",
+      "about": "Gerald",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "“Funny you should ask,\" he answered casually, \"I just bought a shotgun last week.”",
+      "about": "Gerald",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

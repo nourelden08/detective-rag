@@ -1,0 +1,369 @@
+{
+  "case_id": "mm_185",
+  "suspects_order": [
+    "Isabelle",
+    "Nicole"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Wilhelmina",
+  "weapon": "crossbow",
+  "crime_scene": "unknown",
+  "police_report": "When Wilhelmina is mysteriously slain by a crossbow in her own kitchen, Detective Winston steps in to question the two primary suspects, Isabelle and Nicole, in this chilling murder mystery.",
+  "suspects": [
+    {
+      "name": "Isabelle",
+      "role": "Isabelle",
+      "public_statement": "Routine is central to my yoga classes, Detective. I was in the kitchen when it happened, but I didn't do anything wrong.",
+      "alibi_claim": "I was completing a teaching contract in this city and was just finishing up my session when the incident occurred. I was there in the kitchen, but I have no involvement in the tragedy. I look forward to exploring this place more, Detective.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A plethora of eBooks on archery and yoga were being sent to Isabelle's inbox, indicating Isabelle received her reading materials digitally.",
+        "As he studied her profile, he noted some details in her bio that surprised him slightly.",
+        "Next to the information that she was a yoga instructor, it read, \"Travel junkie!",
+        "Always out exploring after each teaching contract!\"",
+        "She had also listed her LinkedIn, which Winston opened.",
+        "He grimaced as he skimmed over her numerous long-term contracts in various cities, and her preferred methods of payment were invariably digital.",
+        "“Isabelle, this is Detective Winston. I’d like to ask you a few questions about the death of Wilhelmina.",
+        "Hours later, on a video call, Isabelle appeared composed but slightly guarded.",
+        "\"Routine is central to my yoga classes, Detective,\" Isabelle said, and she further explained that her yoga schedule ran like clockwork.",
+        "She thought the atmosphere would be more inviting,\" Isabelle shared.",
+        "After a beat, she added, \"She was a sweet lady.",
+        "It's sad to think she was murdered right there...\"",
+        "Her voice trailed off, and she looked the detective square in the face, \"I was there, in the kitchen when it happened, but I... I didn’t do anything wrong.\"",
+        "\"On the contrary, I just finished up a teaching contract in this city and I look forward to exploring this place more, Detective,\" she concluded, a half-smile playing on her lips."
+      ],
+      "secrets": [
+        "The sessions followed a rigid timeslot and it just so happened that the fateful class in Wilhelmina's kitchen took place right around the time of the murder.",
+        "The report stated that a crossbow could be the murder weapon."
+      ],
+      "refs": {
+        "knowledge": [
+          23,
+          27,
+          28,
+          29,
+          30,
+          31,
+          33,
+          37,
+          38,
+          41,
+          43,
+          44,
+          45,
+          46
+        ],
+        "secrets": [
+          39,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Nicole",
+      "role": "Nicole",
+      "public_statement": "I was at the gallery all evening, discussing my latest exhibit with potential buyers. I left around 9 PM and went straight home. Wilhelmina was at the gallery too, admiring my work. We had a great conversation about medieval art.",
+      "alibi_claim": "I have receipts from the gallery and can confirm I was there until 9 PM. Wilhelmina was there as well, and we spoke for a while.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Nicole, art collector by profession, was ostensibly the last one to see Wilhelmina.",
+        "Her exclusive medieval-themed art pieces took his breath away, as did her pride.",
+        "He recalled a discussion with a bartender, the mention of Nicole's frequent appearances at medieval art auctions.",
+        "Nicole had gone grocery shopping recently and had the forethought to buy the deceased's favorite snacks, her groceries for the day when she'd stayed home, and which now lay untouched on the granite counter."
+      ],
+      "secrets": [
+        "They had been scheduled for a meeting at Nicole's house where Nicole had stayed in all day, in the very kitchen where Wilhelmina had been murdered.",
+        "\"My treasures,\" she beamed, pointing grandly to a display case which held a pristine medieval crossbow.",
+        "And then there were the rumors, dark whispers that followed Nicole like a specter.",
+        "It seemed that almost everyone Nicole had been friendly with had died under mysterious circumstances, the very circumstances that were all too familiar to Winston as he studied the police records.",
+        "Was it pure chance that Nicole collected pieces of art connected to people who lay dead?"
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          7,
+          10,
+          16
+        ],
+        "secrets": [
+          4,
+          8,
+          12,
+          13,
+          19
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Nicole",
+      "description": "Winston studied the eerie photographs of the scene, the brightly lit kitchen contrasted with the grim presence of a crossbow.",
+      "implicates": "Nicole",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Nicole",
+      "description": "Or that Wilhelmina, a renowned collector of medieval artifacts including crossbows, was found by a crossbow in her friend's kitchen, a friend who had somehow acquired an authentic crossbow as part of her art collection and stayed home all day?",
+      "implicates": "Nicole",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 20
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Isabelle",
+      "description": "A picture of the cheery-looking Isabelle, beaming next to a massive crossbow, was plastered all over her heavily used social media accounts.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Isabelle",
+      "description": "The caption boasted of her skills, \"So proud to be part of the city archery club.\"",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Isabelle",
+      "description": "He navigated to a different tab, confirming her membership of an online archery club that used crossbows.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Isabelle",
+      "description": "As he switched back to her social media profile, the pictures of her beaming next to her crossbow kept coming back.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Isabelle",
+      "description": "A notification chimed, alerting him to a new email from the forensics lab.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "\"Wilhelmina was a regular attendee in my classes, and she even offered her kitchen for one of our sessions."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "Nicole, art collector by profession, was ostensibly the last one to see Wilhelmina.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "They had been scheduled for a meeting at Nicole's house where Nicole had stayed in all day, in the very kitchen where Wilhelmina had been murdered.",
+      "about": "Nicole",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "Winston studied the eerie photographs of the scene, the brightly lit kitchen contrasted with the grim presence of a crossbow.",
+      "about": "Nicole",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Her exclusive medieval-themed art pieces took his breath away, as did her pride.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "\"My treasures,\" she beamed, pointing grandly to a display case which held a pristine medieval crossbow.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "He recalled a discussion with a bartender, the mention of Nicole's frequent appearances at medieval art auctions.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "And then there were the rumors, dark whispers that followed Nicole like a specter.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "It seemed that almost everyone Nicole had been friendly with had died under mysterious circumstances, the very circumstances that were all too familiar to Winston as he studied the police records.",
+      "about": "Nicole",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "Nicole had gone grocery shopping recently and had the forethought to buy the deceased's favorite snacks, her groceries for the day when she'd stayed home, and which now lay untouched on the granite counter.",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "Was it pure chance that Nicole collected pieces of art connected to people who lay dead?",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Or that Wilhelmina, a renowned collector of medieval artifacts including crossbows, was found by a crossbow in her friend's kitchen, a friend who had somehow acquired an authentic crossbow as part of her art collection and stayed home all day?",
+      "about": "Nicole",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "A plethora of eBooks on archery and yoga were being sent to Isabelle's inbox, indicating Isabelle received her reading materials digitally.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "A picture of the cheery-looking Isabelle, beaming next to a massive crossbow, was plastered all over her heavily used social media accounts.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "The caption boasted of her skills, \"So proud to be part of the city archery club.\"",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "He navigated to a different tab, confirming her membership of an online archery club that used crossbows.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "As he studied her profile, he noted some details in her bio that surprised him slightly.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Next to the information that she was a yoga instructor, it read, \"Travel junkie!",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Always out exploring after each teaching contract!\"",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "She had also listed her LinkedIn, which Winston opened.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "He grimaced as he skimmed over her numerous long-term contracts in various cities, and her preferred methods of payment were invariably digital.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "“Isabelle, this is Detective Winston. I’d like to ask you a few questions about the death of Wilhelmina.",
+      "about": "Isabelle",
+      "kind": "alibi"
+    },
+    {
+      "id": 37,
+      "text": "Hours later, on a video call, Isabelle appeared composed but slightly guarded.",
+      "about": "Isabelle",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "\"Routine is central to my yoga classes, Detective,\" Isabelle said, and she further explained that her yoga schedule ran like clockwork.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "The sessions followed a rigid timeslot and it just so happened that the fateful class in Wilhelmina's kitchen took place right around the time of the murder.",
+      "about": "Isabelle",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "\"Wilhelmina was a regular attendee in my classes, and she even offered her kitchen for one of our sessions.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "She thought the atmosphere would be more inviting,\" Isabelle shared.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "After a beat, she added, \"She was a sweet lady.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "It's sad to think she was murdered right there...\"",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Her voice trailed off, and she looked the detective square in the face, \"I was there, in the kitchen when it happened, but I... I didn’t do anything wrong.\"",
+      "about": "Isabelle",
+      "kind": "alibi"
+    },
+    {
+      "id": 46,
+      "text": "\"On the contrary, I just finished up a teaching contract in this city and I look forward to exploring this place more, Detective,\" she concluded, a half-smile playing on her lips.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "As he switched back to her social media profile, the pictures of her beaming next to her crossbow kept coming back.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "A notification chimed, alerting him to a new email from the forensics lab.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "The report stated that a crossbow could be the murder weapon.",
+      "about": "Isabelle",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

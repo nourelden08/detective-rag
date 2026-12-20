@@ -1,0 +1,458 @@
+{
+  "case_id": "mm_180",
+  "suspects_order": [
+    "Homer",
+    "Clara"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Nathaniel",
+  "weapon": "blowgun dart",
+  "crime_scene": "studio",
+  "police_report": "When renowned dancer Nathaniel is found dead, struck by a blowgun dart in his own studio, it's up to Detective Winston to interrogate the only two suspects: Homer the janitor and Clara, Nathaniel’s star pupil. Nathaniel was found dead at the studio; the weapon was blowgun dart.",
+  "suspects": [
+    {
+      "name": "Homer",
+      "role": "Homer",
+      "public_statement": "I can't believe this is happening. I was at home with my wife all night, going over some financial reports. We even watched a movie together.",
+      "alibi_claim": "My wife can verify that I was home the entire time. I had no reason to hurt Nathaniel; we were just colleagues.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Homer was a veteran when it came to numbers.",
+        "He was both a friend and foe to figures, a financial advisor by trade.",
+        "Their conversation started with Winston delivering the hard facts-- the studio bookings that Homer possessed, the anonymous letters traced back to Nathaniel, and the lack of Homer's alibi.",
+        "Then transitioning into the more circumstantial-- the suspicious activities at strange hours and Homer's history in the special forces, and finally, the gruesome reveal of Nathaniel's murder."
+      ],
+      "secrets": [
+        "This single piece of evidence linked all the mysteries together and led him straight to one person: Homer.",
+        "Nathaniel had discovered Homer's shady financial dealings.",
+        "Nathaniel had not just shared his dance routine schedule with Homer, but also the explicit bookings of his dance studio times because of their regular appointments.",
+        "With his strong suspicion, Nathaniel decided to confront Homer about his doubts and had even started to send anonymous letters demanding money as a warning for his misdeeds.",
+        "Winston stood up, glanced one more time at the grim photos arrayed on the table, then walked out, his mind set on the person he needed to talk with next: Homer, who had no alibi during the time of the murder and whose fingerprints were on the scene.",
+        "Today, he stood in his richly appointed home office filled with trophies, symbols of his past service in the special forces where he was specifically trained in the use of a blowgun.",
+        "Highlight among these were carefully arranged and meticulously cleaned blowguns-- a recreational activity he enjoyed in his spare time.",
+        "All signs pointed to Homer acquiring another blowgun recently, adding to his peculiar collection, which he kept in clear view.",
+        "Building up the pressure further, Winston bluntly asked, \"I suppose you were practicing with your newly purchased blowgun during the time of Nathaniel's murder?\"",
+        "\"Well yes, Detective, I was. Just a few days ago,\" Homer confessed, beginning to look nervous."
+      ],
+      "refs": {
+        "knowledge": [
+          10,
+          11,
+          15,
+          16
+        ],
+        "secrets": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Clara",
+      "role": "Clara",
+      "public_statement": "I was conducting a standard interview with Nathaniel right here in the studio, shortly before I... found him. We found this evidence of his involvement, yes.",
+      "alibi_claim": "I was in the dance studio conducting an interview with Nathaniel. I was alone, just like I often am, between dance practices and my usual routine.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He'd been conducting a standard interview with Clara, the unfortunate woman who'd discovered the body and was last seen near the dance studio shortly before Nathaniel's body was discovered.",
+        "A tear trailed her cheek as Winston gently asked her the last time she'd seen Nathaniel alive.",
+        "\"Shortly before I...found him,\" Clara managed through her poorly disguised sobs. \"Right here in the studio.",
+        "He was my cousin, you know?\"",
+        "\"And you're a dancer too, aren't you, Clara?\"",
+        "She wiped the trail of the tear from her face, nodding uneasily. \"Yes, I love dancing. Is it relevant, detective?\"",
+        "Clara sighed, delicate fingers playing with the collar of her blouse in a gesture of anxiety.",
+        "Winston noted the trouble she had staying still, and how she avoided eye contact.",
+        "\"And you spend most of your time alone at home, don't you?\" Winston added, following a thought.",
+        "Clara seemed taken aback at the sudden shift in topic, then nodded slowly.",
+        "\"Yes I do, between dance practices, I prefer the solace of my room.",
+        "I seldom go out with friends. It's just not my thing.\"",
+        "\"Now, I understand there's been some trouble at home,\" Winston ventured, setting his coffee down.",
+        "\"Your pearl necklace went missing, didn't it?\"",
+        "\"That's quite the confirmation, Clara. I remember your reaction when you reported it missing.",
+        "You were quite distraught, weren't you?\"",
+        "Winston asked, recalling her visibly upset expression.",
+        "\"Is that why you have a high-security lock on your room, Clara?\"",
+        "\"No one else in our family does, but I felt it was necessary, what with Nathaniel's... tendencies.\"",
+        "\"Now, forgive me for the personal question, but I noticed you don't interact a lot with your friends, is that right?”",
+        "\"I... I suppose so,\" she admitted with a sniffle, \"Most of my time is spent in the studio. Dancing helps me cope.\""
+      ],
+      "secrets": [
+        "Clara's eyes instantly sharpened, her gaze turning ice cold at the mention of the pearls. \"Yes.",
+        "I am sure Nathaniel...he stole it.\"",
+        "Clara's eyes reluctantly met his, a flash of anger more evident on her face than tears.",
+        "\"I confronted him about it the other day!",
+        "And caught him red-handed wearing my necklace. Just before...just before he was...\"",
+        "As he was wrapping up, Clara hesitantly murmured something about a charity she had heavily invested in turning out to be a fraud."
+      ],
+      "refs": {
+        "knowledge": [
+          24,
+          25,
+          26,
+          27,
+          29,
+          30,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          42,
+          43,
+          44,
+          49,
+          52,
+          55,
+          56
+        ],
+        "secrets": [
+          40,
+          41,
+          45,
+          46,
+          47,
+          59
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Among the pictures that were scattered in front of him, one was of particular interest.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "It showed a clear fingerprint, a crucial piece of evidence that was found at the dance studio.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Nathaniel's body was still outlined in chalk, a grim reminder of the night's gruesome proceedings.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Clara",
+      "description": "Clara nodded, clutching a document proving Nathaniel's involvement in the scam, then said, \"We found this evidence of his involvement, yes.\"",
+      "implicates": "Clara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 61
+    }
+  ],
+  "case_notes": [
+    "The body of Nathaniel, a dancer in a quiet town, found at his dance studio had set in motion a chain of events that Winston would not ignore."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Among the pictures that were scattered in front of him, one was of particular interest.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "It showed a clear fingerprint, a crucial piece of evidence that was found at the dance studio.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "This single piece of evidence linked all the mysteries together and led him straight to one person: Homer.",
+      "about": "Homer",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "The body of Nathaniel, a dancer in a quiet town, found at his dance studio had set in motion a chain of events that Winston would not ignore.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Nathaniel had discovered Homer's shady financial dealings.",
+      "about": "Homer",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Nathaniel had not just shared his dance routine schedule with Homer, but also the explicit bookings of his dance studio times because of their regular appointments.",
+      "about": "Homer",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "With his strong suspicion, Nathaniel decided to confront Homer about his doubts and had even started to send anonymous letters demanding money as a warning for his misdeeds.",
+      "about": "Homer",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "Winston stood up, glanced one more time at the grim photos arrayed on the table, then walked out, his mind set on the person he needed to talk with next: Homer, who had no alibi during the time of the murder and whose fingerprints were on the scene.",
+      "about": "Homer",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Homer was a veteran when it came to numbers.",
+      "about": "Homer",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "He was both a friend and foe to figures, a financial advisor by trade.",
+      "about": "Homer",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Today, he stood in his richly appointed home office filled with trophies, symbols of his past service in the special forces where he was specifically trained in the use of a blowgun.",
+      "about": "Homer",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Highlight among these were carefully arranged and meticulously cleaned blowguns-- a recreational activity he enjoyed in his spare time.",
+      "about": "Homer",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "All signs pointed to Homer acquiring another blowgun recently, adding to his peculiar collection, which he kept in clear view.",
+      "about": "Homer",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Their conversation started with Winston delivering the hard facts-- the studio bookings that Homer possessed, the anonymous letters traced back to Nathaniel, and the lack of Homer's alibi.",
+      "about": "Homer",
+      "kind": "alibi"
+    },
+    {
+      "id": 16,
+      "text": "Then transitioning into the more circumstantial-- the suspicious activities at strange hours and Homer's history in the special forces, and finally, the gruesome reveal of Nathaniel's murder.",
+      "about": "Homer",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Building up the pressure further, Winston bluntly asked, \"I suppose you were practicing with your newly purchased blowgun during the time of Nathaniel's murder?\"",
+      "about": "Homer",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "\"Well yes, Detective, I was. Just a few days ago,\" Homer confessed, beginning to look nervous.",
+      "about": "Homer",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "Nathaniel's body was still outlined in chalk, a grim reminder of the night's gruesome proceedings.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "He'd been conducting a standard interview with Clara, the unfortunate woman who'd discovered the body and was last seen near the dance studio shortly before Nathaniel's body was discovered.",
+      "about": "Clara",
+      "kind": "alibi"
+    },
+    {
+      "id": 25,
+      "text": "A tear trailed her cheek as Winston gently asked her the last time she'd seen Nathaniel alive.",
+      "about": "Clara",
+      "kind": "alibi"
+    },
+    {
+      "id": 26,
+      "text": "\"Shortly before I...found him,\" Clara managed through her poorly disguised sobs. \"Right here in the studio.",
+      "about": "Clara",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "He was my cousin, you know?\"",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "\"And you're a dancer too, aren't you, Clara?\"",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "She wiped the trail of the tear from her face, nodding uneasily. \"Yes, I love dancing. Is it relevant, detective?\"",
+      "about": "Clara",
+      "kind": "alibi"
+    },
+    {
+      "id": 32,
+      "text": "Clara sighed, delicate fingers playing with the collar of her blouse in a gesture of anxiety.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Winston noted the trouble she had staying still, and how she avoided eye contact.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"And you spend most of your time alone at home, don't you?\" Winston added, following a thought.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Clara seemed taken aback at the sudden shift in topic, then nodded slowly.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "\"Yes I do, between dance practices, I prefer the solace of my room.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "I seldom go out with friends. It's just not my thing.\"",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"Now, I understand there's been some trouble at home,\" Winston ventured, setting his coffee down.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"Your pearl necklace went missing, didn't it?\"",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Clara's eyes instantly sharpened, her gaze turning ice cold at the mention of the pearls. \"Yes.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "I am sure Nathaniel...he stole it.\"",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"That's quite the confirmation, Clara. I remember your reaction when you reported it missing.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "You were quite distraught, weren't you?\"",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Winston asked, recalling her visibly upset expression.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Clara's eyes reluctantly met his, a flash of anger more evident on her face than tears.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"I confronted him about it the other day!",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "And caught him red-handed wearing my necklace. Just before...just before he was...\"",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"Is that why you have a high-security lock on your room, Clara?\"",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "\"No one else in our family does, but I felt it was necessary, what with Nathaniel's... tendencies.\"",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "\"Now, forgive me for the personal question, but I noticed you don't interact a lot with your friends, is that right?”",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"I... I suppose so,\" she admitted with a sniffle, \"Most of my time is spent in the studio. Dancing helps me cope.\"",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "And there was where Nathaniel's body was found, Winston noted.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 59,
+      "text": "As he was wrapping up, Clara hesitantly murmured something about a charity she had heavily invested in turning out to be a fraud.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "Clara nodded, clutching a document proving Nathaniel's involvement in the scam, then said, \"We found this evidence of his involvement, yes.\"",
+      "about": "Clara",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

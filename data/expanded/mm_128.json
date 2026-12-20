@@ -1,0 +1,334 @@
+{
+  "case_id": "mm_128",
+  "suspects_order": [
+    "Orville",
+    "Troy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Santiago",
+  "weapon": "pistol",
+  "crime_scene": "mountain cabin",
+  "police_report": "In the remote chill of the mountain cabin, Santiago lay lifeless with the trace of a pistol shot piercing the silence, introducing Detective Winston's daunting task of discerning guilt between Orville and Troy. Santiago was found dead at the mountain cabin; the weapon was pistol.",
+  "suspects": [
+    {
+      "name": "Orville",
+      "role": "Orville",
+      "public_statement": "I was just as surprised as anyone by what happened at Santiago's cabin. I had only gone there for a quiet night, just like he promised. He invited me there, and I trusted him. We had a good conversation, and then he went to bed early. I left around midnight, heading back home, and I can confirm that I was alone the whole time.",
+      "alibi_claim": "I was at my house all night, and I have no idea what happened at Santiago's cabin.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Santiago's cabin stood alone, hidden away in the mountains which held a deep fascination for Orville, something that Santiago was fully aware of.",
+        "He had been invited by Santiago himself.",
+        "An invitation made with an eerie statement from Santiago: \"\"I will be alone at the cabin, Orville\", he had said.",
+        "It wasn't just a murder; it was a fight for the territory, for a treasure hidden away.",
+        "It was a quiet night, just like the one Santiago met his untimely end."
+      ],
+      "secrets": [
+        "Orville, an orthodontist by trade with a penchant for pistols, Winston noted, given the several on display when he paid a visit to the man's office.",
+        "Orville was also a known hiker, often found rambling about the mountains touching Santiago's cabin.",
+        "Santiago wasn't oblivious to Orville's intentions to purchase the land either, something he had politely but firmly refused.",
+        "Orville had visited Santiago at the secluded cabin the same day of Santiago's murder.",
+        "Santiago had been firm in not selling his land to Orville.",
+        "Orville had purchased a pistol a week before Santiago's murder.",
+        "He had told Orville he would be alone.",
+        "Winston, now grizzled from years of experience, strode up the gravel path to the isolated mountain cabin."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          15,
+          16,
+          26,
+          32
+        ],
+        "secrets": [
+          9,
+          10,
+          12,
+          14,
+          18,
+          20,
+          23,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Troy",
+      "role": "Troy",
+      "public_statement": "Detective, I was at the observatory that night, buried in a book about dark matter. Troy greeted Winston with a customary nod, and we both discussed astrophysics. The universe ends with the big crunch, Detective, and some things, like firearm expertise... you never really forget.",
+      "alibi_claim": "I was at the observatory with Winston, discussing astrophysics and dark matter. We were both absorbed in our conversation and the book.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Inside he found Troy, a renowned astrophysicist, immersed in a difficult book about dark matter and the end of the known universe, hardly suitable party conversation.",
+        "Troy rose to greet Winston, a customary politeness despite his reputation for being mute on any non-astrophysics discussions.",
+        "\"Detective,\" he greeted, nodding his head.",
+        "\"I think I speak enough about astrophysics, people never catch up anyway.\"",
+        "Troy gave a wistful sigh and gave a cryptic response, \"The universe ends with the big crunch, Detective, and some things, like firearm expertise... you never really forget.\""
+      ],
+      "secrets": [
+        "It wasn't uncommon knowledge that Troy, despite his academic leanings, had served in the military and even undergone firearm training.",
+        "The latter had been seen at a local gun store recently, acquiring a shiny new pistol, the perceptive store owner even mentioned Troy buying ammunition that matched the pistol."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          36,
+          37,
+          40,
+          43
+        ],
+        "secrets": [
+          42,
+          45
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Orville",
+      "description": "The pistol bore an eerie resemblance to the murder weapon wielded against Santiago.",
+      "implicates": "Orville",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Orville",
+      "description": "In the solitude of the mountains, Santiago had been shot with a pistol.",
+      "implicates": "Orville",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Orville",
+      "description": "A camera was pointed at its only entrance and exit.",
+      "implicates": "Orville",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Orville",
+      "description": "From the information received from the coroner and the timestamp on the footage, it was clear that the murder had taken place at the same time the cameras showed no movement.",
+      "implicates": "Orville",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Noting the nearby table carrying gun cleaning supplies, he asked, \"Been a while since you've handled a gun?\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    }
+  ],
+  "case_notes": [
+    "The victim Santiago was a reclusive man who loved his solitude and his land.",
+    "He lived on that mountain territory, lush with nature and confirmed stories of hidden treasure.",
+    "An idyllic hideaway from the hustle and bustle of the city.",
+    "A paradise he wasn't willing to share, especially not willing to sell.",
+    "He loved his land and nature more than anything else.",
+    "The cabin was secluded, a haven for star-gazers, far removed from the polluting city lights."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "The victim Santiago was a reclusive man who loved his solitude and his land.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He lived on that mountain territory, lush with nature and confirmed stories of hidden treasure.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "An idyllic hideaway from the hustle and bustle of the city.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "A paradise he wasn't willing to share, especially not willing to sell.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "He loved his land and nature more than anything else.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Orville, an orthodontist by trade with a penchant for pistols, Winston noted, given the several on display when he paid a visit to the man's office.",
+      "about": "Orville",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Orville was also a known hiker, often found rambling about the mountains touching Santiago's cabin.",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Santiago's cabin stood alone, hidden away in the mountains which held a deep fascination for Orville, something that Santiago was fully aware of.",
+      "about": "Orville",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Santiago wasn't oblivious to Orville's intentions to purchase the land either, something he had politely but firmly refused.",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Orville had visited Santiago at the secluded cabin the same day of Santiago's murder.",
+      "about": "Orville",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "He had been invited by Santiago himself.",
+      "about": "Orville",
+      "kind": "alibi"
+    },
+    {
+      "id": 16,
+      "text": "An invitation made with an eerie statement from Santiago: \"\"I will be alone at the cabin, Orville\", he had said.",
+      "about": "Orville",
+      "kind": "alibi"
+    },
+    {
+      "id": 18,
+      "text": "Santiago had been firm in not selling his land to Orville.",
+      "about": "Orville",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Orville had purchased a pistol a week before Santiago's murder.",
+      "about": "Orville",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "The pistol bore an eerie resemblance to the murder weapon wielded against Santiago.",
+      "about": "Orville",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "In the solitude of the mountains, Santiago had been shot with a pistol.",
+      "about": "Orville",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "He had told Orville he would be alone.",
+      "about": "Orville",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "It wasn't just a murder; it was a fight for the territory, for a treasure hidden away.",
+      "about": "Orville",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Winston, now grizzled from years of experience, strode up the gravel path to the isolated mountain cabin.",
+      "about": "Orville",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "A camera was pointed at its only entrance and exit.",
+      "about": "Orville",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "It was a quiet night, just like the one Santiago met his untimely end.",
+      "about": "Orville",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "From the information received from the coroner and the timestamp on the footage, it was clear that the murder had taken place at the same time the cameras showed no movement.",
+      "about": "Orville",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "The cabin was secluded, a haven for star-gazers, far removed from the polluting city lights.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Inside he found Troy, a renowned astrophysicist, immersed in a difficult book about dark matter and the end of the known universe, hardly suitable party conversation.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Troy rose to greet Winston, a customary politeness despite his reputation for being mute on any non-astrophysics discussions.",
+      "about": "Troy",
+      "kind": "alibi"
+    },
+    {
+      "id": 37,
+      "text": "\"Detective,\" he greeted, nodding his head.",
+      "about": "Troy",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "\"I think I speak enough about astrophysics, people never catch up anyway.\"",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Noting the nearby table carrying gun cleaning supplies, he asked, \"Been a while since you've handled a gun?\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "It wasn't uncommon knowledge that Troy, despite his academic leanings, had served in the military and even undergone firearm training.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "Troy gave a wistful sigh and gave a cryptic response, \"The universe ends with the big crunch, Detective, and some things, like firearm expertise... you never really forget.\"",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "The latter had been seen at a local gun store recently, acquiring a shiny new pistol, the perceptive store owner even mentioned Troy buying ammunition that matched the pistol.",
+      "about": "Troy",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

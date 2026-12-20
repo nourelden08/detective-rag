@@ -1,0 +1,418 @@
+{
+  "case_id": "mm_096",
+  "suspects_order": [
+    "Gary",
+    "Dale"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Rosemary",
+  "weapon": "iron bar",
+  "crime_scene": "secluded labyrinth",
+  "police_report": "In the intricate corridors of a secluded labyrinth, the life of Rosemary was silenced by an iron bar, thrusting Detective Winston into a complex game of cat and mouse with suspects, Gary and Dale. Rosemary was found dead at the secluded labyrinth; the weapon was iron bar.",
+  "suspects": [
+    {
+      "name": "Gary",
+      "role": "Gary",
+      "public_statement": "I can't believe this is happening. I was at the family business all night, helping with the setup for the charity event. Rosemary was there too, but we didn't have much to say to each other. It's hard work, Detective.",
+      "alibi_claim": "I was at the family business from 7 PM to 11 PM, helping with the charity event setup. I can vouch for my whereabouts; there were several people who were there with me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"It's hard work, Detective.\" Gary began in response to Winston's silent probing, \"But it's how the family business works.\"",
+        "\"How about Rosemary, your stepmother, how did she fit into all this?\"",
+        "Winston pried, recalling how Rosemary had been recently throwing herself into the family business.",
+        "Personally, I never saw eye to eye with her on that front,\" Gary admitted, a frown briefly replacing his earlier professional smile, \"In fact, the labyrinth was one of her pet projects.\"",
+        "That was one project I did enjoy working on, even if it was her idea.\"",
+        "Ironically, the labyrinth had been closed off to the public on the night of Rosemary's murder.",
+        "Winston continued to probe, asking about the family dynamic within the business.",
+        "Gary might be disgruntled and overlooked, but he was also clever and familiar with the treacherous maze."
+      ],
+      "secrets": [
+        "According to the worker, Gary, who was often seen at construction sites due to his job, had been sighted there on the night of the murder.",
+        "Gary, he noted, would always be seen with an iron bar in hand.",
+        "Her mention released a floodgate of bitterness in Gary's voice.",
+        "\"Well, I reckon she wanted to ensure that the business continued to thrive.",
+        "\"Speaking of the labyrinth, there were sightings of you entering the place that night.\"",
+        "Gary's response was nonchalant as he shrugged, \"I've spent quite a bit of time in the labyrinth, Detective.",
+        "\"I'd be lying if I didn't admit that I've all but been written out of the family business decisions recently,\" Gary said, sounding bitter, \"Especially since that woman, Rosemary, began imposing her rule.\"",
+        "Winston noted Gary's seething resentment. He was an overlooked stepson, living in the shadow of his despised stepmother.",
+        "Gary smirked, \"Maybe you need to look over the plans for the labyrinth, Detective.",
+        "You'll find it’s common enough on a construction site.\"",
+        "Gary had willingly led him into the depths of the labyrinth, allowing Winston to stumble upon an iron bar - a common construction tool, and intriguingly, the same weapon used in Rosemary's murder."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          9,
+          12,
+          16,
+          17,
+          18,
+          25
+        ],
+        "secrets": [
+          4,
+          5,
+          10,
+          11,
+          13,
+          15,
+          19,
+          20,
+          22,
+          23,
+          27
+        ]
+      }
+    },
+    {
+      "name": "Dale",
+      "role": "Dale",
+      "public_statement": "I was at home in my art studio, working on a new piece. Rosemary was the only other person who knew about the meeting.",
+      "alibi_claim": "I was painting in my home studio when Detective Winston arrived.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His hands ran over the intricate layout of the walls, masterfully crafted by none other than Dale himself, the architect of the labyrinth.",
+        "He knew that only one person, apart from the victim, knew about the labyrinth well enough, Dale.",
+        "As he pulled up, he noticed Dale in his home art studio, busily painting.",
+        "Winston had heard that Dale, being an art enthusiast, had made a personal studio in his home and spent most of his free time at home, engrossed in his extensive collection of art.",
+        "\"Detective Winston,\" Dale greeted him, not even pausing in his painting. \"What brings you here?\"",
+        "As Winston moved from one room to another, he couldn't help but notice the ghoulish and gruesome nature of the pieces in Dale's collection.",
+        "The macabre art indicating the man's obsession with grim subject matter.",
+        "I'm the only one apart from Rosemary who knew about the meeting.\""
+      ],
+      "secrets": [
+        "He pressed his hand on the iron bar, a chilling reminder of the horrible events that took place.",
+        "He left the labyrinth with a heavy heart and made his way to Dale's house.",
+        "'Each painting more disturbing than the last,' he thought.",
+        "As he read them, Winston discovered that Dale had intentions of claiming custody of his children.",
+        "Additionally, an annotation at the bottom stated Dale's fear of losing all his assets in divorce, a clue that further complicated Dale's motives.",
+        "Dale turned away from his easel \"Yes, it was my project.\"",
+        "\"So, you were the one seen entering the labyrinth on the day Rosemary was found dead?\" Winston pressed further.",
+        "\"Yes, I was in the labyrinth... you see, we were supposed to meet there.",
+        "Dale sighed, \"Rosemary and I... we haven't been on good terms lately. The arguments...they were frequent.\"",
+        "Taking advantage of the situation, he excused himself, leaving Dale alone in his ghastly abode."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          34,
+          35,
+          36,
+          39,
+          41,
+          50
+        ],
+        "secrets": [
+          32,
+          33,
+          40,
+          43,
+          44,
+          46,
+          47,
+          49,
+          53,
+          55
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Dale",
+      "description": "Upon reaching the site of the murder, he observed the noticeable bruises on Rosemary, a clear indication of prolonged physical abuse.",
+      "implicates": "Dale",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Dale",
+      "description": "\"Your neighbors reported hearing loud arguments from your house,\" he said instead.",
+      "implicates": "Dale",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 52
+    }
+  ],
+  "case_notes": [
+    "In the intricate corridors of a secluded labyrinth, the life of Rosemary was silenced by an iron bar, thrusting Detective Winston into a complex game of cat and mouse with suspects, Gary and Dale.",
+    "The first break in the case came from an unexpected place, in the form of a casual chat with a local construction worker.",
+    "As Winston drove away from the site, he took note of its close proximity to the labyrinth.",
+    "As Winston entered the Labyrinth, he could feel the haunting chill of the recent murder of Rosemary.",
+    "In between paintings of death and decay, he stumbled upon divorce papers."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the intricate corridors of a secluded labyrinth, the life of Rosemary was silenced by an iron bar, thrusting Detective Winston into a complex game of cat and mouse with suspects, Gary and Dale.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The first break in the case came from an unexpected place, in the form of a casual chat with a local construction worker.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "According to the worker, Gary, who was often seen at construction sites due to his job, had been sighted there on the night of the murder.",
+      "about": "Gary",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "Gary, he noted, would always be seen with an iron bar in hand.",
+      "about": "Gary",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "\"It's hard work, Detective.\" Gary began in response to Winston's silent probing, \"But it's how the family business works.\"",
+      "about": "Gary",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "\"How about Rosemary, your stepmother, how did she fit into all this?\"",
+      "about": "Gary",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Winston pried, recalling how Rosemary had been recently throwing herself into the family business.",
+      "about": "Gary",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Her mention released a floodgate of bitterness in Gary's voice.",
+      "about": "Gary",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "\"Well, I reckon she wanted to ensure that the business continued to thrive.",
+      "about": "Gary",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Personally, I never saw eye to eye with her on that front,\" Gary admitted, a frown briefly replacing his earlier professional smile, \"In fact, the labyrinth was one of her pet projects.\"",
+      "about": "Gary",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"Speaking of the labyrinth, there were sightings of you entering the place that night.\"",
+      "about": "Gary",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "Gary's response was nonchalant as he shrugged, \"I've spent quite a bit of time in the labyrinth, Detective.",
+      "about": "Gary",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "That was one project I did enjoy working on, even if it was her idea.\"",
+      "about": "Gary",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Ironically, the labyrinth had been closed off to the public on the night of Rosemary's murder.",
+      "about": "Gary",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Winston continued to probe, asking about the family dynamic within the business.",
+      "about": "Gary",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"I'd be lying if I didn't admit that I've all but been written out of the family business decisions recently,\" Gary said, sounding bitter, \"Especially since that woman, Rosemary, began imposing her rule.\"",
+      "about": "Gary",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Winston noted Gary's seething resentment. He was an overlooked stepson, living in the shadow of his despised stepmother.",
+      "about": "Gary",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Gary smirked, \"Maybe you need to look over the plans for the labyrinth, Detective.",
+      "about": "Gary",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "You'll find it’s common enough on a construction site.\"",
+      "about": "Gary",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "As Winston drove away from the site, he took note of its close proximity to the labyrinth.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Gary might be disgruntled and overlooked, but he was also clever and familiar with the treacherous maze.",
+      "about": "Gary",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Gary had willingly led him into the depths of the labyrinth, allowing Winston to stumble upon an iron bar - a common construction tool, and intriguingly, the same weapon used in Rosemary's murder.",
+      "about": "Gary",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "As Winston entered the Labyrinth, he could feel the haunting chill of the recent murder of Rosemary.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "His hands ran over the intricate layout of the walls, masterfully crafted by none other than Dale himself, the architect of the labyrinth.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "He knew that only one person, apart from the victim, knew about the labyrinth well enough, Dale.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Upon reaching the site of the murder, he observed the noticeable bruises on Rosemary, a clear indication of prolonged physical abuse.",
+      "about": "Dale",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "He pressed his hand on the iron bar, a chilling reminder of the horrible events that took place.",
+      "about": "Dale",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "He left the labyrinth with a heavy heart and made his way to Dale's house.",
+      "about": "Dale",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "As he pulled up, he noticed Dale in his home art studio, busily painting.",
+      "about": "Dale",
+      "kind": "alibi"
+    },
+    {
+      "id": 35,
+      "text": "Winston had heard that Dale, being an art enthusiast, had made a personal studio in his home and spent most of his free time at home, engrossed in his extensive collection of art.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "\"Detective Winston,\" Dale greeted him, not even pausing in his painting. \"What brings you here?\"",
+      "about": "Dale",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "As Winston moved from one room to another, he couldn't help but notice the ghoulish and gruesome nature of the pieces in Dale's collection.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "'Each painting more disturbing than the last,' he thought.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "The macabre art indicating the man's obsession with grim subject matter.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "In between paintings of death and decay, he stumbled upon divorce papers.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "As he read them, Winston discovered that Dale had intentions of claiming custody of his children.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "Additionally, an annotation at the bottom stated Dale's fear of losing all his assets in divorce, a clue that further complicated Dale's motives.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Dale turned away from his easel \"Yes, it was my project.\"",
+      "about": "Dale",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "\"So, you were the one seen entering the labyrinth on the day Rosemary was found dead?\" Winston pressed further.",
+      "about": "Dale",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "\"Yes, I was in the labyrinth... you see, we were supposed to meet there.",
+      "about": "Dale",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "I'm the only one apart from Rosemary who knew about the meeting.\"",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "\"Your neighbors reported hearing loud arguments from your house,\" he said instead.",
+      "about": "Dale",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "Dale sighed, \"Rosemary and I... we haven't been on good terms lately. The arguments...they were frequent.\"",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "Taking advantage of the situation, he excused himself, leaving Dale alone in his ghastly abode.",
+      "about": "Dale",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

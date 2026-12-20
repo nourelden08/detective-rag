@@ -1,0 +1,403 @@
+{
+  "case_id": "mm_050",
+  "suspects_order": [
+    "Penelope",
+    "Francis"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Kaylee",
+  "weapon": "pickaxe",
+  "crime_scene": "abandoned factory",
+  "police_report": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis. Kaylee was found dead at the abandoned factory; the weapon was pickaxe.",
+  "suspects": [
+    {
+      "name": "Penelope",
+      "role": "Penelope",
+      "public_statement": "Hello Detective,",
+      "alibi_claim": "I was at home, taking care of Kaylee as usual. I can't believe this is happening. Kaylee was such a sweet girl, and I would never do anything to hurt her.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A neighbor had even mentioned seeing Penelope leave her house around that time, which made him more suspicious.",
+        "\"Hello Detective,\" she offered a polite smile that didn't quite reach her eyes.",
+        "Kaylee was such a sweet girl…”",
+        "Winston took in the opulent house and her genteel demeanor, recognizing the value she placed on her reputation and job as a nanny."
+      ],
+      "secrets": [
+        "The diary, full of Kaylee's secrets, revealed her confrontation with Penelope.",
+        "She had discovered Penelope’s criminal past and had explicitly written that she was going to expose this to the parents of the children for whom Penelope worked as a nanny.",
+        "Through the diary, he also knew about Kaylee’s planned meeting with Penelope at the old, abandoned factory; there were no other events slated for that day.",
+        "As he arrived at her elegant residence, he marked its close proximity to the abandoned factory.",
+        "Their locations made it plausible for Penelope to have walked from her home at about the time estimated for the murder.",
+        "Penelope’s face turned pale, “Oh yes, such a tragedy…",
+        "Winston continued his questioning, “It seems like Kaylee threatened to expose your criminal past, Penelope.",
+        "Penelope failed to hide the fear flashing in her eyes.",
+        "The exposure of her criminal past could result in severe humiliation and she could lose her standing in the community.",
+        "Penelope's neighbor, who'd earlier mentioned seeing her leave the house, had also seen her with a pickaxe a few times recently around the same location.",
+        "Winston found it hard to dismiss the coincidence when considering the murder weapon was an old mining pickaxe that matched the one Penelope was seen with.",
+        "He'd confirmed that Penelope was seen leaving her house around the same time as the murder.",
+        "The weapon matched the pickaxe she'd been seen with.",
+        "And Kaylee’s diary affirmed her plan to expose Penelope—threats that must have seemed more than idle to a woman who placed such a high value on her reputation and job."
+      ],
+      "refs": {
+        "knowledge": [
+          8,
+          10,
+          13,
+          17
+        ],
+        "secrets": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          12,
+          14,
+          16,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24
+        ]
+      }
+    },
+    {
+      "name": "Francis",
+      "role": "Francis",
+      "public_statement": "The man corrected with an uneasy grin. 'No, can't say I have.' I’ve checked and the physical descriptions match mine perfectly, but I swear I wasn’t near Kaylee. I was at the abandoned factory, working on some private projects. No one else was there with me.",
+      "alibi_claim": "I was at the abandoned factory working on private projects. No one else was there with me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Reviewing the testimonies of various key persons, he found one by Jane who met a man named Frank, whose physical and behavioral description matched that of Francis.",
+        "Winston decided to pay a visit to Francis, Kaylee's husband.",
+        "My name's Francis,\" the man corrected with an uneasy grin.",
+        "An abandoned factory offered privacy, secrecy that could not be achieved in a public space.",
+        "Francis looked puzzled, \"No, can't say I have.\"",
+        "I’ve checked and the physical descriptions match yours perfectly."
+      ],
+      "secrets": [
+        "A key detail caught his eye - Kaylee loved to bully, specifically Francis's daughter, probably knew the girl was experiencing depression and anxiety, and took pleasure out of making life miserable for the kid.",
+        "Though her statement identified the man as 'Freddy', all facts pointed directly to Francis.",
+        "As the detective rolled up to the family home, out walked a middle-aged man, abruptly ending a phone conversation to greet him.",
+        "\"Ah, you must be Freddy,\" Winston queried casually.",
+        "The conversation shifted towards the troublesome relationship between Kaylee and Francis's daughter.",
+        "Francis admitted he had recently caught Kaylee in one of her cruel tirades towards his daughter.",
+        "This revelation seemed to disarm the husband, who agreed to arrange a confrontation with Kaylee.",
+        "An eccentric choice, but not entirely unreasonable to Francis, who was knowledgeable about the timings when the factory would be devoid of any workers.",
+        "Francis then revealed that he had persuaded Kaylee to meet him there."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          32,
+          36,
+          42,
+          50,
+          52
+        ],
+        "secrets": [
+          28,
+          31,
+          33,
+          34,
+          37,
+          38,
+          39,
+          41,
+          43
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Francis",
+      "description": "In his possession were two hotel registries with peculiar entries: one signed as 'Daniel Smith' on August 12th, the other as 'Bill Norman' on August 5th.",
+      "implicates": "Francis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Francis",
+      "description": "Events that were extremely out of the ordinary for the residents of the Grand Star Hotel.",
+      "implicates": "Francis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Francis",
+      "description": "\"You ever been to the Grand Star Hotel?\" Winston asked Francis.",
+      "implicates": "Francis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Francis",
+      "description": "\"But you signed the registries as 'Daniel Smith' on August 12th and 'Bill Norman' on August 5th.",
+      "implicates": "Francis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "Careful investigation further revealed that the chosen rendezvous point was an abandoned factory."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "The diary, full of Kaylee's secrets, revealed her confrontation with Penelope.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "She had discovered Penelope’s criminal past and had explicitly written that she was going to expose this to the parents of the children for whom Penelope worked as a nanny.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Through the diary, he also knew about Kaylee’s planned meeting with Penelope at the old, abandoned factory; there were no other events slated for that day.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "As he arrived at her elegant residence, he marked its close proximity to the abandoned factory.",
+      "about": "Penelope",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Their locations made it plausible for Penelope to have walked from her home at about the time estimated for the murder.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "A neighbor had even mentioned seeing Penelope leave her house around that time, which made him more suspicious.",
+      "about": "Penelope",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "\"Hello Detective,\" she offered a polite smile that didn't quite reach her eyes.",
+      "about": "Penelope",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "Penelope’s face turned pale, “Oh yes, such a tragedy…",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Kaylee was such a sweet girl…”",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Winston continued his questioning, “It seems like Kaylee threatened to expose your criminal past, Penelope.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Penelope failed to hide the fear flashing in her eyes.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Winston took in the opulent house and her genteel demeanor, recognizing the value she placed on her reputation and job as a nanny.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "The exposure of her criminal past could result in severe humiliation and she could lose her standing in the community.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Penelope's neighbor, who'd earlier mentioned seeing her leave the house, had also seen her with a pickaxe a few times recently around the same location.",
+      "about": "Penelope",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "Winston found it hard to dismiss the coincidence when considering the murder weapon was an old mining pickaxe that matched the one Penelope was seen with.",
+      "about": "Penelope",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "He'd confirmed that Penelope was seen leaving her house around the same time as the murder.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 23,
+      "text": "The weapon matched the pickaxe she'd been seen with.",
+      "about": "Penelope",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "And Kaylee’s diary affirmed her plan to expose Penelope—threats that must have seemed more than idle to a woman who placed such a high value on her reputation and job.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "A key detail caught his eye - Kaylee loved to bully, specifically Francis's daughter, probably knew the girl was experiencing depression and anxiety, and took pleasure out of making life miserable for the kid.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Reviewing the testimonies of various key persons, he found one by Jane who met a man named Frank, whose physical and behavioral description matched that of Francis.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Though her statement identified the man as 'Freddy', all facts pointed directly to Francis.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Winston decided to pay a visit to Francis, Kaylee's husband.",
+      "about": "Francis",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "As the detective rolled up to the family home, out walked a middle-aged man, abruptly ending a phone conversation to greet him.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "\"Ah, you must be Freddy,\" Winston queried casually.",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "My name's Francis,\" the man corrected with an uneasy grin.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "The conversation shifted towards the troublesome relationship between Kaylee and Francis's daughter.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "Francis admitted he had recently caught Kaylee in one of her cruel tirades towards his daughter.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "This revelation seemed to disarm the husband, who agreed to arrange a confrontation with Kaylee.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "Careful investigation further revealed that the chosen rendezvous point was an abandoned factory.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "An eccentric choice, but not entirely unreasonable to Francis, who was knowledgeable about the timings when the factory would be devoid of any workers.",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "An abandoned factory offered privacy, secrecy that could not be achieved in a public space.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Francis then revealed that he had persuaded Kaylee to meet him there.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "In his possession were two hotel registries with peculiar entries: one signed as 'Daniel Smith' on August 12th, the other as 'Bill Norman' on August 5th.",
+      "about": "Francis",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "Events that were extremely out of the ordinary for the residents of the Grand Star Hotel.",
+      "about": "Francis",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "\"You ever been to the Grand Star Hotel?\" Winston asked Francis.",
+      "about": "Francis",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "Francis looked puzzled, \"No, can't say I have.\"",
+      "about": "Francis",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "\"But you signed the registries as 'Daniel Smith' on August 12th and 'Bill Norman' on August 5th.",
+      "about": "Francis",
+      "kind": "evidence"
+    },
+    {
+      "id": 52,
+      "text": "I’ve checked and the physical descriptions match yours perfectly.",
+      "about": "Francis",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

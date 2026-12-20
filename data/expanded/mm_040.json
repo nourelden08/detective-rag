@@ -1,0 +1,372 @@
+{
+  "case_id": "mm_040",
+  "suspects_order": [
+    "Timothy",
+    "Ricky"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ivan",
+  "weapon": "snake venom",
+  "crime_scene": "city's most popular recording studio",
+  "police_report": "Inside the buzzing hubbub of the city's most popular recording studio, Ivan's death by snake venom sends shockwaves through the music realm, forcing the indomitable Detective Winston to pierce the veil of sound and silence, suspects, Timothy and Ricky, echoing in his ears. Ivan was found dead at the city's most popular recording studio; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Timothy",
+      "role": "Timothy",
+      "public_statement": "I can't believe this is happening. I was at the recording studio that day, but I had nothing to do with Ivan's death. The studio felt empty, and I saw someone had written 'Timothy and Ivan, a deadly harmony' on the wall, but that's just some sick joke someone must have made.",
+      "alibi_claim": "I was at the recording studio working on a new project. I left around noon to grab lunch and was back by 2 PM. I have no idea what happened to Ivan.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It had only been a few days, but the studio felt hauntingly empty.",
+        "He turned his gaze to the padded wall, where someone had written, \"Timothy and Ivan, a deadly harmony.\"",
+        "Back at headquarters, Winston found himself faced with Timothy in the interrogation room, a lanky lad with a laid-back demeanor of a surfing instructor.",
+        "\"You were at the recording studio on the day Ivan died, right?\""
+      ],
+      "secrets": [
+        "The coroner's report indicated Ivan's time of death aligns perfectly with when Timothy, a self-professed herpetology enthusiast with extensive knowledge of acquiring and handling venom from his exotic snakes, had been at the studio.",
+        "\"You'll have hell to pay,\" Ivan had threatened in the recording.",
+        "Clearly, Ivan was no longer a mere obstacle for Timothy, but a threat to his secret relationship that he wouldn't afford to get exposed.",
+        "I had no idea he was gonna end up... like that.\"",
+        "His jealousy was evident, as was his fear of Ivan revealing their secret relationship.",
+        "The shopkeeper, a wiry man with spectacles, recognized Timothy from a photograph.",
+        "Timothy frequented the place, purchasing his exotic snakes from here - not just for their beauty but also for the lethal venom some of them could produce.",
+        "\"They're beautiful creatures,\" the shopkeeper remarked, \"Can be really dangerous though. Timothy knows that.",
+        "He spends hours studying them and knows exactly how to handle them and their venom.\"",
+        "Ivan confronted Timothy about his affair with his girlfriend, resulting in Timothy becoming jealous.",
+        "With his advanced knowledge of venom and snakes, Timothy could have easily silenced Ivan forever.",
+        "Their eyes gleamed ominously under the warm lights, a dangerous secret they shared with their owner."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          8,
+          10
+        ],
+        "secrets": [
+          2,
+          6,
+          7,
+          12,
+          18,
+          20,
+          21,
+          22,
+          23,
+          26,
+          27,
+          29
+        ]
+      }
+    },
+    {
+      "name": "Ricky",
+      "role": "Ricky",
+      "public_statement": "I can confirm I was at the coffee shop on Main Street from 9 AM to 11 AM on the day of the incident. No one there would dispute that.",
+      "alibi_claim": "I was having a meeting with a client at the Java Junction, and I have witnesses who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Ivan was the sole possessor of such damning evidence against Ricky.",
+        "There were still layers to Ricky that needed to be peeled back."
+      ],
+      "secrets": [
+        "Ivan, Ricky's employee, had managed to record this meeting and now was using it to blackmail his boss.",
+        "Stepping inside the pet shop, Winston noted Ricky, the man who was visibly apprehensive.",
+        "He was holding onto something, something that spelled danger.",
+        "Ricky owned a venomous snake- his trusted companion.",
+        "Winston's eyes narrowed visibly, remembering Ricky's well-versed knowledge of venom extraction.",
+        "The pet shop was in his name, and the blackmail was threatening ruin, both financially and legally.",
+        "Ricky moved around the room, apparently agitated."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          54
+        ],
+        "secrets": [
+          33,
+          37,
+          38,
+          39,
+          40,
+          42,
+          48
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Timothy",
+      "description": "It was here that Winston found a recorded conversation between Ivan and Timothy, where Ivan fiercely confronted Timothy about his secret affair with Ivan's girlfriend.",
+      "implicates": "Timothy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Ricky",
+      "description": "It contained a recording of a man's voice... Ricky's voice.",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Ricky",
+      "description": "Ricky had confessed to engaging in illegal activities at the pet shop he owned during a one-on-one meeting with Ivan, an incriminating evidence towards Ricky.",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Ricky",
+      "description": "The envelope addressed to Ivan had been found amongst the many other envelopes from anonymous senders that overloaded Ricky's mail box daily.",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Ricky",
+      "description": "Instantly, Winston recalled the photograph he received from a witness, who had spotted Ricky at a passport photo shop.",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Ricky",
+      "description": "The picture showed Ricky surrounded by various props, similar to the ones he now held in his hands.",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [
+    "The buzzing audio equipment of the recording studio filled the eerie silence as Winston took in the place where Ivan's life had tragically ended."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "The buzzing audio equipment of the recording studio filled the eerie silence as Winston took in the place where Ivan's life had tragically ended.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The coroner's report indicated Ivan's time of death aligns perfectly with when Timothy, a self-professed herpetology enthusiast with extensive knowledge of acquiring and handling venom from his exotic snakes, had been at the studio.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "It had only been a few days, but the studio felt hauntingly empty.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He turned his gaze to the padded wall, where someone had written, \"Timothy and Ivan, a deadly harmony.\"",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "It was here that Winston found a recorded conversation between Ivan and Timothy, where Ivan fiercely confronted Timothy about his secret affair with Ivan's girlfriend.",
+      "about": "Timothy",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "\"You'll have hell to pay,\" Ivan had threatened in the recording.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Clearly, Ivan was no longer a mere obstacle for Timothy, but a threat to his secret relationship that he wouldn't afford to get exposed.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "Back at headquarters, Winston found himself faced with Timothy in the interrogation room, a lanky lad with a laid-back demeanor of a surfing instructor.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"You were at the recording studio on the day Ivan died, right?\"",
+      "about": "Timothy",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "I had no idea he was gonna end up... like that.\"",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"And no one else was at the studio then, I assume?\" Winston questioned calmly.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "Winston pursued, \"I heard... something about Ivan confronting you about your secret affair with his girlfriend. That'd make anyone pretty jealous.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "And then you'd be afraid Ivan would reveal your secret, right?\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "His jealousy was evident, as was his fear of Ivan revealing their secret relationship.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "The shopkeeper, a wiry man with spectacles, recognized Timothy from a photograph.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Timothy frequented the place, purchasing his exotic snakes from here - not just for their beauty but also for the lethal venom some of them could produce.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "\"They're beautiful creatures,\" the shopkeeper remarked, \"Can be really dangerous though. Timothy knows that.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "He spends hours studying them and knows exactly how to handle them and their venom.\"",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "Ivan confronted Timothy about his affair with his girlfriend, resulting in Timothy becoming jealous.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "With his advanced knowledge of venom and snakes, Timothy could have easily silenced Ivan forever.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "Their eyes gleamed ominously under the warm lights, a dangerous secret they shared with their owner.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "It contained a recording of a man's voice... Ricky's voice.",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Ricky had confessed to engaging in illegal activities at the pet shop he owned during a one-on-one meeting with Ivan, an incriminating evidence towards Ricky.",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "Ivan, Ricky's employee, had managed to record this meeting and now was using it to blackmail his boss.",
+      "about": "Ricky",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Ivan was the sole possessor of such damning evidence against Ricky.",
+      "about": "Ricky",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "The envelope addressed to Ivan had been found amongst the many other envelopes from anonymous senders that overloaded Ricky's mail box daily.",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "Stepping inside the pet shop, Winston noted Ricky, the man who was visibly apprehensive.",
+      "about": "Ricky",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "He was holding onto something, something that spelled danger.",
+      "about": "Ricky",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Ricky owned a venomous snake- his trusted companion.",
+      "about": "Ricky",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Winston's eyes narrowed visibly, remembering Ricky's well-versed knowledge of venom extraction.",
+      "about": "Ricky",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "The pet shop was in his name, and the blackmail was threatening ruin, both financially and legally.",
+      "about": "Ricky",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "Instantly, Winston recalled the photograph he received from a witness, who had spotted Ricky at a passport photo shop.",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "The picture showed Ricky surrounded by various props, similar to the ones he now held in his hands.",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "Ricky moved around the room, apparently agitated.",
+      "about": "Ricky",
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "There were still layers to Ricky that needed to be peeled back.",
+      "about": "Ricky",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

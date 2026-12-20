@@ -1,0 +1,470 @@
+{
+  "case_id": "mm_197",
+  "suspects_order": [
+    "Elizabeth",
+    "Freya"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Eleanor",
+  "weapon": "halberd",
+  "crime_scene": "wrestling world",
+  "police_report": "In the grim underbelly of the wrestling world, Eleanor meets her shocking end by a halberd, leaving Detective Winston to untangle a web of deception spun by Elizabeth and Freya. Eleanor was found dead at the wrestling world; the weapon was halberd.",
+  "suspects": [
+    {
+      "name": "Elizabeth",
+      "role": "Elizabeth, the director of the local play",
+      "public_statement": "I understand she was the star of the play, and a major reason for tickets in the first place. Yes, she was... But it wasn't just that. She was brilliant — an excellent performer. It stays right here inside the theatre.",
+      "alibi_claim": "I was supervising rehearsals with the combat props inside the theatre. My assistant mentioned my long showers, but my phone is waterproof and I use it during them.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston rubbed a thumb over the worn leather seam of his notebook, giving the cordial nod to Elizabeth, the director of a local play, glancing at pictures of the stage where Eleanor has spent her last moments.",
+        "\"I understand she was the star of the play, and a major reason for tickets in the first place.\"",
+        "Elizabeth confirmed, looking around, seeming slightly uncomfortable. \"Yes, she was... But it wasn't just that.",
+        "She was brilliant — an excellent performer.",
+        "Elizabeth nodded. \"Yes. It's part of the play, used in some of the combat scenes. We rehearse with it frequently.\"",
+        "Winston continued, \"And I presume you supervise these rehearsals?",
+        "Therefore, you would know where it is stored?\"",
+        "Elizabeth confirmed, adding, \"It stays right here inside the theatre.",
+        "I have keys to all the rooms, it's part of my job as a director.\"",
+        "Elizabeth's assistant entered the conversation momentarily, stating offhand, \"Elizabeth's phone is always a bit damp after her showers, which tend to last for an exceptionally long time.\"",
+        "Her reply was simply a shrug, \"Yes, why not? It's got a waterproof case.",
+        "Might as well use it, and who doesn't like a bit of music while they bathe?\"",
+        "She does take rather long showers, indeed.\""
+      ],
+      "secrets": [
+        "\"Elizabeth,\" Winston began, \"I recently learned that Eleanor had been offered a role by another director.",
+        "Did she mention this to you?\"",
+        "\"Yes, she mentioned it,\" Elizabeth replied, with a measured tone.",
+        "\"But I thought she realized what she meant to our team here.\"",
+        "Gonna be tough to fill her shoes.\"",
+        "Back to Elizabeth, Winston moved on, \"I understand you discovered Eleanor was having an affair with your husband?\"",
+        "Elizabeth hesitated, cleared her throat, before responding, \"Yes... It’s true.\"",
+        "Gritting her teeth, Elizabeth admitted, \"She was cruel — she even mocked me. Called me a joke.\""
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          22,
+          23,
+          25
+        ],
+        "secrets": [
+          2,
+          3,
+          4,
+          5,
+          10,
+          26,
+          27,
+          29
+        ]
+      }
+    },
+    {
+      "name": "Freya",
+      "role": "Freya",
+      "public_statement": "I have no idea what you're talking about, Winston. I was at the square for Eleanor's wrestling match, but I left right after an argument. I don't know why you'd think I'd do something like that.",
+      "alibi_claim": "I was at the square during the weekend market, watching Eleanor's wrestling match. I left immediately after a disagreement and was seen by several people.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She had once confided in Winston about Freya's illegal historical artifact transactions, and how she had personally invited Freya to her wrestling match out of concern for her.",
+        "His investigations had led him to the name: Freya, an ex-wife Eleanor once confided about.",
+        "During their earlier encounters, Freya had spoken about her training in combat with medieval weapons, which had played a role in her fascination for these historical artifacts.",
+        "Before leaving, Winston confirmed, “By the way, you do remember Eleanor’s wrestling match in the square, during the weekend market right?",
+        "The one she invited you to?",
+        "“I don’t know what you’re talking about, Winston.",
+        "I left the ring immediately after the argument as so many witnessed it.",
+        "With these insightful revelations, tackling this mystery had become a tad bit simpler for Winston."
+      ],
+      "secrets": [
+        "Freya, who had declared bankruptcy last month, had been loaned money by Eleanor to help fuel her obsession with historical artifacts.",
+        "Eleanor had been uneasy about this, always threatening to expose Freya if she did not repay her substantial debt.",
+        "It was here that Freya had been seen by multiple people.",
+        "Making his way towards Freya’s dwelling, Winston saw her handling a curious object - a halberd, diligently cleaning and oiling it - a ritual she carried out every fortnight with all the aplomb of someone used to handling these weapons.",
+        "“I was just cleaning my collection. Interested in medieval weapons?”",
+        "“You must be getting some good deals on these artifacts, Freya, especially in consideration of your bankruptcy last month.” Winston casually commented.",
+        "The bankruptcy, it’s all in the past” Freya defensively replied.",
+        "Sure, we had our differences, especially about the money she loaned me and the threats to expose my artifact transactions. But…”"
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          39,
+          41,
+          52,
+          53,
+          56,
+          57,
+          60
+        ],
+        "secrets": [
+          35,
+          36,
+          38,
+          40,
+          46,
+          49,
+          51,
+          58
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Elizabeth",
+      "description": "The detective gestured toward the halberd prop resting conspicuously in a stand nearby.",
+      "implicates": "Elizabeth",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Elizabeth",
+      "description": "\"I believe this was a prop in your production?\"",
+      "implicates": "Elizabeth",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Elizabeth",
+      "description": "Winston simply hummed in response, casually glancing towards the assistant who confirmed, \"I've heard the water running a number of times for the full duration of those long showers.",
+      "implicates": "Elizabeth",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Freya",
+      "description": "Winston nodded, eyeing her carefully maintained collection of historical artifacts.",
+      "implicates": "Freya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Freya",
+      "description": "He couldn’t help but notice the halberd in her collection that matched the one found at the crime scene.",
+      "implicates": "Freya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Freya",
+      "description": "I recall hearing about some sort of argument that took place shortly before her death.”",
+      "implicates": "Freya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "Winston had seen many crime scenes in his day, but Eleanor’s murder was an intriguing case—a wrestling ring and a halberd.",
+    "Eleanor had been his pal, a local wrestling enthusiast, and her death had shaken him.",
+    "Eleanor's wrestling match, which was held in the public square and coincided with the weekend market, had attracted a large crowd."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the grim underbelly of the wrestling world, Eleanor meets her shocking end by a halberd, leaving Detective Winston to untangle a web of deception spun by Elizabeth and Freya.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 1,
+      "text": "Winston rubbed a thumb over the worn leather seam of his notebook, giving the cordial nod to Elizabeth, the director of a local play, glancing at pictures of the stage where Eleanor has spent her last moments.",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "\"Elizabeth,\" Winston began, \"I recently learned that Eleanor had been offered a role by another director.",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Did she mention this to you?\"",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "\"Yes, she mentioned it,\" Elizabeth replied, with a measured tone.",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "\"But I thought she realized what she meant to our team here.\"",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "\"I understand she was the star of the play, and a major reason for tickets in the first place.\"",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Elizabeth confirmed, looking around, seeming slightly uncomfortable. \"Yes, she was... But it wasn't just that.",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "She was brilliant — an excellent performer.",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Gonna be tough to fill her shoes.\"",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "The detective gestured toward the halberd prop resting conspicuously in a stand nearby.",
+      "about": "Elizabeth",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "\"I believe this was a prop in your production?\"",
+      "about": "Elizabeth",
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "Elizabeth nodded. \"Yes. It's part of the play, used in some of the combat scenes. We rehearse with it frequently.\"",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Winston continued, \"And I presume you supervise these rehearsals?",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Therefore, you would know where it is stored?\"",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Elizabeth confirmed, adding, \"It stays right here inside the theatre.",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "I have keys to all the rooms, it's part of my job as a director.\"",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Elizabeth's assistant entered the conversation momentarily, stating offhand, \"Elizabeth's phone is always a bit damp after her showers, which tend to last for an exceptionally long time.\"",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Her reply was simply a shrug, \"Yes, why not? It's got a waterproof case.",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Might as well use it, and who doesn't like a bit of music while they bathe?\"",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Winston simply hummed in response, casually glancing towards the assistant who confirmed, \"I've heard the water running a number of times for the full duration of those long showers.",
+      "about": "Elizabeth",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "She does take rather long showers, indeed.\"",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Back to Elizabeth, Winston moved on, \"I understand you discovered Eleanor was having an affair with your husband?\"",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Elizabeth hesitated, cleared her throat, before responding, \"Yes... It’s true.\"",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Gritting her teeth, Elizabeth admitted, \"She was cruel — she even mocked me. Called me a joke.\"",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Winston had seen many crime scenes in his day, but Eleanor’s murder was an intriguing case—a wrestling ring and a halberd.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Eleanor had been his pal, a local wrestling enthusiast, and her death had shaken him.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "She had once confided in Winston about Freya's illegal historical artifact transactions, and how she had personally invited Freya to her wrestling match out of concern for her.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Freya, who had declared bankruptcy last month, had been loaned money by Eleanor to help fuel her obsession with historical artifacts.",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "Eleanor had been uneasy about this, always threatening to expose Freya if she did not repay her substantial debt.",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "Eleanor's wrestling match, which was held in the public square and coincided with the weekend market, had attracted a large crowd.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "It was here that Freya had been seen by multiple people.",
+      "about": "Freya",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "His investigations had led him to the name: Freya, an ex-wife Eleanor once confided about.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Making his way towards Freya’s dwelling, Winston saw her handling a curious object - a halberd, diligently cleaning and oiling it - a ritual she carried out every fortnight with all the aplomb of someone used to handling these weapons.",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "During their earlier encounters, Freya had spoken about her training in combat with medieval weapons, which had played a role in her fascination for these historical artifacts.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "“I was just cleaning my collection. Interested in medieval weapons?”",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "Winston nodded, eyeing her carefully maintained collection of historical artifacts.",
+      "about": "Freya",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "He couldn’t help but notice the halberd in her collection that matched the one found at the crime scene.",
+      "about": "Freya",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "“You must be getting some good deals on these artifacts, Freya, especially in consideration of your bankruptcy last month.” Winston casually commented.",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "The bankruptcy, it’s all in the past” Freya defensively replied.",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Before leaving, Winston confirmed, “By the way, you do remember Eleanor’s wrestling match in the square, during the weekend market right?",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "The one she invited you to?",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "I recall hearing about some sort of argument that took place shortly before her death.”",
+      "about": "Freya",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "“I don’t know what you’re talking about, Winston.",
+      "about": "Freya",
+      "kind": "alibi"
+    },
+    {
+      "id": 57,
+      "text": "I left the ring immediately after the argument as so many witnessed it.",
+      "about": "Freya",
+      "kind": "alibi"
+    },
+    {
+      "id": 58,
+      "text": "Sure, we had our differences, especially about the money she loaned me and the threats to expose my artifact transactions. But…”",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "With these insightful revelations, tackling this mystery had become a tad bit simpler for Winston.",
+      "about": "Freya",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

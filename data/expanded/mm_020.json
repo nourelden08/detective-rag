@@ -1,0 +1,431 @@
+{
+  "case_id": "mm_020",
+  "suspects_order": [
+    "Ervin",
+    "Andrew"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Otis",
+  "weapon": "grenade",
+  "crime_scene": "deserted hockey rink",
+  "police_report": "In the cold echo of a deserted hockey rink, Otis was found dead from a grenade explosion, and now Detective Winston must decipher the clues, suspecting Ervin and Andrew are somehow involved. Otis was found dead at the deserted hockey rink; the weapon was grenade.",
+  "suspects": [
+    {
+      "name": "Ervin",
+      "role": "Ervin",
+      "public_statement": "The strangest thing happened a few days ago. I was at the hockey game, as usual, just enjoying the camaraderie and the game. It's hard to believe something like that could happen at such a fun event.",
+      "alibi_claim": "I was at the local hockey rink, supporting my team, and I haven't left the area since then. I was with a few friends, but they can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Detective Winston sat on the chilly bleachers of the local hockey rink, a place as familiar to him as it was to Ervin, the mild-mannered Rabbi who had never missed a game.",
+        "Otis had been killed during a game, a seemingly jovial event turned nightmarish by the unexpected detonation of a grenade.",
+        "Taking his eyes off the crime scene momentarily, he scanned his surroundings and spotted his next person of interest: Ervin, a massive hockey fan, and a staunch supporter of their local team.",
+        "His presence at the game had been expected, as his dedicated attendance was part of the everyday routine.",
+        "Not missing his beat, Winston approached Rabbi Ervin, who was still in deep shock at the loss of a fellow spectator and friend, “Rabbi Ervin?”",
+        "Winston let the confession sink in before shifting the subject subtly.",
+        "\"I heard you were in the military?\"",
+        "\"Yes, I am a former military officer.",
+        "\"But the old life stays with you in ways you wouldn't expect."
+      ],
+      "secrets": [
+        "Some of the spectators had mentioned Ervin stepping out of the stadium briefly, interestingly around the same time Otis was killed.",
+        "Otis came to me and told me he was planning to go to the authorities.",
+        "He knew something was off, dangerous even.",
+        "He mentioned your name, Ervin, and something about another life before the synagogue…”",
+        "Ervin was quiet, his gaze distant but thoughtful. \"Yes, Otis did confront me.",
+        "He saw, Detective, he saw me committing the crime which I've regretted every day since,\" Ervin confessed.",
+        "Had a special training in demolitions you see, before I found my calling in religion.\"",
+        "I even got grenades in there. Nothing active, of course.",
+        "Winston excused himself, leaving Ervin to mourn at the crash of their sanctuary of play turned battleground."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          28,
+          29,
+          30,
+          32,
+          43,
+          44,
+          46,
+          50
+        ],
+        "secrets": [
+          31,
+          36,
+          37,
+          39,
+          40,
+          42,
+          47,
+          52,
+          54
+        ]
+      }
+    },
+    {
+      "name": "Andrew",
+      "role": "Andrew",
+      "public_statement": "I was out on a solo hike in the mountains near Otis's cabin. I was helping a hiker who was stranded due to a sudden storm. I don't like to hang out after work, so I was just focused on getting back safely.",
+      "alibi_claim": "I was in the mountains near Otis's cabin, helping a hiker who was stranded due to a sudden storm. I was just trying to get back safely after my solo hike.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston's only lead was Andrew, who was an old military pal of Otis.",
+        "Winston heard that Andrew had recently switched his career to become a solo hiking guide.",
+        "Indeed, a remarkable part of his solo hikes was his ability to help hikers they came across on the way overcome environmental dangers—a way of applying his skills acquired from his military service.",
+        "It was an unusual practice in the industry but allowed due to his military expertise in bomb disposal—an odd career choice for a man of such skills.",
+        "Chills ran down his spine as he remembered a recent break-in at a military base.",
+        "\"I see you have explosives mixed with your hiking guide supplies,” Winston said, trying to evoke a reaction.",
+        "Andrew replied calmly, “Those are just for emergencies.”",
+        "Listening to Andrew, Winston remembered that Otis had been friendly with him.",
+        "Otis was always open with Andrew about his daily habits, even shared his calendar with him."
+      ],
+      "secrets": [
+        "Winston drove to the outskirts of the town, where Andrew lived in a remote cabin.",
+        "Rumor had it that he uses his military skills to help strangers on the trails overcome environmental dangers—detonating falling rocks, perhaps?",
+        "Andrew was the only person who knew Otis would be alone at the hockey rink that evening."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          8,
+          9,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "secrets": [
+          10,
+          12,
+          20
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the cold echo of a deserted hockey rink, Otis was found dead from a grenade explosion, and now Detective Winston must decipher the clues, suspecting Ervin and Andrew are somehow involved.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "The crime scene at the hockey rink was empty, both at the time of the murder and throughout the investigation.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Andrew",
+      "description": "Once in the cabin, Winston noticed several hiking supplies meticulously arranged.",
+      "implicates": "Andrew",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Andrew",
+      "description": "He inspected them and found, hidden strategically among the normal hiking necessities—food, water, emergency kit—were several small explosives.",
+      "implicates": "Andrew",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Ervin",
+      "description": "The rink was still splattered with telltale signs of the merciless violence that had taken place there.",
+      "implicates": "Ervin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Ervin",
+      "description": "He saw me moving some funds around.",
+      "implicates": "Ervin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Ervin",
+      "description": "I've got a collection of war memorabilia back home. host some of my friends over sometimes, they marvel at these artifacts.",
+      "implicates": "Ervin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Ervin",
+      "description": "They tend to catch the eye.”",
+      "implicates": "Ervin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    }
+  ],
+  "case_notes": [
+    "Otis, the victim, would most definitely be missed.",
+    "His usual vibrant energy that filled the hockey rink was replaced by cold, solemn silence."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the cold echo of a deserted hockey rink, Otis was found dead from a grenade explosion, and now Detective Winston must decipher the clues, suspecting Ervin and Andrew are somehow involved.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Otis, the victim, would most definitely be missed.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "His usual vibrant energy that filled the hockey rink was replaced by cold, solemn silence.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The crime scene at the hockey rink was empty, both at the time of the murder and throughout the investigation.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "Winston's only lead was Andrew, who was an old military pal of Otis.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Winston heard that Andrew had recently switched his career to become a solo hiking guide.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Indeed, a remarkable part of his solo hikes was his ability to help hikers they came across on the way overcome environmental dangers—a way of applying his skills acquired from his military service.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "It was an unusual practice in the industry but allowed due to his military expertise in bomb disposal—an odd career choice for a man of such skills.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Winston drove to the outskirts of the town, where Andrew lived in a remote cabin.",
+      "about": "Andrew",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Rumor had it that he uses his military skills to help strangers on the trails overcome environmental dangers—detonating falling rocks, perhaps?",
+      "about": "Andrew",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Once in the cabin, Winston noticed several hiking supplies meticulously arranged.",
+      "about": "Andrew",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "He inspected them and found, hidden strategically among the normal hiking necessities—food, water, emergency kit—were several small explosives.",
+      "about": "Andrew",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Chills ran down his spine as he remembered a recent break-in at a military base.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"I see you have explosives mixed with your hiking guide supplies,” Winston said, trying to evoke a reaction.",
+      "about": "Andrew",
+      "kind": "alibi"
+    },
+    {
+      "id": 17,
+      "text": "Andrew replied calmly, “Those are just for emergencies.”",
+      "about": "Andrew",
+      "kind": "alibi"
+    },
+    {
+      "id": 18,
+      "text": "Listening to Andrew, Winston remembered that Otis had been friendly with him.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Otis was always open with Andrew about his daily habits, even shared his calendar with him.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Andrew was the only person who knew Otis would be alone at the hockey rink that evening.",
+      "about": "Andrew",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "Detective Winston sat on the chilly bleachers of the local hockey rink, a place as familiar to him as it was to Ervin, the mild-mannered Rabbi who had never missed a game.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "The rink was still splattered with telltale signs of the merciless violence that had taken place there.",
+      "about": "Ervin",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Otis had been killed during a game, a seemingly jovial event turned nightmarish by the unexpected detonation of a grenade.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Taking his eyes off the crime scene momentarily, he scanned his surroundings and spotted his next person of interest: Ervin, a massive hockey fan, and a staunch supporter of their local team.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "His presence at the game had been expected, as his dedicated attendance was part of the everyday routine.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Some of the spectators had mentioned Ervin stepping out of the stadium briefly, interestingly around the same time Otis was killed.",
+      "about": "Ervin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "Not missing his beat, Winston approached Rabbi Ervin, who was still in deep shock at the loss of a fellow spectator and friend, “Rabbi Ervin?”",
+      "about": "Ervin",
+      "kind": "alibi"
+    },
+    {
+      "id": 36,
+      "text": "Otis came to me and told me he was planning to go to the authorities.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "He knew something was off, dangerous even.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "He mentioned your name, Ervin, and something about another life before the synagogue…”",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Ervin was quiet, his gaze distant but thoughtful. \"Yes, Otis did confront me.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "He saw me moving some funds around.",
+      "about": "Ervin",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "He saw, Detective, he saw me committing the crime which I've regretted every day since,\" Ervin confessed.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Winston let the confession sink in before shifting the subject subtly.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"I heard you were in the military?\"",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"Yes, I am a former military officer.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Had a special training in demolitions you see, before I found my calling in religion.\"",
+      "about": "Ervin",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "\"But the old life stays with you in ways you wouldn't expect.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "I've got a collection of war memorabilia back home. host some of my friends over sometimes, they marvel at these artifacts.",
+      "about": "Ervin",
+      "kind": "evidence"
+    },
+    {
+      "id": 52,
+      "text": "I even got grenades in there. Nothing active, of course.",
+      "about": "Ervin",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "They tend to catch the eye.”",
+      "about": "Ervin",
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "Winston excused himself, leaving Ervin to mourn at the crash of their sanctuary of play turned battleground.",
+      "about": "Ervin",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,301 @@
+{
+  "case_id": "mm_170",
+  "suspects_order": [
+    "Hailey",
+    "Angela"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Derek",
+  "weapon": "harpoon",
+  "crime_scene": "synagogue",
+  "police_report": "In the hallowed silence of a synagogue, a shocking murder unfolds as Derek is impaled by a harpoon, leaving Detective Winston with two unlikely suspects – Hailey and Angela. Derek was found dead at the synagogue; the weapon was harpoon.",
+  "suspects": [
+    {
+      "name": "Hailey",
+      "role": "Hailey",
+      "public_statement": "I was at the harbor that night, helping out with the fishing lines. I was just going about my usual routine, tying knots and working with the crew. I can’t believe this is happening.",
+      "alibi_claim": "I was at the harbor, assisting with the fishing operations. I can provide witnesses from the crew who can verify my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He was headed towards the city's harbor, lost in the stories that swirled around Hailey, an employee on one of the many fishing vessels and a known member of a local gang.",
+        "His eyes were drawn to Hailey, who stood out from the rest of the crew.",
+        "A young woman in an industry largely dominated by men.",
+        "She was hauling heavy sacks of fishing lines with ease, her above-average strength clear.",
+        "As she deftly tied the ends of the ropes into complex knots, her knowledge and skill were evident.",
+        "Turning towards him, her sleeve momentarily pulled up, revealing a bold gang tattoo.",
+        "She was known amongst her 'family' as 'sister', Winston remembered.",
+        "There was talk of knots and ropes, and the way she skillfully maneuvered them, a testament to her knowledge and experience.",
+        "The strong bond she held with her gang was clear.",
+        "Derek's life was an open book - his synagogue schedule, insightful thoughts, and opinions all laid bare on his public profile.",
+        "That synagogue, regularly attended by devout Jews like Derek, seemed oddly serene in the surreal evening glow."
+      ],
+      "secrets": [
+        "\"That's what they call me,\" she barked back.",
+        "But, her love for her 'family' wasn't just talk.",
+        "Her fierce effort to maintain her gang's reputation was evident.",
+        "A devout Jew, and a controversial figure due to his blatant disrespect towards Hailey’s gang in his public speeches.",
+        "\"Your ship has harpoon, doesn't it?”",
+        "Winston attempted to change the subject, pointing towards a gleaming pile of equipment on the far side of the deck.",
+        "\"All the vessels here have them,\" Hailey answered, dropping her carefree façade for a moment.",
+        "But he could not ignore the threads weaving together in his mind, especially considering Hailey's knowledge of ropes and knots."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          12,
+          13,
+          20,
+          26
+        ],
+        "secrets": [
+          10,
+          14,
+          15,
+          19,
+          22,
+          23,
+          24,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Angela",
+      "role": "Angela",
+      "public_statement": "I was at the community center helping with a charity event when Derek was found. I can provide witnesses.",
+      "alibi_claim": "I was at the community center from 2 PM to 5 PM, helping with the annual charity event. I can give you the names of several people who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He was about to meet with Angela, a respected member of the local Jewish community and, somewhat surprisingly, a grandmother who had briefly been to jail.",
+        "\"Detective Winston,\" she said extending a hand as he entered, the worry lines on her face making her warm smile all the more prominent."
+      ],
+      "secrets": [
+        "From his pocket, he produced a key, a symbol given only to trusted members of the synagogue, such as Angela, and stepped inside the grand synagogue.",
+        "After walking through various hallways, Winston used his trusted member key to access a small, private room where Angela led him.",
+        "Derek confronted me accusing me of betraying him, and told me he was going to tell everyone.\"",
+        "Derek had found hard evidence of Angela betting against him in the local fishing competition--a serious matter in the coastal community."
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          35
+        ],
+        "secrets": [
+          34,
+          36,
+          38,
+          40
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Angela",
+      "description": "Her physical assaulting of a school bully, who she had been seen confronting, had certainly caused a stir in the neighborhood.",
+      "implicates": "Angela",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Angela",
+      "description": "Apparently, the bully had been tormenting her son for quite some time, and Angela had chosen to take matters into her own hands, leading to a charge and small stint in jail.",
+      "implicates": "Angela",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Angela",
+      "description": "But for now, he hoped that the clues he had gathered would bring him a step closer to solving the puzzle of Derek's mysterious death.",
+      "implicates": "Angela",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "He was headed towards the city's harbor, lost in the stories that swirled around Hailey, an employee on one of the many fishing vessels and a known member of a local gang.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "His eyes were drawn to Hailey, who stood out from the rest of the crew.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "A young woman in an industry largely dominated by men.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "She was hauling heavy sacks of fishing lines with ease, her above-average strength clear.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "As she deftly tied the ends of the ropes into complex knots, her knowledge and skill were evident.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Turning towards him, her sleeve momentarily pulled up, revealing a bold gang tattoo.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"That's what they call me,\" she barked back.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "She was known amongst her 'family' as 'sister', Winston remembered.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "There was talk of knots and ropes, and the way she skillfully maneuvered them, a testament to her knowledge and experience.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "The strong bond she held with her gang was clear.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "But, her love for her 'family' wasn't just talk.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Her fierce effort to maintain her gang's reputation was evident.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "A devout Jew, and a controversial figure due to his blatant disrespect towards Hailey’s gang in his public speeches.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Derek's life was an open book - his synagogue schedule, insightful thoughts, and opinions all laid bare on his public profile.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Your ship has harpoon, doesn't it?”",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Winston attempted to change the subject, pointing towards a gleaming pile of equipment on the far side of the deck.",
+      "about": "Hailey",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "\"All the vessels here have them,\" Hailey answered, dropping her carefree façade for a moment.",
+      "about": "Hailey",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "That synagogue, regularly attended by devout Jews like Derek, seemed oddly serene in the surreal evening glow.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "But he could not ignore the threads weaving together in his mind, especially considering Hailey's knowledge of ropes and knots.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "He was about to meet with Angela, a respected member of the local Jewish community and, somewhat surprisingly, a grandmother who had briefly been to jail.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Her physical assaulting of a school bully, who she had been seen confronting, had certainly caused a stir in the neighborhood.",
+      "about": "Angela",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Apparently, the bully had been tormenting her son for quite some time, and Angela had chosen to take matters into her own hands, leading to a charge and small stint in jail.",
+      "about": "Angela",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "From his pocket, he produced a key, a symbol given only to trusted members of the synagogue, such as Angela, and stepped inside the grand synagogue.",
+      "about": "Angela",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "\"Detective Winston,\" she said extending a hand as he entered, the worry lines on her face making her warm smile all the more prominent.",
+      "about": "Angela",
+      "kind": "alibi"
+    },
+    {
+      "id": 36,
+      "text": "After walking through various hallways, Winston used his trusted member key to access a small, private room where Angela led him.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "Derek confronted me accusing me of betraying him, and told me he was going to tell everyone.\"",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Derek had found hard evidence of Angela betting against him in the local fishing competition--a serious matter in the coastal community.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "But for now, he hoped that the clues he had gathered would bring him a step closer to solving the puzzle of Derek's mysterious death.",
+      "about": "Angela",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

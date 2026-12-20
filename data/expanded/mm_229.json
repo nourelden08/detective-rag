@@ -1,0 +1,391 @@
+{
+  "case_id": "mm_229",
+  "suspects_order": [
+    "Lucy",
+    "Jacqueline"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Tommy",
+  "weapon": "shiv",
+  "crime_scene": "local fitness center",
+  "police_report": "In the high-intensity world of a local fitness center, Tommy's exercise regime is abruptly terminated by a lethal shiv; now it's up to the grizzled Detective Winston to break through the sweat and secrets as he hones in on two prime suspects, Lucy and Jacqueline. Tommy was found dead at the local fitness center; the weapon was shiv.",
+  "suspects": [
+    {
+      "name": "Lucy",
+      "role": "Lucy",
+      "public_statement": "I was in my studio, painting, when I received the call about Tommy. I was shocked and agitated, but I didn't do anything to hurt him.",
+      "alibi_claim": "I was working on a new painting, my hands were covered in red paint from the session I had just finished. I went to wash them right away.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Lucy, agitated, standing in the doorway of her paint splattered studio, her hands dripping with her much-loved shade of red from the recent session of painting.",
+        "Something about the way she plunged her hands into the sink, washing away the red stains seemed unnerving.",
+        "There was guilt in her eyes as she admitted about the strange turn of events where she mistakenly sent that anonymous letter to Tommy revealing her own secret.",
+        "The paradox of the individual both skilled with the art of dance and a deadly weapon was a perplexing sight.",
+        "Lucy had confessed that each painting was born from her deep-seated emotions."
+      ],
+      "secrets": [
+        "Running his hands through his greying hair, he pulled out the anonymous letter that had arrived at Tommy's place, revealing Lucy's undisclosed secret.",
+        "He remembered how Tommy had been using it as a means of blackmail against Lucy - greedy beast he was.",
+        "Tommy had demanded a large sum to hush about Lucy's secret.",
+        "A sum that Lucy, an aspiring dancer barely affording her paint-filled pastime, couldn't possibly conjure.",
+        "Lucy was visibly shaken at Tommy's demands.",
+        "She was cornered with no other way out.",
+        "The mere thought of her secret getting exposed was enough to bring an end to her fledgling dancing career.",
+        "Her movements were enchanting and the shiv she used was not merely a prop, but an essential part of her performance."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          12,
+          15,
+          18
+        ],
+        "secrets": [
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          14
+        ]
+      }
+    },
+    {
+      "name": "Jacqueline",
+      "role": "Jacqueline",
+      "public_statement": "I was at the gym that day, just like every other day. I was on the rowing machine, maintaining my routine. People don't change, detective.",
+      "alibi_claim": "I was at the gym from 3 PM to 5 PM, working out as usual. I was there alone, and the gym staff can verify my presence.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "However, whoever was responsible was not the type to make petty mistakes.",
+        "Jacqueline - a nicely aged woman, apparently physically fit and capable – was a regular at the gym.",
+        "She trained there every day without fail.",
+        "That day she was pulling off a routine on a rowing machine with a synchronicity one could compare to a clock tick.",
+        "Tommy was known for riling up others, though nothing harmful ever really seemed to come of it. Until now.",
+        "The talk around town was that Jacqueline had served time for 15 years nearly two decades ago.",
+        "\"When I was younger I made some bad choices. I've paid for them.",
+        "We all have a past and mine happens to be a bit darker than others.\"",
+        "\"And Tommy,\" Jacqueline paused, searching Winston's face, \"He was just like me, just on the other side of the fence.",
+        "Got too comfortable and careless, people like Tommy have a way of doing that.\"",
+        "She went back to her rowing routine without missing a beat, her eyes now fixed on the TV that was flashing Tommy's controversial speeches on a news channel.",
+        "He came across Jacqueline plenty of times, she was a regular - like an everyday murmur with a well-timed routine."
+      ],
+      "secrets": [
+        "He was often the subject of public discourse, none more vocal than Jacqueline in her opposition to his ideas.",
+        "Jacqueline was next on his visit list.",
+        "A regular protester at Tommy's rallies, her public denouncements of his political stances were well known.",
+        "And since the murder had occurred during her workout, it would make sense to hear from her.",
+        "Interestingly, she'd also studied various forms of self-defense while in prison, and since her release, she had made herself a bastion of physical and mental fortitude."
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          31,
+          32,
+          33,
+          39,
+          40,
+          43,
+          44,
+          45,
+          46,
+          49,
+          51
+        ],
+        "secrets": [
+          23,
+          28,
+          29,
+          30,
+          41
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston stared at the crime scene photos spread across his desk, the grim reality of Tommy's demise forever imprinted on photographic paper.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Winston remembered walking past her easel with an unfinished painting of dismembered body parts, oddly shaded with her favored tone of red.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Jacqueline",
+      "description": "The forensic team gave him the breakdown, a shiv.",
+      "implicates": "Jacqueline",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Jacqueline",
+      "description": "\"Do you remember seeing or hearing anything unusual?\" Winston asked.",
+      "implicates": "Jacqueline",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    }
+  ],
+  "case_notes": [
+    "In the high-intensity world of a local fitness center, Tommy's exercise regime is abruptly terminated by a lethal shiv; now it's up to the grizzled Detective Winston to break through the sweat and secrets as he hones in on two prime suspects, Lucy and Jacqueline.",
+    "The strange assortment of her paintings didn’t go unnoticed either.",
+    "Winston considered the crime scene: a fitness center.",
+    "Tommy was certainly physically fit, and recently had become quite popular among locals due to his polarizing political views."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the high-intensity world of a local fitness center, Tommy's exercise regime is abruptly terminated by a lethal shiv; now it's up to the grizzled Detective Winston to break through the sweat and secrets as he hones in on two prime suspects, Lucy and Jacqueline.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston stared at the crime scene photos spread across his desk, the grim reality of Tommy's demise forever imprinted on photographic paper.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Running his hands through his greying hair, he pulled out the anonymous letter that had arrived at Tommy's place, revealing Lucy's undisclosed secret.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "He remembered how Tommy had been using it as a means of blackmail against Lucy - greedy beast he was.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Tommy had demanded a large sum to hush about Lucy's secret.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "A sum that Lucy, an aspiring dancer barely affording her paint-filled pastime, couldn't possibly conjure.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Lucy, agitated, standing in the doorway of her paint splattered studio, her hands dripping with her much-loved shade of red from the recent session of painting.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Something about the way she plunged her hands into the sink, washing away the red stains seemed unnerving.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Lucy was visibly shaken at Tommy's demands.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "She was cornered with no other way out.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "The mere thought of her secret getting exposed was enough to bring an end to her fledgling dancing career.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "There was guilt in her eyes as she admitted about the strange turn of events where she mistakenly sent that anonymous letter to Tommy revealing her own secret.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Her movements were enchanting and the shiv she used was not merely a prop, but an essential part of her performance.",
+      "about": "Lucy",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "The paradox of the individual both skilled with the art of dance and a deadly weapon was a perplexing sight.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "The strange assortment of her paintings didn’t go unnoticed either.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Winston remembered walking past her easel with an unfinished painting of dismembered body parts, oddly shaded with her favored tone of red.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Lucy had confessed that each painting was born from her deep-seated emotions.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Winston considered the crime scene: a fitness center.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "An unlikely place for Tommy to meet his end - on a treadmill no less.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "Tommy was certainly physically fit, and recently had become quite popular among locals due to his polarizing political views.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "He was often the subject of public discourse, none more vocal than Jacqueline in her opposition to his ideas.",
+      "about": "Jacqueline",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "The forensic team gave him the breakdown, a shiv.",
+      "about": "Jacqueline",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "However, whoever was responsible was not the type to make petty mistakes.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Jacqueline was next on his visit list.",
+      "about": "Jacqueline",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "A regular protester at Tommy's rallies, her public denouncements of his political stances were well known.",
+      "about": "Jacqueline",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "And since the murder had occurred during her workout, it would make sense to hear from her.",
+      "about": "Jacqueline",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Jacqueline - a nicely aged woman, apparently physically fit and capable – was a regular at the gym.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "She trained there every day without fail.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "That day she was pulling off a routine on a rowing machine with a synchronicity one could compare to a clock tick.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"Do you remember seeing or hearing anything unusual?\" Winston asked.",
+      "about": "Jacqueline",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Tommy was known for riling up others, though nothing harmful ever really seemed to come of it. Until now.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "The talk around town was that Jacqueline had served time for 15 years nearly two decades ago.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Interestingly, she'd also studied various forms of self-defense while in prison, and since her release, she had made herself a bastion of physical and mental fortitude.",
+      "about": "Jacqueline",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "\"When I was younger I made some bad choices. I've paid for them.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "We all have a past and mine happens to be a bit darker than others.\"",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"And Tommy,\" Jacqueline paused, searching Winston's face, \"He was just like me, just on the other side of the fence.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Got too comfortable and careless, people like Tommy have a way of doing that.\"",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "She went back to her rowing routine without missing a beat, her eyes now fixed on the TV that was flashing Tommy's controversial speeches on a news channel.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "He came across Jacqueline plenty of times, she was a regular - like an everyday murmur with a well-timed routine.",
+      "about": "Jacqueline",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

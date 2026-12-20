@@ -1,0 +1,343 @@
+{
+  "case_id": "mm_168",
+  "suspects_order": [
+    "Troy",
+    "Bethany"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ana",
+  "weapon": "grenade",
+  "crime_scene": "unknown",
+  "police_report": "When a friendly game of paintball turns fatal with the shocking grenade murder of Ana, seasoned Detective Winston sets out to uncover the hidden truths that lie behind the friendly faces of Troy and Bethany.",
+  "suspects": [
+    {
+      "name": "Troy",
+      "role": "Troy",
+      "public_statement": "Can I help you, officer?",
+      "alibi_claim": "I was at the church most of the afternoon, helping with the community outreach program. She was the head, I guess you can say - the ultimate authority in our community.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston knew that Troy had been a missionary in war-torn areas, potentially having rich network of contacts from his time spent abroad.",
+        "Troy looked up, noticing the detective for the first time. “Can I help you, officer?”",
+        "He asked with an accent Winston could tell came from years spent abroad.",
+        "“Must be tough work, serving in war-torn areas.”",
+        "But it equips you with skills you never imagined having.",
+        "“I understand you were quite involved in the community.”",
+        "Detective Winston made a mental note of this as Troy continued, “She was the head, I guess you can say - the ultimate authority in our community.",
+        "As he left the church, he pondered what lay omitted from Troy’s words."
+      ],
+      "secrets": [
+        "Troy- the community’s spearheading missionary and the contender in that ill-fated paintball match, was reported to make an unusually early exit, shortly after the deafening explosion that had claimed Ana's life.",
+        "Back then, often due to shortage of help, I found myself offering assistance in handling explosives, in case of emergencies.”",
+        "“Aye, I was. And I hoped to get more involved,” Troy said, a touch of bitterness seeped into his tone, \"Ana was unfortunately not supportive of that.”",
+        "But I feel like, after all my experiences, I could be of more use.”",
+        "“You were at the field the day Ana was murdered, weren't you?”",
+        "I was participating in that game.",
+        "Perhaps it was due to the prophetic dreams Troy spoke about before Winston left or the rumors he’d heard of Troy being seen browsing black-market weaponry on a clandestine site."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          9,
+          10,
+          12,
+          14,
+          17,
+          19,
+          29
+        ],
+        "secrets": [
+          4,
+          15,
+          18,
+          20,
+          23,
+          25,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Bethany",
+      "role": "Bethany",
+      "public_statement": "Ana and I were best friends, and we both registered for the same paintball game. We played together a lot, and it was always fun. Winston, we were just talking about the game and some strategies. Ana seemed really excited about it, and she was always so good at the game. She was always the one to come up with the best moves.",
+      "alibi_claim": "Ana and I were playing paintball at the field until about 5 PM. We were having a great time, and I can confirm that Ana was with me the whole time. I was with her at the field, and we left together around 5:30 PM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The same game Bethany had registered for - the same game Bethany played with Ana.",
+        "Bethany, Ana’s best friend, was not only well known in this paintball field but also at the military base where she was regularly on duty.",
+        "Bethany's upbringing in the military honed her toughness and her reputation of handling grenades or any other heavy-duty weapons was well taken in the base.",
+        "He wasn't the only one ever to talk to her, and he also took notice of the accounts of her fellow staff members about her behavior when personal questions arose.",
+        "They mentioned that she'd often dart her gaze around nervously, avoiding direct eye contact.",
+        "\"You were both registered under the same number, you played the same games together.",
+        "Bethany seemed to grow more relaxed as Winston steered the conversation towards light-hearted and non-intrusive topics about paintball games and strategies.",
+        "Just like others had noticed, her guard would drop a bit, revealing her easy laughter and shared anecdotes from past games.",
+        "Her behavior reminded Winston of the previous accounts of her tendency to change the subject when personal topics arose.",
+        "He jotted a mental note of her departures during personal topics, her discomfort with emotional depth and her habit of avoiding eye contact on personal questions."
+      ],
+      "secrets": [
+        "Her job there entailed around-the-clock surveillance of the site, ensuring the safe handling of heavy-duty weapons and explosives, including grenades.",
+        "Winston found Bethany near the edge of the paintball field, casually disassembling her marker.",
+        "\"We heard you were good friends with Ana,\" Winston said, watching as her eyes darted around again.",
+        "\"There's something going on that you'd like not to talk about, isn't there Beth?\" Winston prodded gently.",
+        "\"Paintball, huh? Heard you were trained in the military before you got into this.",
+        "How to use grenades, and such?\"",
+        "Just as he expected, she shifted uncomfortably in her seat, and eventually announced that she had to leave for some duty at the base.",
+        "For the second time during their discussion, Winston watched as she quickly exited - this wasn't the first time, others had mentioned instances of Bethany walking away whenever the conversation dug too deep into her personal life."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          36,
+          38,
+          40,
+          41,
+          44,
+          47,
+          48,
+          52,
+          58
+        ],
+        "secrets": [
+          37,
+          39,
+          43,
+          50,
+          53,
+          54,
+          56,
+          57
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston scanned the kaleidoscope of colored splatters that patterned the paintball field where Ana was last seen alive.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    }
+  ],
+  "case_notes": [
+    "Ana had been lost here among the harmless shots and splashes of color, in the same tragic game where a crime took place."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 4,
+      "text": "Troy- the community’s spearheading missionary and the contender in that ill-fated paintball match, was reported to make an unusually early exit, shortly after the deafening explosion that had claimed Ana's life.",
+      "about": "Troy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "Winston knew that Troy had been a missionary in war-torn areas, potentially having rich network of contacts from his time spent abroad.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Troy looked up, noticing the detective for the first time. “Can I help you, officer?”",
+      "about": "Troy",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "He asked with an accent Winston could tell came from years spent abroad.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "“Must be tough work, serving in war-torn areas.”",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "But it equips you with skills you never imagined having.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Back then, often due to shortage of help, I found myself offering assistance in handling explosives, in case of emergencies.”",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "“I understand you were quite involved in the community.”",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "“Aye, I was. And I hoped to get more involved,” Troy said, a touch of bitterness seeped into his tone, \"Ana was unfortunately not supportive of that.”",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Detective Winston made a mental note of this as Troy continued, “She was the head, I guess you can say - the ultimate authority in our community.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "But I feel like, after all my experiences, I could be of more use.”",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "“You were at the field the day Ana was murdered, weren't you?”",
+      "about": "Troy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 25,
+      "text": "I was participating in that game.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "As he left the church, he pondered what lay omitted from Troy’s words.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Perhaps it was due to the prophetic dreams Troy spoke about before Winston left or the rumors he’d heard of Troy being seen browsing black-market weaponry on a clandestine site.",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Winston scanned the kaleidoscope of colored splatters that patterned the paintball field where Ana was last seen alive.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Ana had been lost here among the harmless shots and splashes of color, in the same tragic game where a crime took place.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "The same game Bethany had registered for - the same game Bethany played with Ana.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Bethany, Ana’s best friend, was not only well known in this paintball field but also at the military base where she was regularly on duty.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Her job there entailed around-the-clock surveillance of the site, ensuring the safe handling of heavy-duty weapons and explosives, including grenades.",
+      "about": "Bethany",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "Bethany's upbringing in the military honed her toughness and her reputation of handling grenades or any other heavy-duty weapons was well taken in the base.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Winston found Bethany near the edge of the paintball field, casually disassembling her marker.",
+      "about": "Bethany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "He wasn't the only one ever to talk to her, and he also took notice of the accounts of her fellow staff members about her behavior when personal questions arose.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "They mentioned that she'd often dart her gaze around nervously, avoiding direct eye contact.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"We heard you were good friends with Ana,\" Winston said, watching as her eyes darted around again.",
+      "about": "Bethany",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"You were both registered under the same number, you played the same games together.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Bethany seemed to grow more relaxed as Winston steered the conversation towards light-hearted and non-intrusive topics about paintball games and strategies.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Just like others had noticed, her guard would drop a bit, revealing her easy laughter and shared anecdotes from past games.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "\"There's something going on that you'd like not to talk about, isn't there Beth?\" Winston prodded gently.",
+      "about": "Bethany",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Her behavior reminded Winston of the previous accounts of her tendency to change the subject when personal topics arose.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "\"Paintball, huh? Heard you were trained in the military before you got into this.",
+      "about": "Bethany",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "How to use grenades, and such?\"",
+      "about": "Bethany",
+      "kind": "means"
+    },
+    {
+      "id": 56,
+      "text": "Just as he expected, she shifted uncomfortably in her seat, and eventually announced that she had to leave for some duty at the base.",
+      "about": "Bethany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 57,
+      "text": "For the second time during their discussion, Winston watched as she quickly exited - this wasn't the first time, others had mentioned instances of Bethany walking away whenever the conversation dug too deep into her personal life.",
+      "about": "Bethany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 58,
+      "text": "He jotted a mental note of her departures during personal topics, her discomfort with emotional depth and her habit of avoiding eye contact on personal questions.",
+      "about": "Bethany",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

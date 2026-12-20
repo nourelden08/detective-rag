@@ -1,0 +1,337 @@
+{
+  "case_id": "mm_215",
+  "suspects_order": [
+    "Alex",
+    "Clyde"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Troy",
+  "weapon": "bear trap",
+  "crime_scene": "bustling shoppers",
+  "police_report": "In the midst of bustling shoppers, Troy meets his untimely demise by a bear trap, thrusting Detective Winston into a perplexing mall investigation with Alex and Clyde as prime subjects. Troy was found dead at the bustling shoppers; the weapon was bear trap.",
+  "suspects": [
+    {
+      "name": "Alex",
+      "role": "Alex",
+      "public_statement": "Troy proposed this new set of taxes that hit right into my industry, causing a lot of stress. I was at the local race track when it happened.",
+      "alibi_claim": "I was at the race track until the end of my shift, around 6 PM, when I left to go home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston caught the weary Alex, with visible signs of stress, as he was wrapping up his day at the local race track.",
+        "\"How are you related to Troy?\""
+      ],
+      "secrets": [
+        "Alex - a local jockey who runs a business seriously affected by recent economic stress and challenged by the policies and taxes Troy proposed.",
+        "Alex had been struggling financially for several months, paying out more in expenses than he was earning.",
+        "A taxing industry was even further burdened by the policies Troy supported. They exchanged nods.",
+        "Disagreements happen, everyone has their views,\" Alex answered ambiguously.",
+        "Alex seemed relieved at the change of subject, \"Oh yes, quite an unusual hobby; I collect bear traps.\"",
+        "\"After a tedious day at work, I stopped by the mall to shop for some, on the day of the incident,\" Alex casually mentioned."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          37
+        ],
+        "secrets": [
+          32,
+          33,
+          36,
+          40,
+          45,
+          47
+        ]
+      }
+    },
+    {
+      "name": "Clyde",
+      "role": "Clyde",
+      "public_statement": "I swear I was at my shop all day. Troy was always dropping by with his old car troubles. We fix all traps – yes, even bear traps.",
+      "alibi_claim": "I was working on some old bear traps in my shop yard. I always keep a few around for safety.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A greasy, dust-covered sign welcoming customers and a few older model cars dotted the yard.",
+        "The mound of mechanical traps of all kinds added an eerie touch to the scene.",
+        "\"Yeah, Troy was a good customer. Always had car troubles.",
+        "Clyde then went on about how he was on the brink of closing the shop due to his financial struggles.",
+        "It was interesting, Winston thought, given that Clyde's shop was practically a stone's throw away from the location of the murder.",
+        "Winston, a seasoned police investigator, looked at the shop-till-you-drop nightmare known as a shopping mall - specifically the spot where Troy, a local political leader who proposed specific taxes impacting the horse racing industry, met his untimely demise."
+      ],
+      "secrets": [
+        "Confused, Winston made his way to Clyde's auto repair shop.",
+        "\"Clyde,\" he asked, when a haggard man emerged wiping motor oil off of his hands.",
+        "He told him that he wanted to know more about Troy, who according to the information he gathered, was a regular customer at Clyde's.",
+        "But he was into me pretty deep... owed me some dough for the work I had done.\"",
+        "It was at this point Winston noticed a bear trap amongst the litter of mechanical devices. \"You work on those too?\"",
+        "Clyde glanced at the trap and nodded. \"Sometimes. For pest control and such.",
+        "People bring them in, they're not workin' right, I fix 'em.\"",
+        "He needed to constantly upgrade his equipment but lacked the necessary funds to do so.",
+        "\"I was there to buy new equipment for the shop,\" Clyde added.",
+        "The weapon of choice still spun his mind, a bear trap... not something you find in an urban environment."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          12,
+          19,
+          23,
+          29
+        ],
+        "secrets": [
+          4,
+          7,
+          10,
+          13,
+          15,
+          17,
+          18,
+          20,
+          22,
+          30
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The victim, Troy, had been found dead in a shopping mall in one of the most unusual circumstances he'd seen: in a bear trap.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Clyde",
+      "description": "Winston then shared a piece of information that Clyde didn't seem privy to - Troy had been at the mall earlier in the day, just before his untimely death.",
+      "implicates": "Clyde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Clyde",
+      "description": "As Winston thanked Clyde and turned to leave, he noticed a large sign hanging on the wall with the bold letters stating, \"We fix all traps – yes, even bear traps.\"",
+      "implicates": "Clyde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Alex",
+      "description": "Winston had seen intriguing footage of Alex grooming Troy's hair at the gathering that night - an odd sight indeed.",
+      "implicates": "Alex",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Alex",
+      "description": "\"I see,\" Winston said, trying not to betray any emotion, already piecing together the facts from the mall security footage, the increased taxes, and the weird yet timely hobby.",
+      "implicates": "Alex",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [
+    "\"I wasn't really close to him, but we knew each other from the horse race circles."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The victim, Troy, had been found dead in a shopping mall in one of the most unusual circumstances he'd seen: in a bear trap.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "Confused, Winston made his way to Clyde's auto repair shop.",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "A greasy, dust-covered sign welcoming customers and a few older model cars dotted the yard.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "The mound of mechanical traps of all kinds added an eerie touch to the scene.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "\"Clyde,\" he asked, when a haggard man emerged wiping motor oil off of his hands.",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "He told him that he wanted to know more about Troy, who according to the information he gathered, was a regular customer at Clyde's.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "\"Yeah, Troy was a good customer. Always had car troubles.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "But he was into me pretty deep... owed me some dough for the work I had done.\"",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Winston then shared a piece of information that Clyde didn't seem privy to - Troy had been at the mall earlier in the day, just before his untimely death.",
+      "about": "Clyde",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "It was at this point Winston noticed a bear trap amongst the litter of mechanical devices. \"You work on those too?\"",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Clyde glanced at the trap and nodded. \"Sometimes. For pest control and such.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "People bring them in, they're not workin' right, I fix 'em.\"",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "Clyde then went on about how he was on the brink of closing the shop due to his financial struggles.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "He needed to constantly upgrade his equipment but lacked the necessary funds to do so.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "In fact, he too had been at the mall on the same day as Troy.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "\"I was there to buy new equipment for the shop,\" Clyde added.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "It was interesting, Winston thought, given that Clyde's shop was practically a stone's throw away from the location of the murder.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "As Winston thanked Clyde and turned to leave, he noticed a large sign hanging on the wall with the bold letters stating, \"We fix all traps – yes, even bear traps.\"",
+      "about": "Clyde",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "Winston, a seasoned police investigator, looked at the shop-till-you-drop nightmare known as a shopping mall - specifically the spot where Troy, a local political leader who proposed specific taxes impacting the horse racing industry, met his untimely demise.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "The weapon of choice still spun his mind, a bear trap... not something you find in an urban environment.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "Alex - a local jockey who runs a business seriously affected by recent economic stress and challenged by the policies and taxes Troy proposed.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Alex had been struggling financially for several months, paying out more in expenses than he was earning.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Winston had seen intriguing footage of Alex grooming Troy's hair at the gathering that night - an odd sight indeed.",
+      "about": "Alex",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "Winston caught the weary Alex, with visible signs of stress, as he was wrapping up his day at the local race track.",
+      "about": "Alex",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "A taxing industry was even further burdened by the policies Troy supported. They exchanged nods.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "\"How are you related to Troy?\"",
+      "about": "Alex",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "\"I wasn't really close to him, but we knew each other from the horse race circles.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Disagreements happen, everyone has their views,\" Alex answered ambiguously.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Alex seemed relieved at the change of subject, \"Oh yes, quite an unusual hobby; I collect bear traps.\"",
+      "about": "Alex",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "\"After a tedious day at work, I stopped by the mall to shop for some, on the day of the incident,\" Alex casually mentioned.",
+      "about": "Alex",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "\"I see,\" Winston said, trying not to betray any emotion, already piecing together the facts from the mall security footage, the increased taxes, and the weird yet timely hobby.",
+      "about": "Alex",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

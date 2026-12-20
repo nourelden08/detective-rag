@@ -1,0 +1,391 @@
+{
+  "case_id": "mm_196",
+  "suspects_order": [
+    "Elizabeth",
+    "Freya"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Eleanor",
+  "weapon": "halberd",
+  "crime_scene": "wrestling world",
+  "police_report": "In the grim underbelly of the wrestling world, Eleanor meets her shocking end by a halberd, leaving Detective Winston to untangle a web of deception spun by Elizabeth and Freya. Eleanor was found dead at the wrestling world; the weapon was halberd.",
+  "suspects": [
+    {
+      "name": "Elizabeth",
+      "role": "Elizabeth",
+      "public_statement": "I have no idea what you're talking about. Eleanor and I had a falling out, but that doesn't mean anything happened to her. We were both busy with our own lives and had our differences, but I would never do anything to hurt her.",
+      "alibi_claim": "On the night of the incident, I was at a photography exhibition in the city. I have receipts from the venue and can provide witness statements from other attendees who were there with me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It wasn't lost on him that Elizabeth had not only lost her star actress but was facing a personal betrayal of unforgettable proportions."
+      ],
+      "secrets": [
+        "It highlighted a complex web of deceit and jealousy, one that placed Elizabeth, the director of the play, at its center.",
+        "As director, she possessed keys to every corner of the premises, from mundane storage rooms to the wrestling stage utilized for rehearsals.",
+        "He noted that the wrestling ring was near the storage, where the halberd used in rehearsals was kept.",
+        "Throughout the rehearsal process, Elizabeth personally supervised the handling and usage of the props.",
+        "The halberd, in particular, was a focal point of the performance.",
+        "His mind swarmed back to the crime scene, the wrestling ring...currently cordoned off with police tape.",
+        "Earlier, Elizabeth was overseeing the wrestling rehearsals.",
+        "At one point, she had asked everyone else to leave the wrestling ring area.",
+        "Recalling his earlier conversation with Elizabeth, he remembered her mentioning a confrontation with Eleanor.",
+        "She was upset, angry that Eleanor was having an affair with her husband.",
+        "Yet Eleanor merely smirked, mocking her in front of the entire cast.",
+        "It was her last act of defiance before her demise.",
+        "It wasn't every day that a wrestling ring turned murder scene with a halberd as the choice of weapon."
+      ],
+      "refs": {
+        "knowledge": [
+          23
+        ],
+        "secrets": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          17,
+          18,
+          19,
+          20,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Freya",
+      "role": "Freya",
+      "public_statement": "What can I say, Winston? Let's get the ball rolling, but I need you to understand, I was at the park with my ex-husband that night. We were on that bench overlooking the water, just like we always did when she wanted to talk.",
+      "alibi_claim": "I was at the park with my ex-husband that night, on the bench overlooking the water.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"I've never seen Freya without her sunglasses, man, not since we got hitched.",
+        "She was always oddly sensitive to light.\"",
+        "\"But let me tell you,\" the ex-husband continued, \"when she did want to talk, she'd always insist on meeting at the park, on that bench overlooking the water. That's her style.\"",
+        "\"How can I help, Detective?\" Freya kicked off the conversation, interrupting the peace offered by the chirping of birds nearby.",
+        "Winston found it odd that she wouldn't make eye contact - a classic nervous trait - reminding him painfully of the ex-husband's remarks about her light sensitivity.",
+        "Freya's bankruptcy declaration just last month floating to the front of his mind."
+      ],
+      "secrets": [
+        "Winston had been waiting to talk to Freya at her usual spot, a park bench overlooking the water, when she finally approached.",
+        "She sat down gingerly, sunglasses firmly over her eyes.",
+        "\"You know about Eleanor's debt, right?\"",
+        "Freya didn't bat an eyelid, just a sharp exhalation as she responded, \"Yeah, I loaned her money for my historical artifact collection.",
+        "She knew about my illegal artifact ventures... threatened to expose me if I didn't pay her back.\"",
+        "\"Ahh, your historical artifacts... they wouldn't happen to include medieval weapons, would they?",
+        "Like a halberd, with a similar design identical to the one used in Eleanor's murder?\"",
+        "Freya's expression wrinkles as she nods, \"Yeah, I take it every fortnight for maintenance... helps keep my combat training sharp too.\"",
+        "There it was, the fact he was waiting to unravel - the halberd used in the murder was indeed identical to the one in Freya's collection."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          32,
+          33,
+          37,
+          41,
+          46
+        ],
+        "secrets": [
+          34,
+          35,
+          42,
+          43,
+          44,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Elizabeth",
+      "description": "Eleanor's lifeless body sprawled under the unforgiving ring lights.",
+      "implicates": "Elizabeth",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Elizabeth",
+      "description": "Not long after, Eleanor was found dead.",
+      "implicates": "Elizabeth",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Elizabeth",
+      "description": "The halberd lodged into Eleanor's chest had sent a chill through his spine.",
+      "implicates": "Elizabeth",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Elizabeth",
+      "description": "The uniquely crafted design on the blade matched another one that he had seen before.",
+      "implicates": "Elizabeth",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    }
+  ],
+  "case_notes": [
+    "In the grim underbelly of the wrestling world, Eleanor meets her shocking end by a halberd, leaving Detective Winston to untangle a web of deception spun by Elizabeth and Freya.",
+    "Eleanor was to be the star of the show.",
+    "After all, she was is in high demand, even other directors wanted her, luring her with offers.",
+    "Yet with loss and betrayal, her world was cut short in a wrestling ring of all places.",
+    "By a halberd, an ancient weapon, now primarily a theatrical prop.",
+    "There was tension, anger and the revelation of betrayal."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the grim underbelly of the wrestling world, Eleanor meets her shocking end by a halberd, leaving Detective Winston to untangle a web of deception spun by Elizabeth and Freya.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Eleanor was to be the star of the show.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "After all, she was is in high demand, even other directors wanted her, luring her with offers.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Yet with loss and betrayal, her world was cut short in a wrestling ring of all places.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "By a halberd, an ancient weapon, now primarily a theatrical prop.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "It highlighted a complex web of deceit and jealousy, one that placed Elizabeth, the director of the play, at its center.",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "As director, she possessed keys to every corner of the premises, from mundane storage rooms to the wrestling stage utilized for rehearsals.",
+      "about": "Elizabeth",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "He noted that the wrestling ring was near the storage, where the halberd used in rehearsals was kept.",
+      "about": "Elizabeth",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Throughout the rehearsal process, Elizabeth personally supervised the handling and usage of the props.",
+      "about": "Elizabeth",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "The halberd, in particular, was a focal point of the performance.",
+      "about": "Elizabeth",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "His mind swarmed back to the crime scene, the wrestling ring...currently cordoned off with police tape.",
+      "about": "Elizabeth",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "Eleanor's lifeless body sprawled under the unforgiving ring lights.",
+      "about": "Elizabeth",
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "Earlier, Elizabeth was overseeing the wrestling rehearsals.",
+      "about": "Elizabeth",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "At one point, she had asked everyone else to leave the wrestling ring area.",
+      "about": "Elizabeth",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "Not long after, Eleanor was found dead.",
+      "about": "Elizabeth",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "Recalling his earlier conversation with Elizabeth, he remembered her mentioning a confrontation with Eleanor.",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "She was upset, angry that Eleanor was having an affair with her husband.",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Yet Eleanor merely smirked, mocking her in front of the entire cast.",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "It was her last act of defiance before her demise.",
+      "about": "Elizabeth",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "There was tension, anger and the revelation of betrayal.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "It wasn't lost on him that Elizabeth had not only lost her star actress but was facing a personal betrayal of unforgettable proportions.",
+      "about": "Elizabeth",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "The halberd lodged into Eleanor's chest had sent a chill through his spine.",
+      "about": "Elizabeth",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "It wasn't every day that a wrestling ring turned murder scene with a halberd as the choice of weapon.",
+      "about": "Elizabeth",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "The uniquely crafted design on the blade matched another one that he had seen before.",
+      "about": "Elizabeth",
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "\"I've never seen Freya without her sunglasses, man, not since we got hitched.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "She was always oddly sensitive to light.\"",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"But let me tell you,\" the ex-husband continued, \"when she did want to talk, she'd always insist on meeting at the park, on that bench overlooking the water. That's her style.\"",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Winston had been waiting to talk to Freya at her usual spot, a park bench overlooking the water, when she finally approached.",
+      "about": "Freya",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "She sat down gingerly, sunglasses firmly over her eyes.",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "\"How can I help, Detective?\" Freya kicked off the conversation, interrupting the peace offered by the chirping of birds nearby.",
+      "about": "Freya",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "Winston found it odd that she wouldn't make eye contact - a classic nervous trait - reminding him painfully of the ex-husband's remarks about her light sensitivity.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"You know about Eleanor's debt, right?\"",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Freya didn't bat an eyelid, just a sharp exhalation as she responded, \"Yeah, I loaned her money for my historical artifact collection.",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "She knew about my illegal artifact ventures... threatened to expose me if I didn't pay her back.\"",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Freya's bankruptcy declaration just last month floating to the front of his mind.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"Ahh, your historical artifacts... they wouldn't happen to include medieval weapons, would they?",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Like a halberd, with a similar design identical to the one used in Eleanor's murder?\"",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "Freya's expression wrinkles as she nods, \"Yeah, I take it every fortnight for maintenance... helps keep my combat training sharp too.\"",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "There it was, the fact he was waiting to unravel - the halberd used in the murder was indeed identical to the one in Freya's collection.",
+      "about": "Freya",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

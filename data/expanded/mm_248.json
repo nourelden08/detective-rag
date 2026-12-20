@@ -1,0 +1,541 @@
+{
+  "case_id": "mm_248",
+  "suspects_order": [
+    "Marianne",
+    "Sidney"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Wendy",
+  "weapon": "pickaxe",
+  "crime_scene": "glimmering lights and pulsating bass of the local roller rink",
+  "police_report": "In the glimmering lights and pulsating bass of the local roller rink, Wendy met her brutal end with a pickaxe, leaving Detective Winston the unenviable task of untangling suspect stories from Marianne and Sidney. Wendy was found dead at the glimmering lights and pulsating bass of the local roller rink; the weapon was pickaxe.",
+  "suspects": [
+    {
+      "name": "Marianne",
+      "role": "Marianne",
+      "public_statement": "I've always been a hard worker, and I never would have done anything to hurt Wendy. I was at the mine all day, working alongside my colleagues. They can vouch for me.",
+      "alibi_claim": "I spent the entire day underground, helping with the final inspections before the mine closes down. I had a meeting with the foreman at noon, and I was there until the end of the shift.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Detective Winston tapped his pen against the mugshot of Marianne.",
+        "She wore the hardened expression of a seasoned miner, and a sprinkle of white dust beaded her forehead.",
+        "She had, years ago, spent a considerable amount of time underground before she traded the pickaxe for a ring.",
+        "She was circling financial demise, and the state was closing in.",
+        "Then, his eyes shifted to the statement provided by a friend of hers, highlighting her strong assertion that she would rather perish than get sent behind bars.",
+        "Now Winston's attention moved to Wendy, the victim, an honest lady known for her earnest ways."
+      ],
+      "secrets": [
+        "Even after her marriage, however, Winston knew that Marianne was not unfamiliar with the heft and purpose of such a tool.",
+        "It seemed to Winston that Marianne was still filled with the spirits of the old miners, willing to risk it all in pursuit of her own freedom.",
+        "Marianne had been spotted around the community with the pickaxe, using it for various garden works and general maintenance.",
+        "She was found in a sequestered section of the roller rink, a roller skate still hanging onto her foot as if she was frozen mid-skate.",
+        "The dispute ended and Wendy skated off, but Marianne stayed.",
+        "Later, another clip showed Marianne lingering along the outskirts, long after the other skaters had left.",
+        "It was an eerie sight - the roller rink was empty, except for the flickering neon lights and Marianne, circling the rink with an unsettling calmness.",
+        "His heart ached slightly for the young woman, Wendy, brutally murdered at the roller rink.",
+        "The weapon of choice: a pickaxe.",
+        "Not something you would typically see at a roller rink."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          12
+        ],
+        "secrets": [
+          4,
+          8,
+          11,
+          13,
+          16,
+          17,
+          18,
+          26,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Sidney",
+      "role": "Sidney",
+      "public_statement": "I find skating to be a wonderful escapism, and I was at the roller rink on the night of the incident.",
+      "alibi_claim": "I was at the roller rink, The Gliding Globe, from 9 PM to 11 PM. I have friends who can verify my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It was well known that Sidney, a local geologist, was a regular at this establishment.",
+        "Even given the oddity of a geologist frequenting a roller rink, Winston was familiar enough with murder investigations to understand that people, like rocks, had layers.",
+        "\"I find skating to be a wonderful escapism,\" Sidney murmured, while scanning the rink with a haunted look.",
+        "From an interrogation room in the local precinct, Jack, a known criminal and Sidney's friend, gazed at Winston.",
+        "\"He's a letter writer, you know.",
+        "Always has been,\" Jack offered, unprompted.",
+        "Jack continued, now with a dropped voice, \"He cherishes the art of placing words on paper.\"",
+        "Caught off guard by the reverence in Jack's words, Winston's attention piqued at the news that Sidney was a common pen pal.",
+        "There was more to this case. More to Sidney. More to Wendy.",
+        "To think it all revolved around a roller rink."
+      ],
+      "secrets": [
+        "Shaking off his unease, he made his way over to the row of lockers where the staff pointed him to Sidney's locker.",
+        "\"I heard you often chat about your friend Jack, is that right?\"",
+        "His guard dropped slightly as he added, \"And Jack...well, you know about Jack and his troubles.\"",
+        "As Sidney’s name left Winston's lips, Jack's eyes grew wide.",
+        "At the roller rink office, Sidney's tormented expression flitted across the screen of the surveillance camera footage.",
+        "There he was with Wendy, both laughing and skating.",
+        "As the staff had mentioned, Sidney’s presence during the hours coinciding with the murder fit.",
+        "There was little doubt that he had been in the vicinity.",
+        "\"I have no idea what Wendy was talking about,\" Sidney had said defiantly when confronted with the secret Wendy had been spreading about him.",
+        "She knew something that, once revealed, would publicly disgrace Sidney."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          32,
+          37,
+          39,
+          42,
+          43,
+          45,
+          46,
+          65,
+          66
+        ],
+        "secrets": [
+          30,
+          35,
+          38,
+          41,
+          47,
+          48,
+          50,
+          51,
+          59,
+          62
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the glimmering lights and pulsating bass of the local roller rink, Wendy met her brutal end with a pickaxe, leaving Detective Winston the unenviable task of untangling suspect stories from Marianne and Sidney.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Marianne",
+      "description": "His eyes consisted of the audit papers laid out before him, declaring a significant debt that Marianne owed in back taxes.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Placing a call, Winston requested the CCTV footage of the roller rink from the night of the murder.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Marianne",
+      "description": "There, in the flickering low resolution, was Wendy locked in a heated argument with Marianne.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Winston slid an envelope towards himself and carefully extracted a photograph.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Marianne",
+      "description": "It was Wendy's last piece of brave detective work - a picture of Marianne caught in a grim action that served as undeniable proof of her crime.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 20
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Marianne",
+      "description": "The image of Marianne and the pickaxe lingered in the darkness of the office, the unsaid words and whispers of the CCTV footage bouncing off the walls.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Marianne",
+      "description": "As Winston flipped through the case file, his eyes landed on a photo of the crime scene.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Sidney",
+      "description": "The timestamp below the image – the night of Wendy’s death.",
+      "implicates": "Sidney",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Sidney",
+      "description": "Scanning the room again, Winston spotted a picture of Wendy.",
+      "implicates": "Sidney",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    },
+    {
+      "evidence_id": "E11",
+      "title": "Finding about Sidney",
+      "description": "Beside it, a letter with Sidney's handwriting.",
+      "implicates": "Sidney",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    }
+  ],
+  "case_notes": [
+    "They were well-kept and clean, the way old miners kept their tools."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the glimmering lights and pulsating bass of the local roller rink, Wendy met her brutal end with a pickaxe, leaving Detective Winston the unenviable task of untangling suspect stories from Marianne and Sidney.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "Detective Winston tapped his pen against the mugshot of Marianne.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "She wore the hardened expression of a seasoned miner, and a sprinkle of white dust beaded her forehead.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "She had, years ago, spent a considerable amount of time underground before she traded the pickaxe for a ring.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Even after her marriage, however, Winston knew that Marianne was not unfamiliar with the heft and purpose of such a tool.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "His eyes consisted of the audit papers laid out before him, declaring a significant debt that Marianne owed in back taxes.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "She was circling financial demise, and the state was closing in.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Then, his eyes shifted to the statement provided by a friend of hers, highlighting her strong assertion that she would rather perish than get sent behind bars.",
+      "about": "Marianne",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "It seemed to Winston that Marianne was still filled with the spirits of the old miners, willing to risk it all in pursuit of her own freedom.",
+      "about": "Marianne",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "His venture out to her parcel of land a few days back had stamped the image in his mind of her mining tools lounging out in the open.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "They were well-kept and clean, the way old miners kept their tools.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Marianne had been spotted around the community with the pickaxe, using it for various garden works and general maintenance.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Now Winston's attention moved to Wendy, the victim, an honest lady known for her earnest ways.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "She was found in a sequestered section of the roller rink, a roller skate still hanging onto her foot as if she was frozen mid-skate.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "Placing a call, Winston requested the CCTV footage of the roller rink from the night of the murder.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "There, in the flickering low resolution, was Wendy locked in a heated argument with Marianne.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "The dispute ended and Wendy skated off, but Marianne stayed.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "Later, another clip showed Marianne lingering along the outskirts, long after the other skaters had left.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "It was an eerie sight - the roller rink was empty, except for the flickering neon lights and Marianne, circling the rink with an unsettling calmness.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Winston slid an envelope towards himself and carefully extracted a photograph.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "It was Wendy's last piece of brave detective work - a picture of Marianne caught in a grim action that served as undeniable proof of her crime.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "The image of Marianne and the pickaxe lingered in the darkness of the office, the unsaid words and whispers of the CCTV footage bouncing off the walls.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "As Winston flipped through the case file, his eyes landed on a photo of the crime scene.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "His heart ached slightly for the young woman, Wendy, brutally murdered at the roller rink.",
+      "about": "Marianne",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "The weapon of choice: a pickaxe.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "Not something you would typically see at a roller rink.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "Entering the rink, Winston felt a shudder creep up his spine as he glanced at the spot where Wendy's body had been found.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Shaking off his unease, he made his way over to the row of lockers where the staff pointed him to Sidney's locker.",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "It was well known that Sidney, a local geologist, was a regular at this establishment.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Even given the oddity of a geologist frequenting a roller rink, Winston was familiar enough with murder investigations to understand that people, like rocks, had layers.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "\"I heard you often chat about your friend Jack, is that right?\"",
+      "about": "Sidney",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "\"I find skating to be a wonderful escapism,\" Sidney murmured, while scanning the rink with a haunted look.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "His guard dropped slightly as he added, \"And Jack...well, you know about Jack and his troubles.\"",
+      "about": "Sidney",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "From an interrogation room in the local precinct, Jack, a known criminal and Sidney's friend, gazed at Winston.",
+      "about": "Sidney",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "As Sidney’s name left Winston's lips, Jack's eyes grew wide.",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "\"He's a letter writer, you know.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Always has been,\" Jack offered, unprompted.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Jack continued, now with a dropped voice, \"He cherishes the art of placing words on paper.\"",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Caught off guard by the reverence in Jack's words, Winston's attention piqued at the news that Sidney was a common pen pal.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "At the roller rink office, Sidney's tormented expression flitted across the screen of the surveillance camera footage.",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 48,
+      "text": "There he was with Wendy, both laughing and skating.",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "The timestamp below the image – the night of Wendy’s death.",
+      "about": "Sidney",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "As the staff had mentioned, Sidney’s presence during the hours coinciding with the murder fit.",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "There was little doubt that he had been in the vicinity.",
+      "about": "Sidney",
+      "kind": "opportunity"
+    },
+    {
+      "id": 55,
+      "text": "Scanning the room again, Winston spotted a picture of Wendy.",
+      "about": "Sidney",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "Beside it, a letter with Sidney's handwriting.",
+      "about": "Sidney",
+      "kind": "evidence"
+    },
+    {
+      "id": 59,
+      "text": "\"I have no idea what Wendy was talking about,\" Sidney had said defiantly when confronted with the secret Wendy had been spreading about him.",
+      "about": "Sidney",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "Suddenly, Winston remembered what he had heard in side conversations with Wendy's friends.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "The secret she knew wasn't just ruinous; it was humiliating.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 62,
+      "text": "She knew something that, once revealed, would publicly disgrace Sidney.",
+      "about": "Sidney",
+      "kind": "motive"
+    },
+    {
+      "id": 65,
+      "text": "There was more to this case. More to Sidney. More to Wendy.",
+      "about": "Sidney",
+      "kind": "background"
+    },
+    {
+      "id": 66,
+      "text": "To think it all revolved around a roller rink.",
+      "about": "Sidney",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

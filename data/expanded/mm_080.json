@@ -1,0 +1,405 @@
+{
+  "case_id": "mm_080",
+  "suspects_order": [
+    "Samuel",
+    "Bernard"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isolde",
+  "weapon": "barbed wire",
+  "crime_scene": "home office",
+  "police_report": "When Isolde is found savagely killed with barbed wire in her home office, Detective Winston must untangle a web of lies and deception to find out if Samuel or Bernard is responsible. Isolde was found dead at the home office; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Samuel",
+      "role": "Samuel",
+      "public_statement": "I came in just to restock the shelves and ensure everything was in order. I was here, but I didn't see anything out of the ordinary.",
+      "alibi_claim": "I was inside the store, restocking the shelves, when the incident occurred. I can confirm with the manager that I was there and only there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His next interview would be with Samuel, the paramedic who had attended to their deceased and who was, unfortunately, on duty that day of the murder.",
+        "Once inside, Samuel's persona changed. Winston noticed the way he moved around the shelves, the confidence in his steps.",
+        "The puzzle pieces were often murky, and their connections circumstantial."
+      ],
+      "secrets": [
+        "He found Samuel scrubbing down the glass doors of the facility, glimpsing the red-cross logo stitched on his uniform shoulder.",
+        "\"Samuel?\" Winston queried, getting out of his car.",
+        "Samuel looked up from his task, tossing a quick glance at the detective’s badge.",
+        "“My name’s Detective Winston. I need to speak with you about a few things. Mind if we step inside?”",
+        "“Sure, detective,” Samuel gestured toward the main entrance and Winston followed.",
+        "His extensive training had equipped him with the knowledge to deal with a variety of emergency situations, including trauma inflicted by barbed wire.",
+        "He was unlocking a storage unit near the far end of the store, revealing shelves lined with a variety of products, including a roll of barbed wire.",
+        "It showed a visit from Samuel penciled in at a noontime slot, the same day Isolde was murdered.",
+        "I remember confirming Samuel’s appointment.\" she mentioned, “I believe it was his medical review?\"",
+        "He returned back to his car, pondering over the details of Samuel's superior who had warned him about the potential job loss and jail time, given his recent errors.",
+        "His last snippet of information had come from a security guard at Isolde's building who had seen Samuel entering her office on the day of the murder.",
+        "His job was to find them, and affix them one by one until the whole image revealed itself."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          10,
+          29
+        ],
+        "secrets": [
+          4,
+          5,
+          7,
+          8,
+          9,
+          12,
+          14,
+          18,
+          22,
+          25,
+          26,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Bernard",
+      "role": "Bernard",
+      "public_statement": "Oh yeah, good times. I was home alone that night, just like always. Heard about the Halloween contest victory, Hannibal Lecter impersonation, was it? I was just chilling at home, watching my Psycho marathon. Nothing out of the ordinary.",
+      "alibi_claim": "I was home alone that night, just like always. No one else was there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Together, Bernard and Isolde were involved in some mystifying activities, being partners in their dubious affairs while sharing the same living space.",
+        "Known as a cattle rancher in town, Bernard made his living through the ranching business.",
+        "\"Heard about your Halloween contest victory, Bernard. Hannibal Lecter impersonation, was it?\"",
+        "Did an Anthony Perkins one at the last party too, from Psycho.\"",
+        "Many at the party overheard Bernard reciting Anthony Perkins' lines with unnerving accuracy.",
+        "Bernard happily divulged how he frequently visits speciality stores to buy all kinds of horror and thriller movies.",
+        "His eyes lit up with excitement as he spoke about his dedicated room for his extensive movie collection, featuring an array of thrillers with Anthony Perkins' Psycho as the crown jewel.",
+        "When Winston asked Bernard for an alibi on the night of Isolde's murder, Bernard reaffirmed he didn't invite anyone else and that he was home alone that night."
+      ],
+      "secrets": [
+        "He was next on Winston's list.",
+        "He was also known for his suspiciously close relationship with Isolde, as they not only shared a living area but were partners in crime.",
+        "Upon entering the ranch, Winston noticed Bernard wearing a rugged cowboy hat and a pair of gloves, trying to fix a broken fence."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          36,
+          42,
+          44,
+          45,
+          48,
+          49,
+          50
+        ],
+        "secrets": [
+          35,
+          37,
+          38
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Later that day, Winston visited Isolde’s workspace, noting the appointment book left open on her desk.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Samuel",
+      "description": "Buried under the papers on Isolde's desk, the detective found a DVD labeled \"Surgical Errors,\" - the video evidence of Samuel's medical malpractice.",
+      "implicates": "Samuel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Samuel",
+      "description": "It was clear Isolde had been collecting her evidence against Samuel.",
+      "implicates": "Samuel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 20
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Winston nodded, making no comment. He reflected upon the video evidence he had found at Isolde’s office.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Samuel",
+      "description": "The recording that allegedly held evidence of Samuel's botched surgery had now become more significant.",
+      "implicates": "Samuel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Bernard",
+      "description": "Intriguingly, there was no barbed wire in sight, an important element for a ranch fence.",
+      "implicates": "Bernard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Bernard",
+      "description": "Winston had received a report about missing barbed wire from this very ranch, and here, he was staring at an opened box that should have contained barbed wires for the fence.",
+      "implicates": "Bernard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Bernard",
+      "description": "No neighbors reported any visitors to his residence during the time of the crime.",
+      "implicates": "Bernard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Bernard",
+      "description": "As he left Bernard's ranch, he noted the puzzling absence of the barbed wire from the fences, Bernard's conspicuous enthusiasm for horror characters, and the deafening silence from the neighbors about any missing barbed wire. The picture was becoming clearer.",
+      "implicates": "Bernard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "His next interview would be with Samuel, the paramedic who had attended to their deceased and who was, unfortunately, on duty that day of the murder.",
+      "about": "Samuel",
+      "kind": "alibi"
+    },
+    {
+      "id": 3,
+      "text": "Winston drove to the medical supply store, where his potential suspect was apparently employed.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "He found Samuel scrubbing down the glass doors of the facility, glimpsing the red-cross logo stitched on his uniform shoulder.",
+      "about": "Samuel",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "\"Samuel?\" Winston queried, getting out of his car.",
+      "about": "Samuel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Samuel looked up from his task, tossing a quick glance at the detective’s badge.",
+      "about": "Samuel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "“My name’s Detective Winston. I need to speak with you about a few things. Mind if we step inside?”",
+      "about": "Samuel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "“Sure, detective,” Samuel gestured toward the main entrance and Winston followed.",
+      "about": "Samuel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Once inside, Samuel's persona changed. Winston noticed the way he moved around the shelves, the confidence in his steps.",
+      "about": "Samuel",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "His extensive training had equipped him with the knowledge to deal with a variety of emergency situations, including trauma inflicted by barbed wire.",
+      "about": "Samuel",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "He was unlocking a storage unit near the far end of the store, revealing shelves lined with a variety of products, including a roll of barbed wire.",
+      "about": "Samuel",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Later that day, Winston visited Isolde’s workspace, noting the appointment book left open on her desk.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "It showed a visit from Samuel penciled in at a noontime slot, the same day Isolde was murdered.",
+      "about": "Samuel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Buried under the papers on Isolde's desk, the detective found a DVD labeled \"Surgical Errors,\" - the video evidence of Samuel's medical malpractice.",
+      "about": "Samuel",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "It was clear Isolde had been collecting her evidence against Samuel.",
+      "about": "Samuel",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "I remember confirming Samuel’s appointment.\" she mentioned, “I believe it was his medical review?\"",
+      "about": "Samuel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 23,
+      "text": "Winston nodded, making no comment. He reflected upon the video evidence he had found at Isolde’s office.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "The recording that allegedly held evidence of Samuel's botched surgery had now become more significant.",
+      "about": "Samuel",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "He returned back to his car, pondering over the details of Samuel's superior who had warned him about the potential job loss and jail time, given his recent errors.",
+      "about": "Samuel",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "His last snippet of information had come from a security guard at Isolde's building who had seen Samuel entering her office on the day of the murder.",
+      "about": "Samuel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "The puzzle pieces were often murky, and their connections circumstantial.",
+      "about": "Samuel",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "His job was to find them, and affix them one by one until the whole image revealed itself.",
+      "about": "Samuel",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "Together, Bernard and Isolde were involved in some mystifying activities, being partners in their dubious affairs while sharing the same living space.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "He was next on Winston's list.",
+      "about": "Bernard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "Known as a cattle rancher in town, Bernard made his living through the ranching business.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "He was also known for his suspiciously close relationship with Isolde, as they not only shared a living area but were partners in crime.",
+      "about": "Bernard",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "Upon entering the ranch, Winston noticed Bernard wearing a rugged cowboy hat and a pair of gloves, trying to fix a broken fence.",
+      "about": "Bernard",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Intriguingly, there was no barbed wire in sight, an important element for a ranch fence.",
+      "about": "Bernard",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "Winston had received a report about missing barbed wire from this very ranch, and here, he was staring at an opened box that should have contained barbed wires for the fence.",
+      "about": "Bernard",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "\"Heard about your Halloween contest victory, Bernard. Hannibal Lecter impersonation, was it?\"",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Did an Anthony Perkins one at the last party too, from Psycho.\"",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Many at the party overheard Bernard reciting Anthony Perkins' lines with unnerving accuracy.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Bernard happily divulged how he frequently visits speciality stores to buy all kinds of horror and thriller movies.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "His eyes lit up with excitement as he spoke about his dedicated room for his extensive movie collection, featuring an array of thrillers with Anthony Perkins' Psycho as the crown jewel.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "When Winston asked Bernard for an alibi on the night of Isolde's murder, Bernard reaffirmed he didn't invite anyone else and that he was home alone that night.",
+      "about": "Bernard",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "No neighbors reported any visitors to his residence during the time of the crime.",
+      "about": "Bernard",
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "As he left Bernard's ranch, he noted the puzzling absence of the barbed wire from the fences, Bernard's conspicuous enthusiasm for horror characters, and the deafening silence from the neighbors about any missing barbed wire. The picture was becoming clearer.",
+      "about": "Bernard",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

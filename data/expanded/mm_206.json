@@ -1,0 +1,315 @@
+{
+  "case_id": "mm_206",
+  "suspects_order": [
+    "Sophie",
+    "Lowell"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Stephen",
+  "weapon": "trident",
+  "crime_scene": "local library",
+  "police_report": "In the quiet crevices of a local library, Stephen's life came to an abrupt end, impaled by a trident; now, it's up to the tenacious Detective Winston to unravel the mystery and discern if Sophie or Lowell are responsible. Stephen was found dead at the local library; the weapon was trident.",
+  "suspects": [
+    {
+      "name": "Sophie",
+      "role": "Sophie",
+      "public_statement": "Detective Winston, I have no idea what you're talking about. I've only ever expressed my views at some social gatherings, but I would never hurt anyone.",
+      "alibi_claim": "I was at the gym today, working out and meeting with a client. He knows I was there because I often go there for my regular sessions.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Inside was Sophie, his latest person of interest, who had gained notoriety for expressing racist viewpoints at several social gatherings.",
+        "She turned, her eyes blazing with a competitive energy. \"Detective Winston,\" she replied. \"Can I help you?\"",
+        "He was part of your clientele, wasn't he?\"",
+        "He knew the answer, having found that Stephen visited this gym regularly."
+      ],
+      "secrets": [
+        "Witnesses and victims had come forth, stating that Sophie, in her fury, had confronted and threatened individuals belonging to the groups she so openly expressed prejudice against.",
+        "Sophie, who was known for her athletic prowess as a professional trident thrower, was amid an intense workout when Winston entered the facility.",
+        "Her unlimited access to the gym's professional equipment made this process much easier.",
+        "\"Maybe. I'm asking around about a gym guest, Stephen.",
+        "Winston noticed Sophie's eyes flicker with surprise, or guilt perhaps. Sophie knew Stephen's routine well.",
+        "His unusual, long hours spent at the library coincided with the time of the crime, a detail Sophie was well aware of.",
+        "It happens to be identical to the kind here in your gym,\" Winston added.",
+        "“A trident?” she repeated, “Yes… we do have tridents here for… for our clients.”",
+        "\"Stephen belonged to a particular minority group, didn't he?",
+        "One I've heard which you've openly threatened and discriminated against at several social events. Isn't that so?\"",
+        "\"Well, knowing when Stephen would be at the library,\" Winston began, \"and considering your skill with tridents, the weapon implicated in the crime – I just thought it could be worth looking into.\""
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          9,
+          11,
+          12
+        ],
+        "secrets": [
+          3,
+          4,
+          6,
+          10,
+          15,
+          16,
+          20,
+          22,
+          24,
+          25,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Lowell",
+      "role": "Lowell",
+      "public_statement": "I've been the delivery driver for the library for a few years now. I make the early morning deliveries before the sun comes up. It's a bit of a lonely job, but I do it every day.",
+      "alibi_claim": "On the day of Stephen's disappearance, I was at the library making my usual delivery. I left the house around 5 AM and arrived at the library at 6 AM. I was there until around 7 AM before heading back home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Lowell had been the delivery driver for the library's regular book shipments for some time now, making the morning deliveries under the cloaking silence of the pre-dawn air.",
+        "Winston noted the tired dullness in Lowell's eyes as he mentioned his raise from the delivery company - it seemed like the numbing monotony of the job had not changed, nor had Lowell's general lack of enthusiasm about it.",
+        "The topic of the recent train accident came up, and what Winston found peculiar was Lowell's nonchalant response to it.",
+        "Winston followed up on an evening invitation for a soiree at Lowell's house.",
+        "The conductor's soirées were known for their unique purpose - showcasing his collection of antiquities, curiosities of historical relevance, and one particular item that never failed to impress.",
+        "The person congratulated Lowell on his raise, expressed condolences for a colleague's recent loss, and inquired about his frequent early morning deliveries to the library.",
+        "Despite the layered complexities of the conversation, Lowell appeared untroubled, revealing no physical signs of sadness or empathy, and mentioned the solitary nature of his early morning deliveries.",
+        "Small talk it may have seemed, these snippets of conversation provided Winston with yet another view into the intricate, strange life of Lowell."
+      ],
+      "secrets": [
+        "It was here he knew he would locate Lowell, his next interviewee in regards to Stephen's untimely demise.",
+        "As Winston deployed his questions, Lowell casually mentioned that his route included the town where the library was.",
+        "Lowell's fascination with weapons was widely known, but his pride was his trident, an instrument whose history and significance he appeared to comprehend in great depth."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          35,
+          36,
+          38,
+          40,
+          44,
+          45,
+          46
+        ],
+        "secrets": [
+          32,
+          34,
+          41
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "\"Stephen has been murdered in the library downtown.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Sophie",
+      "description": "Especially when we found a trident near his body.",
+      "implicates": "Sophie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Lowell",
+      "description": "The antiquated weapon was a focal point of fascination among his guests, a point of conversation that led to their visible amazement.",
+      "implicates": "Lowell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the quiet crevices of a local library, Stephen's life came to an abrupt end, impaled by a trident; now, it's up to the tenacious Detective Winston to unravel the mystery and discern if Sophie or Lowell are responsible.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "Inside was Sophie, his latest person of interest, who had gained notoriety for expressing racist viewpoints at several social gatherings.",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Witnesses and victims had come forth, stating that Sophie, in her fury, had confronted and threatened individuals belonging to the groups she so openly expressed prejudice against.",
+      "about": "Sophie",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Sophie, who was known for her athletic prowess as a professional trident thrower, was amid an intense workout when Winston entered the facility.",
+      "about": "Sophie",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Her unlimited access to the gym's professional equipment made this process much easier.",
+      "about": "Sophie",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "She turned, her eyes blazing with a competitive energy. \"Detective Winston,\" she replied. \"Can I help you?\"",
+      "about": "Sophie",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "\"Maybe. I'm asking around about a gym guest, Stephen.",
+      "about": "Sophie",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "He was part of your clientele, wasn't he?\"",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "He knew the answer, having found that Stephen visited this gym regularly.",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"Stephen has been murdered in the library downtown.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Winston noticed Sophie's eyes flicker with surprise, or guilt perhaps. Sophie knew Stephen's routine well.",
+      "about": "Sophie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "His unusual, long hours spent at the library coincided with the time of the crime, a detail Sophie was well aware of.",
+      "about": "Sophie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Especially when we found a trident near his body.",
+      "about": "Sophie",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "It happens to be identical to the kind here in your gym,\" Winston added.",
+      "about": "Sophie",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "“A trident?” she repeated, “Yes… we do have tridents here for… for our clients.”",
+      "about": "Sophie",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "\"Stephen belonged to a particular minority group, didn't he?",
+      "about": "Sophie",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "One I've heard which you've openly threatened and discriminated against at several social events. Isn't that so?\"",
+      "about": "Sophie",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "\"Well, knowing when Stephen would be at the library,\" Winston began, \"and considering your skill with tridents, the weapon implicated in the crime – I just thought it could be worth looking into.\"",
+      "about": "Sophie",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "It was here he knew he would locate Lowell, his next interviewee in regards to Stephen's untimely demise.",
+      "about": "Lowell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 33,
+      "text": "Lowell had been the delivery driver for the library's regular book shipments for some time now, making the morning deliveries under the cloaking silence of the pre-dawn air.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "As Winston deployed his questions, Lowell casually mentioned that his route included the town where the library was.",
+      "about": "Lowell",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "Winston noted the tired dullness in Lowell's eyes as he mentioned his raise from the delivery company - it seemed like the numbing monotony of the job had not changed, nor had Lowell's general lack of enthusiasm about it.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "The topic of the recent train accident came up, and what Winston found peculiar was Lowell's nonchalant response to it.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Winston followed up on an evening invitation for a soiree at Lowell's house.",
+      "about": "Lowell",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "The conductor's soirées were known for their unique purpose - showcasing his collection of antiquities, curiosities of historical relevance, and one particular item that never failed to impress.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Lowell's fascination with weapons was widely known, but his pride was his trident, an instrument whose history and significance he appeared to comprehend in great depth.",
+      "about": "Lowell",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "The antiquated weapon was a focal point of fascination among his guests, a point of conversation that led to their visible amazement.",
+      "about": "Lowell",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "The person congratulated Lowell on his raise, expressed condolences for a colleague's recent loss, and inquired about his frequent early morning deliveries to the library.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Despite the layered complexities of the conversation, Lowell appeared untroubled, revealing no physical signs of sadness or empathy, and mentioned the solitary nature of his early morning deliveries.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Small talk it may have seemed, these snippets of conversation provided Winston with yet another view into the intricate, strange life of Lowell.",
+      "about": "Lowell",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

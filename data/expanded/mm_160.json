@@ -1,0 +1,371 @@
+{
+  "case_id": "mm_160",
+  "suspects_order": [
+    "Serenity",
+    "Naomi"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Bria",
+  "weapon": "hatchet",
+  "crime_scene": "city park",
+  "police_report": "In the quiet tranquility of the city park, Bria's life was abruptly ended with a hatchet, leaving Detective Winston with two prime suspects - Serenity and Naomi. Bria was found dead at the city park; the weapon was hatchet.",
+  "suspects": [
+    {
+      "name": "Serenity",
+      "role": "Serenity",
+      "public_statement": "I have no idea what you're talking about. Bria and I were just friends. I was at the park with my dog, Luna, all day. We went for a walk and then I came home to get some supplies for camping. It's for a weekend trip I'm planning with some friends. I can't believe anyone would think I'd do something like this to Bria.",
+      "alibi_claim": "I was at the park with Luna from morning until late afternoon. I have no motive and no reason to hurt Bria. We were just friends.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "From what Winston could gather, Bria had stumbled onto illegal activities involving Serenity.",
+        "It was damaging information that could yield serious consequences if brought into the open.",
+        "And the most unnerving fact was that Bria had vocalized her intended betrayal to others before they could put a stop to it.",
+        "“It’s for camping,” she answered, her gaze meeting Winston's.",
+        "As a detective, murder was his wheelhouse, and he was needed."
+      ],
+      "secrets": [
+        "Conducting a thorough search of Serenity's camping gear, Winston noticed a well-used hatchet, its blade well honed and sharp.",
+        "It looked familiar, too familiar, when matched against an image of the murder weapon on his phone screen.",
+        "Throughout her camping trips Serenity had, according to her camping mates, shown a flair for handling the hatchet.",
+        "It was a tool she seemed to use routinely and they often spotted her concentrating on its blade, sharpening it with precision.",
+        "Winston turned his attention to Serenity’s usual haunt, the park.",
+        "He had seen her there frequently, she was a familiar figure in the park that was practically her backyard.",
+        "A bystander Winston interviewed had even pin-pointed her in the park around the estimated time of murder.",
+        "After conversing with the night guard, he found out that Serenity had been seen walking out of the den just before lethal blow was struck in the park.",
+        "Back in the station, Winston found Serenity, clutching a hatchet.",
+        "Winston was swamped, but when word filtered down from his chief that there was a body down at the park, his spine stiffened and he found himself standing, ready to go.",
+        "Bria, a local girl, had been found brutally done in with what looked like a hatchet."
+      ],
+      "refs": {
+        "knowledge": [
+          15,
+          16,
+          17,
+          22,
+          27
+        ],
+        "secrets": [
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          19,
+          20,
+          26,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Naomi",
+      "role": "Naomi",
+      "public_statement": "I was at Winston's office when Bria was supposed to be there. I was helping him with some reports on the campers' activities. It must be different from my old job, auditing building plans... I've always been a people person and I'm studying social anthropology. I like observing and understanding folks and their behavior in a crowd. Bria told me she was going to be there today, but I didn't see anything unusual. Her responses to Winston's reports seemed genuine, but he'd learned a long time ago that everyone is a suspect until proven otherwise.",
+      "alibi_claim": "I was at Winston's office helping him with reports on the campers' activities when Bria was supposed to be there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Naomi was in Winston's office when he got back from the park.",
+        "She was slender and wore academic-looking glasses.",
+        "Her workplace was the park, having an intern job that involved teaching survival skills to campers.",
+        "\"It must be different from your old job, auditing building plans...\"",
+        "She nodded. \"Yeah, it's a change. But that didn't suit me.",
+        "I've always been a people person.",
+        "I'm studying social anthropology, you know.",
+        "I like observing and understanding folks and their behavior in a crowd, something we often relate to in our field.\"",
+        "She answered, “I'm passionate about safety.",
+        "Back in my old job, I used to volunteer for floor warden duties during fire drills.",
+        "It's kind of a natural progression, I guess.”",
+        "“Yes, yes I was. But I didn't see anything unusual. But Bria…”",
+        "She sputtered, her eyes welling up, “She told me she was going to be there today.",
+        "Her responses to Winston's reports seemed genuine, but he'd learned a long time ago that everyone was a suspect until proven otherwise."
+      ],
+      "secrets": [
+        "Just last week we were taught hatchet handling for chopping wood and other survival stuff.” She replied."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          31,
+          32,
+          34,
+          35,
+          36,
+          37,
+          42,
+          43,
+          44,
+          47,
+          48,
+          50
+        ],
+        "secrets": [
+          40
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Serenity",
+      "description": "Serenity had recently obtained a letter from the deceased, Bria.",
+      "implicates": "Serenity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Serenity",
+      "description": "It was a bold threat, an intention to testify against Serenity.",
+      "implicates": "Serenity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Serenity",
+      "description": "It had been found in her bag after the murder took place.",
+      "implicates": "Serenity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    }
+  ],
+  "case_notes": [
+    "In the quiet tranquility of the city park, Bria's life was abruptly ended with a hatchet, leaving Detective Winston with two prime suspects - Serenity and Naomi.",
+    "The park was silent, save for the distant rustle of leaves.",
+    "The murder of Bria had sent ripples of shock through the community and it was up to him to uncover the truth."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the quiet tranquility of the city park, Bria's life was abruptly ended with a hatchet, leaving Detective Winston with two prime suspects - Serenity and Naomi.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The park was silent, save for the distant rustle of leaves.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The murder of Bria had sent ripples of shock through the community and it was up to him to uncover the truth.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Conducting a thorough search of Serenity's camping gear, Winston noticed a well-used hatchet, its blade well honed and sharp.",
+      "about": "Serenity",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "It looked familiar, too familiar, when matched against an image of the murder weapon on his phone screen.",
+      "about": "Serenity",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Throughout her camping trips Serenity had, according to her camping mates, shown a flair for handling the hatchet.",
+      "about": "Serenity",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "It was a tool she seemed to use routinely and they often spotted her concentrating on its blade, sharpening it with precision.",
+      "about": "Serenity",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston turned his attention to Serenity’s usual haunt, the park.",
+      "about": "Serenity",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "He had seen her there frequently, she was a familiar figure in the park that was practically her backyard.",
+      "about": "Serenity",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "A bystander Winston interviewed had even pin-pointed her in the park around the estimated time of murder.",
+      "about": "Serenity",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Serenity had recently obtained a letter from the deceased, Bria.",
+      "about": "Serenity",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "It was a bold threat, an intention to testify against Serenity.",
+      "about": "Serenity",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "From what Winston could gather, Bria had stumbled onto illegal activities involving Serenity.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "It was damaging information that could yield serious consequences if brought into the open.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "And the most unnerving fact was that Bria had vocalized her intended betrayal to others before they could put a stop to it.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "After conversing with the night guard, he found out that Serenity had been seen walking out of the den just before lethal blow was struck in the park.",
+      "about": "Serenity",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "Back in the station, Winston found Serenity, clutching a hatchet.",
+      "about": "Serenity",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "It had been found in her bag after the murder took place.",
+      "about": "Serenity",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "“It’s for camping,” she answered, her gaze meeting Winston's.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Winston was swamped, but when word filtered down from his chief that there was a body down at the park, his spine stiffened and he found himself standing, ready to go.",
+      "about": "Serenity",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "As a detective, murder was his wheelhouse, and he was needed.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Bria, a local girl, had been found brutally done in with what looked like a hatchet.",
+      "about": "Serenity",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Naomi was in Winston's office when he got back from the park.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "She was slender and wore academic-looking glasses.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Her workplace was the park, having an intern job that involved teaching survival skills to campers.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"It must be different from your old job, auditing building plans...\"",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "She nodded. \"Yeah, it's a change. But that didn't suit me.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "I've always been a people person.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "I'm studying social anthropology, you know.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "I like observing and understanding folks and their behavior in a crowd, something we often relate to in our field.\"",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Just last week we were taught hatchet handling for chopping wood and other survival stuff.” She replied.",
+      "about": "Naomi",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "She answered, “I'm passionate about safety.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Back in my old job, I used to volunteer for floor warden duties during fire drills.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "It's kind of a natural progression, I guess.”",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "“Yes, yes I was. But I didn't see anything unusual. But Bria…”",
+      "about": "Naomi",
+      "kind": "alibi"
+    },
+    {
+      "id": 48,
+      "text": "She sputtered, her eyes welling up, “She told me she was going to be there today.",
+      "about": "Naomi",
+      "kind": "alibi"
+    },
+    {
+      "id": 50,
+      "text": "Her responses to Winston's reports seemed genuine, but he'd learned a long time ago that everyone was a suspect until proven otherwise.",
+      "about": "Naomi",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

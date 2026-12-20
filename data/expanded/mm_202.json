@@ -1,0 +1,394 @@
+{
+  "case_id": "mm_202",
+  "suspects_order": [
+    "Nicole",
+    "Gloria"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Tracy",
+  "weapon": "meat cleaver",
+  "crime_scene": "cinema hall",
+  "police_report": "In the haunting echoes of a cinema hall, Tracy's life was abruptly silenced by the grim stroke of a meat cleaver, leaving Detective Winston grappling with a chilling mystery and two elusive suspects - Nicole and Gloria. Tracy was found dead at the cinema hall; the weapon was meat cleaver.",
+  "suspects": [
+    {
+      "name": "Nicole",
+      "role": "Nicole",
+      "public_statement": "Well, Detective, events won't plan themselves, and I assure you, I was at the theatre that night, attending Tracy's movie-themed wedding. The grandeur of the place and the movie posters on the walls remind me of my own career in wedding planning. I was there to help make Tracy's vision come to life, not to cause any harm.",
+      "alibi_claim": "I was at the theatre during the time of the incident, assisting with the preparation for Tracy's wedding. I can provide witnesses who can confirm my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Eyewitnesses at the scene confirmed Nicole's presence at the theatre during the murder.",
+        "By an unfortunate coincidence, she had been at the theatre when Tracy was murdered, not just as a cinema enthusiast, but as the individual orchestrating Tracy's movie-themed wedding at the same theatre.",
+        "\"Nice place you've got here,\" Winston observed as he ventured into Nicole's office, its grandeur coupled with an array of movie posters illustrating her success in planning film-themed weddings.",
+        "\"Tracy hired me for one of my elaborate movie-themed weddings.",
+        "She was drawn to the unusual.\"",
+        "\"My past as a culinary student till being a wedding planner helped shape that.",
+        "I even received professional training in meat preparation.\"",
+        "This reminded him of Tracy, and he made himself a promise: he would find justice for her."
+      ],
+      "secrets": [
+        "His current priority was to interrogate Nicole, the esteemed wedding planner, the woman whose entire reputation and business were built on her success in this field.",
+        "Nicole had been responsible for preparing the meat at several events as evident from the professional cleavers that took center stage amongst the kitchenware.",
+        "One of them catching his eye; a meat cleaver.",
+        "\"Interesting,\" Winston murmured, quickly connecting two points - Nicole's past culinary training and Tracy's murder weapon, a meat cleaver.",
+        "\"Rumor has it that you made a considerable blunder at Tracy's wedding,\" Winston broached.",
+        "\"Word on the street is that Tracy was so embarrassed she was looking to file a malpractice suit against you.”",
+        "However, Tracy blew it out of proportion,\" Nicole responded, her face growing somber.",
+        "For someone like Nicole whose entire business relied on her successful track record as a wedding planner, it could be a fateful blow.",
+        "His eyes strayed to the cold, gleaming steel of the meat cleaver amidst Nicole's kitchen equipment."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          34,
+          35,
+          37,
+          38,
+          45,
+          46,
+          57
+        ],
+        "secrets": [
+          33,
+          40,
+          41,
+          47,
+          48,
+          49,
+          51,
+          54,
+          56
+        ]
+      }
+    },
+    {
+      "name": "Gloria",
+      "role": "Gloria, a hardcore fan of 'The Butchers' and a taxidermy enthusiast",
+      "public_statement": "Well, I was at the movie premiere, of course, along with Tracy. I follow every event they put up and not just because I'm a fan; I am in love with the lead singer, and yes, I'm saying it.",
+      "alibi_claim": "I was at the movie premiere with Tracy the night before, and I couldn't miss it as I am a huge fan and have a confession to make—I am in love with the lead singer.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Undeniably traceable was Gloria, a hardcore fan of the rock band 'The Butchers', known by everyone and even herself in interviews, as a groupie.",
+        "She had also confessed in one such media interaction that she was crazy about taxidermy, a hobby brought to life in her house.",
+        "From the ceiling to the floor, taxidermied animals filled the house with glassy eyes reflecting in the dim light, a testimony to her hobby.",
+        "Winston inquired about her whereabouts the previous night.",
+        "\"Well, I was at the movie premiere, of course,\" Gloria responded.",
+        "\"I, along with Tracy, went to the double event.",
+        "And well, you couldn't expect me to miss that, now could you?",
+        "I follow every event they put up and not just because I'm a fan.",
+        "Because I am in love with the lead singer, and yes I'm saying it.\""
+      ],
+      "secrets": [
+        "\"Well... isn't it true that Tracy, the victim, was planning to go public with an affair?\" Winston asked.",
+        "A momentary flicker passed in Gloria's eyes. \"Yes...",
+        "I know about that,\" Gloria confessed.",
+        "\"She was dating the lead singer, the poor man.",
+        "She wanted to reveal everything, destroy everything.\""
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          10,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19
+        ],
+        "secrets": [
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Gloria",
+      "description": "Upon entering Gloria's home, he found himself in a museum of morbid curiosity.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Gloria",
+      "description": "Bob, the local bird dealer, had already confirmed its purchase by Gloria.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Gloria",
+      "description": "The Butchers premiered their new music video during the movie.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Deep in thought, Winston flipped through the photographs of the movie theatre crime scene, when his partner handed him an envelope.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "A DVD from the theatre's CCTV records, witnessing every unscripted moment at the theatre that did double-duty, not just as a place to showcase films, but also as a distinctive setting for unorthodox weddings, just like the one Tracy had intended to have.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    }
+  ],
+  "case_notes": [
+    "Reviewing the details of the case once more, Winston thought about some key players involved.",
+    "Surveying the space, he noticed it was not only amassed with wedding supplies but also held a vast array of kitchen equipment."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 5,
+      "text": "Reviewing the details of the case once more, Winston thought about some key players involved.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Undeniably traceable was Gloria, a hardcore fan of the rock band 'The Butchers', known by everyone and even herself in interviews, as a groupie.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "She had also confessed in one such media interaction that she was crazy about taxidermy, a hobby brought to life in her house.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Upon entering Gloria's home, he found himself in a museum of morbid curiosity.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "From the ceiling to the floor, taxidermied animals filled the house with glassy eyes reflecting in the dim light, a testimony to her hobby.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Bob, the local bird dealer, had already confirmed its purchase by Gloria.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "Winston inquired about her whereabouts the previous night.",
+      "about": "Gloria",
+      "kind": "alibi"
+    },
+    {
+      "id": 14,
+      "text": "\"Well, I was at the movie premiere, of course,\" Gloria responded.",
+      "about": "Gloria",
+      "kind": "alibi"
+    },
+    {
+      "id": 15,
+      "text": "\"I, along with Tracy, went to the double event.",
+      "about": "Gloria",
+      "kind": "alibi"
+    },
+    {
+      "id": 16,
+      "text": "The Butchers premiered their new music video during the movie.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "And well, you couldn't expect me to miss that, now could you?",
+      "about": "Gloria",
+      "kind": "alibi"
+    },
+    {
+      "id": 18,
+      "text": "I follow every event they put up and not just because I'm a fan.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Because I am in love with the lead singer, and yes I'm saying it.\"",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "\"Well... isn't it true that Tracy, the victim, was planning to go public with an affair?\" Winston asked.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "A momentary flicker passed in Gloria's eyes. \"Yes...",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "I know about that,\" Gloria confessed.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "\"She was dating the lead singer, the poor man.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "She wanted to reveal everything, destroy everything.\"",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Deep in thought, Winston flipped through the photographs of the movie theatre crime scene, when his partner handed him an envelope.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "A DVD from the theatre's CCTV records, witnessing every unscripted moment at the theatre that did double-duty, not just as a place to showcase films, but also as a distinctive setting for unorthodox weddings, just like the one Tracy had intended to have.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "Eyewitnesses at the scene confirmed Nicole's presence at the theatre during the murder.",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "His current priority was to interrogate Nicole, the esteemed wedding planner, the woman whose entire reputation and business were built on her success in this field.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "By an unfortunate coincidence, she had been at the theatre when Tracy was murdered, not just as a cinema enthusiast, but as the individual orchestrating Tracy's movie-themed wedding at the same theatre.",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 35,
+      "text": "\"Nice place you've got here,\" Winston observed as he ventured into Nicole's office, its grandeur coupled with an array of movie posters illustrating her success in planning film-themed weddings.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "\"Tracy hired me for one of my elaborate movie-themed weddings.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "She was drawn to the unusual.\"",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Surveying the space, he noticed it was not only amassed with wedding supplies but also held a vast array of kitchen equipment.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Nicole had been responsible for preparing the meat at several events as evident from the professional cleavers that took center stage amongst the kitchenware.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "One of them catching his eye; a meat cleaver.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "\"My past as a culinary student till being a wedding planner helped shape that.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "I even received professional training in meat preparation.\"",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"Interesting,\" Winston murmured, quickly connecting two points - Nicole's past culinary training and Tracy's murder weapon, a meat cleaver.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "\"Rumor has it that you made a considerable blunder at Tracy's wedding,\" Winston broached.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"Word on the street is that Tracy was so embarrassed she was looking to file a malpractice suit against you.”",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "However, Tracy blew it out of proportion,\" Nicole responded, her face growing somber.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "For someone like Nicole whose entire business relied on her successful track record as a wedding planner, it could be a fateful blow.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "His eyes strayed to the cold, gleaming steel of the meat cleaver amidst Nicole's kitchen equipment.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 57,
+      "text": "This reminded him of Tracy, and he made himself a promise: he would find justice for her.",
+      "about": "Nicole",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

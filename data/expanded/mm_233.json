@@ -1,0 +1,428 @@
+{
+  "case_id": "mm_233",
+  "suspects_order": [
+    "Xanthe",
+    "Lowell"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Stuart",
+  "weapon": "hatchet",
+  "crime_scene": "seemingly peaceful city zoo",
+  "police_report": "In the seemingly peaceful city zoo, Stuart's life was brutally ended with a hatchet, and now it's up to Detective Winston to uncover the truth among suspects Xanthe and Lowell. Stuart was found dead at the seemingly peaceful city zoo; the weapon was hatchet.",
+  "suspects": [
+    {
+      "name": "Xanthe",
+      "role": "Xanthe, the barista at the coffee shop",
+      "public_statement": "I work in telecommunications, I know. Those aren't usual business or personal contacts. Oh yeah, it includes working weekends too,",
+      "alibi_claim": "I was working at the coffee shop on the day of the incident. I can confirm that I was there, serving customers, including Stuart, who was a regular. I was behind the bar, engaging with clients and preparing drinks, including his special order, which I do every weekend.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Entering the coffee shop where Xanthe worked as a barista, Winston could see several customers waiting in line.",
+        "Apparently, their coffee was popular in town.",
+        "Xanthe could be seen behind the bar, engaging her clients, before she gracefully hurried over to the espresso machine.",
+        "\"Those aren't usual business or personal contacts.",
+        "I work in telecommunications, I know.\"",
+        "The Zoo's visitor logs showed that Stuart was a regular, showing up daily.",
+        "There was certainly a connection between Stuart and the coffee shop...with the baristas.",
+        "Had his special recipe down, I did,\" She added, pointing towards a different espresso machine designated for complicated orders.",
+        "\"Oh yeah, it includes working weekends too,\" Xanthe said, giving off a slight chuckle."
+      ],
+      "secrets": [
+        "Stuart was seen being quite friendly with the baristas, including the newcomer, Mary, whom he praised quite often.",
+        "\"Yes,\" She responded warmly, \"he loved our coffee. Always praised Mary's hand..",
+        "But you know, I was the one who used to make his coffee.",
+        "As Winston left the coffee shop, he recalled that Stuart's murder happened on a weekend."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          7,
+          11,
+          12,
+          17,
+          19,
+          25,
+          27
+        ],
+        "secrets": [
+          20,
+          22,
+          24,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Lowell",
+      "role": "Lowell",
+      "public_statement": "I've always been a regular at the lumber yard for firewood and tools. I can confirm that I was there just last week, and I have no idea what happened to Stuart. We've just been exchanging emails about some business deals, but I swear I had nothing to do with it.",
+      "alibi_claim": "I was at the lumber yard all day on the day Stuart was found, getting firewood and tools for my workshop.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It appeared that the businessman had been trading emails with Stuart not too long ago.",
+        "The man behind the desk at Lowell's bank vouched that he was a regular at the nearby lumber yard and had been for years.",
+        "It was the bank near the zoo. The timing was convenient.",
+        "The guy at the lumber yard confirmed that Lowell came in pretty frequently, mostly for firewood and sometimes for tools.",
+        "In his search, Winston found Lowell's laptop at Stuart's apartment."
+      ],
+      "secrets": [
+        "Winston stared at the emails on Stuart's computer screen, reading about the deep financial holes Lowell had dug for his bank’s high profile clients.",
+        "It wasn't too hard to figure out why Stuart might've been targeted.",
+        "It was also the same time Lowell had a bank meeting at the branch near the zoo, according to the calendar reminder from Lowell's heavily incriminating laptop.",
+        "With an empty shed filled with sawdust and shards of wood at his home, it made sense where most of the firewood at Lowell's house came from.",
+        "The man certainly had spent a lot of time around there, in the late afternoon.",
+        "Most recently, he had come in for a new hatchet, but he mentioned that his old hatchet was missing from his shed.",
+        "Through Lowell's email exchanges and Stuart's search history, it became clear that Stuart had found evidence of Lowell's illegal banking operations.",
+        "These were the same operations he had been contacting the unknown source about.",
+        "And there were the emails from Stuart himself, asking for a substantial dollar figure to keep quiet."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          39,
+          42,
+          47,
+          50
+        ],
+        "secrets": [
+          30,
+          33,
+          36,
+          40,
+          44,
+          48,
+          51,
+          52,
+          53
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Xanthe",
+      "description": "In that hurry, she accidentally drops a piece of paper.",
+      "implicates": "Xanthe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Xanthe",
+      "description": "A customer quickly pointed it out, and Winston intervened to pick it up.",
+      "implicates": "Xanthe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Xanthe",
+      "description": "\"That looks like a list of phone numbers,\" the customer said, peering over Winston's shoulder and noticing the peculiar numbers.",
+      "implicates": "Xanthe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Xanthe",
+      "description": "Instead, he scanned the fallen paper.",
+      "implicates": "Xanthe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Xanthe",
+      "description": "The now identified phone numbers seemed quite out of place.",
+      "implicates": "Xanthe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "The police had found some rather interesting pieces of evidence there.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Lowell",
+      "description": "Shuffling through the paperwork, Winston found a bank withdrawal receipt from Lowell's office.",
+      "implicates": "Lowell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Lowell",
+      "description": "As were the missing firewood logs from his backyard.",
+      "implicates": "Lowell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Lowell",
+      "description": "Sure enough, the receipts and CCTV footage confirmed that Lowell was a regular there as well and was there around the same time Stuart was at the zoo.",
+      "implicates": "Lowell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Lowell",
+      "description": "Strange, considering the murder weapon was a hatchet and it just so happened to match the brand that Lowell usually favored.",
+      "implicates": "Lowell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 5,
+      "text": "Entering the coffee shop where Xanthe worked as a barista, Winston could see several customers waiting in line.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Apparently, their coffee was popular in town.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Xanthe could be seen behind the bar, engaging her clients, before she gracefully hurried over to the espresso machine.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "In that hurry, she accidentally drops a piece of paper.",
+      "about": "Xanthe",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "A customer quickly pointed it out, and Winston intervened to pick it up.",
+      "about": "Xanthe",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "\"That looks like a list of phone numbers,\" the customer said, peering over Winston's shoulder and noticing the peculiar numbers.",
+      "about": "Xanthe",
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "\"Those aren't usual business or personal contacts.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "I work in telecommunications, I know.\"",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Instead, he scanned the fallen paper.",
+      "about": "Xanthe",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "The now identified phone numbers seemed quite out of place.",
+      "about": "Xanthe",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "The Zoo's visitor logs showed that Stuart was a regular, showing up daily.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "There was certainly a connection between Stuart and the coffee shop...with the baristas.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Stuart was seen being quite friendly with the baristas, including the newcomer, Mary, whom he praised quite often.",
+      "about": "Xanthe",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "\"Yes,\" She responded warmly, \"he loved our coffee. Always praised Mary's hand..",
+      "about": "Xanthe",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "But you know, I was the one who used to make his coffee.",
+      "about": "Xanthe",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Had his special recipe down, I did,\" She added, pointing towards a different espresso machine designated for complicated orders.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "\"Oh yeah, it includes working weekends too,\" Xanthe said, giving off a slight chuckle.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "As Winston left the coffee shop, he recalled that Stuart's murder happened on a weekend.",
+      "about": "Xanthe",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Winston stared at the emails on Stuart's computer screen, reading about the deep financial holes Lowell had dug for his bank’s high profile clients.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "It appeared that the businessman had been trading emails with Stuart not too long ago.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "It wasn't too hard to figure out why Stuart might've been targeted.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "It was late afternoon when the banking industry slows its hustle and bustle, that Stuart was found at the zoo.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "It was also the same time Lowell had a bank meeting at the branch near the zoo, according to the calendar reminder from Lowell's heavily incriminating laptop.",
+      "about": "Lowell",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "The police had found some rather interesting pieces of evidence there.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "The man behind the desk at Lowell's bank vouched that he was a regular at the nearby lumber yard and had been for years.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "With an empty shed filled with sawdust and shards of wood at his home, it made sense where most of the firewood at Lowell's house came from.",
+      "about": "Lowell",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "Shuffling through the paperwork, Winston found a bank withdrawal receipt from Lowell's office.",
+      "about": "Lowell",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "It was the bank near the zoo. The timing was convenient.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "As were the missing firewood logs from his backyard.",
+      "about": "Lowell",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "The man certainly had spent a lot of time around there, in the late afternoon.",
+      "about": "Lowell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 46,
+      "text": "Sure enough, the receipts and CCTV footage confirmed that Lowell was a regular there as well and was there around the same time Stuart was at the zoo.",
+      "about": "Lowell",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "The guy at the lumber yard confirmed that Lowell came in pretty frequently, mostly for firewood and sometimes for tools.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Most recently, he had come in for a new hatchet, but he mentioned that his old hatchet was missing from his shed.",
+      "about": "Lowell",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "Strange, considering the murder weapon was a hatchet and it just so happened to match the brand that Lowell usually favored.",
+      "about": "Lowell",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "In his search, Winston found Lowell's laptop at Stuart's apartment.",
+      "about": "Lowell",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "Through Lowell's email exchanges and Stuart's search history, it became clear that Stuart had found evidence of Lowell's illegal banking operations.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "These were the same operations he had been contacting the unknown source about.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "And there were the emails from Stuart himself, asking for a substantial dollar figure to keep quiet.",
+      "about": "Lowell",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

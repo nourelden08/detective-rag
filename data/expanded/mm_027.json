@@ -1,0 +1,460 @@
+{
+  "case_id": "mm_027",
+  "suspects_order": [
+    "Anthony",
+    "Max"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Dwayne",
+  "weapon": "sickle",
+  "crime_scene": "New York night",
+  "police_report": "In the piercing silence of a New York night, Dwayne's life was brutally ended by a sickle's blade in his own car, launching Detective Winston into a dangerous game of truth and lies with suspects, Anthony and Max. Dwayne was found dead at the New York night; the weapon was sickle.",
+  "suspects": [
+    {
+      "name": "Anthony",
+      "role": "Anthony",
+      "public_statement": "The gallery owner stated, looking rather puzzled, 'Well, yes, we were friends after all,' and I suppose that’s true. It doesn’t matter now.",
+      "alibi_claim": "I was at the gallery all day, working on my latest piece. The owner confirmed I was there, and I was just finishing up when Dwayne needed help with his car. I was out of the gallery by mid-afternoon.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The room was a silent symphony of colors and emotions, none of which were gold.",
+        "But gold was the color he was concerning himself with today.",
+        "Anthony's palette is more primary,\" the gallery owner stated, looking rather puzzled.",
+        "Anthony looked a bit out of place amongst the urban landscape, amongst the shining cars.",
+        "His hair was a wild mane and colors smudged his skin artistically.",
+        "\"Well, yes, we were friends after all,\" Anthony replied, confirming his synaptic tie to Dwayne's automobile.",
+        "\"He needed help, that’s why I wanted to meet him.",
+        "\"There were disagreements then?\" Winston asked, almost rhetorically.",
+        "A deep sigh rasped out from Anthony's mouth. \"Yes, often.",
+        "Unfortunately, I was unable to win him over.\"",
+        "He looked down at his hands, the same hands that relentlessly splashed beautiful, and often disturbing, illusions onto canvas.",
+        "The open space around Dwayne's car echoed with the ringing silence-the paradoxical sound of an artist remorseful.",
+        "The man was an artist, devoted to his spiritual path to the point of obsession."
+      ],
+      "secrets": [
+        "Winston found himself standing in the midst of Anthony's gallery.",
+        "His next stop in the long journey would be to confront Anthony himself.",
+        "Anthony had earlier on requested a meeting with Dwayne.",
+        "He decided to use this unusual request as leverage, he agreed now to meet Winston by Dwayne's car, a location he knew well since he had keys to it.",
+        "A keychain, bulky and jingling with keys, sat by his side.",
+        "\"I had to pick up some of Dwayne's things\", Anthony said, hand unconsciously stroking the keychain.",
+        "\"His woman couldn’t do it, she's a wreck.\"",
+        "\"You had keys to his car?\" Winston prompted.",
+        "\"Dwayne didn't share your religious beliefs, did he?\"",
+        "\"No, he didn't, the fool was way off the path.",
+        "He never got my art, my sermons.",
+        "I've often stated in my preachings that the nonbelievers like him were threatening the sanctity of our path.\"",
+        "Sure, I was deeply offended by his criticism, but that doesn't make my concern any less valid.\"",
+        "\"To convince him about your beliefs?\"",
+        "\"No, to make him understand my art!\" Anthony's voice was emphatic.",
+        "And then a grim realization reflected on his face, a bitter parting comment reminding him of the deep offense Dwayne’s criticism might have caused.",
+        "But enough to commit a murder?"
+      ],
+      "refs": {
+        "knowledge": [
+          21,
+          22,
+          27,
+          33,
+          34,
+          39,
+          48,
+          54,
+          55,
+          56,
+          57,
+          59,
+          61
+        ],
+        "secrets": [
+          20,
+          29,
+          30,
+          31,
+          35,
+          36,
+          37,
+          38,
+          41,
+          44,
+          45,
+          46,
+          49,
+          50,
+          52,
+          58,
+          62
+        ]
+      }
+    },
+    {
+      "name": "Max",
+      "role": "Max",
+      "public_statement": "I am here to cooperate fully with the investigation, Detective Winston. I can confirm that I was last seen with Dwayne at the dealership, and we both went to his car after discussing some recent acquisitions.",
+      "alibi_claim": "I was simply going to drop Dwayne off and then head to a meeting at the local library to discuss some upcoming exhibitions. We both got into his car and parted ways there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Max ran a popular art dealership in town, claiming to deal with artifacts too, and his reputation had charmed many art enthusiasts, including Dwayne.",
+        "Max was a known art dealer who wasn't just after profit but cherished the art of curating a meaningful collection.",
+        "From Winston's observation, Max appeared to be highly concerned about his reputation in this field.",
+        "Max hesitated before answering, \"Yes, Detective.",
+        "\"So it was just the two of you going to the car?\", Winston clarified, to which Max nodded, confirming that he was last seen with Dwayne heading towards the car.",
+        "In a world where reputation is synonymous with one's identity, public humiliation would surely be a blow to anyone's individuality."
+      ],
+      "secrets": [
+        "As Winston continued his investigation, his next stop was to meet with Max.",
+        "Winston found himself in a large living space, filled with exquisite pieces of art, including a rather unique sickle, which was oddly intriguing.",
+        "When Winston asked, \"Did Dwayne visit you last night?”, from the corner of his eye he noticed a flicker of unease cross Max’s face.",
+        "He wanted to take a look at my collection... he had a soft spot for historical farming artifacts.\"",
+        "As they chatted, Max admitted to giving Dwayne a ride afterward as Dwayne was his guest, and thought it only right to drive him back.",
+        "Dwayne was seated in the passenger's seat of Max's car, he had said.",
+        "As the discussion continued, Winston learnt from Max about an upcoming exhibit, where Dwayne planned to expose an inauthentic artifact in Max's collection, something that threatened Max’s reputation."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          7,
+          8,
+          10,
+          15,
+          18
+        ],
+        "secrets": [
+          1,
+          4,
+          9,
+          11,
+          12,
+          13,
+          16
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the piercing silence of a New York night, Dwayne's life was brutally ended by a sickle's blade in his own car, launching Detective Winston into a dangerous game of truth and lies with suspects, Anthony and Max.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Max",
+      "description": "It was in this same car where Dwayne's lifeless body was found later.",
+      "implicates": "Max",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Anthony",
+      "description": "Anthony's housekeeper had testified that she found gold paint on his clothes after his various trips, an unusual finding considering none of his displayed art contained any hint of the metallic hue.",
+      "implicates": "Anthony",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Anthony",
+      "description": "Winston asked, waving a test report he had from Anthony's housekeeper.",
+      "implicates": "Anthony",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the piercing silence of a New York night, Dwayne's life was brutally ended by a sickle's blade in his own car, launching Detective Winston into a dangerous game of truth and lies with suspects, Anthony and Max.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "As Winston continued his investigation, his next stop was to meet with Max.",
+      "about": "Max",
+      "kind": "opportunity"
+    },
+    {
+      "id": 2,
+      "text": "Max ran a popular art dealership in town, claiming to deal with artifacts too, and his reputation had charmed many art enthusiasts, including Dwayne.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Winston found himself in a large living space, filled with exquisite pieces of art, including a rather unique sickle, which was oddly intriguing.",
+      "about": "Max",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Max was a known art dealer who wasn't just after profit but cherished the art of curating a meaningful collection.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "From Winston's observation, Max appeared to be highly concerned about his reputation in this field.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "When Winston asked, \"Did Dwayne visit you last night?”, from the corner of his eye he noticed a flicker of unease cross Max’s face.",
+      "about": "Max",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Max hesitated before answering, \"Yes, Detective.",
+      "about": "Max",
+      "kind": "alibi"
+    },
+    {
+      "id": 11,
+      "text": "He wanted to take a look at my collection... he had a soft spot for historical farming artifacts.\"",
+      "about": "Max",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "As they chatted, Max admitted to giving Dwayne a ride afterward as Dwayne was his guest, and thought it only right to drive him back.",
+      "about": "Max",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Dwayne was seated in the passenger's seat of Max's car, he had said.",
+      "about": "Max",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "It was in this same car where Dwayne's lifeless body was found later.",
+      "about": "Max",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "\"So it was just the two of you going to the car?\", Winston clarified, to which Max nodded, confirming that he was last seen with Dwayne heading towards the car.",
+      "about": "Max",
+      "kind": "alibi"
+    },
+    {
+      "id": 16,
+      "text": "As the discussion continued, Winston learnt from Max about an upcoming exhibit, where Dwayne planned to expose an inauthentic artifact in Max's collection, something that threatened Max’s reputation.",
+      "about": "Max",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "In a world where reputation is synonymous with one's identity, public humiliation would surely be a blow to anyone's individuality.",
+      "about": "Max",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Winston found himself standing in the midst of Anthony's gallery.",
+      "about": "Anthony",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "The room was a silent symphony of colors and emotions, none of which were gold.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "But gold was the color he was concerning himself with today.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Anthony's housekeeper had testified that she found gold paint on his clothes after his various trips, an unusual finding considering none of his displayed art contained any hint of the metallic hue.",
+      "about": "Anthony",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "Winston asked, waving a test report he had from Anthony's housekeeper.",
+      "about": "Anthony",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "Anthony's palette is more primary,\" the gallery owner stated, looking rather puzzled.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "His next stop in the long journey would be to confront Anthony himself.",
+      "about": "Anthony",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Anthony had earlier on requested a meeting with Dwayne.",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "He decided to use this unusual request as leverage, he agreed now to meet Winston by Dwayne's car, a location he knew well since he had keys to it.",
+      "about": "Anthony",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "Anthony looked a bit out of place amongst the urban landscape, amongst the shining cars.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "His hair was a wild mane and colors smudged his skin artistically.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "A keychain, bulky and jingling with keys, sat by his side.",
+      "about": "Anthony",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "\"I had to pick up some of Dwayne's things\", Anthony said, hand unconsciously stroking the keychain.",
+      "about": "Anthony",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "\"His woman couldn’t do it, she's a wreck.\"",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "\"You had keys to his car?\" Winston prompted.",
+      "about": "Anthony",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "\"Well, yes, we were friends after all,\" Anthony replied, confirming his synaptic tie to Dwayne's automobile.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"Dwayne didn't share your religious beliefs, did he?\"",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"No, he didn't, the fool was way off the path.",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "He never got my art, my sermons.",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "I've often stated in my preachings that the nonbelievers like him were threatening the sanctity of our path.\"",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "\"He needed help, that’s why I wanted to meet him.",
+      "about": "Anthony",
+      "kind": "alibi"
+    },
+    {
+      "id": 49,
+      "text": "Sure, I was deeply offended by his criticism, but that doesn't make my concern any less valid.\"",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "\"To convince him about your beliefs?\"",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "\"No, to make him understand my art!\" Anthony's voice was emphatic.",
+      "about": "Anthony",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "\"There were disagreements then?\" Winston asked, almost rhetorically.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "A deep sigh rasped out from Anthony's mouth. \"Yes, often.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "Unfortunately, I was unable to win him over.\"",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "He looked down at his hands, the same hands that relentlessly splashed beautiful, and often disturbing, illusions onto canvas.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "And then a grim realization reflected on his face, a bitter parting comment reminding him of the deep offense Dwayne’s criticism might have caused.",
+      "about": "Anthony",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "The open space around Dwayne's car echoed with the ringing silence-the paradoxical sound of an artist remorseful.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 61,
+      "text": "The man was an artist, devoted to his spiritual path to the point of obsession.",
+      "about": "Anthony",
+      "kind": "background"
+    },
+    {
+      "id": 62,
+      "text": "But enough to commit a murder?",
+      "about": "Anthony",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

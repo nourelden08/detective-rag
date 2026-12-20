@@ -1,0 +1,394 @@
+{
+  "case_id": "mm_157",
+  "suspects_order": [
+    "Stuart",
+    "Alice"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Cecilia",
+  "weapon": "axe",
+  "crime_scene": "remote chalet",
+  "police_report": "In the quiet isolation of a remote chalet, Cecilia's life brutally ended by an axe and it's now up to the jaded Detective Winston to untangle a web of deceit involving suspects, Stuart and Alice. Cecilia was found dead at the remote chalet; the weapon was axe.",
+  "suspects": [
+    {
+      "name": "Stuart",
+      "role": "Stuart",
+      "public_statement": "I've been working as an electrician for several years, and I was last seen at my job site in the afternoon. I was heading to Cecilia's chalet for dinner when I got a call about the accident.",
+      "alibi_claim": "I was on my way to Cecilia's chalet when the incident happened. I was just there for dinner, and I can confirm I was at the chalet around 6 PM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Been working as an electrician for several years?\"",
+        "The seasoned investigator knew a suspect could never be prematurely concluded as guilty and, in this case, he wasn't ready to tick Stuart off the list - yet.",
+        "Winston gazed across the untouched alpine landscape surrounding Cecilia's chalet.",
+        "It was an isolated spot, certainly."
+      ],
+      "secrets": [
+        "Winston studied Stuart with a discerning eye, perched across from him in a tired, leathery chair inside the bustling airport terminal.",
+        "Usually, his line of work didn't involve tracking down suspects in airport lobbies, but such were the circumstances - with available investigation time dwindling when it came to this particular murder.",
+        "\"Well, you look a little nervous there, Stuart,\" Winston observed casually, curious about the noticeable discomfort emanating from the otherwise composed electrician.",
+        "\"Just... I hate flying,\" Stuart offered.",
+        "His eyes darted to the grimy airport terminal windows without meeting Winston's leveled gaze.",
+        "Decades of police work allowed Winston to judge when someone, like Stuart, was being evasive about the truth.",
+        "\"You know, Stuart, I've heard you're quite the hand with voltage.",
+        "Stuart nodded. \"Yes, sir. Always got my own set of tools.",
+        "Everything I need to get the job done, including my axe.\"",
+        "His fingers twitched slightly as he mentioned the tool, akin to a pianist remembering a familiar melody.",
+        "Perfect for cutting electrical cables when necessary.",
+        "Cutting off the old cables was messy work, but the axe made it a tad easier,\" Stuart looked slightly away again at the mention of the now tragically departed Cecilia.",
+        "\"And shortly after that, they found her.",
+        "With his head still bowed low, Stuart stood up, hefted his luggage, and muttered, \"I'd best be going.\"",
+        "Waving off the last crime scene investigator, he stepped inside the chalet, processing the eerie silence."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          29,
+          31,
+          32
+        ],
+        "secrets": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          21,
+          23,
+          27,
+          33
+        ]
+      }
+    },
+    {
+      "name": "Alice",
+      "role": "Alice, the suspect",
+      "public_statement": "I have always been dedicated to the students at our school, and I can assure you that I was at home helping with a student's project on the night of Cecilia's disappearance.",
+      "alibi_claim": "I was working on a project with a student named Liam. We were at my house, and Liam's mother can vouch for us.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Cecilia was a student at the local school where Alice, suspect in question, was a counselor.",
+        "He remembered Alice as one of the leading figures on the school's camping trips.",
+        "“Alice has always been very active with the students – often taking them out for camping trips.” Winston mused to himself.",
+        "Aside from this scandal, Cecilia had unintentionally stumbled further into a dark web of secrets, uncovering evidence of Alice's extramarital affair.",
+        "That sort of discovery could wreak havoc on a school counselor's reputation, with potential to bring about more devastating consequences.",
+        "Wilderness creeping forward, ready to swallow the blatant dark humanity demonstrated here. “Alice. School Counselor. Grade-changing scandal. Affair.” He muttered to himself. The irony didn't escape him."
+      ],
+      "secrets": [
+        "Alice had been not only on the verge of significant change in her professional landscape, but was about to lose her job due to a recent scandal.",
+        "It turns out that the scandal she was embroiled in was about grade-changing; documents uncovered by Cecilia suggested Alice's involvement.",
+        "As he skimmed through Cecilia's schedule for that day, he noted that Alice was the only appointment, and it was Alice who'd put it in the calendar.",
+        "He'd even seen her demonstrating axe skills to the kids, the very same axe which had been laying untouched until recently in the school's woodshop.",
+        "Winston had been informed that Alice had previously been seen carrying an axe from that shop.",
+        "He realized that Alice had been alone with Cecilia at the chalet, that day.",
+        "A scandal, an affair, an impending job loss and now, a murder to deal with."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          40,
+          44,
+          46,
+          47,
+          55
+        ],
+        "secrets": [
+          35,
+          37,
+          39,
+          41,
+          42,
+          49,
+          52
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "\"Yes, that's right. It was at Cecilia's chalet.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Power was out the entire day.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Stuart",
+      "description": "Found her in that very chalet.\"",
+      "implicates": "Stuart",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Before leaving the desolate chalet, Winston allowed himself a final speculative glance at the crime scene.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "In the quiet isolation of a remote chalet, Cecilia's life brutally ended by an axe and it's now up to the jaded Detective Winston to untangle a web of deceit involving suspects, Stuart and Alice.",
+    "Received a call to fix a power outage at the remote chalet. No other workers, no inhabitants.",
+    "Just you with all your tools, including that axe of yours.\""
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the quiet isolation of a remote chalet, Cecilia's life brutally ended by an axe and it's now up to the jaded Detective Winston to untangle a web of deceit involving suspects, Stuart and Alice.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston studied Stuart with a discerning eye, perched across from him in a tired, leathery chair inside the bustling airport terminal.",
+      "about": "Stuart",
+      "kind": "opportunity"
+    },
+    {
+      "id": 2,
+      "text": "Usually, his line of work didn't involve tracking down suspects in airport lobbies, but such were the circumstances - with available investigation time dwindling when it came to this particular murder.",
+      "about": "Stuart",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "\"Well, you look a little nervous there, Stuart,\" Winston observed casually, curious about the noticeable discomfort emanating from the otherwise composed electrician.",
+      "about": "Stuart",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "\"Just... I hate flying,\" Stuart offered.",
+      "about": "Stuart",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "His eyes darted to the grimy airport terminal windows without meeting Winston's leveled gaze.",
+      "about": "Stuart",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Decades of police work allowed Winston to judge when someone, like Stuart, was being evasive about the truth.",
+      "about": "Stuart",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "\"You know, Stuart, I've heard you're quite the hand with voltage.",
+      "about": "Stuart",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Been working as an electrician for several years?\"",
+      "about": "Stuart",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Stuart nodded. \"Yes, sir. Always got my own set of tools.",
+      "about": "Stuart",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Everything I need to get the job done, including my axe.\"",
+      "about": "Stuart",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "His fingers twitched slightly as he mentioned the tool, akin to a pianist remembering a familiar melody.",
+      "about": "Stuart",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Perfect for cutting electrical cables when necessary.",
+      "about": "Stuart",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Received a call to fix a power outage at the remote chalet. No other workers, no inhabitants.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Just you with all your tools, including that axe of yours.\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"Yes, that's right. It was at Cecilia's chalet.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Power was out the entire day.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 21,
+      "text": "Cutting off the old cables was messy work, but the axe made it a tad easier,\" Stuart looked slightly away again at the mention of the now tragically departed Cecilia.",
+      "about": "Stuart",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "\"And shortly after that, they found her.",
+      "about": "Stuart",
+      "kind": "opportunity"
+    },
+    {
+      "id": 24,
+      "text": "Found her in that very chalet.\"",
+      "about": "Stuart",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "With his head still bowed low, Stuart stood up, hefted his luggage, and muttered, \"I'd best be going.\"",
+      "about": "Stuart",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "The seasoned investigator knew a suspect could never be prematurely concluded as guilty and, in this case, he wasn't ready to tick Stuart off the list - yet.",
+      "about": "Stuart",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Winston gazed across the untouched alpine landscape surrounding Cecilia's chalet.",
+      "about": "Stuart",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "It was an isolated spot, certainly.",
+      "about": "Stuart",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Waving off the last crime scene investigator, he stepped inside the chalet, processing the eerie silence.",
+      "about": "Stuart",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "Cecilia was a student at the local school where Alice, suspect in question, was a counselor.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Alice had been not only on the verge of significant change in her professional landscape, but was about to lose her job due to a recent scandal.",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "It turns out that the scandal she was embroiled in was about grade-changing; documents uncovered by Cecilia suggested Alice's involvement.",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "As he skimmed through Cecilia's schedule for that day, he noted that Alice was the only appointment, and it was Alice who'd put it in the calendar.",
+      "about": "Alice",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "He remembered Alice as one of the leading figures on the school's camping trips.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "He'd even seen her demonstrating axe skills to the kids, the very same axe which had been laying untouched until recently in the school's woodshop.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Winston had been informed that Alice had previously been seen carrying an axe from that shop.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "“Alice has always been very active with the students – often taking them out for camping trips.” Winston mused to himself.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Aside from this scandal, Cecilia had unintentionally stumbled further into a dark web of secrets, uncovering evidence of Alice's extramarital affair.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "That sort of discovery could wreak havoc on a school counselor's reputation, with potential to bring about more devastating consequences.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "He realized that Alice had been alone with Cecilia at the chalet, that day.",
+      "about": "Alice",
+      "kind": "opportunity"
+    },
+    {
+      "id": 52,
+      "text": "A scandal, an affair, an impending job loss and now, a murder to deal with.",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Before leaving the desolate chalet, Winston allowed himself a final speculative glance at the crime scene.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 55,
+      "text": "Wilderness creeping forward, ready to swallow the blatant dark humanity demonstrated here. “Alice. School Counselor. Grade-changing scandal. Affair.” He muttered to himself. The irony didn't escape him.",
+      "about": "Alice",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

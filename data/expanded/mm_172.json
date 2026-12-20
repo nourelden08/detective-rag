@@ -1,0 +1,345 @@
+{
+  "case_id": "mm_172",
+  "suspects_order": [
+    "Rex",
+    "Mandy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "crossbow",
+  "crime_scene": "pliés and pirouettes",
+  "police_report": "In the middle of pliés and pirouettes, a deadly crossbow bolt finds its mark, leaving Ryan lifeless in the dance studio and launching Detective Winston into a tense pas de deux with suspects Rex and Mandy.",
+  "suspects": [
+    {
+      "name": "Rex",
+      "role": "Rex",
+      "public_statement": "I was at home, working on my compositions. The air was filled with the scent of violin rosin and the sound of vintage tunes. I was completely focused on my music that night.",
+      "alibi_claim": "I have witnesses who can vouch for the fact that I was alone in my studio, composing until late.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As if revealing a questionable love affair, the air was robust with the scent of violin rosin and vintage tunes.",
+        "It was evident that Rex had been working that night on his compositions.",
+        "Against the backdrop of Rex's repeated disapproval of Ryan's integration views, the altercations Rex had with people from different races, and his significant collection of ancient weapons, Winston made it a point to investigate deeper into Rex's background and his activities during the late-night hours of composing music."
+      ],
+      "secrets": [
+        "The news from the officer stated that there was only one person present, Rex, at the time of the murder.",
+        "Crossbow, a peculiar choice of weapon, but Rex was a known historical weapons enthusiast and was found alone in the studio.",
+        "Rex was a man known in the community to frequently utter his disgust and hatred for other races.",
+        "He never shied away from making his views known and didn't even care about the public backlash he received.",
+        "His previous encounters with Rex had taught him that he was not the type to embrace change.",
+        "Rex was a man of his unpleasant prejudices and it's appalling how such hatred could run so deep.",
+        "Walking into the studio's vast echoing space, Winston noticed Rex hunched over a droning gramophone, a scattering of musical notes scattered on the floor.",
+        "\"I guess hard work pays off in its own way,\" Rex replied, confirming his solitary presence during the late work hours coinciding with Ryan's death.",
+        "\"What an extravagant collection!\" Winston commented, looking at the decorated wall filled with a series of historical crossbows that Rex had acquired from an auction.",
+        "He noted the empty space in the wall display.",
+        "Rex trailed off, a twisted smile on his face.",
+        "His reputation was on thin ice, and his sudden death was making waves."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          12,
+          21
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          14,
+          15,
+          17,
+          20,
+          24
+        ]
+      }
+    },
+    {
+      "name": "Mandy",
+      "role": "Mandy",
+      "public_statement": "I was at the Roman Forum with my friend, Sarah, from 3:00 PM to 4:00 PM. We were discussing the history of the site and admiring the architecture.",
+      "alibi_claim": "During that time, I was with Sarah at the Roman Forum. We were focused on the historical significance of the area and didn't leave the vicinity.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Word on the street, and confirmed by Mandy’s friends as they testified at the precinct, was that Mandy, a local tour guide, had an intimate relationship with the departed.",
+        "Mandy had confided in them, and their testimonies, along with photos of Mandy and Ryan in intimate situations, could back this up.",
+        "\"We don't need to bring up the past, let's instead admire the beauty of the Roman Centurion standing tall there,\" she said, once again trying to steer the conversation.",
+        "\"No, I'm sorry, it's just that–\"",
+        "When Winston returned after a minute, Mandy had a look of discomfort that strained the corners of her eyes, but she quickly tried to hide it behind a smile.",
+        "\"Talking about the past can be… difficult.\""
+      ],
+      "secrets": [
+        "Winston had done a little homework on the suspects and had found out that Mandy was not only into medieval war tactics and frequented the local archery range, practicing with the specific type of crossbow the murder was committed with.",
+        "This alluring detail landed her on the suspect list.",
+        "Mandy's features tensed up a bit; she looked away from Winston and started pointing out a nearby sculpture.",
+        "Mandy had her secrets and he had a job to do."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          27,
+          40,
+          41,
+          44,
+          45
+        ],
+        "secrets": [
+          29,
+          30,
+          39,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The unexpected detail in this case was the murder weapon, an uncommon choice - a crossbow.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mandy",
+      "description": "His briefcase also enclosed evidence of her fingerprints taken from the identical crossbow he found in her vast collection during a quick search warrant operation prior.",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "\"I've heard you were critically involved in the election campaign.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Mandy",
+      "description": "Winston mentioned carefully, causing Mandy to look subtly relieved.",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Mandy",
+      "description": "Picking up the photos taken from Mandy's home, he found what he needed.",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "Ryan, a notable figure and beloved dance instructor and advocate for racial integration, was found dead in the wee hours of the morning."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the middle of pliés and pirouettes, a deadly crossbow bolt finds its mark, leaving Ryan lifeless in the dance studio and launching Detective Winston into a tense pas de deux with suspects Rex and Mandy.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "Ryan, a notable figure and beloved dance instructor and advocate for racial integration, was found dead in the wee hours of the morning.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The news from the officer stated that there was only one person present, Rex, at the time of the murder.",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "Crossbow, a peculiar choice of weapon, but Rex was a known historical weapons enthusiast and was found alone in the studio.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Rex was a man known in the community to frequently utter his disgust and hatred for other races.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "He never shied away from making his views known and didn't even care about the public backlash he received.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "His previous encounters with Rex had taught him that he was not the type to embrace change.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "Rex was a man of his unpleasant prejudices and it's appalling how such hatred could run so deep.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "Walking into the studio's vast echoing space, Winston noticed Rex hunched over a droning gramophone, a scattering of musical notes scattered on the floor.",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "As if revealing a questionable love affair, the air was robust with the scent of violin rosin and vintage tunes.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "It was evident that Rex had been working that night on his compositions.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"I guess hard work pays off in its own way,\" Rex replied, confirming his solitary presence during the late work hours coinciding with Ryan's death.",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "\"What an extravagant collection!\" Winston commented, looking at the decorated wall filled with a series of historical crossbows that Rex had acquired from an auction.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "He noted the empty space in the wall display.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "Rex trailed off, a twisted smile on his face.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Against the backdrop of Rex's repeated disapproval of Ryan's integration views, the altercations Rex had with people from different races, and his significant collection of ancient weapons, Winston made it a point to investigate deeper into Rex's background and his activities during the late-night hours of composing music.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "His reputation was on thin ice, and his sudden death was making waves.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "The unexpected detail in this case was the murder weapon, an uncommon choice - a crossbow.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Word on the street, and confirmed by Mandy’s friends as they testified at the precinct, was that Mandy, a local tour guide, had an intimate relationship with the departed.",
+      "about": "Mandy",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "Mandy had confided in them, and their testimonies, along with photos of Mandy and Ryan in intimate situations, could back this up.",
+      "about": "Mandy",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "Winston had done a little homework on the suspects and had found out that Mandy was not only into medieval war tactics and frequented the local archery range, practicing with the specific type of crossbow the murder was committed with.",
+      "about": "Mandy",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "This alluring detail landed her on the suspect list.",
+      "about": "Mandy",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "His briefcase also enclosed evidence of her fingerprints taken from the identical crossbow he found in her vast collection during a quick search warrant operation prior.",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Mandy's features tensed up a bit; she looked away from Winston and started pointing out a nearby sculpture.",
+      "about": "Mandy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "\"We don't need to bring up the past, let's instead admire the beauty of the Roman Centurion standing tall there,\" she said, once again trying to steer the conversation.",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"No, I'm sorry, it's just that–\"",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "When Winston returned after a minute, Mandy had a look of discomfort that strained the corners of her eyes, but she quickly tried to hide it behind a smile.",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"Talking about the past can be… difficult.\"",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"I've heard you were critically involved in the election campaign.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "Winston mentioned carefully, causing Mandy to look subtly relieved.",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Picking up the photos taken from Mandy's home, he found what he needed.",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "Mandy had her secrets and he had a job to do.",
+      "about": "Mandy",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

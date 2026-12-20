@@ -1,0 +1,338 @@
+{
+  "case_id": "mm_071",
+  "suspects_order": [
+    "Claire",
+    "Isla"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Renee",
+  "weapon": "barbed wire",
+  "crime_scene": "luxury restaurant",
+  "police_report": "In the lavish surroundings of a luxury restaurant, Renee's life was cut brutally short by barbed wire; now, Detective Winston must unravel the tangled suspects, Claire and Isla. Renee was found dead at the luxury restaurant; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Claire",
+      "role": "Claire",
+      "public_statement": "I was at my computer working late into the night as usual. I can confirm this with my neighbor who has seen the lights on in my room every evening.",
+      "alibi_claim": "I was typing away in my room when the lights suddenly went out, and I couldn't get in to check on Renee.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "This was Claire's room, which her neighbor distinctly mentioned lights up late into the night when Claire is at her computer.",
+        "Claire, who happened to be a secretary by day and a waitress at a local restaurant by night, had been on Winston's radar since the case was assigned to him.",
+        "The restaurant was also coincidentally the murder scene.",
+        "In their brief conversation, her roommate had mentioned the elusive yet frequent late-hour typing noises coming from her room and how suddenly they would stop whenever she tried to enter.",
+        "Renee, the victim, was more to Claire than just an overseer at the restaurant.",
+        "The file named 'Renee' seemed to be the one that took his interest."
+      ],
+      "secrets": [
+        "As Winston approached her front door, he couldn't help but notice the enclosed garden, embellished with a line of barbed wire for added security.",
+        "\"Claire's gardening was a hobby she fancied in her free time,\" a neighbor once mentioned, adding that she was adept at handling the barbing without ever having an injury, a skill that had surprised many.",
+        "The presence of the surplus barbed wire stockpile meant that it was a common sight in their vicinity.",
+        "Renee, amidst her work, had unexpectedly stumbled upon Claire's illegal embezzlement activities linked to the restaurant's funds.",
+        "Word was, she was about to expose these allegations, which would have undoubtedly cost Claire her job and possibly lead to incarceration.",
+        "The day had been long, crammed with ongoing conversations filled with facts and stories.",
+        "Inside, a crowd had made the regular police's work a little more difficult.",
+        "Separating potential suspects from huddling, shocked patrons was decidedly hard."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          5,
+          6,
+          10,
+          16,
+          23
+        ],
+        "secrets": [
+          7,
+          9,
+          15,
+          17,
+          18,
+          20,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Isla",
+      "role": "Isla",
+      "public_statement": "I was at the restaurant with a group of friends during the time of the incident. We were all dining and enjoying our meal when the police arrived. I can provide names and details of everyone who was there.",
+      "alibi_claim": "I was having dinner with my friends at The Green Leaf Café from 7 PM to 9 PM on the night in question.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston walked up to a uniformed officer and learnt from him that a crowd of people were dining at the restaurant when the crime was committed; among them was a woman named Isla.",
+        "It was known to him, from a previous informant, that Isla had been learning survival skills through those online sources.",
+        "As he was about to leave, he noticed a receipt on the coffee table.",
+        "A canvas of previous police reports showed that she had been in a couple of discrimination lawsuits.",
+        "Not far from her entry was another name that seemed all too familiar - Isla."
+      ],
+      "secrets": [
+        "He remembered learning earlier that Isla had defended her home against an intruder with a piece of barbed wire once.",
+        "They were up for the same award that Renee's group ultimately won.",
+        "\"It ain't fair, you know?\" she complained.",
+        "\"My boys deserved it, not them.\"",
+        "Neighbors had heard her speak poorly of Renee's culture."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          33,
+          35,
+          41,
+          46
+        ],
+        "secrets": [
+          34,
+          38,
+          39,
+          40,
+          42
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Claire",
+      "description": "He pulled out the notes from the coroner's office; Renee had been found some time earlier at the two-Michelin-starred L'etoile Restaurant.",
+      "implicates": "Claire",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Claire",
+      "description": "He hailed a cab and slipped the driver an address halfway across town; the scene of the murder - a now-closed luxury restaurant.",
+      "implicates": "Claire",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "He couldn't help but notice a collection of survival tools on a nearby rack reflecting the afternoon sunlight.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Isla",
+      "description": "It was from a local hardware store barely a day old and listed 'barbed wire' as one of the items.",
+      "implicates": "Isla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Renee had booked a table for the night of her death.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [
+    "A trip to her house later, Winston found himself in front of a woman with an achingly passionate love for her favorite music group.",
+    "As he browsed, he found several open tabs on her computer that linked to various tutorials and forums about survival skills."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "This was Claire's room, which her neighbor distinctly mentioned lights up late into the night when Claire is at her computer.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Claire, who happened to be a secretary by day and a waitress at a local restaurant by night, had been on Winston's radar since the case was assigned to him.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "The restaurant was also coincidentally the murder scene.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "As Winston approached her front door, he couldn't help but notice the enclosed garden, embellished with a line of barbed wire for added security.",
+      "about": "Claire",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "\"Claire's gardening was a hobby she fancied in her free time,\" a neighbor once mentioned, adding that she was adept at handling the barbing without ever having an injury, a skill that had surprised many.",
+      "about": "Claire",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "In their brief conversation, her roommate had mentioned the elusive yet frequent late-hour typing noises coming from her room and how suddenly they would stop whenever she tried to enter.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "The presence of the surplus barbed wire stockpile meant that it was a common sight in their vicinity.",
+      "about": "Claire",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "Renee, the victim, was more to Claire than just an overseer at the restaurant.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Renee, amidst her work, had unexpectedly stumbled upon Claire's illegal embezzlement activities linked to the restaurant's funds.",
+      "about": "Claire",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "Word was, she was about to expose these allegations, which would have undoubtedly cost Claire her job and possibly lead to incarceration.",
+      "about": "Claire",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "The day had been long, crammed with ongoing conversations filled with facts and stories.",
+      "about": "Claire",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "The file named 'Renee' seemed to be the one that took his interest.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "He pulled out the notes from the coroner's office; Renee had been found some time earlier at the two-Michelin-starred L'etoile Restaurant.",
+      "about": "Claire",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "He hailed a cab and slipped the driver an address halfway across town; the scene of the murder - a now-closed luxury restaurant.",
+      "about": "Claire",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "Inside, a crowd had made the regular police's work a little more difficult.",
+      "about": "Claire",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "Separating potential suspects from huddling, shocked patrons was decidedly hard.",
+      "about": "Claire",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "Winston walked up to a uniformed officer and learnt from him that a crowd of people were dining at the restaurant when the crime was committed; among them was a woman named Isla.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "A trip to her house later, Winston found himself in front of a woman with an achingly passionate love for her favorite music group.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "He couldn't help but notice a collection of survival tools on a nearby rack reflecting the afternoon sunlight.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "As he browsed, he found several open tabs on her computer that linked to various tutorials and forums about survival skills.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "It was known to him, from a previous informant, that Isla had been learning survival skills through those online sources.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He remembered learning earlier that Isla had defended her home against an intruder with a piece of barbed wire once.",
+      "about": "Isla",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "As he was about to leave, he noticed a receipt on the coffee table.",
+      "about": "Isla",
+      "kind": "alibi"
+    },
+    {
+      "id": 36,
+      "text": "It was from a local hardware store barely a day old and listed 'barbed wire' as one of the items.",
+      "about": "Isla",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "They were up for the same award that Renee's group ultimately won.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "\"It ain't fair, you know?\" she complained.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "\"My boys deserved it, not them.\"",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "A canvas of previous police reports showed that she had been in a couple of discrimination lawsuits.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Neighbors had heard her speak poorly of Renee's culture.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Renee had booked a table for the night of her death.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Not far from her entry was another name that seemed all too familiar - Isla.",
+      "about": "Isla",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

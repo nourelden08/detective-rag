@@ -1,0 +1,456 @@
+{
+  "case_id": "mm_187",
+  "suspects_order": [
+    "Dale",
+    "Letti"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Josephine",
+  "weapon": "explosion",
+  "crime_scene": "unknown",
+  "police_report": "An explosion rocking a suburban home leads Detective Winston into a web of deception and intrigue as he investigates the untimely death of Josephine, with prime suspects Dale and Letti under the microscope.",
+  "suspects": [
+    {
+      "name": "Dale",
+      "role": "Dale",
+      "public_statement": "I wasn't hiding anything. I was just at the café, as usual. Josephine and I had planned to meet there, but she never showed up.",
+      "alibi_claim": "I was at Café Espresso from 2 PM to 4 PM. I can confirm this with the café manager.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston decided to ignore it. \"Heard you had a little talk with Josephine recently,\" he started casually.",
+        "Winston made a noncommittal noise. \"Seems you frequent the same café Josephine liked,\" he commented, carefully gauging Dale's reaction.",
+        "She asked you to her place I understand,\" Winston continued.",
+        "\"Yes,\" Dale replied, \"I wasn't hiding.\""
+      ],
+      "secrets": [
+        "Winston sifted through a basket of witness statements, one of which detailing how Dale had been seen angrily yelling at Josephine after discovering her new relationship.",
+        "The first thing that jumped out at him when Dale opened the door to his house was the cropped hair and roughened hands of an electrician at work.",
+        "Dale tensed up a bit but didn’t deny it. \"We had a few words.\"",
+        "Winston noticed Dale hastily shove a few driver's licenses into his wallet.",
+        "\"I also heard you lose your license often,\" he added.",
+        "\"Speaking of private matters, Josephine seemed to think quite highly of you.",
+        "\"You were in town on the day she died, weren't you?\""
+      ],
+      "refs": {
+        "knowledge": [
+          12,
+          14,
+          22,
+          26
+        ],
+        "secrets": [
+          3,
+          9,
+          13,
+          16,
+          17,
+          21,
+          25
+        ]
+      }
+    },
+    {
+      "name": "Letti",
+      "role": "Lettie",
+      "public_statement": "I am here to cooperate with the investigation. I have no information about the incident and am cooperating fully.",
+      "alibi_claim": "I was in the office all day, working on a critical project. My manager can verify that I left the building at 5 PM to pick up some documents from the supplier down the street. I was there for about 30 minutes before heading home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She had recently joined the company where the main suspect, Letti worked.",
+        "The building was abuzz with activity as he walked in.",
+        "Letti had left for the day, but her manager was more than happy to answer Winston’s questions.",
+        "\"Letti? Yeah, she's been with us for a while.",
+        "Started from scrap and climbed her way up,\" the manager began.",
+        "\"Her duty to routinely work in Josephine's house due to her job profile indeed proves her dedication.",
+        "Her engineering degree really gave her an edge, especially with the nitty-gritty of machinery.\"",
+        "She was smartly dressed and carried a professional air around her.",
+        "\"I heard Josephine had just joined recently but was already being considered for the promotion,\" Winston began.",
+        "\"Anyway, how can I help, detective?\""
+      ],
+      "secrets": [
+        "Letti, an employee who often worked in Josephine’s home as part of her job was spotted in the area around the time of the explosion.",
+        "He hailed a taxi and headed to the company where Letti worked.",
+        "\"She was looking for a promotion, isn't she?\" Winston asked.",
+        "\"You got that right, for a long time actually.",
+        "A promotion would've helped her with her bills too.",
+        "I heard she was struggling,\" the manager confessed.",
+        "\"Ah, she was seen near Josephine’s house around the time of the explosion?\"",
+        "\"That's odd. But, you know Josephine trusted her. Even gave her a key.\"",
+        "\"Yes, she was. I must say I was a bit envious of her quick success,\" Letti admitted.",
+        "\"You work with chemicals daily due to the nature of your work at Josephine's house,\" Winston began.",
+        "\"Well, detective, that's true. My role requires me to handle these substances not only at the company but more so when I am working at Josephine's house.",
+        "Some even have the capacity to create a potent explosive if not handled correctly,\" she admitted looking cautiously at the detective.",
+        "Letti’s struggle for a promotion seemed plausible given her financial difficulties and Josephine was a direct threat to her.",
+        "But would the envy drive her to kill Josephine and blow up her house? Only time would tell.",
+        "His mind went back to the crime scene: Josephine alone, the explosion, Letti in the vicinity, and at her disposal, the lethal mix of chemicals from her daily work at Josephine's home."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          54,
+          55,
+          57
+        ],
+        "secrets": [
+          36,
+          38,
+          45,
+          46,
+          47,
+          48,
+          49,
+          51,
+          56,
+          58,
+          59,
+          60,
+          62,
+          63,
+          64
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston laid out the photographs, collected during the start of his investigation on his office table.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Dale",
+      "description": "Josephine's new lover, the wrathful confrontation with Dale, the police going through Dale's house and coming up with suspicious multiple driver's licenses, Dale's frequent presence at the victim's frequented café, and his predilection to appear wherever Josephine was.",
+      "implicates": "Dale",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Dale",
+      "description": "Stacked in the pile of evidence was a slightly crumpled invitation that was reportedly handed by Josephine herself to Dale, inviting the latter to her house on the day of the murder, when no one else was at home according to her neighbors.",
+      "implicates": "Dale",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Dale",
+      "description": "Winston noticed a particular license. \"All different names.\"",
+      "implicates": "Dale",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Dale",
+      "description": "\"That makes sense,\" Winston replied. \"According to witnesses, they saw you leaving Josephine's house.\"",
+      "implicates": "Dale",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Letti",
+      "description": "Josephine’s home had been blown to smithereens from an explosion while she was inside alone.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    }
+  ],
+  "case_notes": [
+    "An explosion rocking a suburban home leads Detective Winston into a web of deception and intrigue as he investigates the untimely death of Josephine, with prime suspects Dale and Letti under the microscope.",
+    "The victim, Josephine, was a bright young woman with an infectious grin who had recently started dating someone new.",
+    "The victim was a woman named Josephine."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "An explosion rocking a suburban home leads Detective Winston into a web of deception and intrigue as he investigates the untimely death of Josephine, with prime suspects Dale and Letti under the microscope.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston laid out the photographs, collected during the start of his investigation on his office table.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "The victim, Josephine, was a bright young woman with an infectious grin who had recently started dating someone new.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Winston sifted through a basket of witness statements, one of which detailing how Dale had been seen angrily yelling at Josephine after discovering her new relationship.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Josephine's new lover, the wrathful confrontation with Dale, the police going through Dale's house and coming up with suspicious multiple driver's licenses, Dale's frequent presence at the victim's frequented café, and his predilection to appear wherever Josephine was.",
+      "about": "Dale",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Stacked in the pile of evidence was a slightly crumpled invitation that was reportedly handed by Josephine herself to Dale, inviting the latter to her house on the day of the murder, when no one else was at home according to her neighbors.",
+      "about": "Dale",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "The first thing that jumped out at him when Dale opened the door to his house was the cropped hair and roughened hands of an electrician at work.",
+      "about": "Dale",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Winston decided to ignore it. \"Heard you had a little talk with Josephine recently,\" he started casually.",
+      "about": "Dale",
+      "kind": "alibi"
+    },
+    {
+      "id": 13,
+      "text": "Dale tensed up a bit but didn’t deny it. \"We had a few words.\"",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Winston made a noncommittal noise. \"Seems you frequent the same café Josephine liked,\" he commented, carefully gauging Dale's reaction.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Winston noticed Dale hastily shove a few driver's licenses into his wallet.",
+      "about": "Dale",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "\"I also heard you lose your license often,\" he added.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Winston noticed a particular license. \"All different names.\"",
+      "about": "Dale",
+      "kind": "evidence"
+    },
+    {
+      "id": 21,
+      "text": "\"Speaking of private matters, Josephine seemed to think quite highly of you.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "She asked you to her place I understand,\" Winston continued.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "\"You were in town on the day she died, weren't you?\"",
+      "about": "Dale",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "\"Yes,\" Dale replied, \"I wasn't hiding.\"",
+      "about": "Dale",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "\"That makes sense,\" Winston replied. \"According to witnesses, they saw you leaving Josephine's house.\"",
+      "about": "Dale",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "The victim was a woman named Josephine.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "She had recently joined the company where the main suspect, Letti worked.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Josephine’s home had been blown to smithereens from an explosion while she was inside alone.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Letti, an employee who often worked in Josephine’s home as part of her job was spotted in the area around the time of the explosion.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "He hailed a taxi and headed to the company where Letti worked.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "The building was abuzz with activity as he walked in.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Letti had left for the day, but her manager was more than happy to answer Winston’s questions.",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "\"Letti? Yeah, she's been with us for a while.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Started from scrap and climbed her way up,\" the manager began.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"Her duty to routinely work in Josephine's house due to her job profile indeed proves her dedication.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Her engineering degree really gave her an edge, especially with the nitty-gritty of machinery.\"",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"She was looking for a promotion, isn't she?\" Winston asked.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"You got that right, for a long time actually.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "A promotion would've helped her with her bills too.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "I heard she was struggling,\" the manager confessed.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"Ah, she was seen near Josephine’s house around the time of the explosion?\"",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "\"That's odd. But, you know Josephine trusted her. Even gave her a key.\"",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "She was smartly dressed and carried a professional air around her.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "\"I heard Josephine had just joined recently but was already being considered for the promotion,\" Winston began.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"Yes, she was. I must say I was a bit envious of her quick success,\" Letti admitted.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "\"Anyway, how can I help, detective?\"",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 58,
+      "text": "\"You work with chemicals daily due to the nature of your work at Josephine's house,\" Winston began.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 59,
+      "text": "\"Well, detective, that's true. My role requires me to handle these substances not only at the company but more so when I am working at Josephine's house.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 60,
+      "text": "Some even have the capacity to create a potent explosive if not handled correctly,\" she admitted looking cautiously at the detective.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 62,
+      "text": "Letti’s struggle for a promotion seemed plausible given her financial difficulties and Josephine was a direct threat to her.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 63,
+      "text": "But would the envy drive her to kill Josephine and blow up her house? Only time would tell.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 64,
+      "text": "His mind went back to the crime scene: Josephine alone, the explosion, Letti in the vicinity, and at her disposal, the lethal mix of chemicals from her daily work at Josephine's home.",
+      "about": "Letti",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

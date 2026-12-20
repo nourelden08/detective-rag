@@ -1,0 +1,368 @@
+{
+  "case_id": "mm_031",
+  "suspects_order": [
+    "Willard",
+    "Miles"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Sophie",
+  "weapon": "pistol",
+  "crime_scene": "wrestling ring",
+  "police_report": "In the ominous arena of a wrestling ring, Sophie's life was unexpected cut short by the deadly crack of a pistol; now it's up to grizzled Detective Winston to interrogate suspects Willard and Miles, unmasking the murderer among them. Sophie was found dead at the wrestling ring; the weapon was pistol.",
+  "suspects": [
+    {
+      "name": "Willard",
+      "role": "Willard",
+      "public_statement": "I've always been a dedicated professional, and I've never done anything to harm anyone. The gloves I wear now are just part of my job, ensuring everyone's safety in the clinic.",
+      "alibi_claim": "On the night of Sophie's disappearance, I was at the clinic, tending to patients as usual. My colleagues can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The latest files had pointed him towards the infamous chiropractor suspect, Willard.",
+        "In one conversation, the family mentioned an episode from Willard's past serving in the military.",
+        "Life had not been kind to Willard post that trial.",
+        "Once a cherished medical professional of the town, he now used robust protective tools in his new, mundane job.",
+        "The heavy, clinical gloves sparkling immaculately under the sterile clinic lights were perhaps the last vestiges of his once illustrious career.",
+        "As he navigated through the complicated tales of Willard's case, he couldn’t shake off the eerie feeling that Willard's peripheral existence carried more depth than what met the eye.",
+        "For now, all the facts and tales added another layer to the mysterious puzzle that is Willard."
+      ],
+      "secrets": [
+        "The proud march, the calling to arms and patriotic chants echoed with a fleeting gleam in their eyes, tracing back the glory days when Willard underwent firearm training.",
+        "The family shared how they were constantly trying to get in touch with Willard, their frantic attempts being met with obstinate silence and evasions.",
+        "A phone filled with incoming calls from various family members had apparently been a common sight for Willard, but he purposefully avoided their calls.",
+        "One of Willard’s former military buddies had noted his self-protection apparatus, a gun safely secured away in accordance with the local laws.",
+        "The area, now void of its once fervent spectators, was shrouded in silence broken only by the solemn presence of Sophie's lifeless body."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          9,
+          17,
+          18,
+          19,
+          25,
+          27
+        ],
+        "secrets": [
+          10,
+          12,
+          13,
+          20,
+          29
+        ]
+      }
+    },
+    {
+      "name": "Miles",
+      "role": "Miles",
+      "public_statement": "Quite the setup you got here, officer. I've been a busy man, you know. Business has been good, always keeping my dealership running smoothly. I did, indeed, have a lot on my mind that night, but I was at the car dealership, just as I always am.",
+      "alibi_claim": "I was at the car dealership the whole time, meeting with potential clients and checking on the inventory. The wrestling event was just a few blocks away, but I wouldn't have had the time to get there, even if I wanted to.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Her body in the wrestling ring lay in stark contrast to her living self in Winston's memory, where he last saw her in a bustling car dealership owned by Miles.",
+        "Miles was known as the dealer that could talk anyone into buying anything.",
+        "His charm had woven him into all sorts of events and situations, some more suspect than others.",
+        "The high energy from the crowd that night still hung in the air, their wild cheers a testament to the fierce competition that had just taken place.",
+        "When Winston visited Miles's car dealership, he was greeted with the sight of glossy sportscars, family sedans, and even a few police issue vehicles.",
+        "As Winston excused himself from the meeting, he reflected upon Miles’s desperation to protect his reputation and livelihood.",
+        "With each passing moment, it was becoming increasingly clear that this was just the beginning of their investigation."
+      ],
+      "secrets": [
+        "Sophie, ever the ambitious woman, had divided her time between her political career where she was pitted against the likes of Miles, and other interests - in this case, wrestling.",
+        "One such situation led to a wrestling match between him and Sophie, his main political opponent.",
+        "The latter was part of Miles's specialty - police vehicles equipped with pistols, ready to serve the needs of law enforcement.",
+        "The layers of obfuscation that Miles attempted with his cheerful demeanor did nothing to dissuade Winston from the degree of Miles's unease.",
+        "Despite the recent tragic events, she still had plans to publicly expose his crimes.",
+        "The occurrences at the wrestling ring and the car lot were definitely cause for speculation, considering the complex relationship between Miles and Sophie.",
+        "A formidable adversary like Sophie was certainly not a threat Miles could simply ignore."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          33,
+          34,
+          36,
+          37,
+          53,
+          55
+        ],
+        "secrets": [
+          30,
+          35,
+          38,
+          40,
+          49,
+          50,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Willard",
+      "description": "Irrefutable evidence was uncovered in the case file: Sophie had falsely accused Willard of malpractice.",
+      "implicates": "Willard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Willard",
+      "description": "The court controversially ratified the baseless malpractice accusations, resulting in the termination of Willard's work license.",
+      "implicates": "Willard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Miles",
+      "description": "This same dealership was now part of a growing crime scene.",
+      "implicates": "Miles",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Miles",
+      "description": "\"I did, indeed,\" Winston replied, catching the guilt that attempted to hide behind Miles' uneasy laughter.",
+      "implicates": "Miles",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Miles",
+      "description": "The evidence she collected was slowly uncovering illegal activities linked back to Miles's car dealership; specifically, money laundering.",
+      "implicates": "Miles",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Miles",
+      "description": "Sophie's bodyguard had recently bought a police vehicle from Miles's dealership, a purchase that led him to discover a pistol, identical to the one found at the scene of Sophie's death.",
+      "implicates": "Miles",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "Winston knew that while Sophie occasionally wrestled for sport, she also wrestled with the truth."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The latest files had pointed him towards the infamous chiropractor suspect, Willard.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "In one conversation, the family mentioned an episode from Willard's past serving in the military.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "The proud march, the calling to arms and patriotic chants echoed with a fleeting gleam in their eyes, tracing back the glory days when Willard underwent firearm training.",
+      "about": "Willard",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "The family shared how they were constantly trying to get in touch with Willard, their frantic attempts being met with obstinate silence and evasions.",
+      "about": "Willard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "A phone filled with incoming calls from various family members had apparently been a common sight for Willard, but he purposefully avoided their calls.",
+      "about": "Willard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "Irrefutable evidence was uncovered in the case file: Sophie had falsely accused Willard of malpractice.",
+      "about": "Willard",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "The court controversially ratified the baseless malpractice accusations, resulting in the termination of Willard's work license.",
+      "about": "Willard",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "Life had not been kind to Willard post that trial.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Once a cherished medical professional of the town, he now used robust protective tools in his new, mundane job.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "The heavy, clinical gloves sparkling immaculately under the sterile clinic lights were perhaps the last vestiges of his once illustrious career.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "One of Willard’s former military buddies had noted his self-protection apparatus, a gun safely secured away in accordance with the local laws.",
+      "about": "Willard",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "As he navigated through the complicated tales of Willard's case, he couldn’t shake off the eerie feeling that Willard's peripheral existence carried more depth than what met the eye.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "For now, all the facts and tales added another layer to the mysterious puzzle that is Willard.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "The area, now void of its once fervent spectators, was shrouded in silence broken only by the solemn presence of Sophie's lifeless body.",
+      "about": "Willard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Sophie, ever the ambitious woman, had divided her time between her political career where she was pitted against the likes of Miles, and other interests - in this case, wrestling.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Her body in the wrestling ring lay in stark contrast to her living self in Winston's memory, where he last saw her in a bustling car dealership owned by Miles.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "This same dealership was now part of a growing crime scene.",
+      "about": "Miles",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "Miles was known as the dealer that could talk anyone into buying anything.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "His charm had woven him into all sorts of events and situations, some more suspect than others.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "One such situation led to a wrestling match between him and Sophie, his main political opponent.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "The high energy from the crowd that night still hung in the air, their wild cheers a testament to the fierce competition that had just taken place.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "When Winston visited Miles's car dealership, he was greeted with the sight of glossy sportscars, family sedans, and even a few police issue vehicles.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "The latter was part of Miles's specialty - police vehicles equipped with pistols, ready to serve the needs of law enforcement.",
+      "about": "Miles",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "The layers of obfuscation that Miles attempted with his cheerful demeanor did nothing to dissuade Winston from the degree of Miles's unease.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"I'm sure,\" Winston returned, \"Especially when you're financing a competing candidate behind Sophie's political campaign.\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"I did, indeed,\" Winston replied, catching the guilt that attempted to hide behind Miles' uneasy laughter.",
+      "about": "Miles",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "Winston knew that while Sophie occasionally wrestled for sport, she also wrestled with the truth.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "The evidence she collected was slowly uncovering illegal activities linked back to Miles's car dealership; specifically, money laundering.",
+      "about": "Miles",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Despite the recent tragic events, she still had plans to publicly expose his crimes.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "The occurrences at the wrestling ring and the car lot were definitely cause for speculation, considering the complex relationship between Miles and Sophie.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Sophie's bodyguard had recently bought a police vehicle from Miles's dealership, a purchase that led him to discover a pistol, identical to the one found at the scene of Sophie's death.",
+      "about": "Miles",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "As Winston excused himself from the meeting, he reflected upon Miles’s desperation to protect his reputation and livelihood.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "A formidable adversary like Sophie was certainly not a threat Miles could simply ignore.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "With each passing moment, it was becoming increasingly clear that this was just the beginning of their investigation.",
+      "about": "Miles",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

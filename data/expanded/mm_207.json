@@ -1,0 +1,330 @@
+{
+  "case_id": "mm_207",
+  "suspects_order": [
+    "Sophie",
+    "Lowell"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Stephen",
+  "weapon": "trident",
+  "crime_scene": "local library",
+  "police_report": "In the quiet crevices of a local library, Stephen's life came to an abrupt end, impaled by a trident; now, it's up to the tenacious Detective Winston to unravel the mystery and discern if Sophie or Lowell are responsible. Stephen was found dead at the local library; the weapon was trident.",
+  "suspects": [
+    {
+      "name": "Sophie",
+      "role": "Sophie",
+      "public_statement": "I was at the gym all day, working with my clients. We rarely talk about anything other than workouts. Stephen was a regular, always focused on his routine. I knew he went to the library in the evenings, but I didn't know he was there that night. I never talk to him outside the gym.",
+      "alibi_claim": "I was at the gym from morning until closing time, working with my clients. I can't be at the library that evening because I was at the gym the whole day.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Stephen was at my gym a lot,\" Sophie remarked off-handedly as she loaded weights onto a barbell.",
+        "\"My clients and I rarely talk about anything that's not workout related.\"",
+        "\"Several of your clients mentioned they've tried to friend you on Facebook and follow you on Instagram, but you never respond,\" Winston pointed out.",
+        "She's seen each request and deliberately left them pending.",
+        "\"Stephen told me you were a formidable competitor.",
+        "He was a big fan of trident throwers.\"",
+        "\"I knew his routine alright - gym during the day, library in the evenings.",
+        "He and I, we didn't talk much... about anything outside the gym.",
+        "Sophie's admission startled Winston. \"You knew he'd be at the library that evening?\"",
+        "Sophie only shrugged, her voice filled with indifference, \"Stephen and his books.",
+        "Everyone knew about his library habits. Especially that evening.\""
+      ],
+      "secrets": [
+        "And he didn't understand why Sophie, a personal trainer preparing for a trident throwing competition, seemed so vague when discussing her knowledge of Stephen.",
+        "Sophie admitted, a flicker of annoyance crossing her face as she adjusted her weight lifting gloves.",
+        "Sophie smirked at the comment. \"Well, I am quite a pro at trident throwing.\"",
+        "A beat of silence passed, and Winston asked, \"Did you know Stephen spent a lot of time in the library?\"",
+        "I even knew he'd be at the library that evening of the crime.\"",
+        "Winston suspiciously eyed the trident that was resting against the wall of the gym.",
+        "I and the others have unlimited access to the gym equipment.\""
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          35,
+          36,
+          38,
+          42,
+          43,
+          47,
+          48,
+          50,
+          51,
+          52
+        ],
+        "secrets": [
+          29,
+          40,
+          44,
+          45,
+          49,
+          53,
+          56
+        ]
+      }
+    },
+    {
+      "name": "Lowell",
+      "role": "Lowell",
+      "public_statement": "Detective Winston, I'm here to clear my name. I was at the library, attending a book club meeting. The train was just a means of transportation for me that day.",
+      "alibi_claim": "I was with the librarian, Mrs. Harper, and a few other book club members. We were discussing the latest additions to the library's collection.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A well-known character in his community, Lowell held soirées where he proudly displayed his many antiquities, captivating everyone with his wide collection.",
+        "The reaction he garnered from his circle of acquaintances was always a mix of awe and hypnotic fascination.",
+        "This was a man with a peculiar admiration for weapons, with tridents being his favourite, much to the fascination and marvel of his acquaintances.",
+        "Lowell’s train route famously covered numerous towns, quietly snaking through quaint little outposts and bustling cities, one of which contained the library where Stephen met his untimely demise."
+      ],
+      "secrets": [
+        "This time, all paths utterly and confusingly led toward Lowell, the town’s train conductor.",
+        "Lowell was a true bibliophile; this interest took him to the library often, delivering books even before the other staff arrived, quite a regular morning ritual.",
+        "\"What's so captivating about these old items, Lowell?\" one guest had asked at one of his soirées.",
+        "With a glint in his eyes, Lowell had lifted his most prized possession, an antique trident.",
+        "Lowell's tired eyes turned sorrowful at the mention of Stephen, the brave reporter who had been closing in on his fraudulent trading of antiquities.",
+        "In fact, Stephen was known for his uncanny ability to unearth and expose illegal activities, and Lowell's illegal trading was on his latest docket.",
+        "This left Lowell in a precarious position and drowning in debt."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          12,
+          13,
+          19
+        ],
+        "secrets": [
+          6,
+          9,
+          10,
+          11,
+          20,
+          21,
+          22
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Sophie",
+      "description": "A trident... just like the one found at the murder scene. \"That trident over there... Is it yours?\"",
+      "implicates": "Sophie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "The victim this time: Stephen, a courageous investigative reporter who had made one too many enemies during his pursuit of justice.",
+    "Stephen had earned a name investigating and exposing illicit activities; his fearless revelations were the talk of multiple towns and cities."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the quiet crevices of a local library, Stephen's life came to an abrupt end, impaled by a trident; now, it's up to the tenacious Detective Winston to unravel the mystery and discern if Sophie or Lowell are responsible.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "The victim this time: Stephen, a courageous investigative reporter who had made one too many enemies during his pursuit of justice.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Stephen had earned a name investigating and exposing illicit activities; his fearless revelations were the talk of multiple towns and cities.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The crime scene was peculiar – a library, out of all places on Earth. The murder weapon? A trident.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "This time, all paths utterly and confusingly led toward Lowell, the town’s train conductor.",
+      "about": "Lowell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "A well-known character in his community, Lowell held soirées where he proudly displayed his many antiquities, captivating everyone with his wide collection.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Lowell was a true bibliophile; this interest took him to the library often, delivering books even before the other staff arrived, quite a regular morning ritual.",
+      "about": "Lowell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "\"What's so captivating about these old items, Lowell?\" one guest had asked at one of his soirées.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "With a glint in his eyes, Lowell had lifted his most prized possession, an antique trident.",
+      "about": "Lowell",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "The reaction he garnered from his circle of acquaintances was always a mix of awe and hypnotic fascination.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "This was a man with a peculiar admiration for weapons, with tridents being his favourite, much to the fascination and marvel of his acquaintances.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Lowell’s train route famously covered numerous towns, quietly snaking through quaint little outposts and bustling cities, one of which contained the library where Stephen met his untimely demise.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Lowell's tired eyes turned sorrowful at the mention of Stephen, the brave reporter who had been closing in on his fraudulent trading of antiquities.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "In fact, Stephen was known for his uncanny ability to unearth and expose illegal activities, and Lowell's illegal trading was on his latest docket.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "This left Lowell in a precarious position and drowning in debt.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "And he didn't understand why Sophie, a personal trainer preparing for a trident throwing competition, seemed so vague when discussing her knowledge of Stephen.",
+      "about": "Sophie",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "\"Stephen was at my gym a lot,\" Sophie remarked off-handedly as she loaded weights onto a barbell.",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "\"My clients and I rarely talk about anything that's not workout related.\"",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "\"Several of your clients mentioned they've tried to friend you on Facebook and follow you on Instagram, but you never respond,\" Winston pointed out.",
+      "about": "Sophie",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "She's seen each request and deliberately left them pending.",
+      "about": "Sophie",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "Sophie admitted, a flicker of annoyance crossing her face as she adjusted her weight lifting gloves.",
+      "about": "Sophie",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"Stephen told me you were a formidable competitor.",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "He was a big fan of trident throwers.\"",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Sophie smirked at the comment. \"Well, I am quite a pro at trident throwing.\"",
+      "about": "Sophie",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "A beat of silence passed, and Winston asked, \"Did you know Stephen spent a lot of time in the library?\"",
+      "about": "Sophie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "\"I knew his routine alright - gym during the day, library in the evenings.",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "He and I, we didn't talk much... about anything outside the gym.",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "I even knew he'd be at the library that evening of the crime.\"",
+      "about": "Sophie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "Sophie's admission startled Winston. \"You knew he'd be at the library that evening?\"",
+      "about": "Sophie",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "Sophie only shrugged, her voice filled with indifference, \"Stephen and his books.",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Everyone knew about his library habits. Especially that evening.\"",
+      "about": "Sophie",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Winston suspiciously eyed the trident that was resting against the wall of the gym.",
+      "about": "Sophie",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "A trident... just like the one found at the murder scene. \"That trident over there... Is it yours?\"",
+      "about": "Sophie",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "I and the others have unlimited access to the gym equipment.\"",
+      "about": "Sophie",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

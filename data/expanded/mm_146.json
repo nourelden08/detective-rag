@@ -1,0 +1,381 @@
+{
+  "case_id": "mm_146",
+  "suspects_order": [
+    "Meredith",
+    "Hugo"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ivy",
+  "weapon": "poisoned drink",
+  "crime_scene": "lively soccer field",
+  "police_report": "In the heart of a lively soccer field, Ivy succumbs to a fatal poisoned drink, leaving suspects Meredith and Hugo to face the relentless inquiries of Detective Winston. Ivy was found dead at the lively soccer field; the weapon was poisoned drink.",
+  "suspects": [
+    {
+      "name": "Meredith",
+      "role": "Meredith",
+      "public_statement": "Ivy was a regular customer at my shop, but I can assure you, I had no idea where she was on the day of her death. I last saw her at the soccer match on Saturday, and she seemed in high spirits as usual. She always enjoyed her coffee there, but that’s the last I saw of her.",
+      "alibi_claim": "I was at the soccer match on Saturday, cheering for my team and serving drinks to the crowd. I left the match around 5 PM and went straight home. I have no idea what happened to Ivy, but I would never do anything to harm her.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He noted Meredith, a familiar figure most Saturdays there.",
+        "He took the time to reflect on the girl: she liked her soccer, tending to show up religiously for the weekend games.",
+        "Ivy, from the small bits of information he had, was someone that would frequent Meredith's shop.",
+        "\"Meredith's,\" he pondered, \"it was quite a hotspot among the locals.\"",
+        "Stepping inside, the bustling noise and smell of fresh coffee overwhelmed him.",
+        "Meredith took her job seriously and always wore religious symbols, taking the time to pray before her shifts.",
+        "For a split second, Winston saw an identical upset expression on Meredith.",
+        "Winston broke the silence, \"I see Ivy used to come here often.",
+        "She had a standing order I believe?\"",
+        "She glanced up, \"Yes, Ivy was a regular customer of mine.",
+        "She always drank what I prepared for her without questioning it.\"",
+        "It was clear there were layers to the barista and the spacious coffee shop that hinted at her prolific work.",
+        "As he exited, his mind was full of information; Ivy's last moments at the match, the turn up of both ladies every Saturday, the relentless jibe of Ivy at Meredith's beliefs, and the latter's fierce defense of her faith.",
+        "Ivy was an enthusiastic attendee of local sports events, always with a drink in her hand to enjoy the game."
+      ],
+      "secrets": [
+        "With this information in hand, Winston decided to pay a visit to Meredith at her coffee shop.",
+        "It reminded him of the CCTV footage he’d watched of Ivy laughing mercilessly.",
+        "\"I've heard you mixed drinks for Ivy sometimes, at the games?\"",
+        "Meredith was nonchalant, \"Yeah, I've mixed drinks in the past. People never detect the taste.\"",
+        "Before he left, he had one last question, \"How did you feel when you heard Ivy making fun of your religious beliefs?\"",
+        "Something flashed in Meredith’s eyes, \"Anyone who disrespects my religion deserves severe punishment.",
+        "An array of different substances she uses for her drinks smiled back at him from the shelves behind the counter.",
+        "Looking at Ivy's lifeless body sprawled on the soccer field, Winston couldn't help but feel anger at the unforgiving world; but he had learned long ago that serving justice was his ultimate duty."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          11,
+          13,
+          14,
+          16,
+          17,
+          26,
+          28,
+          31
+        ],
+        "secrets": [
+          7,
+          12,
+          19,
+          20,
+          22,
+          23,
+          27,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Hugo",
+      "role": "Hugo",
+      "public_statement": "I was at the soccer match all night as the sound engineer. I had no idea about the private investigation license, but I guess he had his reasons.",
+      "alibi_claim": "I was setting up the sound system and running the equipment for the entire match. I was in the technical booth the whole time, and I can confirm with the other staff members that I didn't leave my post.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He had been working as the sound engineer for the soccer match.",
+        "A side gig for a sound engineer, Winston mused.",
+        "Tucked away in a corner, he discovered Hugo's private office.",
+        "Secluded, it offered an intimate setting where Hugo would often meet with people.",
+        "Confidential files peeked through the piles on his cluttered desk, hinting at the private meetings happening in his office.",
+        "During a conversation with one of Hugo's coworkers, Winston learned something intriguing.",
+        "\"Yeah, Hugo's got a license for private investigation,\" he said, \"dunno why a sound engineer would need it, but yeah, he does.\"",
+        "A particularly chilling fact that was the talk of the office was how Hugo also served drinks during the match...a bit unusual, even for a sound engineer.",
+        "Delving deeper into Hugo's background, it was revealed that he had taken a toxicology course in the past, a detail that raised a red flag in Winston's mind.",
+        "Hugo had a private office, a place to meet people, a shady license for private investigation, and knowledge of toxicology."
+      ],
+      "secrets": [
+        "Justice needed to be done, and his first suspect was Hugo.",
+        "Hugo was seen leaving the match that day, his departure unnoticed in the hustle and bustle of the game, raising no alarms.",
+        "Hugo was known to work with chemicals daily while fine-tuning the sound mixing."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          46,
+          47
+        ],
+        "secrets": [
+          32,
+          34,
+          36
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Detective Winston watched an overhead view drone recording of the last soccer game.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "There had been a commotion, then Ivy had dropped suddenly, spilling her drink.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Hugo",
+      "description": "However, a visit to Hugo's studio revealed something more interesting.",
+      "implicates": "Hugo",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Detective Winston watched an overhead view drone recording of the last soccer game.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "There had been a commotion, then Ivy had dropped suddenly, spilling her drink.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "He noted Meredith, a familiar figure most Saturdays there.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He took the time to reflect on the girl: she liked her soccer, tending to show up religiously for the weekend games.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Ivy, from the small bits of information he had, was someone that would frequent Meredith's shop.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"Meredith's,\" he pondered, \"it was quite a hotspot among the locals.\"",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "With this information in hand, Winston decided to pay a visit to Meredith at her coffee shop.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Stepping inside, the bustling noise and smell of fresh coffee overwhelmed him.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Meredith took her job seriously and always wore religious symbols, taking the time to pray before her shifts.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "For a split second, Winston saw an identical upset expression on Meredith.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "It reminded him of the CCTV footage he’d watched of Ivy laughing mercilessly.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Winston broke the silence, \"I see Ivy used to come here often.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "She had a standing order I believe?\"",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "She glanced up, \"Yes, Ivy was a regular customer of mine.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "She always drank what I prepared for her without questioning it.\"",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"I've heard you mixed drinks for Ivy sometimes, at the games?\"",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "Meredith was nonchalant, \"Yeah, I've mixed drinks in the past. People never detect the taste.\"",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "Before he left, he had one last question, \"How did you feel when you heard Ivy making fun of your religious beliefs?\"",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Something flashed in Meredith’s eyes, \"Anyone who disrespects my religion deserves severe punishment.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "It was clear there were layers to the barista and the spacious coffee shop that hinted at her prolific work.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "An array of different substances she uses for her drinks smiled back at him from the shelves behind the counter.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "As he exited, his mind was full of information; Ivy's last moments at the match, the turn up of both ladies every Saturday, the relentless jibe of Ivy at Meredith's beliefs, and the latter's fierce defense of her faith.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Looking at Ivy's lifeless body sprawled on the soccer field, Winston couldn't help but feel anger at the unforgiving world; but he had learned long ago that serving justice was his ultimate duty.",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Ivy was an enthusiastic attendee of local sports events, always with a drink in her hand to enjoy the game.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Justice needed to be done, and his first suspect was Hugo.",
+      "about": "Hugo",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "He had been working as the sound engineer for the soccer match.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Hugo was seen leaving the match that day, his departure unnoticed in the hustle and bustle of the game, raising no alarms.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "Hugo was known to work with chemicals daily while fine-tuning the sound mixing.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "A side gig for a sound engineer, Winston mused.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "However, a visit to Hugo's studio revealed something more interesting.",
+      "about": "Hugo",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Tucked away in a corner, he discovered Hugo's private office.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Secluded, it offered an intimate setting where Hugo would often meet with people.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Confidential files peeked through the piles on his cluttered desk, hinting at the private meetings happening in his office.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "During a conversation with one of Hugo's coworkers, Winston learned something intriguing.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"Yeah, Hugo's got a license for private investigation,\" he said, \"dunno why a sound engineer would need it, but yeah, he does.\"",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "A particularly chilling fact that was the talk of the office was how Hugo also served drinks during the match...a bit unusual, even for a sound engineer.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Delving deeper into Hugo's background, it was revealed that he had taken a toxicology course in the past, a detail that raised a red flag in Winston's mind.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Hugo had a private office, a place to meet people, a shady license for private investigation, and knowledge of toxicology.",
+      "about": "Hugo",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

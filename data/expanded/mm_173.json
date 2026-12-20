@@ -1,0 +1,495 @@
+{
+  "case_id": "mm_173",
+  "suspects_order": [
+    "Rex",
+    "Mandy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "crossbow",
+  "crime_scene": "pliés and pirouettes",
+  "police_report": "In the middle of pliés and pirouettes, a deadly crossbow bolt finds its mark, leaving Ryan lifeless in the dance studio and launching Detective Winston into a tense pas de deux with suspects Rex and Mandy.",
+  "suspects": [
+    {
+      "name": "Rex",
+      "role": "Rex",
+      "public_statement": "Hello, are you Detective Winston? I'm Rex. I was in my music studio back there, working on some new pieces. I couldn't help but notice the building out back—it's a beautiful piece of craftsmanship, but I didn't go in there. I have no idea what happened inside it.",
+      "alibi_claim": "I was in my studio the whole time, working on my music. I didn't leave to go anywhere else.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As he crossed the lawn towards the building out back, he couldn't help but take note of its hand-crafted allure.",
+        "This was Rex's music studio, a self-built labor of love.",
+        "It was a small, smart looking building, perfect for Rex's needs.",
+        "The only thing he consciously chose to leave out during the construction was a restroom.",
+        "The door cracked open, revealing a man infamous in the neighborhood not only for getting into altercations with people of other races but also for his often vocalized hatred for racial diversity.",
+        "His slightly frazzled appearance, a telltale sign of his usual state after the stress of an intense composing session, was something that Winston had been briefed about.",
+        "\"Hello, are you Rex?\" Winston asked the man, who nodded in response.",
+        "Rex offered Winston a tour inside his studio.",
+        "Winston had been informed about Rex's historical weapon enthusiasm and how he was often seen admiring, even discussing these crossbows many times before with locals.",
+        "Rex didn't take long to proudly discuss them, speaking about their age and antiquity.",
+        "In between the conversation, Rex shared about his love for music, how he had built the studio with his own hands, and made the deliberate decision to not include a restroom.",
+        "He also revealed why he spent most of his free time here - he had no other hobbies outside of the studio.",
+        "Rex - an accomplished music composer, a crossbow enthusiast, and a vocal critic of racial integration.",
+        "And with his own hand-built music studio in the backyard, a studio he chose to leave without a bathroom, he certainly kept to himself.",
+        "The discovery of political figure Ryan's body in the dance studio sent shockwaves through the city.",
+        "Winston’s world was closing in on him and he had little else to go on, other than a few clues collected from the crime scene and a statement from an eyewitness."
+      ],
+      "secrets": [
+        "Winston adjusted his tie as he arrived at Rex's white, freshly painted house.",
+        "As he knocked on its singular door, he could hear someone composing music inside.",
+        "The detective immediately spotted a collection of crossbows fixed on a wall.",
+        "He mentioned having picked them up from an auction recently.",
+        "\"These from one of those crossbow shooting classes you attended?\"",
+        "Rex nodded, \"Indeed. I love practicing with them every chance I get.\"",
+        "Shortly after bringing up the victim's name, he noticed what he believed was a twinge of discomfort in Rex’s demeanor.",
+        "Rex expressed openly his disagreement with Ryan's beliefs, confirming his hostility towards racial integration.",
+        "Once they wound up, Rex seemed even more restless, fidgeting with the sleeve of his sweater, an increased sign of stress after their conversation.",
+        "As he left, he couldn't help but take a mental sweep of the meeting.",
+        "The eyewitness mentioned a woman who was a familiar face on weekends around the dance studio - a woman who was often seen practicing her shot with a specific type of crossbow."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          12,
+          14,
+          15,
+          23,
+          24,
+          28,
+          29,
+          32,
+          33
+        ],
+        "secrets": [
+          1,
+          6,
+          13,
+          16,
+          17,
+          19,
+          21,
+          22,
+          25,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "name": "Mandy",
+      "role": "Mandy",
+      "public_statement": "I can't believe this is happening. I've always been passionate about medieval history and crossbows, but that doesn't mean anything happened to the victim. I've been very busy with my tour and the dance studio, but I assure you, I was nowhere near the victim's location when it happened. I've always kept things interactive, and that's just who I am.",
+      "alibi_claim": "I was at the dance studio for the entire evening, leading a tour group through the history of crossbows and medieval warfare. The locals were very accommodating, and we had a lot of fun. I can't imagine being involved in anything like this. I was just trying to keep things interesting for my group.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Mandy was distinctive, enthusiastic about medieval war and had an uncanny obsession with crossbows.",
+        "Mandy turned to him with a proud smile, \"Yes, quite fascinating, don't you think?",
+        "The evolution of war technology, it tells so much about the history.\"",
+        "Detecting the unusual interest Mandy had in crossbows, Winston changed the subject, “Quite a route you have for your tour.",
+        "Does it always include a stop at the dance studio?”",
+        "Mandy nodded, animatedly, “Why, yes, of course.",
+        "It's one of the highlights of the tour, a lot of locals know about the importance of the studio in our cultural scene.",
+        "The dance studio has always been very accommodating for us, there are no restrictions for my tour group.\"",
+        "Mandy's friends had confided in him about her secret relationship with Ryan and her desire for his political success.",
+        "This was why she was crucial for his campaign.",
+        "We like to keep things interactive.\""
+      ],
+      "secrets": [
+        "He quickly spotted images of Mandy and Ryan, in intimate situations. His mind started racing.",
+        "Doing her best to keep her composure, Mandy responded, \"Yes, well, it's part of the storyline for my tour."
+      ],
+      "refs": {
+        "knowledge": [
+          36,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          51,
+          52,
+          61
+        ],
+        "secrets": [
+          50,
+          60
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the middle of pliés and pirouettes, a deadly crossbow bolt finds its mark, leaving Ryan lifeless in the dance studio and launching Detective Winston into a tense pas de deux with suspects Rex and Mandy.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mandy",
+      "description": "One such crossbow was in her tour gear collection, matching the one used in Ryan's murder.",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mandy",
+      "description": "Upon examining it, Winston noted Mandy's fingerprints on its polished surface.",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Mandy",
+      "description": "The questioning continued until Winston noticed some photographs among Mandy's collection.",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Mandy",
+      "description": "\"Isn't that one of Ryan's places, where he practices dancing after hours?\"",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Mandy",
+      "description": "They pointed at the dance studio in the distance.",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 57
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Mandy",
+      "description": "I heard from the eyewitness that you were practicing with the very type of crossbow that was used in the murder?\"",
+      "implicates": "Mandy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 59
+    }
+  ],
+  "case_notes": [
+    "As time pressed, Winston shifted the conversation to the late Ryan, an influential figure whose pro-racial integration stance had created a significant impact in the community."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the middle of pliés and pirouettes, a deadly crossbow bolt finds its mark, leaving Ryan lifeless in the dance studio and launching Detective Winston into a tense pas de deux with suspects Rex and Mandy.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "Winston adjusted his tie as he arrived at Rex's white, freshly painted house.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 2,
+      "text": "As he crossed the lawn towards the building out back, he couldn't help but take note of its hand-crafted allure.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "This was Rex's music studio, a self-built labor of love.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "It was a small, smart looking building, perfect for Rex's needs.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The only thing he consciously chose to leave out during the construction was a restroom.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "As he knocked on its singular door, he could hear someone composing music inside.",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "The door cracked open, revealing a man infamous in the neighborhood not only for getting into altercations with people of other races but also for his often vocalized hatred for racial diversity.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "His slightly frazzled appearance, a telltale sign of his usual state after the stress of an intense composing session, was something that Winston had been briefed about.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "\"Hello, are you Rex?\" Winston asked the man, who nodded in response.",
+      "about": "Rex",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "Rex offered Winston a tour inside his studio.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "The detective immediately spotted a collection of crossbows fixed on a wall.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Winston had been informed about Rex's historical weapon enthusiasm and how he was often seen admiring, even discussing these crossbows many times before with locals.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Rex didn't take long to proudly discuss them, speaking about their age and antiquity.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "He mentioned having picked them up from an auction recently.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "\"These from one of those crossbow shooting classes you attended?\"",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Rex nodded, \"Indeed. I love practicing with them every chance I get.\"",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "As time pressed, Winston shifted the conversation to the late Ryan, an influential figure whose pro-racial integration stance had created a significant impact in the community.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Shortly after bringing up the victim's name, he noticed what he believed was a twinge of discomfort in Rex’s demeanor.",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "Rex expressed openly his disagreement with Ryan's beliefs, confirming his hostility towards racial integration.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "In between the conversation, Rex shared about his love for music, how he had built the studio with his own hands, and made the deliberate decision to not include a restroom.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "He also revealed why he spent most of his free time here - he had no other hobbies outside of the studio.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Once they wound up, Rex seemed even more restless, fidgeting with the sleeve of his sweater, an increased sign of stress after their conversation.",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "As he left, he couldn't help but take a mental sweep of the meeting.",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "Rex - an accomplished music composer, a crossbow enthusiast, and a vocal critic of racial integration.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "And with his own hand-built music studio in the backyard, a studio he chose to leave without a bathroom, he certainly kept to himself.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "The discovery of political figure Ryan's body in the dance studio sent shockwaves through the city.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Winston’s world was closing in on him and he had little else to go on, other than a few clues collected from the crime scene and a statement from an eyewitness.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "The eyewitness mentioned a woman who was a familiar face on weekends around the dance studio - a woman who was often seen practicing her shot with a specific type of crossbow.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "Mandy was distinctive, enthusiastic about medieval war and had an uncanny obsession with crossbows.",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "One such crossbow was in her tour gear collection, matching the one used in Ryan's murder.",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "Upon examining it, Winston noted Mandy's fingerprints on its polished surface.",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "Mandy turned to him with a proud smile, \"Yes, quite fascinating, don't you think?",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "The evolution of war technology, it tells so much about the history.\"",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Detecting the unusual interest Mandy had in crossbows, Winston changed the subject, “Quite a route you have for your tour.",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Does it always include a stop at the dance studio?”",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Mandy nodded, animatedly, “Why, yes, of course.",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "It's one of the highlights of the tour, a lot of locals know about the importance of the studio in our cultural scene.",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "The dance studio has always been very accommodating for us, there are no restrictions for my tour group.\"",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Winston moved forward with his questioning, \"I heard that your tour was passing by the dance studio around the time of... well, you know.\"",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "The questioning continued until Winston noticed some photographs among Mandy's collection.",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "He quickly spotted images of Mandy and Ryan, in intimate situations. His mind started racing.",
+      "about": "Mandy",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Mandy's friends had confided in him about her secret relationship with Ryan and her desire for his political success.",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "This was why she was crucial for his campaign.",
+      "about": "Mandy",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"Isn't that one of Ryan's places, where he practices dancing after hours?\"",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 57,
+      "text": "They pointed at the dance studio in the distance.",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 59,
+      "text": "I heard from the eyewitness that you were practicing with the very type of crossbow that was used in the murder?\"",
+      "about": "Mandy",
+      "kind": "evidence"
+    },
+    {
+      "id": 60,
+      "text": "Doing her best to keep her composure, Mandy responded, \"Yes, well, it's part of the storyline for my tour.",
+      "about": "Mandy",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "We like to keep things interactive.\"",
+      "about": "Mandy",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

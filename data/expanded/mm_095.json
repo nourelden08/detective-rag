@@ -1,0 +1,357 @@
+{
+  "case_id": "mm_095",
+  "suspects_order": [
+    "Mackenzie",
+    "Erika"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Nelson",
+  "weapon": "axe",
+  "crime_scene": "laser tag arena",
+  "police_report": "In the eerie glow of a laser tag arena, Nelson's life tragically ended with an axe, leaving Detective Winston to navigate a web of deception spun by suspects Mackenzie and Erika. Nelson was found dead at the laser tag arena; the weapon was axe.",
+  "suspects": [
+    {
+      "name": "Mackenzie",
+      "role": "Mackenzie",
+      "public_statement": "I was at the laser tag arena all day, just like I always am. I went there after work to unwind. I have receipts and witnesses who can vouch for me.",
+      "alibi_claim": "I was at the laser tag arena from 3 PM to 7 PM, playing with some friends. I have receipts and can provide their contact information.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "First on his interview list for the day was Mackenzie, a seemingly harmless passenger until now, who just so happened to know of these tucked-away spots in the laser tag stalls due to her numerous visits there.",
+        "It was also known that her artwork, particularly her realistic depiction of blood; its colour, its texture, drew attention and praise from fellow artists.",
+        "She was known in the police station for the precise recreation of the color and texture of blood in her artworks that had won several art competitions, and had received accolades from fellow artists for it.",
+        "Mackenzie's composure was unnerving, especially given that she spends her free time in the morgue for... artistic inspiration.",
+        "Pays the bills and then some.",
+        "\"Nelson, he was an auditor at your organization, wasn't he?",
+        "We know he was investigating suspicious transactions in the company books, were you aware of that?\""
+      ],
+      "secrets": [
+        "A few key points prodded at his focus, one of them being the placement of the body in a secluded area of the laser tag arena, an area Mackenzie was seen entering right before the murder.",
+        "There were murmurs that she and Nelson had been opponents in a game right before the unfortunate event.",
+        "We know you were playing laser tag with Nelson and were seen entering the secluded areas earlier.\"",
+        "Moreover, despite her layoffs from the company and huge bills, her recent massive cash deposits and luxurious lifestyle way beyond her current earnings, were too suspicious to be ignored.",
+        "\"Seems you've been enjoying a lifestyle most can dream of but a lifestyle that doesn't match your means.\"",
+        "\"My art touches people, moves them. They appreciate my talent."
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          32,
+          40,
+          42,
+          51,
+          53,
+          54
+        ],
+        "secrets": [
+          29,
+          31,
+          36,
+          43,
+          48,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Erika",
+      "role": "Erika",
+      "public_statement": "I was out of town for the day of Nelson's passing. We had planned a lumberjack competition in Oregon, and I was there to compete.",
+      "alibi_claim": "I can provide witnesses from the competition venue who can verify my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Later, Winston found himself in the interrogation room across from Erika, the woman who was not only Nelson's companion on the day of his demise, but his travel companion for various journeys as well.",
+        "\"I did,\" Erika answered, \"I was a champion lumberjack, you know.",
+        "A veteran of numerous competitions, exhibiting high axe-wielding skills.",
+        "\"A champion lumberjack?\" Winston repeated, \"That's an interesting profession.\""
+      ],
+      "secrets": [
+        "“Honestly, I don't know if I can survive this loft confinement, let alone prison\" Erika's laugh came out dry and nervous, her deep-seated fear of prison evident in her statement.",
+        "Erika nodded meekly, \"Yes, he was... threatening to expose my past…” her voice trailed off.",
+        "Erika looked Winston in the eyes, \"Yes, he was... he had something over me.\"",
+        "\"Yes, we did,\" Erika answered promptly, \"Immediately, before the game started, I happened to notice a toolbox near the entrance.",
+        "Strangely, there was an axe in it.\"",
+        "His only job now is to zero in on every detail around Nelson's untimely death, which occurred just minutes after they had entered the arena."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          17,
+          18,
+          20
+        ],
+        "secrets": [
+          7,
+          10,
+          12,
+          14,
+          15,
+          25
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Erika",
+      "description": "\"Erika, we found threatening messages from Nelson on your phone. He sounded angry. Was he?\"",
+      "implicates": "Erika",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mackenzie",
+      "description": "\"I hear you've had quite the success in the art industry?",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mackenzie",
+      "description": "Winning several art contests with your death scenes?\"",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Mackenzie",
+      "description": "\"Other artists have been quite vocal in their admiration of your renditions of blood in your artwork.\"",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Mackenzie",
+      "description": "In fact, I've recently made a few hefty deposits.\"",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 52
+    }
+  ],
+  "case_notes": [
+    "In the eerie glow of a laser tag arena, Nelson's life tragically ended with an axe, leaving Detective Winston to navigate a web of deception spun by suspects Mackenzie and Erika.",
+    "The crime scene, a spectacle of spinning lights and eerie electronic music, was an unlikely backdrop for the gruesome scene laid before him.",
+    "\"Prior to my travel gigs with Nelson, yes.",
+    "\"Ah. Yes. That day... I found refuge in the labyrinth area; it gave me a strategic edge.",
+    "Not much of a gamer, detective?\""
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the eerie glow of a laser tag arena, Nelson's life tragically ended with an axe, leaving Detective Winston to navigate a web of deception spun by suspects Mackenzie and Erika.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The crime scene, a spectacle of spinning lights and eerie electronic music, was an unlikely backdrop for the gruesome scene laid before him.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Later, Winston found himself in the interrogation room across from Erika, the woman who was not only Nelson's companion on the day of his demise, but his travel companion for various journeys as well.",
+      "about": "Erika",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "“Honestly, I don't know if I can survive this loft confinement, let alone prison\" Erika's laugh came out dry and nervous, her deep-seated fear of prison evident in her statement.",
+      "about": "Erika",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "\"Erika, we found threatening messages from Nelson on your phone. He sounded angry. Was he?\"",
+      "about": "Erika",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "Erika nodded meekly, \"Yes, he was... threatening to expose my past…” her voice trailed off.",
+      "about": "Erika",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Erika looked Winston in the eyes, \"Yes, he was... he had something over me.\"",
+      "about": "Erika",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "\"Yes, we did,\" Erika answered promptly, \"Immediately, before the game started, I happened to notice a toolbox near the entrance.",
+      "about": "Erika",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Strangely, there was an axe in it.\"",
+      "about": "Erika",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "\"I did,\" Erika answered, \"I was a champion lumberjack, you know.",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "A veteran of numerous competitions, exhibiting high axe-wielding skills.",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"A champion lumberjack?\" Winston repeated, \"That's an interesting profession.\"",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "\"Prior to my travel gigs with Nelson, yes.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "I was quite good at axe-wielding.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "His only job now is to zero in on every detail around Nelson's untimely death, which occurred just minutes after they had entered the arena.",
+      "about": "Erika",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "A few key points prodded at his focus, one of them being the placement of the body in a secluded area of the laser tag arena, an area Mackenzie was seen entering right before the murder.",
+      "about": "Mackenzie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "First on his interview list for the day was Mackenzie, a seemingly harmless passenger until now, who just so happened to know of these tucked-away spots in the laser tag stalls due to her numerous visits there.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "There were murmurs that she and Nelson had been opponents in a game right before the unfortunate event.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "It was also known that her artwork, particularly her realistic depiction of blood; its colour, its texture, drew attention and praise from fellow artists.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "We know you were playing laser tag with Nelson and were seen entering the secluded areas earlier.\"",
+      "about": "Mackenzie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "\"Ah. Yes. That day... I found refuge in the labyrinth area; it gave me a strategic edge.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Not much of a gamer, detective?\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "She was known in the police station for the precise recreation of the color and texture of blood in her artworks that had won several art competitions, and had received accolades from fellow artists for it.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Mackenzie's composure was unnerving, especially given that she spends her free time in the morgue for... artistic inspiration.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Moreover, despite her layoffs from the company and huge bills, her recent massive cash deposits and luxurious lifestyle way beyond her current earnings, were too suspicious to be ignored.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"I hear you've had quite the success in the art industry?",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "Winning several art contests with your death scenes?\"",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "\"Other artists have been quite vocal in their admiration of your renditions of blood in your artwork.\"",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "\"Seems you've been enjoying a lifestyle most can dream of but a lifestyle that doesn't match your means.\"",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "\"My art touches people, moves them. They appreciate my talent.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Pays the bills and then some.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "In fact, I've recently made a few hefty deposits.\"",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "\"Nelson, he was an auditor at your organization, wasn't he?",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "We know he was investigating suspicious transactions in the company books, were you aware of that?\"",
+      "about": "Mackenzie",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,334 @@
+{
+  "case_id": "mm_056",
+  "suspects_order": [
+    "Dexter",
+    "Daisy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Rose",
+  "weapon": "vial of acid",
+  "crime_scene": "car",
+  "police_report": "In a chilling turn of events, Rose is found lifeless in a car, killed by a vial of acid, leading Detective Winston to the affluent suspects, Daisy and Dexter. Rose was found dead at the car; the weapon was vial of acid.",
+  "suspects": [
+    {
+      "name": "Dexter",
+      "role": "person of interest",
+      "public_statement": "I'm still shocked about what happened to Rose. Ask me what you need to know.",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "neutral_template",
+      "private_knowledge": [
+        "He recalled the witness statement he had received, stating that Dexter and Rose were seen driving off in the new car together on the day of the sale.",
+        "A few days prior, he had stopped by the car dealership for a chat with Dexter.",
+        "The man was always excitable, energetic - the sort of person you'd expect to be selling cars.",
+        "But beneath that facade, Winston had glimpsed an undertone of tension. A hint of worry, perhaps?",
+        "He remembered too the bold campaign posters dotting the walls of the showroom - 'Dexter for Office' they proclaimed, his smiling face lit up by the flash of a professional camera.",
+        "Dexter seemed too polished - too adept at projecting an image.",
+        "Most importantly, Winston had known about his run for the local office.",
+        "Winston also remembered the demure set of eyes that stared back at him from an old campus photo during a visit to Dexter's home.",
+        "Dexter had a degree in Chemistry.",
+        "Neat rows of labeled chemicals stood proudly on a shelf in his private garage.",
+        "The detective recognized some of them from his own time in the forensics lab.",
+        "He had seen the vials labeled 'Acid'."
+      ],
+      "secrets": [
+        "The car where Rose had met her gruesome end was familiar to him - it was the one Dexter had sold her just a few days ago.",
+        "Maintaining a decent public image was crucial for his campaign.",
+        "I even had a ride in it with her, that's what earned her trust.\"",
+        "A scandal was not what he needed.",
+        "Rose had found out about Dexter's false credentials, and threatened him with exposure.",
+        "Let's do a round at the car dealership.\""
+      ],
+      "refs": {
+        "knowledge": [
+          25,
+          26,
+          27,
+          28,
+          29,
+          37,
+          38,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "secrets": [
+          24,
+          30,
+          35,
+          39,
+          40,
+          53
+        ]
+      }
+    },
+    {
+      "name": "Daisy",
+      "role": "Daisy",
+      "public_statement": "I was at the theater performing my show when Rose's car was last seen. I saw Rose's vehicle leave the venue after my performance ended.",
+      "alibi_claim": "I was on stage singing and then drove home after my show. I have no reason to harm Rose.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Daisy wasn't your typical suspect - she was a singer who always had a passion for her art form, a passion that stood in sharp contrast with her family's dismissive attitude.",
+        "It was all very telling of Daisy's meticulous nature - she extended the same cleanliness philosophy to everything in her personal life, hygiene being her top priority; it gave a stark contrast to the venues in which she performed.",
+        "Daisy affirmed the fact and mentioned having seen Rose's car, acknowledging that she and Rose were the last two people in the vehicle after her show that night.",
+        "Daisy had always been adamant about not attending any family gatherings - a fact that did not change even after Rose’s death."
+      ],
+      "secrets": [
+        "Winston was going over the facts of the case when he decided to visit the suspect, Daisy.",
+        "“I'm just trying to get ahead in life, you know?\" she told Winston as they sat in a small cafe near one of her repeat performance venues - an old building that was frequently harshly criticised for its lack of cleanliness.",
+        "\"They never cared about my music… always thought it was just a phase.",
+        "I couldn't stand their lack of support.”",
+        "My sarcasm stings so hard, it often leaves them in tears.\"",
+        "As part of her performances, Daisy often integrated different kinds of acid into her routines - the same kind, as it turned out, that had been used to murder Rose.",
+        "“Acid isn’t a typical instrument for a singer, Daisy...\"",
+        "But she claimed to hold no ill-will towards Rose.",
+        "As Winston got up from the table to leave, he turned one final time to look at Daisy who was now alone and engrossed in her phone."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          7,
+          13,
+          19
+        ],
+        "secrets": [
+          1,
+          3,
+          4,
+          5,
+          10,
+          14,
+          16,
+          20,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "\"You were scheduled to perform at a place near that parking lot that day… right?\" he asked.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "As Winston sat in his office, he sifted through the photos of the crime scene.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Winston was going over the facts of the case when he decided to visit the suspect, Daisy.",
+      "about": "Daisy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 2,
+      "text": "Daisy wasn't your typical suspect - she was a singer who always had a passion for her art form, a passion that stood in sharp contrast with her family's dismissive attitude.",
+      "about": "Daisy",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "“I'm just trying to get ahead in life, you know?\" she told Winston as they sat in a small cafe near one of her repeat performance venues - an old building that was frequently harshly criticised for its lack of cleanliness.",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "\"They never cared about my music… always thought it was just a phase.",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "I couldn't stand their lack of support.”",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "It was all very telling of Daisy's meticulous nature - she extended the same cleanliness philosophy to everything in her personal life, hygiene being her top priority; it gave a stark contrast to the venues in which she performed.",
+      "about": "Daisy",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "My sarcasm stings so hard, it often leaves them in tears.\"",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "\"You were scheduled to perform at a place near that parking lot that day… right?\" he asked.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "Daisy affirmed the fact and mentioned having seen Rose's car, acknowledging that she and Rose were the last two people in the vehicle after her show that night.",
+      "about": "Daisy",
+      "kind": "alibi"
+    },
+    {
+      "id": 14,
+      "text": "As part of her performances, Daisy often integrated different kinds of acid into her routines - the same kind, as it turned out, that had been used to murder Rose.",
+      "about": "Daisy",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "“Acid isn’t a typical instrument for a singer, Daisy...\"",
+      "about": "Daisy",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "Daisy had always been adamant about not attending any family gatherings - a fact that did not change even after Rose’s death.",
+      "about": "Daisy",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "But she claimed to hold no ill-will towards Rose.",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "As Winston got up from the table to leave, he turned one final time to look at Daisy who was now alone and engrossed in her phone.",
+      "about": "Daisy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 23,
+      "text": "As Winston sat in his office, he sifted through the photos of the crime scene.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "The car where Rose had met her gruesome end was familiar to him - it was the one Dexter had sold her just a few days ago.",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "He recalled the witness statement he had received, stating that Dexter and Rose were seen driving off in the new car together on the day of the sale.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "A few days prior, he had stopped by the car dealership for a chat with Dexter.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "The man was always excitable, energetic - the sort of person you'd expect to be selling cars.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "But beneath that facade, Winston had glimpsed an undertone of tension. A hint of worry, perhaps?",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "He remembered too the bold campaign posters dotting the walls of the showroom - 'Dexter for Office' they proclaimed, his smiling face lit up by the flash of a professional camera.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Maintaining a decent public image was crucial for his campaign.",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "I even had a ride in it with her, that's what earned her trust.\"",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Dexter seemed too polished - too adept at projecting an image.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Most importantly, Winston had known about his run for the local office.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "A scandal was not what he needed.",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Rose had found out about Dexter's false credentials, and threatened him with exposure.",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Winston also remembered the demure set of eyes that stared back at him from an old campus photo during a visit to Dexter's home.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Dexter had a degree in Chemistry.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Neat rows of labeled chemicals stood proudly on a shelf in his private garage.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "The detective recognized some of them from his own time in the forensics lab.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "He had seen the vials labeled 'Acid'.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Let's do a round at the car dealership.\"",
+      "about": "Dexter",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

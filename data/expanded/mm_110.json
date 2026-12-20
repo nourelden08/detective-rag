@@ -1,0 +1,376 @@
+{
+  "case_id": "mm_110",
+  "suspects_order": [
+    "Rose",
+    "Aubrey"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Lauren",
+  "weapon": "nail gun",
+  "crime_scene": "labyrinth",
+  "police_report": "In the winding passages of a labyrinth, Lauren meets her untimely death by nail gun, pulling Detective Winston into a complex maze of lies and danger where Rose and Aubrey become his primary suspects. Lauren was found dead at the labyrinth; the weapon was nail gun.",
+  "suspects": [
+    {
+      "name": "Rose",
+      "role": "Rose",
+      "public_statement": "I can't believe this is happening. Lauren and I were getting along better lately. She was a teacher, always so busy with work and the kids.",
+      "alibi_claim": "I was at the community center helping with the after-school program until 5 PM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She was Lauren's stepsister and her profession stood out to him the most."
+      ],
+      "secrets": [
+        "His focus then diverted to the name that was on everyone's lips: Rose.",
+        "Rose was a carpenter; she was often required to read blueprints for her job, and had comprehensive knowledge about nail guns due to her regular use of them at work.",
+        "Rose's gang involvement made matters more complicated.",
+        "As a member of a local gang that took their reputation seriously, she found herself enmeshed in scenarios where respect was the ultimate currency.",
+        "Winston remembered hearing about a notorious gathering of the gang where Lauren had called Rose a loser.",
+        "To publicly humiliate her in front of her fellow gang members like that had not been taken lightly.",
+        "What bothered Winston was that despite Rose being present at a community event nearby, no one noticed her in the labyrinth that day."
+      ],
+      "refs": {
+        "knowledge": [
+          5
+        ],
+        "secrets": [
+          4,
+          6,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "name": "Aubrey",
+      "role": "Aubrey",
+      "public_statement": "I can assure you, Detective Winston, that I was at the office working on the labyrinth all evening. The labyrinth is an enigma, detective, designed to challenge and confound. It's a showcase, so to speak, and I was supervising its construction. I had no reason to harm Lauren; we were colleagues, nothing more.",
+      "alibi_claim": "I was at the office working on the labyrinth from 7 PM until I left at 10 PM. The labyrinth is part of the business property, and I was supervising its construction. I had no reason to be at Lauren's house or to harm her.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He began by interviewing the suspect, Aubrey.",
+        "Walking into the office of Aubrey was like walking into a different time period.",
+        "The room was grand and ornate, filled with all types of frames and decor, managed by none other than Aubrey himself, the boss of the esteemed business.",
+        "Winston casually inquired, \"And the labyrinth is part of the business property, I presume?\"",
+        "\"Most definitely. It's a showcase, so to speak,\" Aubrey said.",
+        "Aubrey half shook his head, \"The labyrinth is an enigma, detective, designed to challenge and confound.",
+        "There are no public maps or blueprints for it.\"",
+        "Aubrey didn't take a second to respond, \"A moment of rage.",
+        "Later on, Winston found out about a whispered overheard conversation Aubrey had about Lauren's betrayal as Aubrey was outside Lauren's house.",
+        "Apparently, Aubrey had overheard a conversation between Lauren and a competitor.",
+        "After the conversation with Aubrey, Winston got a hint towards Aubrey's character."
+      ],
+      "secrets": [
+        "\"You designed the labyrinth?\" he asked, nodding.",
+        "It's a lock of hair from someone who owed me.",
+        "This person owed me and this is my keepsake,\" he admitted with an air of nonchalance.",
+        "It was a photo of a once close friend, the eyes had been scratched out thoroughly. \"What happened to the picture?\" Winston asked.",
+        "I was angry at betrayal by an old friend.",
+        "This lead to the argument and defacement of the photo.",
+        "Before he left, Winston asked, \"You have access to that labyrinth, correct?\"",
+        "\"Of course,\" confirmed Aubrey, \"I have master keys to all parts of my property.\""
+      ],
+      "refs": {
+        "knowledge": [
+          19,
+          20,
+          21,
+          25,
+          26,
+          35,
+          36,
+          39,
+          42,
+          43,
+          45
+        ],
+        "secrets": [
+          23,
+          30,
+          31,
+          38,
+          40,
+          44,
+          46,
+          47
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Rose",
+      "description": "As it happened, the blueprint of the labyrinth where the body was found was posted at her jobsite.",
+      "implicates": "Rose",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Detective Winston put away the photos of the crime scene he was investigating.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Aubrey",
+      "description": "Winston continued the conversation but his attention was drawn by a box in a display case on Aubrey's desk. The box was labeled \"Keepsake\".",
+      "implicates": "Aubrey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Aubrey",
+      "description": "It was after Winston visited Lauren's residence that he found copies of confidential business documents clearly indicating her plans of betrayal.",
+      "implicates": "Aubrey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Aubrey",
+      "description": "Lauren had planned to sell secrets to a known rival.",
+      "implicates": "Aubrey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "In the winding passages of a labyrinth, Lauren meets her untimely death by nail gun, pulling Detective Winston into a complex maze of lies and danger where Rose and Aubrey become his primary suspects.",
+    "The name Lauren frequented his mind as he evaluated the circumstances of her death.",
+    "It was a unique scene to say the least, a murder inside a labyrinth, with a nail gun as the murder weapon of choice.",
+    "The labyrinth where Lauren was found, held a certain eerie mystique to it."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the winding passages of a labyrinth, Lauren meets her untimely death by nail gun, pulling Detective Winston into a complex maze of lies and danger where Rose and Aubrey become his primary suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The name Lauren frequented his mind as he evaluated the circumstances of her death.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "It was a unique scene to say the least, a murder inside a labyrinth, with a nail gun as the murder weapon of choice.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "His focus then diverted to the name that was on everyone's lips: Rose.",
+      "about": "Rose",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "She was Lauren's stepsister and her profession stood out to him the most.",
+      "about": "Rose",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Rose was a carpenter; she was often required to read blueprints for her job, and had comprehensive knowledge about nail guns due to her regular use of them at work.",
+      "about": "Rose",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "As it happened, the blueprint of the labyrinth where the body was found was posted at her jobsite.",
+      "about": "Rose",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Rose's gang involvement made matters more complicated.",
+      "about": "Rose",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "As a member of a local gang that took their reputation seriously, she found herself enmeshed in scenarios where respect was the ultimate currency.",
+      "about": "Rose",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Winston remembered hearing about a notorious gathering of the gang where Lauren had called Rose a loser.",
+      "about": "Rose",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "To publicly humiliate her in front of her fellow gang members like that had not been taken lightly.",
+      "about": "Rose",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "What bothered Winston was that despite Rose being present at a community event nearby, no one noticed her in the labyrinth that day.",
+      "about": "Rose",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "Detective Winston put away the photos of the crime scene he was investigating.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "The labyrinth where Lauren was found, held a certain eerie mystique to it.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "He began by interviewing the suspect, Aubrey.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Walking into the office of Aubrey was like walking into a different time period.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "The room was grand and ornate, filled with all types of frames and decor, managed by none other than Aubrey himself, the boss of the esteemed business.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"You designed the labyrinth?\" he asked, nodding.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Winston casually inquired, \"And the labyrinth is part of the business property, I presume?\"",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "\"Most definitely. It's a showcase, so to speak,\" Aubrey said.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Winston continued the conversation but his attention was drawn by a box in a display case on Aubrey's desk. The box was labeled \"Keepsake\".",
+      "about": "Aubrey",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "It's a lock of hair from someone who owed me.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "This person owed me and this is my keepsake,\" he admitted with an air of nonchalance.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Aubrey half shook his head, \"The labyrinth is an enigma, detective, designed to challenge and confound.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "There are no public maps or blueprints for it.\"",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "It was a photo of a once close friend, the eyes had been scratched out thoroughly. \"What happened to the picture?\" Winston asked.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Aubrey didn't take a second to respond, \"A moment of rage.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "I was angry at betrayal by an old friend.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Later on, Winston found out about a whispered overheard conversation Aubrey had about Lauren's betrayal as Aubrey was outside Lauren's house.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Apparently, Aubrey had overheard a conversation between Lauren and a competitor.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "This lead to the argument and defacement of the photo.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "After the conversation with Aubrey, Winston got a hint towards Aubrey's character.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Before he left, Winston asked, \"You have access to that labyrinth, correct?\"",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "\"Of course,\" confirmed Aubrey, \"I have master keys to all parts of my property.\"",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "It was after Winston visited Lauren's residence that he found copies of confidential business documents clearly indicating her plans of betrayal.",
+      "about": "Aubrey",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Lauren had planned to sell secrets to a known rival.",
+      "about": "Aubrey",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

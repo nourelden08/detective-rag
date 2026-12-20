@@ -1,0 +1,319 @@
+{
+  "case_id": "mm_212",
+  "suspects_order": [
+    "Sophia",
+    "Larry"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "flamethrower",
+  "crime_scene": "gruesome flamethrower murder at a local soccer field",
+  "police_report": "In the wake of a gruesome flamethrower murder at a local soccer field, seasoned detective Winston steps up to investigate, with suspects Sophia and Larry under his watchful eye.",
+  "suspects": [
+    {
+      "name": "Sophia",
+      "role": "Suspect",
+      "public_statement": "Detective Winston, I've been covering the match for my article, and I've invested a lot of time and energy into it. The match is starting, and I was just getting ready to head back to my seat.",
+      "alibi_claim": "I was at my usual spot, following the game, trying to get the perfect quote for my piece.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Detective Winston,\" Sophia greeted as she shuffled her cardboard coffee cup in her hands nervously.",
+        "\"Sophia,\" Winston nodded, looking out at the half-time huddle of sweaty, tired players - the same scene where Savannah had taken her last breath.",
+        "Sophia was a journalist. She'd been covering the match when Savannah was killed, following her usual line of reportage.",
+        "\"So, it's been a while since your reports on the military exhibition, correct?\"",
+        "Sophia's job was at stake, Winston knew; in a field like journalism, credibility mattered.",
+        "I was protecting my...trust in the field. My source was my lifeline.\"",
+        "If he was to solve this case, he had to sift through the evidence slowly and carefully.",
+        "Even when it was wrapped up in the middle of a football game."
+      ],
+      "secrets": [
+        "They were standing on the edge of the football field where the murder had taken place.",
+        "Today, she'd been on the field, right where it all happened.",
+        "I still have the flamethrower I'd managed to keep, for research and, you know... reminders,\" Sophia said, her gaze flickering toward the field.",
+        "\"We knew each other... She threatened to reveal my source, ruin my credibility,\" Sophia sighed, staring at her untouched coffee.",
+        "Winston just nodded, eyeing the field where the murder had taken place.",
+        "Even when it came from a journalist faced with the threat of losing her job and credibility."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          3,
+          4,
+          7,
+          15,
+          18,
+          22,
+          24
+        ],
+        "secrets": [
+          2,
+          5,
+          10,
+          14,
+          21,
+          23
+        ]
+      }
+    },
+    {
+      "name": "Larry",
+      "role": "Larry",
+      "public_statement": "I was at Savannah's rally downtown today. I always attend those events personally.",
+      "alibi_claim": "I can't explain why no one heard from me today, but I was at the rally all day.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Larry lived in a secluded house surrounded by woods, and held his position as head of a local survivalist group.",
+        "Very often, his colleagues complained of Larry turning off his phone and avoiding them after work.",
+        "This lack of response to text messages, calls, or any other means of digital communication could only be explained by Larry's choice to retreat in solidarity and bare minimal social contact.",
+        "As usual, in unsociable fashion, Larry declined Winston's invitation to join his colleagues.",
+        "His eyes darted to his wristwatch, hinting towards a habit that he exhibited during various events, checking time frequently. \"Larry,\" Winston said.",
+        "A quick glance around the room was enough to see survivalist instincts visible in every corner.",
+        "Winston learned Larry had a habit of attending all the political rallies personally.",
+        "Savannah's recent rally was public, held downtown at the center square, and as always, Larry had been present.",
+        "Trying to make Larry more comfortable, Winston asked Larry about his social life and why he declined invitations to join others."
+      ],
+      "secrets": [
+        "He had been staring at the sport section of the local newspaper that spoke about the location of the unfortunate demise of Savannah, a keen enthusiast and promoter of sports in the city, especially soccer who also happened to be a strong opponent of Larry in politics.",
+        "A flamethrower had been the murder weapon and such a trait of weaponry could point to only a certain group of people who had the experience to operate such a complicated tool of destruction, typically war veterans, like Larry.",
+        "Winston knocked on the rustic door of Larry's eerie looking cabin.",
+        "When Larry opened the door, he looked like he had just finished a drill.",
+        "He was sweating, hair a disheveled mess, his posture was rigid and alert.",
+        "Larry recognised him and invited him in albeit reluctantly.",
+        "In amongst the survival gear was a flamethrower, a common item found in survivalists tool kits.",
+        "Larry seemed keen to steer the conversation towards Savannah - his fiery political rival."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          31,
+          33,
+          37,
+          39,
+          43,
+          44,
+          45
+        ],
+        "secrets": [
+          26,
+          28,
+          34,
+          35,
+          36,
+          38,
+          40,
+          42
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The photograph of the soccer field was chilling, almost like a badly done modern graffiti that had charcoalled the grass in obscene patterns.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "\"Detective Winston,\" Sophia greeted as she shuffled her cardboard coffee cup in her hands nervously.",
+      "about": "Sophia",
+      "kind": "alibi"
+    },
+    {
+      "id": 2,
+      "text": "They were standing on the edge of the football field where the murder had taken place.",
+      "about": "Sophia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "\"Sophia,\" Winston nodded, looking out at the half-time huddle of sweaty, tired players - the same scene where Savannah had taken her last breath.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Sophia was a journalist. She'd been covering the match when Savannah was killed, following her usual line of reportage.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Today, she'd been on the field, right where it all happened.",
+      "about": "Sophia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "\"So, it's been a while since your reports on the military exhibition, correct?\"",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "I still have the flamethrower I'd managed to keep, for research and, you know... reminders,\" Sophia said, her gaze flickering toward the field.",
+      "about": "Sophia",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "\"We knew each other... She threatened to reveal my source, ruin my credibility,\" Sophia sighed, staring at her untouched coffee.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Sophia's job was at stake, Winston knew; in a field like journalism, credibility mattered.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "I was protecting my...trust in the field. My source was my lifeline.\"",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Winston just nodded, eyeing the field where the murder had taken place.",
+      "about": "Sophia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "If he was to solve this case, he had to sift through the evidence slowly and carefully.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Even when it came from a journalist faced with the threat of losing her job and credibility.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "Even when it was wrapped up in the middle of a football game.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "He had been staring at the sport section of the local newspaper that spoke about the location of the unfortunate demise of Savannah, a keen enthusiast and promoter of sports in the city, especially soccer who also happened to be a strong opponent of Larry in politics.",
+      "about": "Larry",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "The photograph of the soccer field was chilling, almost like a badly done modern graffiti that had charcoalled the grass in obscene patterns.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "A flamethrower had been the murder weapon and such a trait of weaponry could point to only a certain group of people who had the experience to operate such a complicated tool of destruction, typically war veterans, like Larry.",
+      "about": "Larry",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "Larry lived in a secluded house surrounded by woods, and held his position as head of a local survivalist group.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Very often, his colleagues complained of Larry turning off his phone and avoiding them after work.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "This lack of response to text messages, calls, or any other means of digital communication could only be explained by Larry's choice to retreat in solidarity and bare minimal social contact.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "As usual, in unsociable fashion, Larry declined Winston's invitation to join his colleagues.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Winston knocked on the rustic door of Larry's eerie looking cabin.",
+      "about": "Larry",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "When Larry opened the door, he looked like he had just finished a drill.",
+      "about": "Larry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "He was sweating, hair a disheveled mess, his posture was rigid and alert.",
+      "about": "Larry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "His eyes darted to his wristwatch, hinting towards a habit that he exhibited during various events, checking time frequently. \"Larry,\" Winston said.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Larry recognised him and invited him in albeit reluctantly.",
+      "about": "Larry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "A quick glance around the room was enough to see survivalist instincts visible in every corner.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "In amongst the survival gear was a flamethrower, a common item found in survivalists tool kits.",
+      "about": "Larry",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Larry seemed keen to steer the conversation towards Savannah - his fiery political rival.",
+      "about": "Larry",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Winston learned Larry had a habit of attending all the political rallies personally.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Savannah's recent rally was public, held downtown at the center square, and as always, Larry had been present.",
+      "about": "Larry",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Trying to make Larry more comfortable, Winston asked Larry about his social life and why he declined invitations to join others.",
+      "about": "Larry",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

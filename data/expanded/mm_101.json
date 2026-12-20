@@ -1,0 +1,413 @@
+{
+  "case_id": "mm_101",
+  "suspects_order": [
+    "Maurice",
+    "Rex"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jerry",
+  "weapon": "lead pipe",
+  "crime_scene": "arid desert",
+  "police_report": "In the midst of the arid desert, Jerry's life was brutally extinguished with a lead pipe, and now, it's up to the astute Detective Winston to sift through the sands of deception woven by suspects Maurice and Rex. Jerry was found dead at the arid desert; the weapon was lead pipe.",
+  "suspects": [
+    {
+      "name": "Maurice",
+      "role": "Maurice, a neighborhood resident and paramedic at a local hospital",
+      "public_statement": "I was with Jerry in the desert earlier today to assist with a medical emergency. I swear it was the only interaction I had with him.",
+      "alibi_claim": "I was in the desert helping Jerry, the only other person there. I can confirm my location with witnesses.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The next lead was Maurice, a neighborhood resident for the longest time and a paramedic at a local hospital, according to the locals.",
+        "Capturing the attention of Maurice, he questioned, \"I received a report that you were with Jerry in the desert earlier today?\"",
+        "\"Yes sir, I got a call for a medical emergency.",
+        "Got there, found Jerry needing help.",
+        "I was the only other person out there, sir. I swear it.\"",
+        "Recalling a document he had gone through recently, Winston gathered that Maurice was due for trial soon.",
+        "Allegedly, his former nurse had exposed him for unethical medical practices.",
+        "Later, while in conversation with another nurse, Winston discovered that complaints about Maurice's professional ethics were not new.",
+        "His patients, all former ones now, had lodged several complaints about him."
+      ],
+      "secrets": [
+        "His house was a familiar blue building in the community.",
+        "From there, he found Maurice finishing his daytime shift, a regular occurrence according to hospital records, at the hospital.",
+        "If he was proven guilty, the consequence would be prison time."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          11,
+          13,
+          14,
+          15,
+          18,
+          19,
+          22,
+          23
+        ],
+        "secrets": [
+          4,
+          10,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Rex",
+      "role": "Rex, the florist",
+      "public_statement": "I was at my flower shop and tool supply store all day. I was preparing exotic flower arrangements for an out-of-town order, but I can assure you that I was nowhere near the victim's location at the time of the incident.",
+      "alibi_claim": "I was working on my flower arrangements in the desert, where I have a setup for out-of-town orders. The native flowers there are particularly beautiful this time of year, and I was admiring them when I got the call.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Rex, the florist who owned that quirky flower shop and the adjacent tool supply store in town, had an apparent penchant for illicit activities.",
+        "These were the flowers that pulled a crowd, and they were also used in Rex's out-of-town flower arrangements that were prepared in the desert setup.",
+        "The costs to bring these exotic flowers put Rex hugely in debt.",
+        "Rex nodded, his attention clearly elsewhere, \"Yes, there are some fine native flowers out in the desert, particularly this time of year."
+      ],
+      "secrets": [
+        "While Rex, the florist, went there to pick native flowers, he also had a setup hidden amidst the sparse desert vegetation where he would prepare his out-of-town floral arrangements.",
+        "Jerry had been meeting him in this secluded spot to discuss these unique arrangements.",
+        "With Jerry's meetings in the desert with Rex at his setup becoming more frequent, it was clear that Jerry was onto something big here.",
+        "In his tool store, one could find all manner of gardening tools, even lead pipes, kept casually among the spades and hoes.",
+        "Jerry's interest in Rex's store wasn't casual - Rex had been illegally importing exotic flowers, and Jerry had caught on.",
+        "He even threatened to expose Rex's illegal activities, putting Rex's successful reputation as the owner of the renowned shop 'Blossoms & Thorns' in jeopardy.",
+        "Winston glanced at the large farming tools casually placed near Rex.",
+        "There were spades, hoes, and lead pipes, each used frequently enough to blend in perfectly.",
+        "Rex, with his impressive physical strength apparent from his ability to move large pots with ease, was used to handling these tools with no difficulty.",
+        "But could he have used a lead pipe just as efficiently?",
+        "As Rex moved another pot, Winston brought up the topic nonchalantly - \"Flower-picking this morning, Rex?\"",
+        "Studying Rex, Winston knew all the signs were there - the lead pipe, the strength, the threats of exposure from Jerry, and the desperation of a man drowning in debt.",
+        "Rex tensed, “Yes... real shame.” As if to forget the very thought, he turned around and continued working, his entire life revolving around a business that could cost him everything, including his respected reputation.",
+        "The question still remained - had it already cost him a life?"
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          42,
+          43,
+          49
+        ],
+        "secrets": [
+          29,
+          30,
+          34,
+          36,
+          37,
+          38,
+          44,
+          45,
+          46,
+          47,
+          48,
+          51,
+          54,
+          55
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Maurice",
+      "description": "Moving across the hospital parking lot, Winston noticed a van parked in the corner.",
+      "implicates": "Maurice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Maurice",
+      "description": "It looked eerily familiar as it matched the description given by witnesses who claimed to have seen a similar paramedic's van parked in the desert on the day of Jerry's murder.",
+      "implicates": "Maurice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Maurice",
+      "description": "Coincidentally, the key witness in the malpractice case was none other than the recently departed, Jerry.",
+      "implicates": "Maurice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Rex",
+      "description": "Winston had discovered a hefty amount of money requested by Jerry from Rex, in return for his silence.",
+      "implicates": "Rex",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Each one unique, each one illegally imported.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    }
+  ],
+  "case_notes": [
+    "In the midst of the arid desert, Jerry's life was brutally extinguished with a lead pipe, and now, it's up to the astute Detective Winston to sift through the sands of deception woven by suspects Maurice and Rex.",
+    "A man named Jerry had been found dead in the stark and empty landscape, a case that threw detective Winston out of urban comfort.",
+    "Detective Winston squinted against the sunlight as he glanced towards the distant hills - the desert where Jerry was killed the night before.",
+    "A desert that Winston knew served a dual purpose.",
+    "The puzzle pieces were starting to form an alarming picture."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the midst of the arid desert, Jerry's life was brutally extinguished with a lead pipe, and now, it's up to the astute Detective Winston to sift through the sands of deception woven by suspects Maurice and Rex.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "A man named Jerry had been found dead in the stark and empty landscape, a case that threw detective Winston out of urban comfort.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The next lead was Maurice, a neighborhood resident for the longest time and a paramedic at a local hospital, according to the locals.",
+      "about": "Maurice",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "His house was a familiar blue building in the community.",
+      "about": "Maurice",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston thanked her for the helpful information and made his way to the blue building.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "From there, he found Maurice finishing his daytime shift, a regular occurrence according to hospital records, at the hospital.",
+      "about": "Maurice",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "Capturing the attention of Maurice, he questioned, \"I received a report that you were with Jerry in the desert earlier today?\"",
+      "about": "Maurice",
+      "kind": "alibi"
+    },
+    {
+      "id": 13,
+      "text": "\"Yes sir, I got a call for a medical emergency.",
+      "about": "Maurice",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Got there, found Jerry needing help.",
+      "about": "Maurice",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "I was the only other person out there, sir. I swear it.\"",
+      "about": "Maurice",
+      "kind": "alibi"
+    },
+    {
+      "id": 16,
+      "text": "Moving across the hospital parking lot, Winston noticed a van parked in the corner.",
+      "about": "Maurice",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "It looked eerily familiar as it matched the description given by witnesses who claimed to have seen a similar paramedic's van parked in the desert on the day of Jerry's murder.",
+      "about": "Maurice",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Recalling a document he had gone through recently, Winston gathered that Maurice was due for trial soon.",
+      "about": "Maurice",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Allegedly, his former nurse had exposed him for unethical medical practices.",
+      "about": "Maurice",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "If he was proven guilty, the consequence would be prison time.",
+      "about": "Maurice",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Coincidentally, the key witness in the malpractice case was none other than the recently departed, Jerry.",
+      "about": "Maurice",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "Later, while in conversation with another nurse, Winston discovered that complaints about Maurice's professional ethics were not new.",
+      "about": "Maurice",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "His patients, all former ones now, had lodged several complaints about him.",
+      "about": "Maurice",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Detective Winston squinted against the sunlight as he glanced towards the distant hills - the desert where Jerry was killed the night before.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "A desert that Winston knew served a dual purpose.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "While Rex, the florist, went there to pick native flowers, he also had a setup hidden amidst the sparse desert vegetation where he would prepare his out-of-town floral arrangements.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "Jerry had been meeting him in this secluded spot to discuss these unique arrangements.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "The puzzle pieces were starting to form an alarming picture.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Winston had discovered a hefty amount of money requested by Jerry from Rex, in return for his silence.",
+      "about": "Rex",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "With Jerry's meetings in the desert with Rex at his setup becoming more frequent, it was clear that Jerry was onto something big here.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Rex, the florist who owned that quirky flower shop and the adjacent tool supply store in town, had an apparent penchant for illicit activities.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "In his tool store, one could find all manner of gardening tools, even lead pipes, kept casually among the spades and hoes.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Jerry's interest in Rex's store wasn't casual - Rex had been illegally importing exotic flowers, and Jerry had caught on.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "He even threatened to expose Rex's illegal activities, putting Rex's successful reputation as the owner of the renowned shop 'Blossoms & Thorns' in jeopardy.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Each one unique, each one illegally imported.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "These were the flowers that pulled a crowd, and they were also used in Rex's out-of-town flower arrangements that were prepared in the desert setup.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "The costs to bring these exotic flowers put Rex hugely in debt.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Winston glanced at the large farming tools casually placed near Rex.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "There were spades, hoes, and lead pipes, each used frequently enough to blend in perfectly.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "Rex, with his impressive physical strength apparent from his ability to move large pots with ease, was used to handling these tools with no difficulty.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "But could he have used a lead pipe just as efficiently?",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "As Rex moved another pot, Winston brought up the topic nonchalantly - \"Flower-picking this morning, Rex?\"",
+      "about": "Rex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "Rex nodded, his attention clearly elsewhere, \"Yes, there are some fine native flowers out in the desert, particularly this time of year.",
+      "about": "Rex",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "Studying Rex, Winston knew all the signs were there - the lead pipe, the strength, the threats of exposure from Jerry, and the desperation of a man drowning in debt.",
+      "about": "Rex",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Rex tensed, “Yes... real shame.” As if to forget the very thought, he turned around and continued working, his entire life revolving around a business that could cost him everything, including his respected reputation.",
+      "about": "Rex",
+      "kind": "means"
+    },
+    {
+      "id": 55,
+      "text": "The question still remained - had it already cost him a life?",
+      "about": "Rex",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

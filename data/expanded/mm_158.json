@@ -1,0 +1,323 @@
+{
+  "case_id": "mm_158",
+  "suspects_order": [
+    "Bryan",
+    "Everett"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Travis",
+  "weapon": "hatchet",
+  "crime_scene": "paragliding",
+  "police_report": "In the picturesque world of paragliding, hidden secrets tumble as Detective Winston investigates the brutal hatchet murder of Travis, with only Bryan and Everett in the center of the storm. Travis was found dead at the paragliding; the weapon was hatchet.",
+  "suspects": [
+    {
+      "name": "Bryan",
+      "role": "Bryan",
+      "public_statement": "No, that's not what happened. Travis... he's been a real handful, but I didn't do anything to him.",
+      "alibi_claim": "I was managing the food and drinks at the paragliding site. I was up there with the paragliders, making sure everyone had what they needed.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Bryan was his assistant, charged with food and drinks, presumably there to manage as the paragliders soared high above.",
+        "\"Travis didn't seem to think so,\" Winston subtly pointed out, before changing the topic.",
+        "\"How'd you feel about his pranks?\"",
+        "Bryan's grip on his hatchet tightened, \"He's... been a real handful.",
+        "Across his mind slipped an image of Travis, alone, soaring in the air.",
+        "He meticulously studied the hapless victim - Travis, a man recently celebrated for his acrobatic skills on a paraglider, a man whose life was cut short at a paragliding site with a hatchet."
+      ],
+      "secrets": [
+        "Bryan, known more for his cooking than as a suspect, stepped into the limelight of Winston's investigation.",
+        "It did not go unnoticed that Bryan would carry a hatchet on him for his job; the tool in hand was a common sight that everyone had become accustomed to.",
+        "Par for the course, it was largely ignored when Bryan was seen sharpening his utensil before the incident; a hatchet taught to kiss the air during Bryan's past hatchet throwing competitions.",
+        "Winston asked, making sure to keep his tone casual as they approached Bryan, who was preparing a meal.",
+        "Bryan mentioned, chopping some tough ingredients with his hatchet.",
+        "From his posture and technique, it was clear he knew his way around such a tool.",
+        "\"The same way you've been helping yourself to the petty cash, I see,\" Winston casually remarked, causing Bryan to stumble a bit, resulting in him nicking his finger slightly.",
+        "Those weren’t just pranks, he's been doing everything in his power to make a fool out of me.\"",
+        "Bryan nodded, confirming that he indeed was, \"Yeah, I was there prepping up the food and drinks we're serving today.\"",
+        "Whispers of unfriendly pranks, public humiliation, and petty thefts filled the air."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          17,
+          18,
+          19,
+          25,
+          27
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          9,
+          12,
+          13,
+          14,
+          20,
+          22,
+          24
+        ]
+      }
+    },
+    {
+      "name": "Everett",
+      "role": "Everett",
+      "public_statement": "Yes, indeed, I was at the woodworking museum all day curating displays of impeccable craftsmanship.",
+      "alibi_claim": "I can provide witnesses who saw me working on the displays and helping the curator with the exhibits.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Everett he was known as, a bright-faced man whose talent lay in the realm of woodworking methods.",
+        "Interestingly, a majority of his time was dedicated to curating displays of impeccable craftsmanship at the local woodworking museum.",
+        "Everett had a dubious past, considering he had been privy to the office that housed a drawer filled with FFID cards, each bearing a different alias.",
+        "The coincidental catalog of names was a matching list to Everett's known aliases.",
+        "This character sketch fit Everett impeccably.",
+        "Yet another time, Winston learned, Everett introduced himself as 'Eric' within a gathering of familiar faces.",
+        "\"Do you do much woodworking yourself?\" Winston asked.",
+        "Everett's eyes softened, his hands gripped tighter around the intricate carving in his hand. \"Yes, indeed,\" he replied.",
+        "\"It's the one thing that brings me peace...\""
+      ],
+      "secrets": [
+        "His hands, worn from years of delicate crafting, fondly caressed the various tools in his personal collection.",
+        "The hatchet, which was the murder weapon, had been sourced from this same collection.",
+        "This bitterness was further accentuated by a recent event where Travis triumphed over Everett for a highly acclaimed paragliding award.",
+        "Parallel to the photo of Travis, paragliding expert propelled to international fame, an unsigned artisan found solace in chipping away at blocks of wood, longing for the same acclaim."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          35,
+          36,
+          38,
+          39,
+          42,
+          43,
+          44
+        ],
+        "secrets": [
+          32,
+          34,
+          41,
+          45
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "A paragliding site, bloody and as wide open as the sea, was the setting for Travis's murder.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    }
+  ],
+  "case_notes": [
+    "Travis was a known occurence on the local gliding scene."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "A paragliding site, bloody and as wide open as the sea, was the setting for Travis's murder.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Bryan, known more for his cooking than as a suspect, stepped into the limelight of Winston's investigation.",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "It did not go unnoticed that Bryan would carry a hatchet on him for his job; the tool in hand was a common sight that everyone had become accustomed to.",
+      "about": "Bryan",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Par for the course, it was largely ignored when Bryan was seen sharpening his utensil before the incident; a hatchet taught to kiss the air during Bryan's past hatchet throwing competitions.",
+      "about": "Bryan",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Travis was a known occurence on the local gliding scene.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Bryan was his assistant, charged with food and drinks, presumably there to manage as the paragliders soared high above.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Winston asked, making sure to keep his tone casual as they approached Bryan, who was preparing a meal.",
+      "about": "Bryan",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "Bryan mentioned, chopping some tough ingredients with his hatchet.",
+      "about": "Bryan",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "From his posture and technique, it was clear he knew his way around such a tool.",
+      "about": "Bryan",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "\"The same way you've been helping yourself to the petty cash, I see,\" Winston casually remarked, causing Bryan to stumble a bit, resulting in him nicking his finger slightly.",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "\"Travis didn't seem to think so,\" Winston subtly pointed out, before changing the topic.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"How'd you feel about his pranks?\"",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Bryan's grip on his hatchet tightened, \"He's... been a real handful.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Those weren’t just pranks, he's been doing everything in his power to make a fool out of me.\"",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "\"I suppose you were near the gliding site before the incident happened?\"",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "Bryan nodded, confirming that he indeed was, \"Yeah, I was there prepping up the food and drinks we're serving today.\"",
+      "about": "Bryan",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Whispers of unfriendly pranks, public humiliation, and petty thefts filled the air.",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Across his mind slipped an image of Travis, alone, soaring in the air.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "He meticulously studied the hapless victim - Travis, a man recently celebrated for his acrobatic skills on a paraglider, a man whose life was cut short at a paragliding site with a hatchet.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Everett he was known as, a bright-faced man whose talent lay in the realm of woodworking methods.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Interestingly, a majority of his time was dedicated to curating displays of impeccable craftsmanship at the local woodworking museum.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "His hands, worn from years of delicate crafting, fondly caressed the various tools in his personal collection.",
+      "about": "Everett",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "The hatchet, which was the murder weapon, had been sourced from this same collection.",
+      "about": "Everett",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "Everett had a dubious past, considering he had been privy to the office that housed a drawer filled with FFID cards, each bearing a different alias.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "The coincidental catalog of names was a matching list to Everett's known aliases.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "This character sketch fit Everett impeccably.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Yet another time, Winston learned, Everett introduced himself as 'Eric' within a gathering of familiar faces.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "His evenly-toned voice was lit with envy as he recalled the numerous paragliding events where he would always find himself under the grand shadow of the deceased Travis.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "This bitterness was further accentuated by a recent event where Travis triumphed over Everett for a highly acclaimed paragliding award.",
+      "about": "Everett",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"Do you do much woodworking yourself?\" Winston asked.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Everett's eyes softened, his hands gripped tighter around the intricate carving in his hand. \"Yes, indeed,\" he replied.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"It's the one thing that brings me peace...\"",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Parallel to the photo of Travis, paragliding expert propelled to international fame, an unsigned artisan found solace in chipping away at blocks of wood, longing for the same acclaim.",
+      "about": "Everett",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

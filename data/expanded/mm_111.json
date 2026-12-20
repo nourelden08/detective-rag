@@ -1,0 +1,338 @@
+{
+  "case_id": "mm_111",
+  "suspects_order": [
+    "Rose",
+    "Aubrey"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Lauren",
+  "weapon": "nail gun",
+  "crime_scene": "labyrinth",
+  "police_report": "In the winding passages of a labyrinth, Lauren meets her untimely death by nail gun, pulling Detective Winston into a complex maze of lies and danger where Rose and Aubrey become his primary suspects. Lauren was found dead at the labyrinth; the weapon was nail gun.",
+  "suspects": [
+    {
+      "name": "Rose",
+      "role": "Rose",
+      "public_statement": "I was at home that night, as usual. I often watched intense movies late into the evening after dinner. My family heard the sound of the movie coming from my room.",
+      "alibi_claim": "I can confirm that I was at home and watching a movie with intense scenes. My family can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Rose, known for her impeccable memory and experience in acting, was a prominent figure in this tightly wound community.",
+        "Rose came from a gang where respect was paramount, and such humiliation did not sit light on her shoulders, but she had somehow managed to remain unnoticed in the labyrinth later.",
+        "Something caught Winston's interest – Rose's fondness for movies with intense, dramatic scenes.",
+        "Late at night, from her room's closed door, her family often heard the telltale sound of violent movies emanating.",
+        "After dinner, Rose would often retreat to her room and stay locked in."
+      ],
+      "secrets": [
+        "What had happened to Lauren was no less perplexing, and one name kept echoing through the investigators' speculation: Rose.",
+        "She was always present at functions and events, as noted at the most recent meeting, a gathering Winston had attended himself not too long ago.",
+        "Lauren, the deceased, had thrown around a few insults, Rose being one of her victims.",
+        "She had been called a loser in front of the whole gathering.",
+        "Rose worked in construction, where reading blueprints was second nature, and interestingly, the blueprint of the labyrinth was accessible at her workplace."
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          32,
+          33,
+          34,
+          38
+        ],
+        "secrets": [
+          26,
+          28,
+          30,
+          31,
+          36
+        ]
+      }
+    },
+    {
+      "name": "Aubrey",
+      "role": "Aubrey",
+      "public_statement": "Detective Winston, I have no idea what you're talking about. I was just getting home from a long day at work when you arrived. I was on my way to my apartment, which is just a few blocks away from my business. I was there when you came over, and I was just leaving when you arrived at my door.",
+      "alibi_claim": "I was heading to my apartment after a busy day at the construction site. I was there when Detective Winston arrived, and I was about to leave when he knocked on my door.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston was feeling the pressure as he approached Aubrey's home located adjacent to her business site.",
+        "He had known her for a while in the professional world - She was a respected, even renowned, contractor.",
+        "Every evening, after an exhausting day at work, it was a common sight to see Aubrey trudging home, her hands loaded with tools from a difficult day of managing construction projects.",
+        "Aubrey was always working on projects that involved a lot of nailing, such as erecting wooden framings or installing roofing and siding.",
+        "\"Detective Winston,\" Aubrey greeted him from the porch, clasping her hands stained with a year's worth of construction grime, \"What brings you to my neck of the woods?\"",
+        "As a person who often worked on structures from scratch, nail guns were typically a requirement due to their versatility.",
+        "A professional necessity or a personal preference, he wondered.",
+        "Aubrey's company was known for creating unique structures, like the complex labyrinth where Lauren was found dead.",
+        "However, much to Winston's surprise, the labyrinth had no public blueprints or maps, as Aubrey preferred to keep it unique."
+      ],
+      "secrets": [
+        "Among all the tools, the heavy-duty nail guns were a constant companion.",
+        "Aubrey agreed and led him to her home office, which interestingly, was doubling as a toolshed.",
+        "He once again couldn't help but notice a few nail guns among the equipment at her home.",
+        "\"It's about Lauren,\" Winston began. Aubrey's face stiffened.",
+        "She admitted to overhearing a conversation between Lauren and McDowell, her rival, confirming Winston's suspicions.",
+        "Aubrey had designed and supervised its construction.",
+        "And since it was situated within her business property, Aubrey always maintained full access to it.",
+        "As Winston left Aubrey's home, he knew he still had a lot of facts to untangle, not least of which was Lauren's apparent attempt to betray Aubrey's trust by selling confidential business secrets to a competitor."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          9,
+          13,
+          19,
+          22
+        ],
+        "secrets": [
+          4,
+          11,
+          12,
+          14,
+          18,
+          20,
+          21,
+          23
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Aubrey",
+      "description": "Winston cleared his throat as he glanced at the construction tools visibly scattered around her house.",
+      "implicates": "Aubrey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Aubrey",
+      "description": "Nail guns, power saws - everything you would find in a contractor's toolkit.",
+      "implicates": "Aubrey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Aubrey",
+      "description": "\"We found confidential documents at her house.",
+      "implicates": "Aubrey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Aubrey",
+      "description": "Seems she was planning something... something that involved your company.\"",
+      "implicates": "Aubrey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the winding passages of a labyrinth, Lauren meets her untimely death by nail gun, pulling Detective Winston into a complex maze of lies and danger where Rose and Aubrey become his primary suspects.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 1,
+      "text": "Winston was feeling the pressure as he approached Aubrey's home located adjacent to her business site.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "He had known her for a while in the professional world - She was a respected, even renowned, contractor.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Every evening, after an exhausting day at work, it was a common sight to see Aubrey trudging home, her hands loaded with tools from a difficult day of managing construction projects.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Among all the tools, the heavy-duty nail guns were a constant companion.",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Aubrey was always working on projects that involved a lot of nailing, such as erecting wooden framings or installing roofing and siding.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"Detective Winston,\" Aubrey greeted him from the porch, clasping her hands stained with a year's worth of construction grime, \"What brings you to my neck of the woods?\"",
+      "about": "Aubrey",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "Winston cleared his throat as he glanced at the construction tools visibly scattered around her house.",
+      "about": "Aubrey",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "Nail guns, power saws - everything you would find in a contractor's toolkit.",
+      "about": "Aubrey",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "As a person who often worked on structures from scratch, nail guns were typically a requirement due to their versatility.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Aubrey agreed and led him to her home office, which interestingly, was doubling as a toolshed.",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "He once again couldn't help but notice a few nail guns among the equipment at her home.",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "A professional necessity or a personal preference, he wondered.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"It's about Lauren,\" Winston began. Aubrey's face stiffened.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "\"We found confidential documents at her house.",
+      "about": "Aubrey",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "Seems she was planning something... something that involved your company.\"",
+      "about": "Aubrey",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "She admitted to overhearing a conversation between Lauren and McDowell, her rival, confirming Winston's suspicions.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Aubrey's company was known for creating unique structures, like the complex labyrinth where Lauren was found dead.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Aubrey had designed and supervised its construction.",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "And since it was situated within her business property, Aubrey always maintained full access to it.",
+      "about": "Aubrey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "However, much to Winston's surprise, the labyrinth had no public blueprints or maps, as Aubrey preferred to keep it unique.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "As Winston left Aubrey's home, he knew he still had a lot of facts to untangle, not least of which was Lauren's apparent attempt to betray Aubrey's trust by selling confidential business secrets to a competitor.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "What had happened to Lauren was no less perplexing, and one name kept echoing through the investigators' speculation: Rose.",
+      "about": "Rose",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Rose, known for her impeccable memory and experience in acting, was a prominent figure in this tightly wound community.",
+      "about": "Rose",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "She was always present at functions and events, as noted at the most recent meeting, a gathering Winston had attended himself not too long ago.",
+      "about": "Rose",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Lauren, the deceased, had thrown around a few insults, Rose being one of her victims.",
+      "about": "Rose",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "She had been called a loser in front of the whole gathering.",
+      "about": "Rose",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Rose came from a gang where respect was paramount, and such humiliation did not sit light on her shoulders, but she had somehow managed to remain unnoticed in the labyrinth later.",
+      "about": "Rose",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Something caught Winston's interest – Rose's fondness for movies with intense, dramatic scenes.",
+      "about": "Rose",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Late at night, from her room's closed door, her family often heard the telltale sound of violent movies emanating.",
+      "about": "Rose",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Rose worked in construction, where reading blueprints was second nature, and interestingly, the blueprint of the labyrinth was accessible at her workplace.",
+      "about": "Rose",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "After dinner, Rose would often retreat to her room and stay locked in.",
+      "about": "Rose",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

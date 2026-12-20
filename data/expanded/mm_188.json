@@ -1,0 +1,445 @@
+{
+  "case_id": "mm_188",
+  "suspects_order": [
+    "Zelda",
+    "Autumn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Gustavo",
+  "weapon": "sickle",
+  "crime_scene": "deceit",
+  "police_report": "In the eerie darkness of the swamp, Gustavo was found lifeless, seemingly killed by a sickle, leaving Detective Winston in a suspenseful game of deceit with two prime suspects, Zelda and Autumn. Gustavo was found dead at the deceit; the weapon was sickle.",
+  "suspects": [
+    {
+      "name": "Zelda",
+      "role": "Zelda",
+      "public_statement": "I come here for research, just like Gustavo did. The swamp's history is part of the museum's story, and it is my responsibility to understand it.",
+      "alibi_claim": "I was down at the swamp researching the night Gustavo went missing, just as I often do for my work. I have been here multiple times, and it is part of my routine to ensure the museum's reputation is protected.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"I've seen you around here before,\" Winston said to Zelda, nodding.",
+        "\"I come here for research,\" Zelda explained, her eyes darting away for a moment.",
+        "\"The swamp's history is part of the museum's story.",
+        "It is part of my responsibility to understand it.\"",
+        "\"I am often down here, detective,\" she said, \"This is my usual routine just like Gustavo.",
+        "I told you before, I do extensive research for my work.",
+        "It is out of my love for this museum, its reputation that I always try my best to protect\".",
+        "All he had were facts and decisions of a dedicated curator."
+      ],
+      "secrets": [
+        "As he was leaving the swamp, he ran into Zelda, the curator of the local history museum, an authoritative woman known for her dedication to her job.",
+        "She had extensively studied ancient warfare and weaponry, which was clearly evident in the collection that she personally curated.",
+        "Not only did she have a deep knowledge of the artifacts, but she also had the authority to handle and move these ancient and often fragile weapons.",
+        "She once proudly showed him an antique sickle during his last visit to the local museum, telling him about its origin and historical importance as she gently moved it from its display case.",
+        "“One of the local residents saw you out here on the same day Gustavo died.” Winston kept his gaze steady.",
+        "\"Yes, that's correct\" She admitted. \"It is part of my job to ensure the safety and preservation of those artifacts.\"",
+        "\"Speaking of Gustavo,\" he paused, \"I heard he was supposed to testify about some mismanagement at your museum.\"",
+        "\"That's true,\" Zelda admitted, her voice steady, \"And yes, if it was revealed, it wouldn't have been good for the museum.\"",
+        "That was putting it mildly. A mismanagement scandal could shatter the reputation of the museum that Zelda had been ardently protecting.",
+        "\"Did you meet Gustavo near the swamp on the day of his murder?\" he asked.",
+        "Zelda sighed, \"Yes. We ran into each other.",
+        "He was on his usual walk and I was coming back from my research.\""
+      ],
+      "refs": {
+        "knowledge": [
+          8,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17,
+          25
+        ],
+        "secrets": [
+          4,
+          5,
+          6,
+          7,
+          13,
+          20,
+          21,
+          22,
+          23,
+          26,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Autumn",
+      "role": "Autumn",
+      "public_statement": "I was working at the diner when Gustavo was last seen. I was on my shift, handling orders and making sure everything ran smoothly.",
+      "alibi_claim": "I can confirm that I was at the diner from 7 PM to 10 PM, the time Gustavo was last seen. My coworkers can verify my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A no-nonsense waitress by day and part of a notorious gang by night.",
+        "“Autumn,” he greeted, leaning against the checker-patterned counter of the diner she worked at.",
+        "No one, not even newcomers, missed the luggage at her feet. Always packed, always ready.",
+        "Autumn quipped before hastily picking up a ringing phone, ignoring Winston's probing gaze.",
+        "Autumn had made it clear that she did not want any of her mail at her house, was she running or just being cautious?",
+        "The event, Winston noted was witnessed by fellow gang members on both sides.",
+        "He listened, not interrupting, taking in the resentment that tainted the air, marking it as a reminder.",
+        "There was no love lost here between Gustavo’s gang and Autumn's, he understood.",
+        "Perhaps there was part of Gustavo's story at the bottom of the swamp, but part of it definitely resided with Autumn and her gang.",
+        "But it was more than just a personal vendetta, he could tell."
+      ],
+      "secrets": [
+        "Autumn was at the center of his attention.",
+        "“How well do you know the swamp?” he asked, not wanting to beat around the bush.",
+        "“Know it like the back of my hand,” she answered without a second thought, polishing a glass with feigned indifference.",
+        "\"You saw Gustavo going there?\" He probed further.",
+        "A jovial group, they laughed and shared stories of their exploits, several of them recounting Gustavo's public humiliation of Autumn at the diner.",
+        "The grudges ran deep, as did their desire for revenge."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          37,
+          40,
+          43,
+          47,
+          51,
+          52,
+          53,
+          55,
+          56
+        ],
+        "secrets": [
+          34,
+          38,
+          39,
+          41,
+          50,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Zelda",
+      "description": "A rich collection of antique weapons, a murder in a swamp the curator often visited, and a testimony that could scandalize the museum.",
+      "implicates": "Zelda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Underneath the water's murky glass lay no ordinary victim, Gustavo, brought down by a sharp sickle grudge.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Autumn",
+      "description": "Phone calls ran high, Winston noted, a quick peek at the phone revealing a plethora of moving service contacts, seemingly at her beck and call.",
+      "implicates": "Autumn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Mail strewn all over the front yard, anyone could tell that her house was not a safe drop-off point for personal mail.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    }
+  ],
+  "case_notes": [
+    "It was an unusual murder scene for a city detective like him-- usually he was contending with back alley operations, not murky, middle-of-nowhere swamps.",
+    "Reports indicated that Gustavo, an alleged whistleblower, had a regular routine of walking through these parts.",
+    "Winston's brief from the precinct placed him in the middle of a bitter gang feud, a suspenseful divide that festered in the city and spilled blood into the surrounding marshland.",
+    "Further back at her place, Winston realized why."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "It was an unusual murder scene for a city detective like him-- usually he was contending with back alley operations, not murky, middle-of-nowhere swamps.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Reports indicated that Gustavo, an alleged whistleblower, had a regular routine of walking through these parts.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "As he was leaving the swamp, he ran into Zelda, the curator of the local history museum, an authoritative woman known for her dedication to her job.",
+      "about": "Zelda",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "She had extensively studied ancient warfare and weaponry, which was clearly evident in the collection that she personally curated.",
+      "about": "Zelda",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Not only did she have a deep knowledge of the artifacts, but she also had the authority to handle and move these ancient and often fragile weapons.",
+      "about": "Zelda",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "She once proudly showed him an antique sickle during his last visit to the local museum, telling him about its origin and historical importance as she gently moved it from its display case.",
+      "about": "Zelda",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "\"I've seen you around here before,\" Winston said to Zelda, nodding.",
+      "about": "Zelda",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "\"I come here for research,\" Zelda explained, her eyes darting away for a moment.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "\"The swamp's history is part of the museum's story.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "It is part of my responsibility to understand it.\"",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "“One of the local residents saw you out here on the same day Gustavo died.” Winston kept his gaze steady.",
+      "about": "Zelda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "\"I am often down here, detective,\" she said, \"This is my usual routine just like Gustavo.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "I told you before, I do extensive research for my work.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "It is out of my love for this museum, its reputation that I always try my best to protect\".",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"We've also come to know that you have the authority to handle and move the weapons at the museum. Is that correct?\" He asked.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "\"Yes, that's correct\" She admitted. \"It is part of my job to ensure the safety and preservation of those artifacts.\"",
+      "about": "Zelda",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "\"Speaking of Gustavo,\" he paused, \"I heard he was supposed to testify about some mismanagement at your museum.\"",
+      "about": "Zelda",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "\"That's true,\" Zelda admitted, her voice steady, \"And yes, if it was revealed, it wouldn't have been good for the museum.\"",
+      "about": "Zelda",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "That was putting it mildly. A mismanagement scandal could shatter the reputation of the museum that Zelda had been ardently protecting.",
+      "about": "Zelda",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "All he had were facts and decisions of a dedicated curator.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "\"Did you meet Gustavo near the swamp on the day of his murder?\" he asked.",
+      "about": "Zelda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "Zelda sighed, \"Yes. We ran into each other.",
+      "about": "Zelda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "He was on his usual walk and I was coming back from my research.\"",
+      "about": "Zelda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "A rich collection of antique weapons, a murder in a swamp the curator often visited, and a testimony that could scandalize the museum.",
+      "about": "Zelda",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Winston's brief from the precinct placed him in the middle of a bitter gang feud, a suspenseful divide that festered in the city and spilled blood into the surrounding marshland.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Underneath the water's murky glass lay no ordinary victim, Gustavo, brought down by a sharp sickle grudge.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Autumn was at the center of his attention.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "A no-nonsense waitress by day and part of a notorious gang by night.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "“Autumn,” he greeted, leaning against the checker-patterned counter of the diner she worked at.",
+      "about": "Autumn",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "“How well do you know the swamp?” he asked, not wanting to beat around the bush.",
+      "about": "Autumn",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "“Know it like the back of my hand,” she answered without a second thought, polishing a glass with feigned indifference.",
+      "about": "Autumn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "No one, not even newcomers, missed the luggage at her feet. Always packed, always ready.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"You saw Gustavo going there?\" He probed further.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Autumn quipped before hastily picking up a ringing phone, ignoring Winston's probing gaze.",
+      "about": "Autumn",
+      "kind": "alibi"
+    },
+    {
+      "id": 44,
+      "text": "Phone calls ran high, Winston noted, a quick peek at the phone revealing a plethora of moving service contacts, seemingly at her beck and call.",
+      "about": "Autumn",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "Further back at her place, Winston realized why.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Mail strewn all over the front yard, anyone could tell that her house was not a safe drop-off point for personal mail.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "Autumn had made it clear that she did not want any of her mail at her house, was she running or just being cautious?",
+      "about": "Autumn",
+      "kind": "alibi"
+    },
+    {
+      "id": 49,
+      "text": "That particular evening, her gang members joined her.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "A jovial group, they laughed and shared stories of their exploits, several of them recounting Gustavo's public humiliation of Autumn at the diner.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "The event, Winston noted was witnessed by fellow gang members on both sides.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "He listened, not interrupting, taking in the resentment that tainted the air, marking it as a reminder.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "There was no love lost here between Gustavo’s gang and Autumn's, he understood.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "The grudges ran deep, as did their desire for revenge.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "Perhaps there was part of Gustavo's story at the bottom of the swamp, but part of it definitely resided with Autumn and her gang.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "But it was more than just a personal vendetta, he could tell.",
+      "about": "Autumn",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

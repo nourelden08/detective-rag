@@ -1,0 +1,373 @@
+{
+  "case_id": "mm_032",
+  "suspects_order": [
+    "Hugo",
+    "Maria"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Philip",
+  "weapon": "barbed wire",
+  "crime_scene": "local library",
+  "police_report": "In the quiet solitude of a local library, Philip is found shockingly murdered with a barbed wire, leaving Detective Winston with the arduous task of sifting truth from alibis of the two main suspects, Hugo and Maria. Philip was found dead at the local library; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Hugo",
+      "role": "Hugo",
+      "public_statement": "I stepped into the library, a sea of hushed whispers and tiptoeing patrons. Winston interrupted, his voice barely a notch above a whisper. He's not the responsible, betting kind, I mentioned, referring to my brother, though I was careful not to implicate myself.",
+      "alibi_claim": "I was setting up for my routine at the library during that time, which often stays vacant during my operations.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Stepping into the library, a sea of hushed whispers and tiptoeing patrons, detective Winston began his appointment with Hugo.",
+        "The conversation somehow segued to Hugo's family, particularly his brother.",
+        "\"He's not the responsible, betting kind,\" Hugo sighed, mentioning a lost gamble that cost his brother significantly.",
+        "The library often stayed vacant during Hugo's setup and takedown sessions, he mentioned nonchalantly."
+      ],
+      "secrets": [
+        "Navigating his way through the maze of bookshelves and study cubicles, he found the man seated in a corner, engrossed in a tangle of wires and knobs. Hugo was a sound engineer.",
+        "The smorgasbord of tools and wires – even a wild-looking barbed one often used in some peculiar sound gigs-, extending around him served as a testament to his profession and the variety of venues he worked in.",
+        "He took notice of the barbed wire amongst the mix.",
+        "A trace of unease settled in the back of his mind as he recalled the crime scene images: Philip, lifeless in the library-turned-crime scene, surrounded by scattered books and barbed wire.",
+        "After a moment, Hugo paused his work and leaned back, engaging the detective.",
+        "Hugo mentioned a sound engineering job he was working on at the library at the time of Philip's murder.",
+        "His work, he explained, often brought him to quiet, empty venues like this after dark, be it a library, an amphitheater, or something else entirely, each requiring specific types of wires and tools, barbed wire included.",
+        "Hugo chuckled, revealing a collection of rare and unusual wires he'd acquired as part of his professional routines.",
+        "He casually referred to his atypical collection as an occupational hazard, barbed wire included.",
+        "\"Between you and me,\" he leaned in to confide, \"Philip could be pretty aggressive when it came to his debts.",
+        "In fact, he was known to resort to physical violence to get his way, a tendency that worried me always.\"",
+        "\"No, but...\" Hugo hesitated before confessing a private phone call he overheard between Philip and his brother.",
+        "Philip, as per Hugo, had not minced words in expressing his threats.",
+        "With his booked time slot over, Hugo readied to leave."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          15,
+          16,
+          24
+        ],
+        "secrets": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          17,
+          18,
+          20,
+          21,
+          22
+        ]
+      }
+    },
+    {
+      "name": "Maria",
+      "role": "Maria",
+      "public_statement": "Detective, isn't it?",
+      "alibi_claim": "Yes, that's true. I often see you at the library. Yes, I tidy up my car after a long day at the salon, but that's all. I was at the library until closing, and then I cleaned my car in the parking lot after midnight.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As Winston walked into Maria's salon, he was overrun by the smell of hair products and freshly brewed coffee.",
+        "The salon itself was bustling, filled with happy chatter and the occasional hum of hair dryers.",
+        "He was taken in by the sight of Maria, a veteran hairdresser of over 15 years, working diligently on a customer's hair, using an abundance of sharp tools, from scissors to razors.",
+        "Maria's salon, open until 10 pm every evening, was bustling.",
+        "\"Detective, isn't it?\" she said, having picked up on his official demeanor.",
+        "\"I often see you at the library,\" Winston started, hoping his observation could break the ice.",
+        "I find it soothing to visit the library after I close the salon at 10 pm.",
+        "It's open till then, making it a perfect addition to my schedule.\"",
+        "They went on, revealing Maria's deep connection with the library—it came to the point where she became one of its registered trustees and was trusted with its key.",
+        "\"I heard from a neighbor that they've seen you cleaning your car in the parking lot after midnight,\" Winston remarked.",
+        "His job was to collect information.",
+        "Deductions were left to the reader."
+      ],
+      "secrets": [
+        "After closing, Maria would routinely transport this bag to her car trunk, which she conveniently parked just outside.",
+        "I usually carry my cleaning supplies in there—it's easier to keep things clean on the go.\"",
+        "His time of death coincidentally coincided with Maria's usual visits."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          31,
+          37,
+          40,
+          41,
+          43,
+          44,
+          45,
+          49,
+          56,
+          57
+        ],
+        "secrets": [
+          48,
+          51,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Hugo",
+      "description": "As Winston left the dusky library, he contemplated the quiet bulk of sound equipment Hugo had in tow, wires of all sorts jingling together.",
+      "implicates": "Hugo",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Maria",
+      "description": "They looked dangerously sharp - almost eerily similar to barbed wire.",
+      "implicates": "Maria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Maria",
+      "description": "As he waited for Maria to finish with her current client, he couldn't help but notice a large unidentifiable bag resting in the corner.",
+      "implicates": "Maria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    }
+  ],
+  "case_notes": [
+    "Winston disclosed the tragic news of Philip's demise—he had been found murdered in the library."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Stepping into the library, a sea of hushed whispers and tiptoeing patrons, detective Winston began his appointment with Hugo.",
+      "about": "Hugo",
+      "kind": "alibi"
+    },
+    {
+      "id": 2,
+      "text": "Navigating his way through the maze of bookshelves and study cubicles, he found the man seated in a corner, engrossed in a tangle of wires and knobs. Hugo was a sound engineer.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "The smorgasbord of tools and wires – even a wild-looking barbed one often used in some peculiar sound gigs-, extending around him served as a testament to his profession and the variety of venues he worked in.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "He took notice of the barbed wire amongst the mix.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "A trace of unease settled in the back of his mind as he recalled the crime scene images: Philip, lifeless in the library-turned-crime scene, surrounded by scattered books and barbed wire.",
+      "about": "Hugo",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "After a moment, Hugo paused his work and leaned back, engaging the detective.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Hugo mentioned a sound engineering job he was working on at the library at the time of Philip's murder.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "His work, he explained, often brought him to quiet, empty venues like this after dark, be it a library, an amphitheater, or something else entirely, each requiring specific types of wires and tools, barbed wire included.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Hugo chuckled, revealing a collection of rare and unusual wires he'd acquired as part of his professional routines.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "He casually referred to his atypical collection as an occupational hazard, barbed wire included.",
+      "about": "Hugo",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "The conversation somehow segued to Hugo's family, particularly his brother.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"He's not the responsible, betting kind,\" Hugo sighed, mentioning a lost gamble that cost his brother significantly.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"Between you and me,\" he leaned in to confide, \"Philip could be pretty aggressive when it came to his debts.",
+      "about": "Hugo",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "In fact, he was known to resort to physical violence to get his way, a tendency that worried me always.\"",
+      "about": "Hugo",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"No, but...\" Hugo hesitated before confessing a private phone call he overheard between Philip and his brother.",
+      "about": "Hugo",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Philip, as per Hugo, had not minced words in expressing his threats.",
+      "about": "Hugo",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "With his booked time slot over, Hugo readied to leave.",
+      "about": "Hugo",
+      "kind": "opportunity"
+    },
+    {
+      "id": 24,
+      "text": "The library often stayed vacant during Hugo's setup and takedown sessions, he mentioned nonchalantly.",
+      "about": "Hugo",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "As Winston left the dusky library, he contemplated the quiet bulk of sound equipment Hugo had in tow, wires of all sorts jingling together.",
+      "about": "Hugo",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "As Winston walked into Maria's salon, he was overrun by the smell of hair products and freshly brewed coffee.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "The salon itself was bustling, filled with happy chatter and the occasional hum of hair dryers.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "He was taken in by the sight of Maria, a veteran hairdresser of over 15 years, working diligently on a customer's hair, using an abundance of sharp tools, from scissors to razors.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "They looked dangerously sharp - almost eerily similar to barbed wire.",
+      "about": "Maria",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "Maria's salon, open until 10 pm every evening, was bustling.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "As he waited for Maria to finish with her current client, he couldn't help but notice a large unidentifiable bag resting in the corner.",
+      "about": "Maria",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "\"Detective, isn't it?\" she said, having picked up on his official demeanor.",
+      "about": "Maria",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "\"I often see you at the library,\" Winston started, hoping his observation could break the ice.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "I find it soothing to visit the library after I close the salon at 10 pm.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "It's open till then, making it a perfect addition to my schedule.\"",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "They went on, revealing Maria's deep connection with the library—it came to the point where she became one of its registered trustees and was trusted with its key.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "After closing, Maria would routinely transport this bag to her car trunk, which she conveniently parked just outside.",
+      "about": "Maria",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "\"I heard from a neighbor that they've seen you cleaning your car in the parking lot after midnight,\" Winston remarked.",
+      "about": "Maria",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "I usually carry my cleaning supplies in there—it's easier to keep things clean on the go.\"",
+      "about": "Maria",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "Winston disclosed the tragic news of Philip's demise—he had been found murdered in the library.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "His time of death coincidentally coincided with Maria's usual visits.",
+      "about": "Maria",
+      "kind": "opportunity"
+    },
+    {
+      "id": 56,
+      "text": "His job was to collect information.",
+      "about": "Maria",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "Deductions were left to the reader.",
+      "about": "Maria",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

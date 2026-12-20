@@ -1,0 +1,352 @@
+{
+  "case_id": "mm_182",
+  "suspects_order": [
+    "Julius",
+    "Yolanda"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Mackenzie",
+  "weapon": "sickle",
+  "crime_scene": "chalet",
+  "police_report": "In the quiet seclusion of a chalet, Mackenzie met her untimely end by a sickle's cruel bite, leaving Detective Winston with two suspects and a chilling mystery to unravel. Mackenzie was found dead at the chalet; the weapon was sickle. Two people with ties to the victim are being questioned: Julius and Yolanda.",
+  "suspects": [
+    {
+      "name": "Julius",
+      "role": "Julius",
+      "public_statement": "I've always admired the company he led, you know. Indeed, Winston remembered that Julius had been quite vocal about his admiration for the business. I was wondering when you'd come around, detective. I won't withhold any information.",
+      "alibi_claim": "I was at a meeting with clients at the downtown café from 3 PM to 5 PM, and I have witnesses who can confirm it.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "I've always admired the company he led, you know.\"",
+        "Indeed, Winston remembered that Julius had been quite vocal about his admiration for the business."
+      ],
+      "secrets": [
+        "He was there to have a word with Julius, a Rabbi frequenting the chalet for religious gatherings, who'd been seen at the place not once, but twice on the day of the murder.",
+        "It was, interestingly, the same day that Julius was seen carrying his sickle for religious rituals at his early morning visit.",
+        "Yes, I was here in the morning with my sickle for a ritual, as well as later in the evening on the day of the incident.\"",
+        "Mackenzie's time of death had been reported at late evening; though Julius was seen both with his sickle and without in the morning and evening, it deemed crucial considering Julius was next of kin, the man inheriting Mackenzie's assets.",
+        "\"Not just the money, the dedication, and even as a part of the ritual ceremonies, I carry the ritualistic sickle admiring the power in the business world it represents for me...\"",
+        "Mackenzie didn't leave any heirs, and Julius could gain a lot from the man's passing."
+      ],
+      "refs": {
+        "knowledge": [
+          14,
+          15
+        ],
+        "secrets": [
+          2,
+          3,
+          10,
+          12,
+          16,
+          19
+        ]
+      }
+    },
+    {
+      "name": "Yolanda",
+      "role": "Yolanda",
+      "public_statement": "I was leading a tour in the rustic area near the old farm when I met Winston. We had a brief conversation about the landscape and the history of the place. I was just doing my job, showing people around.",
+      "alibi_claim": "I was on a guided tour of the old farm with a group of tourists from different language backgrounds. I was explaining the history and showing them around, starting with the Greek group as 'Sofia', then the Spanish as 'Isabel', and the Italians as 'Isabella'. I couldn't have been anywhere near where Mackenzie was last seen.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A witness had mentioned a tour guide named Yolanda, and this had piqued Winston's curiosity.",
+        "The rustic landscape spoke volumes about the kind of territory she worked in.",
+        "She led tours, predominantly in rustic areas, where heavy duty farming tools weren't out of place. Winston was intrigued.",
+        "Their conversation was brief and educational.",
+        "It seemed Yolanda had a penchant for adopting a new persona for every language group she hosted.",
+        "Winston picked up that she was known as 'Sofia' to Greek groups, 'Isabel' to Spanish ones, and even adopted an Italian name with her Italian clients.",
+        "With a sly hint of French slipping into her accent, he surmised she likely had a French persona too, although the name was unknown.",
+        "Winston switched gears and asked Yolanda about Mackenzie."
+      ],
+      "secrets": [
+        "He made his way to Yolanda's headquarters just on the outskirts of rural country.",
+        "As he arrived at her office, he couldn't help but notice that Yolanda seemed to be quite comfortable with manual labor.",
+        "She was shoveling manure and didn't even break a sweat from the exertion.",
+        "He introduced himself and Yolanda immediately looked on edge.",
+        "There was a change in her demeanor and she admitted that he had gone on one of her tours.",
+        "Clearly, Mackenzie had evidence of Yolanda's wrongdoings, and had been threatening to expose her unless she met his demands which seemed to include monetary extortion."
+      ],
+      "refs": {
+        "knowledge": [
+          24,
+          26,
+          27,
+          31,
+          32,
+          33,
+          34,
+          37
+        ],
+        "secrets": [
+          25,
+          28,
+          29,
+          30,
+          38,
+          44
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Julius",
+      "description": "\"Detective,\" Julius greeted him, the same sickle he had earlier in the day- used specifically in Jewish religious rituals- hung on the wall behind him; a twin to the one that had ended Mackenzie's life.",
+      "implicates": "Julius",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Yolanda",
+      "description": "As he chatted with Yolanda, Winston couldn't help but notice a file cabinet, not unlike one found in a law firm, filled with documents.",
+      "implicates": "Yolanda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Yolanda",
+      "description": "Yolanda caught his gaze and nervously mentioned that these files were a record of past tours she led, including information on the clients.",
+      "implicates": "Yolanda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Yolanda",
+      "description": "Apparently, during the tour, Mackenzie had found a folder dropped accidentally by Yolanda.",
+      "implicates": "Yolanda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Yolanda",
+      "description": "This folder had old records, documents and evidence of her dark past full of fraudulent activities and scams against her tour clients.",
+      "implicates": "Yolanda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Yolanda",
+      "description": "After a brief chat and revealing his interest in Yolanda, the lawyer handed over a similar folder.",
+      "implicates": "Yolanda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Yolanda",
+      "description": "Inside were the exact allegations pertaining to Yolanda's past with similar documentation as the folder Mackenzie found.",
+      "implicates": "Yolanda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    }
+  ],
+  "case_notes": [
+    "In the quiet seclusion of a chalet, Mackenzie met her untimely end by a sickle's cruel bite, leaving Detective Winston with two suspects and a chilling mystery to unravel.",
+    "Mackenzie, a wealthy businessman, had been found dead in his upscale chalet, an apparent victim of a gruesome sickle attack."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the quiet seclusion of a chalet, Mackenzie met her untimely end by a sickle's cruel bite, leaving Detective Winston with two suspects and a chilling mystery to unravel.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "He was there to have a word with Julius, a Rabbi frequenting the chalet for religious gatherings, who'd been seen at the place not once, but twice on the day of the murder.",
+      "about": "Julius",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "It was, interestingly, the same day that Julius was seen carrying his sickle for religious rituals at his early morning visit.",
+      "about": "Julius",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "\"Detective,\" Julius greeted him, the same sickle he had earlier in the day- used specifically in Jewish religious rituals- hung on the wall behind him; a twin to the one that had ended Mackenzie's life.",
+      "about": "Julius",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "Yes, I was here in the morning with my sickle for a ritual, as well as later in the evening on the day of the incident.\"",
+      "about": "Julius",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Mackenzie's time of death had been reported at late evening; though Julius was seen both with his sickle and without in the morning and evening, it deemed crucial considering Julius was next of kin, the man inheriting Mackenzie's assets.",
+      "about": "Julius",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "I've always admired the company he led, you know.\"",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Indeed, Winston remembered that Julius had been quite vocal about his admiration for the business.",
+      "about": "Julius",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"Not just the money, the dedication, and even as a part of the ritual ceremonies, I carry the ritualistic sickle admiring the power in the business world it represents for me...\"",
+      "about": "Julius",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "Mackenzie didn't leave any heirs, and Julius could gain a lot from the man's passing.",
+      "about": "Julius",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Mackenzie, a wealthy businessman, had been found dead in his upscale chalet, an apparent victim of a gruesome sickle attack.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "A witness had mentioned a tour guide named Yolanda, and this had piqued Winston's curiosity.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "He made his way to Yolanda's headquarters just on the outskirts of rural country.",
+      "about": "Yolanda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "The rustic landscape spoke volumes about the kind of territory she worked in.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "She led tours, predominantly in rustic areas, where heavy duty farming tools weren't out of place. Winston was intrigued.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "As he arrived at her office, he couldn't help but notice that Yolanda seemed to be quite comfortable with manual labor.",
+      "about": "Yolanda",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "She was shoveling manure and didn't even break a sweat from the exertion.",
+      "about": "Yolanda",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "He introduced himself and Yolanda immediately looked on edge.",
+      "about": "Yolanda",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Their conversation was brief and educational.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "It seemed Yolanda had a penchant for adopting a new persona for every language group she hosted.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Winston picked up that she was known as 'Sofia' to Greek groups, 'Isabel' to Spanish ones, and even adopted an Italian name with her Italian clients.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "With a sly hint of French slipping into her accent, he surmised she likely had a French persona too, although the name was unknown.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "As he chatted with Yolanda, Winston couldn't help but notice a file cabinet, not unlike one found in a law firm, filled with documents.",
+      "about": "Yolanda",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Yolanda caught his gaze and nervously mentioned that these files were a record of past tours she led, including information on the clients.",
+      "about": "Yolanda",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "Winston switched gears and asked Yolanda about Mackenzie.",
+      "about": "Yolanda",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "There was a change in her demeanor and she admitted that he had gone on one of her tours.",
+      "about": "Yolanda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Apparently, during the tour, Mackenzie had found a folder dropped accidentally by Yolanda.",
+      "about": "Yolanda",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "This folder had old records, documents and evidence of her dark past full of fraudulent activities and scams against her tour clients.",
+      "about": "Yolanda",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "After a brief chat and revealing his interest in Yolanda, the lawyer handed over a similar folder.",
+      "about": "Yolanda",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Inside were the exact allegations pertaining to Yolanda's past with similar documentation as the folder Mackenzie found.",
+      "about": "Yolanda",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "Clearly, Mackenzie had evidence of Yolanda's wrongdoings, and had been threatening to expose her unless she met his demands which seemed to include monetary extortion.",
+      "about": "Yolanda",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

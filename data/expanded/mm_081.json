@@ -1,0 +1,422 @@
+{
+  "case_id": "mm_081",
+  "suspects_order": [
+    "Samuel",
+    "Bernard"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isolde",
+  "weapon": "barbed wire",
+  "crime_scene": "home office",
+  "police_report": "When Isolde is found savagely killed with barbed wire in her home office, Detective Winston must untangle a web of lies and deception to find out if Samuel or Bernard is responsible. Isolde was found dead at the home office; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Samuel",
+      "role": "Samuel",
+      "public_statement": "I was at the park with my dog on Monday, and I saw Winston there too. He confirmed I was there under the sun, wearing sunglasses. The next day, I was at the library with my eyeglasses on. I don't have a prescription, but I use them for reading.",
+      "alibi_claim": "I was at the park on Monday and at the library on Tuesday. I can confirm this with witnesses.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "One sunny Monday, Winston himself had seen Samuel, sunglasses shading his eyes, his job posing no hindrance to his apparent penchant for intrigue.",
+        "Just the next day, the sunglasses had been replaced with eyeglasses.",
+        "That was a curious detail — Samuel didn't have a prescription for eyewear.",
+        "It was, after all, not a common item for city dwellers to come by.",
+        "Samuel, a typical brown-haired man, had recently been seen sporting hair as dark as the night."
+      ],
+      "secrets": [
+        "She had been building a case against Samuel, a man Winston was becoming increasingly interested in.",
+        "Samuel had been a paramedic, receiving intense training which even included handling emergency situations with injuries from barbed wire.",
+        "But there had been a serious error during a previous medical procedure, an error Samuel found hard to live down.",
+        "Now, he made his living in a medical supply store, trying to make up for lost time, perhaps.",
+        "Samuel had a key to said unit.",
+        "Had he known about its contents?",
+        "Winston remembered mutterings of a superior warning Samuel about potential job loss even jail time."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          12,
+          13,
+          18,
+          20
+        ],
+        "secrets": [
+          5,
+          6,
+          9,
+          10,
+          16,
+          17,
+          22
+        ]
+      }
+    },
+    {
+      "name": "Bernard",
+      "role": "Bernard",
+      "public_statement": "Winston began in his calm, measured tone, 'I was here. Alone, It's simple, detective.'",
+      "alibi_claim": "I was at my ranch, tending to the cattle. It's a long way from here, and I had no reason to be anywhere else.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Bernard resided a far distance from the oftentimes chaotic city that Winston had become accustomed to.",
+        "He owned a sizable cattle ranch, his pride and joy, and importantly, his primary source of income.",
+        "Upon entering the shared living space of Bernard and Isolde, Winston could not help but notice the peculiar co-existence of their realities.",
+        "The cattle rancher, strong and rugged, cohabiting with Isolde, a woman known for her tight grip over critical territories in the criminal underworld.",
+        "These territories not only had huge implications for their income but also facilitated their criminal endeavors.",
+        "\"Bernard,\" Winston began in his calm, measured tone, \"Can you account for your whereabouts on the night of Isolde's murder?\"",
+        "\"I was here. Alone,\" Bernard slowly responded, his words echoing the stark emptiness of their shared home.",
+        "His only alibi appeared to be his isolated ranch."
+      ],
+      "secrets": [
+        "The crime scene was none other than her shared home office with her partner, Bernard.",
+        "After hearing the details and evidence, Winston found himself interviewing Bernard, the primary suspect and Isolde's live-in partner.",
+        "Winston was aware of one crucial information piece; Bernard's regular grumbles about Isolde's monopoly over the crime territories.",
+        "A monopoly Bernard would have liked to gain control of, no less.",
+        "\"There seemed to be persistent disagreement between you and Isolde over these territories, is that right Bernard?\"",
+        "In our line of work, we all want more territory, it directly influences our business.\"",
+        "\"Seems like you're short on barbed wire,\" he said.",
+        "His suspicions deepened by the fact that Bernard had had a clear motive - the lure of control over vast crime territories."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "secrets": [
+          29,
+          31,
+          40,
+          41,
+          42,
+          44,
+          46,
+          53
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston's nose wrinkled as he entered a home office that had been marred with blood and remnants of barbed wire.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Video evidence, meticulously collected, strangely presented itself beyond the crime scene.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "As for the barbed wire, that vile instrument's origin led back to a storage unit.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Samuel",
+      "description": "A local store clerk had mentioned selling black hair dye to a man fitting Samuel's description days prior.",
+      "implicates": "Samuel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Bernard",
+      "description": "The fatal weapon, strangely ominous, was a strand of barbed wire.",
+      "implicates": "Bernard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Bernard",
+      "description": "Glancing across the ranch, Winston's gaze fell on the fences that lacked their usual barbed wire adornment.",
+      "implicates": "Bernard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Scene finding",
+      "description": "\"Needed it for a fence repair.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Bernard",
+      "description": "\"But isn't it odd that nobody else in town reported any missing barbed wire?\"",
+      "implicates": "Bernard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "A key piece of Isolde's life had been her role in exposing medical malpractice.",
+    "Then, there was the matter of the hair.",
+    "Winston was a weathered detective who had seen it all, or so he thought, until he was handed his latest case - the murder of Isolde."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Winston's nose wrinkled as he entered a home office that had been marred with blood and remnants of barbed wire.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "A key piece of Isolde's life had been her role in exposing medical malpractice.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Video evidence, meticulously collected, strangely presented itself beyond the crime scene.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "She had been building a case against Samuel, a man Winston was becoming increasingly interested in.",
+      "about": "Samuel",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Samuel had been a paramedic, receiving intense training which even included handling emergency situations with injuries from barbed wire.",
+      "about": "Samuel",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "But there had been a serious error during a previous medical procedure, an error Samuel found hard to live down.",
+      "about": "Samuel",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "Now, he made his living in a medical supply store, trying to make up for lost time, perhaps.",
+      "about": "Samuel",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "One sunny Monday, Winston himself had seen Samuel, sunglasses shading his eyes, his job posing no hindrance to his apparent penchant for intrigue.",
+      "about": "Samuel",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Just the next day, the sunglasses had been replaced with eyeglasses.",
+      "about": "Samuel",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "That was a curious detail — Samuel didn't have a prescription for eyewear.",
+      "about": "Samuel",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "As for the barbed wire, that vile instrument's origin led back to a storage unit.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "Samuel had a key to said unit.",
+      "about": "Samuel",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Had he known about its contents?",
+      "about": "Samuel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "It was, after all, not a common item for city dwellers to come by.",
+      "about": "Samuel",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Then, there was the matter of the hair.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Samuel, a typical brown-haired man, had recently been seen sporting hair as dark as the night.",
+      "about": "Samuel",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "A local store clerk had mentioned selling black hair dye to a man fitting Samuel's description days prior.",
+      "about": "Samuel",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "Winston remembered mutterings of a superior warning Samuel about potential job loss even jail time.",
+      "about": "Samuel",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Winston was a weathered detective who had seen it all, or so he thought, until he was handed his latest case - the murder of Isolde.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "The crime scene was none other than her shared home office with her partner, Bernard.",
+      "about": "Bernard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "The fatal weapon, strangely ominous, was a strand of barbed wire.",
+      "about": "Bernard",
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "After hearing the details and evidence, Winston found himself interviewing Bernard, the primary suspect and Isolde's live-in partner.",
+      "about": "Bernard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "Bernard resided a far distance from the oftentimes chaotic city that Winston had become accustomed to.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "He owned a sizable cattle ranch, his pride and joy, and importantly, his primary source of income.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Upon entering the shared living space of Bernard and Isolde, Winston could not help but notice the peculiar co-existence of their realities.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "The cattle rancher, strong and rugged, cohabiting with Isolde, a woman known for her tight grip over critical territories in the criminal underworld.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "These territories not only had huge implications for their income but also facilitated their criminal endeavors.",
+      "about": "Bernard",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "\"Bernard,\" Winston began in his calm, measured tone, \"Can you account for your whereabouts on the night of Isolde's murder?\"",
+      "about": "Bernard",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "\"I was here. Alone,\" Bernard slowly responded, his words echoing the stark emptiness of their shared home.",
+      "about": "Bernard",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "His only alibi appeared to be his isolated ranch.",
+      "about": "Bernard",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "Winston was aware of one crucial information piece; Bernard's regular grumbles about Isolde's monopoly over the crime territories.",
+      "about": "Bernard",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "A monopoly Bernard would have liked to gain control of, no less.",
+      "about": "Bernard",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"There seemed to be persistent disagreement between you and Isolde over these territories, is that right Bernard?\"",
+      "about": "Bernard",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "In our line of work, we all want more territory, it directly influences our business.\"",
+      "about": "Bernard",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Glancing across the ranch, Winston's gaze fell on the fences that lacked their usual barbed wire adornment.",
+      "about": "Bernard",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "\"Seems like you're short on barbed wire,\" he said.",
+      "about": "Bernard",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "\"Needed it for a fence repair.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "\"But isn't it odd that nobody else in town reported any missing barbed wire?\"",
+      "about": "Bernard",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "His suspicions deepened by the fact that Bernard had had a clear motive - the lure of control over vast crime territories.",
+      "about": "Bernard",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

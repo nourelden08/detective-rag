@@ -1,0 +1,400 @@
+{
+  "case_id": "mm_005",
+  "suspects_order": [
+    "Amelia",
+    "Emma"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Daniel",
+  "weapon": "syringe",
+  "crime_scene": "city zoo",
+  "police_report": "In the quiet chaos of the city zoo, Detective Winston finds himself investigating an unusual murder, where Daniel, a zookeeper, was fatally injected by a syringe, with only two suspects in sight: Amelia, the grieving widow, and Emma, the secretive co-worker. Daniel was found dead at the city zoo; the weapon was syringe.",
+  "suspects": [
+    {
+      "name": "Amelia",
+      "role": "Amelia",
+      "public_statement": "I was setting up the bar at the watering hole. I noticed Daniel there, as usual, chatting with some regulars. I didn't see anything out of the ordinary until the police arrived.",
+      "alibi_claim": "I was at the watering hole from 9 AM to 12 PM, setting up the bar and serving customers.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "That's when he noticed Amelia setting up her bar, placing various liquor bottles in their places, stacking the glasses precisely in her own thirsty manner.",
+        "Amelia, the bartender from the watering hole Daniel frequented, had begun her day at the zoo early that morning.",
+        "He remembered seeing Daniel, chatty and jovial as ever at Amelia's bar.",
+        "This was before the incident, before the silence surrounded by chaos.",
+        "Amelia, an artist by morning, illustrating the violence that would occur by night.",
+        "Amelia noticed the detective at nearly the same instant and walked over.",
+        "Her spunky red hair tied back into a ponytail, her bright green eyes challenging him. Amelia wasn't your typical bartender.",
+        "Amelia, the artist who moonlighted as a bartender, and a skillful one at that. Winston thought to himself.",
+        "She defensively guarded her solitary space, applying her painting skills onto canvas after hours, but one whose depictions were less than tranquil."
+      ],
+      "secrets": [
+        "Among the staff was Amelia, wielding a small syringe, proficiently sedating an agitated monkey.",
+        "Winston drew a sharp breath, recalling her proficiency with syringes, the odd weapon of choice in Daniel's murder.",
+        "\"Was Daniel here yesterday?\" Winston probed, ignoring her question.",
+        "Winston decided to dig a bit more, \"What time did you close last night, Amelia? Any company?\""
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          36,
+          38,
+          39,
+          46,
+          51,
+          52,
+          62,
+          63
+        ],
+        "secrets": [
+          49,
+          50,
+          56,
+          59
+        ]
+      }
+    },
+    {
+      "name": "Emma",
+      "role": "Emma",
+      "public_statement": "I always had a knack for playing nurse, and from a young age, I was determined to study medicine. I was the one who planned the trip to the zoo, but it was just a way to help calm my bed-ridden brother. I can't believe this is happening. I was at the hospital all day, taking care of Daniel as usual. I had no reason to hurt him or anyone else.",
+      "alibi_claim": "I was at the hospital all day, taking care of Daniel as usual. I can't recall seeing anyone suspicious around the facility.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Always had a knack for playing nurse,\" said a neighbor when Winston asked about Emma.",
+        "\"From a young age, she was determined to study medicine.\"",
+        "It appeared her passion for medicine wasn't enough to cleanse her record.",
+        "Winston observed the level of meticulousness in her work, seen in the daily schedules she maintained for Daniel, providing an insight into his routine.",
+        "Emma was the one who planned out the trip to the zoo, Winston found.",
+        "A visit to the zoo was calming therapy for her bed-ridden brother... at least it usually.",
+        "Nothing in the vicinity suggested the presence of a murderer except for a couple of eyewitnesses who had spotted Emma around the same time as the murder.",
+        "Daniel had been under her care at this very facility.",
+        "It was clear to Winston that the system trusted her and she held sway in her workplace.",
+        "His first port of call, the infamous Zoo where Daniel's life was abruptly cut short."
+      ],
+      "secrets": [
+        "Winston decided to pay a visit to Emma's workplace.",
+        "Emma seemed to run the show there, in charge of taking care of numerous patients, one of them being her brother, Daniel.",
+        "She had unlimited access to both patient rooms and supplies, owing to her profession.",
+        "After Daniel fell ill, Emma had taken over his day-to-day care.",
+        "The case was against his own sister, Emma, in relation to medical malpractice.",
+        "Winston made a note of the court date; it was unnervingly close.",
+        "No doubt he had been here, but what was he doing in the primate area?"
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          7,
+          12,
+          19,
+          20,
+          22,
+          24,
+          25,
+          30
+        ],
+        "secrets": [
+          8,
+          9,
+          10,
+          11,
+          16,
+          17,
+          32
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Emma",
+      "description": "These didn't belong to any doctor, but were registered to a nurse called Emma, interestingly, the sister of the victim, Daniel.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Emma",
+      "description": "Winston discovered Emma had defended herself in a lawsuit regarding medical misconduct.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "A closer inspection of the documents revealed certain falsifications in the medical entries.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Daniel was scheduled to testify at court, a fact evident through multiple subpoenas discovered at his residence.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Emma",
+      "description": "As he made his way past the monkey enclosure, a bright red hat peeked out from a treetop. Daniel's hat.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "\"Sure, he got in around the afternoon.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 57
+    }
+  ],
+  "case_notes": [
+    "However, her medical history was not as clean as expected."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "These didn't belong to any doctor, but were registered to a nurse called Emma, interestingly, the sister of the victim, Daniel.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "\"Always had a knack for playing nurse,\" said a neighbor when Winston asked about Emma.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "\"From a young age, she was determined to study medicine.\"",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "However, her medical history was not as clean as expected.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Winston discovered Emma had defended herself in a lawsuit regarding medical misconduct.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "It appeared her passion for medicine wasn't enough to cleanse her record.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Winston decided to pay a visit to Emma's workplace.",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Emma seemed to run the show there, in charge of taking care of numerous patients, one of them being her brother, Daniel.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "She had unlimited access to both patient rooms and supplies, owing to her profession.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "After Daniel fell ill, Emma had taken over his day-to-day care.",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "Winston observed the level of meticulousness in her work, seen in the daily schedules she maintained for Daniel, providing an insight into his routine.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "A closer inspection of the documents revealed certain falsifications in the medical entries.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Daniel was scheduled to testify at court, a fact evident through multiple subpoenas discovered at his residence.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "The case was against his own sister, Emma, in relation to medical malpractice.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Winston made a note of the court date; it was unnervingly close.",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Emma was the one who planned out the trip to the zoo, Winston found.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "A visit to the zoo was calming therapy for her bed-ridden brother... at least it usually.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Nothing in the vicinity suggested the presence of a murderer except for a couple of eyewitnesses who had spotted Emma around the same time as the murder.",
+      "about": "Emma",
+      "kind": "alibi"
+    },
+    {
+      "id": 24,
+      "text": "Daniel had been under her care at this very facility.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "It was clear to Winston that the system trusted her and she held sway in her workplace.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "His first port of call, the infamous Zoo where Daniel's life was abruptly cut short.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "As he made his way past the monkey enclosure, a bright red hat peeked out from a treetop. Daniel's hat.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "No doubt he had been here, but what was he doing in the primate area?",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "That's when he noticed Amelia setting up her bar, placing various liquor bottles in their places, stacking the glasses precisely in her own thirsty manner.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Amelia, the bartender from the watering hole Daniel frequented, had begun her day at the zoo early that morning.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "He remembered seeing Daniel, chatty and jovial as ever at Amelia's bar.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "This was before the incident, before the silence surrounded by chaos.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Amelia, an artist by morning, illustrating the violence that would occur by night.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Among the staff was Amelia, wielding a small syringe, proficiently sedating an agitated monkey.",
+      "about": "Amelia",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "Winston drew a sharp breath, recalling her proficiency with syringes, the odd weapon of choice in Daniel's murder.",
+      "about": "Amelia",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "Amelia noticed the detective at nearly the same instant and walked over.",
+      "about": "Amelia",
+      "kind": "alibi"
+    },
+    {
+      "id": 52,
+      "text": "Her spunky red hair tied back into a ponytail, her bright green eyes challenging him. Amelia wasn't your typical bartender.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"Was Daniel here yesterday?\" Winston probed, ignoring her question.",
+      "about": "Amelia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 57,
+      "text": "\"Sure, he got in around the afternoon.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 59,
+      "text": "Winston decided to dig a bit more, \"What time did you close last night, Amelia? Any company?\"",
+      "about": "Amelia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 60,
+      "text": "\"Late, as always. I'm alone after hours, you know.\"",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 62,
+      "text": "Amelia, the artist who moonlighted as a bartender, and a skillful one at that. Winston thought to himself.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 63,
+      "text": "She defensively guarded her solitary space, applying her painting skills onto canvas after hours, but one whose depictions were less than tranquil.",
+      "about": "Amelia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

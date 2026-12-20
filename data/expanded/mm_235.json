@@ -1,0 +1,372 @@
+{
+  "case_id": "mm_235",
+  "suspects_order": [
+    "Tiffany",
+    "Theresa"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Cecil",
+  "weapon": "bullet",
+  "crime_scene": "brawling wrestling ring",
+  "police_report": "In the heart of a brawling wrestling ring, Cecil lay lifeless, a bullet his final opponent, marking the onset of a complex investigation for Detective Winston with suspects Tiffany and Theresa under the spotlight. Cecil was found dead at the brawling wrestling ring; the weapon was bullet.",
+  "suspects": [
+    {
+      "name": "Tiffany",
+      "role": "Tiffany",
+      "public_statement": "Well, after the wrestling match, I clean up. I'm typically the last person here since I am the only one who takes care of the cleaning.",
+      "alibi_claim": "I was at my bar, cleaning up after the match. A regular customer saw me meet with someone after closing, but he called him shifty. We talk about a lot of things detective, that doesn't mean we're doing anything illegal.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The match had ended late at Tiffany's bar where Cecil had been a referee.",
+        "Tiffany, a woman who was frequently seen by patrons at the bar, not only when she was working her bartending shifts but also sharing drinks with her boyfriend too.",
+        "She was a fixture here, familiar to all patrons.",
+        "The wrestling match had occurred at her bar that night, and according to the countless depositions, she was often seen at the bar, tidying up even during wrestling matches.",
+        "Tiffany shifted in her seat, \"Well, after the wrestling match, I clean up, I am typically the last person here since I am the only one who takes care of the cleaning.\"",
+        "He wasn't anyone I thought to worry about, just an old friend.\"",
+        "\"Yes, I applied for a permit a while back.\""
+      ],
+      "secrets": [
+        "\"So you were at the bar when the wrestling match ended?\" Winston asked, breaking the silence.",
+        "\"Even on the nights of the wrestling matches?\" Winston inquired casually.",
+        "\"Yes, even then. Business is business.\" Tiffany responded, avoiding eye contact.",
+        "\"Did you see anyone else around when you were leaving?\" Winston asked purposely vague.",
+        "\"There's a lot of undesirable elements floating around here detective, a girl's got to feel safe,\" she said, avoiding his gaze.",
+        "He leaned back in his chair, gaze focused on Tiffany, \"Patrons have frequently shared stories of overheard gang-related conversations between you and your boyfriend whenever you're here. Care to explain that?\""
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          34,
+          35,
+          36,
+          43,
+          46,
+          50
+        ],
+        "secrets": [
+          37,
+          39,
+          40,
+          44,
+          53,
+          55
+        ]
+      }
+    },
+    {
+      "name": "Theresa",
+      "role": "Theresa",
+      "public_statement": "Detective, I was with my friend, Patricia, at the park just before the incident. We were feeding the ducks and having a nice chat.",
+      "alibi_claim": "I can’t believe this is happening. I was at the park all afternoon, enjoying the peace and quiet with Patricia.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Exiting the stadium, Winston eased himself into his car and navigated the streets toward the home of Theresa, the victim's ex-girlfriend.",
+        "\"Detective, you here for Theresa?\" a middle-aged woman opened the door and asked, pulling him out of his thoughts.",
+        "It was just another puzzle piece in this mysterious jigsaw he was tarrying to make sense of - A flower girl, a wrestling match, and an unexpected turn of love."
+      ],
+      "secrets": [
+        "Theresa was seen entering the wrestling ring that night, and to talk to Cecil, or so she claimed.",
+        "She mentioned that Theresa had tried to get back together with Cecil time and again, but only to face rejection each time.",
+        "\"She was emotionally charged that night and failed to hide it,\" her mother sighed.",
+        "\"Being around Cecil wasn't easy for my girl, you understand, right?\""
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          11,
+          24
+        ],
+        "secrets": [
+          10,
+          19,
+          20,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Theresa",
+      "description": "As he made his way, he noticed a billboard with Cecil's face on it, advertising a recent public event where Cecil had appeared with a different woman, acknowledging their new relationship for the first time.",
+      "implicates": "Theresa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Theresa",
+      "description": "The woman, who happened to be Theresa's mother, and a police officer, pointed towards a certificate.",
+      "implicates": "Theresa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Theresa",
+      "description": "\"That is from a gun safety course she attended last year,\" she said.",
+      "implicates": "Theresa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Theresa",
+      "description": "\"A course I insisted my little girl to take once she borrowed my off-duty pistol.\"",
+      "implicates": "Theresa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "He gathered the crime scene photos; among the images was a picture of a pistol found hidden within the bar.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "Authorities had confirmed it as the murder weapon for Cecil's death.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Tiffany",
+      "description": "Tiffany hesitated, \"Well...a regular customer saw me meet with someone after closing. Shifty, he called him.",
+      "implicates": "Tiffany",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Tiffany",
+      "description": "\"So you didn’t know that according to the same regular customer who saw you outside, this 'Shifty' character had multiple outstanding warrants for his arrest?” Winston pressed.",
+      "implicates": "Tiffany",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Tiffany",
+      "description": "She admitted, glancing warily at the photos Winston laid out on the table, a picture of the pistol found concealed within the bar's refuse as though tossed away in a hurry.",
+      "implicates": "Tiffany",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "As he rang the doorbell, he couldn't help but remember a detail he had come across while going through the night of the murder.",
+    "Cecil's death had stirred up the city like nothing he had ever seen."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of a brawling wrestling ring, Cecil lay lifeless, a bullet his final opponent, marking the onset of a complex investigation for Detective Winston with suspects Tiffany and Theresa under the spotlight.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Exiting the stadium, Winston eased himself into his car and navigated the streets toward the home of Theresa, the victim's ex-girlfriend.",
+      "about": "Theresa",
+      "kind": "alibi"
+    },
+    {
+      "id": 5,
+      "text": "As he made his way, he noticed a billboard with Cecil's face on it, advertising a recent public event where Cecil had appeared with a different woman, acknowledging their new relationship for the first time.",
+      "about": "Theresa",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "As he rang the doorbell, he couldn't help but remember a detail he had come across while going through the night of the murder.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Theresa was seen entering the wrestling ring that night, and to talk to Cecil, or so she claimed.",
+      "about": "Theresa",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "\"Detective, you here for Theresa?\" a middle-aged woman opened the door and asked, pulling him out of his thoughts.",
+      "about": "Theresa",
+      "kind": "alibi"
+    },
+    {
+      "id": 15,
+      "text": "The woman, who happened to be Theresa's mother, and a police officer, pointed towards a certificate.",
+      "about": "Theresa",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "\"That is from a gun safety course she attended last year,\" she said.",
+      "about": "Theresa",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "\"A course I insisted my little girl to take once she borrowed my off-duty pistol.\"",
+      "about": "Theresa",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "She mentioned that Theresa had tried to get back together with Cecil time and again, but only to face rejection each time.",
+      "about": "Theresa",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"She was emotionally charged that night and failed to hide it,\" her mother sighed.",
+      "about": "Theresa",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "\"Being around Cecil wasn't easy for my girl, you understand, right?\"",
+      "about": "Theresa",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "It was just another puzzle piece in this mysterious jigsaw he was tarrying to make sense of - A flower girl, a wrestling match, and an unexpected turn of love.",
+      "about": "Theresa",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "He gathered the crime scene photos; among the images was a picture of a pistol found hidden within the bar.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "Authorities had confirmed it as the murder weapon for Cecil's death.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "Cecil's death had stirred up the city like nothing he had ever seen.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "The match had ended late at Tiffany's bar where Cecil had been a referee.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Tiffany, a woman who was frequently seen by patrons at the bar, not only when she was working her bartending shifts but also sharing drinks with her boyfriend too.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "She was a fixture here, familiar to all patrons.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "The wrestling match had occurred at her bar that night, and according to the countless depositions, she was often seen at the bar, tidying up even during wrestling matches.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "\"So you were at the bar when the wrestling match ended?\" Winston asked, breaking the silence.",
+      "about": "Tiffany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "\"Even on the nights of the wrestling matches?\" Winston inquired casually.",
+      "about": "Tiffany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "\"Yes, even then. Business is business.\" Tiffany responded, avoiding eye contact.",
+      "about": "Tiffany",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Tiffany shifted in her seat, \"Well, after the wrestling match, I clean up, I am typically the last person here since I am the only one who takes care of the cleaning.\"",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"Did you see anyone else around when you were leaving?\" Winston asked purposely vague.",
+      "about": "Tiffany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "Tiffany hesitated, \"Well...a regular customer saw me meet with someone after closing. Shifty, he called him.",
+      "about": "Tiffany",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "He wasn't anyone I thought to worry about, just an old friend.\"",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"So you didn’t know that according to the same regular customer who saw you outside, this 'Shifty' character had multiple outstanding warrants for his arrest?” Winston pressed.",
+      "about": "Tiffany",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "\"Yes, I applied for a permit a while back.\"",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "She admitted, glancing warily at the photos Winston laid out on the table, a picture of the pistol found concealed within the bar's refuse as though tossed away in a hurry.",
+      "about": "Tiffany",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "\"There's a lot of undesirable elements floating around here detective, a girl's got to feel safe,\" she said, avoiding his gaze.",
+      "about": "Tiffany",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "He leaned back in his chair, gaze focused on Tiffany, \"Patrons have frequently shared stories of overheard gang-related conversations between you and your boyfriend whenever you're here. Care to explain that?\"",
+      "about": "Tiffany",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

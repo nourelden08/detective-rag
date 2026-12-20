@@ -1,0 +1,350 @@
+{
+  "case_id": "mm_065",
+  "suspects_order": [
+    "Rosemary",
+    "Mia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Joel",
+  "weapon": "nunchaku",
+  "crime_scene": "local bowling alley",
+  "police_report": "When Joel's life was abruptly ended by a nunchaku at the local bowling alley, it is up to Detective Winston to interrogate the prime suspects: Rosemary and Mia, in this chilling game of strike or spare. Joel was found dead at the local bowling alley; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Rosemary",
+      "role": "Rosemary",
+      "public_statement": "That's correct, I am Rosemary. I was at the bowling alley all evening, part of my job there. I was just getting the keys out of my bag when you arrived.",
+      "alibi_claim": "I was at the bowling alley from 7 PM to 10 PM, and I can confirm this with my coworkers.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Rosemary, carting herself from the fridge to the counter, looked up at Winston as he approached.",
+        "She looked perfectly graceful, a stark contrast to her claim of frequently bumping into things.",
+        "\"Rosemary, I presume,\" Winston opened, his gaze lingering on her form, conspicuously clad in a long-sleeved shirt despite the warm ambient temperature.",
+        "\"That's correct,\" she responded, her voice warm yet curt.",
+        "As she reached for a bottle on a high shelf, she winced slightly. \"Got a stiff shoulder.",
+        "Rosemary chuckled, responding with a flex of her arms, clearly hinting at her muscular strength.",
+        "Her attention moved toward a set of keys she was fiddle around with.",
+        "\"Bowling alley keys. Part of the job,\" she explained before he had to ask, and then another conversation to make small talk deftly guided by the detective.",
+        "All these shaped another puzzle for him to solve."
+      ],
+      "secrets": [
+        "He set out to find Rosemary, who had been working her overtime shift at the bowling alley when the murder occurred eerily during the late after hours.",
+        "Those martial arts gym workouts can be taxing sometimes,\" she casually mentioned, subtly revealing her regular gym sessions.",
+        "\"Some nice nunchaku you have up there,\" Winston finally stated, nodding toward a martial-arts weapons display above the bar.",
+        "\"Inherited,\" she said with a slight nod. \"Practiced a bit. It's art you know.\"",
+        "Before Winston could subtly inquire about her bowling alley shift on the night of the murder, another customer called her away.",
+        "Yet, his observations continued as she navigated through the bar serving drinks - she moved flawlessly, despite her prior claim of clumsiness.",
+        "Leaving the bar, Winston mulled over the information he gathered - Rosemary had worked at the bowling alley on the fateful night, she had keys to the place as part of her job, had trained in using and collected nunchaku, was a regular at the martial arts gym, and had inherited a collection of martial-arts weapons.",
+        "The only certainty was the haunting image of the murder weapon, nunchaku, which were a significant part of Rosemary's life."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          38,
+          39,
+          40,
+          46
+        ],
+        "secrets": [
+          29,
+          36,
+          41,
+          42,
+          43,
+          44,
+          45,
+          49
+        ]
+      }
+    },
+    {
+      "name": "Mia",
+      "role": "person of interest",
+      "public_statement": "I'm still shocked about what happened to Joel. Ask me what you need to know.",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "neutral_template",
+      "private_knowledge": [
+        "He walked over to Mia, the waitress, a name and face familiar to many, a respected public figure among the regulars at the bowling alley.",
+        "\"Late-night shifts, it looks like,\" Winston began conversationally, \"You often see a lot of the regulars, I suppose?”",
+        "Mia let out a sigh, suppressing a weary smile, \"Bowling is a religion for some, detective.",
+        "Joel, for instance, he's nearly always here late-night, been observing him for quite some time.\"",
+        "\"Like Joel?\" Winston probed further.",
+        "\"Like Joel,” She echoed.",
+        "As a public figure, Mia was often under scrutiny."
+      ],
+      "secrets": [
+        "Despite this, she had always been closely seen with Joel at unusual hours, both witnessed in hushed conversations when Mia was off duty—nothing scandalous, just unusual as per the grapevine.",
+        "\"I've been training in martial arts for quite some time, Detective,\" Mia responded without missing a beat.",
+        "\"Nunchaku as well, it's one of the various arts they teach at my gym and I just happened to fall in love with it.\"",
+        "It was known among the locals that Mia often spent long, late nights practicing with her pair of Nunchaku at home, an acquired hobby, a passion honed in the confines of the martial arts gym she frequented.",
+        "Joel was often at the bowling alley during Mia's night shifts.",
+        "Mia, the waitress at the bowling alley, knew about Joel's regular late-night bowling habits.",
+        "Perhaps due to this, Joel often ended up bowling late on the nights Mia was working.",
+        "She then recalled one unnerving evening—Joel explicitly threatening to unveil a potent political scandal that would surely taint her reputation if ever it reached the public.",
+        "Joel, the victim, had unfortunately found his end using a pair of nunchaku, a brutal, yet strangely eccentric way for a life to be taken - and that too after official business hours, an unusual occasion at the alley."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "secrets": [
+          11,
+          13,
+          14,
+          16,
+          17,
+          19,
+          20,
+          21,
+          27
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston paid no attention to the cacophony around him, his focus narrowed onto the sole thing out of place in a bowling alley—a pair of nunchaku.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "\"I'm aware of your regular participation in nunchaku workshops at the local martial arts gym,\" Winston commented, given her previous statement.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "Winston paid no attention to the cacophony around him, his focus narrowed onto the sole thing out of place in a bowling alley—a pair of nunchaku.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "He walked over to Mia, the waitress, a name and face familiar to many, a respected public figure among the regulars at the bowling alley.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "\"Late-night shifts, it looks like,\" Winston began conversationally, \"You often see a lot of the regulars, I suppose?”",
+      "about": "Mia",
+      "kind": "alibi"
+    },
+    {
+      "id": 6,
+      "text": "Mia let out a sigh, suppressing a weary smile, \"Bowling is a religion for some, detective.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Joel, for instance, he's nearly always here late-night, been observing him for quite some time.\"",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "\"Like Joel?\" Winston probed further.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "\"Like Joel,” She echoed.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "As a public figure, Mia was often under scrutiny.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Despite this, she had always been closely seen with Joel at unusual hours, both witnessed in hushed conversations when Mia was off duty—nothing scandalous, just unusual as per the grapevine.",
+      "about": "Mia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "\"I've been training in martial arts for quite some time, Detective,\" Mia responded without missing a beat.",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "\"Nunchaku as well, it's one of the various arts they teach at my gym and I just happened to fall in love with it.\"",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "It was known among the locals that Mia often spent long, late nights practicing with her pair of Nunchaku at home, an acquired hobby, a passion honed in the confines of the martial arts gym she frequented.",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Joel was often at the bowling alley during Mia's night shifts.",
+      "about": "Mia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Mia, the waitress at the bowling alley, knew about Joel's regular late-night bowling habits.",
+      "about": "Mia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "Perhaps due to this, Joel often ended up bowling late on the nights Mia was working.",
+      "about": "Mia",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "She then recalled one unnerving evening—Joel explicitly threatening to unveil a potent political scandal that would surely taint her reputation if ever it reached the public.",
+      "about": "Mia",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Joel, the victim, had unfortunately found his end using a pair of nunchaku, a brutal, yet strangely eccentric way for a life to be taken - and that too after official business hours, an unusual occasion at the alley.",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "He set out to find Rosemary, who had been working her overtime shift at the bowling alley when the murder occurred eerily during the late after hours.",
+      "about": "Rosemary",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Rosemary, carting herself from the fridge to the counter, looked up at Winston as he approached.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "She looked perfectly graceful, a stark contrast to her claim of frequently bumping into things.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"Rosemary, I presume,\" Winston opened, his gaze lingering on her form, conspicuously clad in a long-sleeved shirt despite the warm ambient temperature.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"That's correct,\" she responded, her voice warm yet curt.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "As she reached for a bottle on a high shelf, she winced slightly. \"Got a stiff shoulder.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Those martial arts gym workouts can be taxing sometimes,\" she casually mentioned, subtly revealing her regular gym sessions.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "\"I'm aware of your regular participation in nunchaku workshops at the local martial arts gym,\" Winston commented, given her previous statement.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "Rosemary chuckled, responding with a flex of her arms, clearly hinting at her muscular strength.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Her attention moved toward a set of keys she was fiddle around with.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Bowling alley keys. Part of the job,\" she explained before he had to ask, and then another conversation to make small talk deftly guided by the detective.",
+      "about": "Rosemary",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "\"Some nice nunchaku you have up there,\" Winston finally stated, nodding toward a martial-arts weapons display above the bar.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "\"Inherited,\" she said with a slight nod. \"Practiced a bit. It's art you know.\"",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "Before Winston could subtly inquire about her bowling alley shift on the night of the murder, another customer called her away.",
+      "about": "Rosemary",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "Yet, his observations continued as she navigated through the bar serving drinks - she moved flawlessly, despite her prior claim of clumsiness.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "Leaving the bar, Winston mulled over the information he gathered - Rosemary had worked at the bowling alley on the fateful night, she had keys to the place as part of her job, had trained in using and collected nunchaku, was a regular at the martial arts gym, and had inherited a collection of martial-arts weapons.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "All these shaped another puzzle for him to solve.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "The only certainty was the haunting image of the murder weapon, nunchaku, which were a significant part of Rosemary's life.",
+      "about": "Rosemary",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

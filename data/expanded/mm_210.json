@@ -1,0 +1,346 @@
+{
+  "case_id": "mm_210",
+  "suspects_order": [
+    "Marjorie",
+    "Cecilia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ana",
+  "weapon": "hunting knife",
+  "crime_scene": "vibrant",
+  "police_report": "In the vibrant, pulsing heart of Times Square, Ana's life was brutally cut short by a hunting knife, leaving Detective Winston with two enigmatic suspects, Marjorie and Cecilia, and a mystery to unravel. Ana was found dead at the vibrant; the weapon was hunting knife.",
+  "suspects": [
+    {
+      "name": "Marjorie",
+      "role": "Marjorie",
+      "public_statement": "I have no idea what you're talking about. I was at home all day, taking care of the house and the kids. They are grown enough to look after themselves, but I would never leave them unattended.",
+      "alibi_claim": "I was at home with the children all day. I can check with my neighbor who saw me coming and going.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She lived close, only a block away.",
+        "He questioned Marjorie, \"Why would you leave the children in Times Square by themselves?\".",
+        "Marjorie murmured a shaky defense, \"They are grown enough to look after themselves\".",
+        "Time and again they used to visit Times Square, an easy walking distance from the triplex, so Winston knew her excuse was not completely unfounded, but today he wasn't buying it."
+      ],
+      "secrets": [
+        "The Sands children were playing without Marjorie, their experienced nanny, conspicuously absent; the absence was unusual since Marjorie was well known for dicing up apples for the children to snack with her hunting knife.",
+        "She had not taken the children for their usual afternoon jaunt to Times Square that day.",
+        "He decided to confront Marjorie at the Sands' new triplex in Times Square.",
+        "A letter, from Ana to Marjorie, lay crumpled bearing a sordid secret, Ana knew about Marjorie's fabricated immigration status.",
+        "The letter bore Ana's threats too, stating clearly her intention to report Marjorie to the authorities.",
+        "On the kitchen counter, he noticed stacks of fruits and an empty knife holder.",
+        "Winston specifically remembered seeing her just the other day at the local general store, purchasing a hunting knife identical to the one used in the murder, for her daily fruit preparation routine. Curiously, the knife was missing.",
+        "Timing of things did feel odd, given her employer's recollection of Marjorie sharpening a knife that very morning.",
+        "She was seen leaving her employer's home at the exact time when Ana had warned about blowing her secret to the authorities.",
+        "Her sudden nervousness and the hasty outing to Times Square without the nanny, all fell into an ominous sync, a sync he'd rather not confirm."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          15,
+          16,
+          17
+        ],
+        "secrets": [
+          2,
+          3,
+          5,
+          9,
+          10,
+          12,
+          13,
+          14,
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "name": "Cecilia",
+      "role": "Cecilia",
+      "public_statement": "I was at my usual spot in Time Square all day, just like always. I spent my time arranging my knick-knacks and telling stories to the passersby. I didn't see Ana, and I have no idea what happened to her.",
+      "alibi_claim": "I was at my stall from morning until late evening, surrounded by my books and trinkets. I didn't leave my spot.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "This is where Cecilia spent all her days, standing by her table piled with knick-knacks, everything from flashy sunglasses to novelty t-shirts.",
+        "On the floor beneath her overflowing table were stacks of books, each one a testament to her visits to the neighboring bookstore; Cecilia kept every book she bought, never lending or losing a single one.",
+        "Winston found it intriguing; her peculiar fascination with crime seemed unsettling amongst her chats with her fellow street sellers.",
+        "She was an impressive storyteller, weaving cautionary tales of infamous killers she had read about from her newly acquired books.",
+        "Winston inquired casually, watching Cecilia carefully.",
+        "With her camera, Ana had been a constant presence, focused on the trinkets sold and the vendor before her.",
+        "Cecilia, confused initially, shrugged it off as Ana's nosy nature.",
+        "Winston returned himself to the chaos of Time Square, leaving Cecilia to her own evening ritual.",
+        "The curious, seemingly benign vendor with her penchant for crime lore and engaging storytelling was but one corner piece in the grand puzzle of Ana's untimely death."
+      ],
+      "secrets": [
+        "As dusk ebbed into the square, Winston spotted Cecilia helping herself with a fresh book from the crime section of the bookstore.",
+        "By the time Winston approached her stand, the crowds had thinned, and she had already packed up for the day.",
+        "As the story progressed, he spotted the glint of apprehension from a few fellow vendors.",
+        "Faces lost in an ocean of bustling bodies, Cecilia recalled noticing Ana with a pointed curiosity towards her stand."
+      ],
+      "refs": {
+        "knowledge": [
+          25,
+          26,
+          30,
+          32,
+          35,
+          37,
+          39,
+          42,
+          43
+        ],
+        "secrets": [
+          29,
+          31,
+          33,
+          36
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Marjorie",
+      "description": "He passed by a bodega, the small television in the corner flickered - CCTV footage showcased a figure that could only be Marjorie, strolling through Times Square at the suspected time of the murder.",
+      "implicates": "Marjorie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "At the Sands' triplex, a crucial evidence was left untouched in the trash can.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Marjorie",
+      "description": "All he could remember was the nervous countenance of Marjorie, in the view of a CCTV footage.",
+      "implicates": "Marjorie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Cecilia",
+      "description": "A tale of odd events unfurled as Cecilia recollected finding a message on Ana's forgotten phone, an anonymous tip to the police.",
+      "implicates": "Cecilia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    }
+  ],
+  "case_notes": [
+    "In the vibrant, pulsing heart of Times Square, Ana's life was brutally cut short by a hunting knife, leaving Detective Winston with two enigmatic suspects, Marjorie and Cecilia, and a mystery to unravel."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the vibrant, pulsing heart of Times Square, Ana's life was brutally cut short by a hunting knife, leaving Detective Winston with two enigmatic suspects, Marjorie and Cecilia, and a mystery to unravel.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The Sands children were playing without Marjorie, their experienced nanny, conspicuously absent; the absence was unusual since Marjorie was well known for dicing up apples for the children to snack with her hunting knife.",
+      "about": "Marjorie",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "She had not taken the children for their usual afternoon jaunt to Times Square that day.",
+      "about": "Marjorie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "He decided to confront Marjorie at the Sands' new triplex in Times Square.",
+      "about": "Marjorie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "He passed by a bodega, the small television in the corner flickered - CCTV footage showcased a figure that could only be Marjorie, strolling through Times Square at the suspected time of the murder.",
+      "about": "Marjorie",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "She lived close, only a block away.",
+      "about": "Marjorie",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "At the Sands' triplex, a crucial evidence was left untouched in the trash can.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "A letter, from Ana to Marjorie, lay crumpled bearing a sordid secret, Ana knew about Marjorie's fabricated immigration status.",
+      "about": "Marjorie",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "The letter bore Ana's threats too, stating clearly her intention to report Marjorie to the authorities.",
+      "about": "Marjorie",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "On the kitchen counter, he noticed stacks of fruits and an empty knife holder.",
+      "about": "Marjorie",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Winston specifically remembered seeing her just the other day at the local general store, purchasing a hunting knife identical to the one used in the murder, for her daily fruit preparation routine. Curiously, the knife was missing.",
+      "about": "Marjorie",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Timing of things did feel odd, given her employer's recollection of Marjorie sharpening a knife that very morning.",
+      "about": "Marjorie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "He questioned Marjorie, \"Why would you leave the children in Times Square by themselves?\".",
+      "about": "Marjorie",
+      "kind": "alibi"
+    },
+    {
+      "id": 16,
+      "text": "Marjorie murmured a shaky defense, \"They are grown enough to look after themselves\".",
+      "about": "Marjorie",
+      "kind": "alibi"
+    },
+    {
+      "id": 17,
+      "text": "Time and again they used to visit Times Square, an easy walking distance from the triplex, so Winston knew her excuse was not completely unfounded, but today he wasn't buying it.",
+      "about": "Marjorie",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "All he could remember was the nervous countenance of Marjorie, in the view of a CCTV footage.",
+      "about": "Marjorie",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "She was seen leaving her employer's home at the exact time when Ana had warned about blowing her secret to the authorities.",
+      "about": "Marjorie",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Her sudden nervousness and the hasty outing to Times Square without the nanny, all fell into an ominous sync, a sync he'd rather not confirm.",
+      "about": "Marjorie",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "This is where Cecilia spent all her days, standing by her table piled with knick-knacks, everything from flashy sunglasses to novelty t-shirts.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "On the floor beneath her overflowing table were stacks of books, each one a testament to her visits to the neighboring bookstore; Cecilia kept every book she bought, never lending or losing a single one.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "As dusk ebbed into the square, Winston spotted Cecilia helping herself with a fresh book from the crime section of the bookstore.",
+      "about": "Cecilia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Winston found it intriguing; her peculiar fascination with crime seemed unsettling amongst her chats with her fellow street sellers.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "By the time Winston approached her stand, the crowds had thinned, and she had already packed up for the day.",
+      "about": "Cecilia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "She was an impressive storyteller, weaving cautionary tales of infamous killers she had read about from her newly acquired books.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "As the story progressed, he spotted the glint of apprehension from a few fellow vendors.",
+      "about": "Cecilia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "Winston inquired casually, watching Cecilia carefully.",
+      "about": "Cecilia",
+      "kind": "alibi"
+    },
+    {
+      "id": 36,
+      "text": "Faces lost in an ocean of bustling bodies, Cecilia recalled noticing Ana with a pointed curiosity towards her stand.",
+      "about": "Cecilia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "With her camera, Ana had been a constant presence, focused on the trinkets sold and the vendor before her.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Ana had been snooping around, asking about legal vendor requirements.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Cecilia, confused initially, shrugged it off as Ana's nosy nature.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "A tale of odd events unfurled as Cecilia recollected finding a message on Ana's forgotten phone, an anonymous tip to the police.",
+      "about": "Cecilia",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "Winston returned himself to the chaos of Time Square, leaving Cecilia to her own evening ritual.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "The curious, seemingly benign vendor with her penchant for crime lore and engaging storytelling was but one corner piece in the grand puzzle of Ana's untimely death.",
+      "about": "Cecilia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

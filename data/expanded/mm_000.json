@@ -1,0 +1,415 @@
+{
+  "case_id": "mm_000",
+  "suspects_order": [
+    "Mackenzie",
+    "Ana"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Mack",
+  "weapon": "nunchaku",
+  "crime_scene": "adrenaline inducing bungee jumping site",
+  "police_report": "In an adrenaline inducing bungee jumping site, Mack's thrill-seeking adventure came to a gruesome end by a nunchaku; now, it's up to Detective Winston to unravel the deadly secrets between Mackenzie and Ana. Mack was found dead at the adrenaline inducing bungee jumping site; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Mackenzie",
+      "role": "Mackenzie",
+      "public_statement": "Mackenzie, it is?",
+      "alibi_claim": "I was bungee jumping, like Mack, and then I left the park. I didn't do anything... I swear I didn't.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Mackenzie, it is?\" he asked, extending his hand.",
+        "\"Yeah, that's right.\" The slight lisp, overlaid with blanket anxiety, confirmed what the school reports suggested.",
+        "Winston pulled out a small notebook, \"What were you doing there, Mackenzie?”",
+        "“Bungee jumping, like Mack… Then I left. I didn't... I didn't do anything…” Mackenzie replied.",
+        "Mackenzie always took pride in being the best at everything.",
+        "Winston remembered the team talk, Mackenzie was indeed the top candidate but it had gone to Mack instead."
+      ],
+      "secrets": [
+        "The suspicion on Mackenzie was not unfounded - the security cameras showed him buying nunchaku a week before.",
+        "Mackenzie shifted on his feet, looking away before answering, \"Yeah, I was there.\"",
+        "“Martial arts, huh?” Winston segued, gesturing to a bruise on Mackenzie’s knuckles. “Nunchaku particularly, I see?",
+        "Training does include the use of those, correct?”",
+        "The change in Mackenzie’s demeanor mirrored the bitterness in the last month’s weather – dark eyes replaced with ice-cold ones. “Yeah,” he admitted, shrinking slightly.",
+        "So when Mack got everything he wanted - the promotion to team captain, the respect, the attention - it was a hard pill for Mackenzie to swallow.",
+        "What clinched it was Mackenzie’s remarks about Mack, echoing whispers of dispute and bickering, lost in the crowded lunchroom.",
+        "Mackenzie had indeed said disparaging, almost emotional things about Mack – all stemming from a potent brew of jealousy, Winston inferred.",
+        "Shifting later through the detritus of Mackenzie's life, Winston discovered the nunchaku that matched the forensics report.",
+        "Mackenzie, jealous and wronged, over and over, at the same sight. It was quite a sight."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          34,
+          38,
+          39,
+          44,
+          46
+        ],
+        "secrets": [
+          36,
+          37,
+          41,
+          42,
+          43,
+          45,
+          47,
+          49,
+          50,
+          55
+        ]
+      }
+    },
+    {
+      "name": "Ana",
+      "role": "Ana",
+      "public_statement": "Yes, I signed up to go bungee jumping with Mack and the others this morning, but I didn't end up going through with it. We always carpool, so we left in the same car.",
+      "alibi_claim": "I was with Mack in the car this morning. We went to visit one of Mack's housemates, but I didn't go bungee jumping.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The first stop for the day was to visit one of Mack's housemates, a woman named Ana.",
+        "They were seen leaving in the same vehicle from their shared housing complex the morning of the murder, and it was time for Winston to dig deeper.",
+        "He learned from neighbours that it was frequently used by multiple residents, but Ana had a peculiar interest in it.",
+        "She would insist on driving whenever with a group of friends, later meticulously cleaning the car after each use.",
+        "An idiosyncrasy of hers maybe, but a part of the puzzle nonetheless.",
+        "Winston knocked on the door, Ana opened it warily, twiddling a cleaning cloth and spray in her hands and greeted him with a nervous nod.",
+        "Ana gets nervous and fidgets with the cleaner and cloth when questioned.",
+        "Winston could sense palpable unease as he started asking her questions.",
+        "\"Ana, did you not join Mack and the others for bungee jumping today?\"",
+        "Winston questioned, to which she responded, \"I signed up to jump.",
+        "But I didn't end up going through with it.\"",
+        "\"Any particular reason you didn't join the others, Ana?\" Winston proceeded.",
+        "It was a significant factor in their relationship.",
+        "\"Ana, did you and Mack leave in the same car for the bungee jumping event this morning?\" Winston gently pushed further.",
+        "\"Yes. Yes, we did. We always carpool.\"",
+        "He tugged on his coat as he approached the bashful teen waiting for him by the police station."
+      ],
+      "secrets": [
+        "Ana took a deep breath, \"Well sir, my faith doesn't really permit bungee jumping.",
+        "Truth be told, I was persuaded strongly by Mack.",
+        "Mack had reportedly also been vocal about ridiculing Ana’s faith, even encouraging others to join him in doing so.",
+        "Ana nervously nodded without looking up from her cleaning, wringing the cloth repeatedly as Winston walked away, left again with another piece to the enigmatic puzzle of Mack's murder."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          24,
+          25,
+          26,
+          32
+        ],
+        "secrets": [
+          19,
+          20,
+          23,
+          30
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Mackenzie",
+      "description": "There were also multiple witness reports of the two seen arguing at the bungee jumping site previously.",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [
+    "In an adrenaline inducing bungee jumping site, Mack's thrill-seeking adventure came to a gruesome end by a nunchaku; now, it's up to Detective Winston to unravel the deadly secrets between Mackenzie and Ana.",
+    "A murder case at a bungee jumping site was definitely out of the ordinary.",
+    "Today's victim was a young man named Mack, loud mouthed and cocky by all accounts.",
+    "Mack was bungee jumping the day he was killed.",
+    "Oddly enough, according to the records, no one else was documented at the bungee jumping site that day, making this case even more peculiar.",
+    "It was true – Mack was insisting that everyone in the group should bungee jump.",
+    "It occurred to him, then, the narrative of the past days."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In an adrenaline inducing bungee jumping site, Mack's thrill-seeking adventure came to a gruesome end by a nunchaku; now, it's up to Detective Winston to unravel the deadly secrets between Mackenzie and Ana.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "A murder case at a bungee jumping site was definitely out of the ordinary.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Today's victim was a young man named Mack, loud mouthed and cocky by all accounts.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Mack was bungee jumping the day he was killed.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Oddly enough, according to the records, no one else was documented at the bungee jumping site that day, making this case even more peculiar.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "The first stop for the day was to visit one of Mack's housemates, a woman named Ana.",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "They were seen leaving in the same vehicle from their shared housing complex the morning of the murder, and it was time for Winston to dig deeper.",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "He learned from neighbours that it was frequently used by multiple residents, but Ana had a peculiar interest in it.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "She would insist on driving whenever with a group of friends, later meticulously cleaning the car after each use.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "An idiosyncrasy of hers maybe, but a part of the puzzle nonetheless.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston knocked on the door, Ana opened it warily, twiddling a cleaning cloth and spray in her hands and greeted him with a nervous nod.",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 13,
+      "text": "Ana gets nervous and fidgets with the cleaner and cloth when questioned.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Winston could sense palpable unease as he started asking her questions.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"Ana, did you not join Mack and the others for bungee jumping today?\"",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 16,
+      "text": "Winston questioned, to which she responded, \"I signed up to jump.",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 17,
+      "text": "But I didn't end up going through with it.\"",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 18,
+      "text": "\"Any particular reason you didn't join the others, Ana?\" Winston proceeded.",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "Ana took a deep breath, \"Well sir, my faith doesn't really permit bungee jumping.",
+      "about": "Ana",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Truth be told, I was persuaded strongly by Mack.",
+      "about": "Ana",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "It was true – Mack was insisting that everyone in the group should bungee jump.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Mack had reportedly also been vocal about ridiculing Ana’s faith, even encouraging others to join him in doing so.",
+      "about": "Ana",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "It was a significant factor in their relationship.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "\"Ana, did you and Mack leave in the same car for the bungee jumping event this morning?\" Winston gently pushed further.",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 26,
+      "text": "\"Yes. Yes, we did. We always carpool.\"",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 30,
+      "text": "Ana nervously nodded without looking up from her cleaning, wringing the cloth repeatedly as Winston walked away, left again with another piece to the enigmatic puzzle of Mack's murder.",
+      "about": "Ana",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "He tugged on his coat as he approached the bashful teen waiting for him by the police station.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"Mackenzie, it is?\" he asked, extending his hand.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"Yeah, that's right.\" The slight lisp, overlaid with blanket anxiety, confirmed what the school reports suggested.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "The suspicion on Mackenzie was not unfounded - the security cameras showed him buying nunchaku a week before.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Mackenzie shifted on his feet, looking away before answering, \"Yeah, I was there.\"",
+      "about": "Mackenzie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "Winston pulled out a small notebook, \"What were you doing there, Mackenzie?”",
+      "about": "Mackenzie",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "“Bungee jumping, like Mack… Then I left. I didn't... I didn't do anything…” Mackenzie replied.",
+      "about": "Mackenzie",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "“Martial arts, huh?” Winston segued, gesturing to a bruise on Mackenzie’s knuckles. “Nunchaku particularly, I see?",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Training does include the use of those, correct?”",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "The change in Mackenzie’s demeanor mirrored the bitterness in the last month’s weather – dark eyes replaced with ice-cold ones. “Yeah,” he admitted, shrinking slightly.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "Mackenzie always took pride in being the best at everything.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "So when Mack got everything he wanted - the promotion to team captain, the respect, the attention - it was a hard pill for Mackenzie to swallow.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Winston remembered the team talk, Mackenzie was indeed the top candidate but it had gone to Mack instead.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "What clinched it was Mackenzie’s remarks about Mack, echoing whispers of dispute and bickering, lost in the crowded lunchroom.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "There were also multiple witness reports of the two seen arguing at the bungee jumping site previously.",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Mackenzie had indeed said disparaging, almost emotional things about Mack – all stemming from a potent brew of jealousy, Winston inferred.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "Shifting later through the detritus of Mackenzie's life, Winston discovered the nunchaku that matched the forensics report.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "As the sun started to set, Winston could see witnesses, scattered across the park, repeatedly pointing to the bungee jumping scaffolding.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "It occurred to him, then, the narrative of the past days.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Mackenzie, jealous and wronged, over and over, at the same sight. It was quite a sight.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

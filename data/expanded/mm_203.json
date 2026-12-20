@@ -1,0 +1,427 @@
+{
+  "case_id": "mm_203",
+  "suspects_order": [
+    "Nicole",
+    "Gloria"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Tracy",
+  "weapon": "meat cleaver",
+  "crime_scene": "cinema hall",
+  "police_report": "In the haunting echoes of a cinema hall, Tracy's life was abruptly silenced by the grim stroke of a meat cleaver, leaving Detective Winston grappling with a chilling mystery and two elusive suspects - Nicole and Gloria. Tracy was found dead at the cinema hall; the weapon was meat cleaver.",
+  "suspects": [
+    {
+      "name": "Nicole",
+      "role": "Nicole",
+      "public_statement": "Ms. Nicole?",
+      "alibi_claim": "Detective Winston asked, stepping to one side to permit a waiter carrying a tray of canapés to pass by. I always check the obituaries to keep track of my clients, and unfortunately, one passed away last week. We had the funeral just the other day, a somber affair.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Ms. Nicole?\" Detective Winston asked, stepping to one side to permit a waiter carrying a tray of canapés to pass by.",
+        "They were at the wedding of another one of Nicole's clients, and the venue was abuzz with celebrations.",
+        "“Tracy’s malpractice suit... she's unfortunately the victim,” he added after a pause, knowing the weight his words would hold.",
+        "She guided him to a quieter corner of the venue, away from the prying ears of her bustling staff.",
+        "\"See, detective, I’m not just a wedding planner, my whole business is built on my reputation for successful weddings and food catering services too.”",
+        "Nicole followed his gaze, \"I always check the obituaries to keep track of my clients, and unfortunately, one passed away last week.",
+        "We had the funeral just the other day, a somber affair.\"",
+        "Nicole, the wedding planner who found herself in a pickle with her disgruntled client, Tracy.",
+        "Her recently acquired skill in meat preparation, and a significant part of her services being dedicated to it.",
+        "Nicole's reputation and entire business rested on the premise of her being a successful wedding planner.",
+        "'Save for the worst', his grandfather always used to remind him while teaching poker."
+      ],
+      "secrets": [
+        "\"I don't have much time, detective,\" she began, a practiced, friendly tone to her voice. \"Please.",
+        "Tell me this isn't about the court case.",
+        "Losing something significant like the case with Tracy... it could irreparably harm my reputation.\"",
+        "Her gaze turned distant, then she finally said it out loud, amidst the wedding buzz, \"I admit, I made a lot of mistakes planning Tracy’s wedding.",
+        "Not my best work, that's clear to see.\"",
+        "She let out a sigh, \"In fact, I’m trusted with preparing meat at these events as I have professional training in meat preparation.",
+        "The cleavers, including the meat one, are essential tools for me.\"",
+        "She shook her head, sadness briefly touching her eyes.",
+        "How she wielded her set of cleavers, meat cleaver included, with practiced precision.",
+        "And her annoying habit of checking the obituaries.",
+        "The band in question was called “The Butchers”, and they were supposedly somewhere around the murder scene."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          2,
+          7,
+          9,
+          13,
+          18,
+          19,
+          24,
+          25,
+          28,
+          32
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          10,
+          11,
+          14,
+          15,
+          20,
+          26,
+          27,
+          33
+        ]
+      }
+    },
+    {
+      "name": "Gloria",
+      "role": "Gloria",
+      "public_statement": "I can't believe this is happening. Tracy was such a big fan of 'The Butchers'. She always talked about them, but I never knew she was in a relationship with the lead singer. Everyone was eagerly waiting for it, you know?",
+      "alibi_claim": "I was at the concert hall that night, just like Tracy. I never left before the show ended.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "That's when he came across the name 'Gloria'.",
+        "She was an ardent fan of “The Butchers”, attending all their shows.",
+        "Recognizing the significance of motivations and actions, Winston used this information to understand Gloria better.",
+        "Moving on to details about Tracy, he found that she was in a relationship with the lead singer of “The Butchers.”",
+        "\"Yes. Everyone was eagerly waiting for it,\" she replied, her eyes fixed on a picture of the lead singer.",
+        "\"Yes, I... I never miss their shows,\" she confessed.",
+        "They were a symbol of the band, he deduced, something they handed out to fans at their events."
+      ],
+      "secrets": [
+        "All evidence pointed out that Gloria was smitten by the lead singer of the band.",
+        "She was a groupie, lost in the aura of the band she idolized.",
+        "Moreover, she had plans to announce this affair to the media.",
+        "\"All of you were present at the premiere; you, Tracy, the band. Is that correct?\"",
+        "\"I see, Miss Gloria,\" he responded, \"The Butchers have a committed fan base.\"",
+        "Suddenly, he asked, \"Were you aware of Tracy’s intention to reveal her affair with the lead singer?”",
+        "\"So you were in love with him too, Miss Gloria?” Winston asked.",
+        "After all, he had a solid hand and now, it was time to play it."
+      ],
+      "refs": {
+        "knowledge": [
+          36,
+          37,
+          39,
+          42,
+          47,
+          49,
+          57
+        ],
+        "secrets": [
+          40,
+          41,
+          43,
+          48,
+          50,
+          51,
+          53,
+          60
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the haunting echoes of a cinema hall, Tracy's life was abruptly silenced by the grim stroke of a meat cleaver, leaving Detective Winston grappling with a chilling mystery and two elusive suspects - Nicole and Gloria.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Nicole",
+      "description": "He noted the large set of knives, meat cleavers included, and other kitchen utensils stacked neatly on a nearby counter.",
+      "implicates": "Nicole",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Nicole",
+      "description": "He found the name intriguing, as he looked through photographs of the band shooting a promotional video at a local butcher shop, “Slice & Dice.”",
+      "implicates": "Nicole",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Gloria",
+      "description": "“Slice & Dice”, he noted from her employment record, was also her place of work.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Gloria",
+      "description": "As he exited “Slice & Dice,” he noticed a pile of promotional meat cleavers right by the door.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the haunting echoes of a cinema hall, Tracy's life was abruptly silenced by the grim stroke of a meat cleaver, leaving Detective Winston grappling with a chilling mystery and two elusive suspects - Nicole and Gloria.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "\"Ms. Nicole?\" Detective Winston asked, stepping to one side to permit a waiter carrying a tray of canapés to pass by.",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 2,
+      "text": "They were at the wedding of another one of Nicole's clients, and the venue was abuzz with celebrations.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "\"I don't have much time, detective,\" she began, a practiced, friendly tone to her voice. \"Please.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Tell me this isn't about the court case.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Losing something significant like the case with Tracy... it could irreparably harm my reputation.\"",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "“Tracy’s malpractice suit... she's unfortunately the victim,” he added after a pause, knowing the weight his words would hold.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "She guided him to a quieter corner of the venue, away from the prying ears of her bustling staff.",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "Her gaze turned distant, then she finally said it out loud, amidst the wedding buzz, \"I admit, I made a lot of mistakes planning Tracy’s wedding.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Not my best work, that's clear to see.\"",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"See, detective, I’m not just a wedding planner, my whole business is built on my reputation for successful weddings and food catering services too.”",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "She let out a sigh, \"In fact, I’m trusted with preparing meat at these events as I have professional training in meat preparation.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "The cleavers, including the meat one, are essential tools for me.\"",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "He noted the large set of knives, meat cleavers included, and other kitchen utensils stacked neatly on a nearby counter.",
+      "about": "Nicole",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Nicole followed his gaze, \"I always check the obituaries to keep track of my clients, and unfortunately, one passed away last week.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "We had the funeral just the other day, a somber affair.\"",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "She shook her head, sadness briefly touching her eyes.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "Nicole, the wedding planner who found herself in a pickle with her disgruntled client, Tracy.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Her recently acquired skill in meat preparation, and a significant part of her services being dedicated to it.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "How she wielded her set of cleavers, meat cleaver included, with practiced precision.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "And her annoying habit of checking the obituaries.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Nicole's reputation and entire business rested on the premise of her being a successful wedding planner.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "'Save for the worst', his grandfather always used to remind him while teaching poker.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "The band in question was called “The Butchers”, and they were supposedly somewhere around the murder scene.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "He found the name intriguing, as he looked through photographs of the band shooting a promotional video at a local butcher shop, “Slice & Dice.”",
+      "about": "Nicole",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "That's when he came across the name 'Gloria'.",
+      "about": "Gloria",
+      "kind": "alibi"
+    },
+    {
+      "id": 37,
+      "text": "She was an ardent fan of “The Butchers”, attending all their shows.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "“Slice & Dice”, he noted from her employment record, was also her place of work.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Recognizing the significance of motivations and actions, Winston used this information to understand Gloria better.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "All evidence pointed out that Gloria was smitten by the lead singer of the band.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "She was a groupie, lost in the aura of the band she idolized.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Moving on to details about Tracy, he found that she was in a relationship with the lead singer of “The Butchers.”",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Moreover, she had plans to announce this affair to the media.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "\"Yes. Everyone was eagerly waiting for it,\" she replied, her eyes fixed on a picture of the lead singer.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "\"All of you were present at the premiere; you, Tracy, the band. Is that correct?\"",
+      "about": "Gloria",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "\"Yes, I... I never miss their shows,\" she confessed.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "\"I see, Miss Gloria,\" he responded, \"The Butchers have a committed fan base.\"",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Suddenly, he asked, \"Were you aware of Tracy’s intention to reveal her affair with the lead singer?”",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "\"So you were in love with him too, Miss Gloria?” Winston asked.",
+      "about": "Gloria",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "As he exited “Slice & Dice,” he noticed a pile of promotional meat cleavers right by the door.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 57,
+      "text": "They were a symbol of the band, he deduced, something they handed out to fans at their events.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "After all, he had a solid hand and now, it was time to play it.",
+      "about": "Gloria",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,380 @@
+{
+  "case_id": "mm_137",
+  "suspects_order": [
+    "Jim",
+    "Woodrow"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Philip",
+  "weapon": "nunchaku",
+  "crime_scene": "unforgiving desert landscape",
+  "police_report": "In the unforgiving desert landscape, Philip's lifeless body was discovered, a nunchaku the ghastly cause of his demise, leaving Detective Winston on a barren hunt, with Jim and Woodrow as his prime suspects. Philip was found dead at the unforgiving desert landscape; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Jim",
+      "role": "Jim",
+      "public_statement": "I had no work scheduled on the night of the 15th. I was in the desert, as I often do, seeking solitude.",
+      "alibi_claim": "I was in the desert that night.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As someone familiar with this environment, Jim often frequented the desert for solitude.",
+        "Upon reaching Jim's dwelling in this arid scape, he noticed an interesting thing; despite living near the dock, Jim had a relatively dry, rougher demeanor, more suited to the desert heat.",
+        "It was as if he often retreated to the desert for solitude.",
+        "Jim was often evasive when speaking about himself.",
+        "\"Where were you on the night of 15th?\", Winston asked gently, securing Jim’s response, \"Night of the 15th, officer?",
+        "Well, I had no work scheduled that day.\"",
+        "His accent was thick and laced with something Winston couldn't put his finger on.",
+        "His walls visibly starting to come up."
+      ],
+      "secrets": [
+        "\"I'd rather not talk about it,\" was Jim's curt response.",
+        "A few witnesses had even claimed seeing Jim in the desert often in solitude.",
+        "Jim finally admitted to being alone with Philip that day in the desert, which he frequented, who had come to confront him about the debt.",
+        "On Philip's murder that happened in the desert while he was in solitude, Jim didn't say much, only admitting to being present in the desert that day."
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          39,
+          40,
+          45,
+          54,
+          55,
+          56,
+          59
+        ],
+        "secrets": [
+          52,
+          60,
+          62,
+          63
+        ]
+      }
+    },
+    {
+      "name": "Woodrow",
+      "role": "Woodrow",
+      "public_statement": "I have always been dedicated to my family and my martial arts practice. I would never harm anyone, and I have an alibi for the time of the incident.",
+      "alibi_claim": "On the night in question, I was at my desert property, practicing my martial arts as usual. I can confirm that my neighbor, Sarah Thompson, was there and can vouch for my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The thrift shop had a distinctive sign above its doorway \"Woodrow's Antiques & Collectibles\".",
+        "The old man nodded at his approach. \"Mister Woodrow?\" Winston asked.",
+        "\"Mind if I ask you a few questions?\"",
+        "Winston noticed the hard lines of Woodrow’s arms, the strong muscles present even in his old age.",
+        "Winston opened his notebook, \"So, you used to teach martial arts?\"",
+        "Woodrow smiled, \"Yes, indeed. For about 40 years.",
+        "Even collected a few martial arts pieces during my teaching days.",
+        "\"You still practice?\"",
+        "\"Everyday,\" Woodrow responded. \"Keeps me young.\"",
+        "Winston checked his notes reminiscing, \"The police called me after Philip mentioned he was invited here to your desert property.",
+        "Woodrow stiffened at the name. \"Yeah, we got together here at my desert property.\"",
+        "It's been difficult, but I love my family dearly and I do everything in my power to protect them,\" Woodrow explained, a hint of pain in his aged eyes."
+      ],
+      "secrets": [
+        "His destination was not the thrift store though but the old man sitting in the wooden rocking chair on the front porch of the house just behind the store.",
+        "Nunchaku among others,\" he said pointing towards a small wooden room, laden with antiques and relics.",
+        "You had a visit from him recently, didn't you?\"",
+        "Winston lean forward, \"Philip... his actions towards the family, they were consistently abusive, weren't they?\"",
+        "Philip... he made many mistakes, constantly crossing lines.",
+        "He never even showed an ounce of remorse.",
+        "Winston nodded, jotting down notes, \"Did Philip come alone on his visit?\"",
+        "Practically humiliated me in public when it went down.",
+        "But yeah... he came, and I was here. Alone.\""
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          5,
+          9,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          27
+        ],
+        "secrets": [
+          3,
+          16,
+          20,
+          22,
+          25,
+          26,
+          28,
+          30,
+          31
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the unforgiving desert landscape, Philip's lifeless body was discovered, a nunchaku the ghastly cause of his demise, leaving Detective Winston on a barren hunt, with Jim and Woodrow as his prime suspects.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Probing gently, Winston asked. \"What were you doing in the desert then?\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 57
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Jim",
+      "description": "Raising the tension, Winston brought up the topic of the document Philip had discovered concerning Jim's illegal operation at the docks, while also gently highlighting that Jim owed Philip a significant debt.",
+      "implicates": "Jim",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 61
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Jim",
+      "description": "Unphased, Winston mentioned how the ledger detailing illegal activities was found with Philip's corpse, briefly catching a flicker of panic on Jim's face.",
+      "implicates": "Jim",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 64
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the unforgiving desert landscape, Philip's lifeless body was discovered, a nunchaku the ghastly cause of his demise, leaving Detective Winston on a barren hunt, with Jim and Woodrow as his prime suspects.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "The thrift shop had a distinctive sign above its doorway \"Woodrow's Antiques & Collectibles\".",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "His destination was not the thrift store though but the old man sitting in the wooden rocking chair on the front porch of the house just behind the store.",
+      "about": "Woodrow",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "The old man nodded at his approach. \"Mister Woodrow?\" Winston asked.",
+      "about": "Woodrow",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "\"Mind if I ask you a few questions?\"",
+      "about": "Woodrow",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "Winston noticed the hard lines of Woodrow’s arms, the strong muscles present even in his old age.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Winston opened his notebook, \"So, you used to teach martial arts?\"",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Woodrow smiled, \"Yes, indeed. For about 40 years.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Even collected a few martial arts pieces during my teaching days.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Nunchaku among others,\" he said pointing towards a small wooden room, laden with antiques and relics.",
+      "about": "Woodrow",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "\"You still practice?\"",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"Everyday,\" Woodrow responded. \"Keeps me young.\"",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Winston checked his notes reminiscing, \"The police called me after Philip mentioned he was invited here to your desert property.",
+      "about": "Woodrow",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "You had a visit from him recently, didn't you?\"",
+      "about": "Woodrow",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Woodrow stiffened at the name. \"Yeah, we got together here at my desert property.\"",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Winston lean forward, \"Philip... his actions towards the family, they were consistently abusive, weren't they?\"",
+      "about": "Woodrow",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Philip... he made many mistakes, constantly crossing lines.",
+      "about": "Woodrow",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "He never even showed an ounce of remorse.",
+      "about": "Woodrow",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "It's been difficult, but I love my family dearly and I do everything in my power to protect them,\" Woodrow explained, a hint of pain in his aged eyes.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Winston nodded, jotting down notes, \"Did Philip come alone on his visit?\"",
+      "about": "Woodrow",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Practically humiliated me in public when it went down.",
+      "about": "Woodrow",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "But yeah... he came, and I was here. Alone.\"",
+      "about": "Woodrow",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "As someone familiar with this environment, Jim often frequented the desert for solitude.",
+      "about": "Jim",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Upon reaching Jim's dwelling in this arid scape, he noticed an interesting thing; despite living near the dock, Jim had a relatively dry, rougher demeanor, more suited to the desert heat.",
+      "about": "Jim",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "It was as if he often retreated to the desert for solitude.",
+      "about": "Jim",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Jim was often evasive when speaking about himself.",
+      "about": "Jim",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "\"I'd rather not talk about it,\" was Jim's curt response.",
+      "about": "Jim",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "\"Where were you on the night of 15th?\", Winston asked gently, securing Jim’s response, \"Night of the 15th, officer?",
+      "about": "Jim",
+      "kind": "alibi"
+    },
+    {
+      "id": 55,
+      "text": "Well, I had no work scheduled that day.\"",
+      "about": "Jim",
+      "kind": "alibi"
+    },
+    {
+      "id": 56,
+      "text": "His accent was thick and laced with something Winston couldn't put his finger on.",
+      "about": "Jim",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "Probing gently, Winston asked. \"What were you doing in the desert then?\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 59,
+      "text": "His walls visibly starting to come up.",
+      "about": "Jim",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "A few witnesses had even claimed seeing Jim in the desert often in solitude.",
+      "about": "Jim",
+      "kind": "opportunity"
+    },
+    {
+      "id": 61,
+      "text": "Raising the tension, Winston brought up the topic of the document Philip had discovered concerning Jim's illegal operation at the docks, while also gently highlighting that Jim owed Philip a significant debt.",
+      "about": "Jim",
+      "kind": "evidence"
+    },
+    {
+      "id": 62,
+      "text": "Jim finally admitted to being alone with Philip that day in the desert, which he frequented, who had come to confront him about the debt.",
+      "about": "Jim",
+      "kind": "opportunity"
+    },
+    {
+      "id": 63,
+      "text": "On Philip's murder that happened in the desert while he was in solitude, Jim didn't say much, only admitting to being present in the desert that day.",
+      "about": "Jim",
+      "kind": "opportunity"
+    },
+    {
+      "id": 64,
+      "text": "Unphased, Winston mentioned how the ledger detailing illegal activities was found with Philip's corpse, briefly catching a flicker of panic on Jim's face.",
+      "about": "Jim",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

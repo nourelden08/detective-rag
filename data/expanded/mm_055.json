@@ -1,0 +1,386 @@
+{
+  "case_id": "mm_055",
+  "suspects_order": [
+    "Letti",
+    "Deborah"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Charlotte",
+  "weapon": "stun gun",
+  "crime_scene": "kitchen",
+  "police_report": "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah. Charlotte was found dead at the kitchen; the weapon was stun gun.",
+  "suspects": [
+    {
+      "name": "Letti",
+      "role": "Letti",
+      "public_statement": "I've been seen around the music store often, usually with my dog. We were both at the concert last night, but I wouldn't know anything about a murder.",
+      "alibi_claim": "I was at the music store with my dog, picking up some treats for the concert. We were there until the show started, and then we went together.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"You've seen this woman before?\" he asked, flashing his badge and a photograph of Letti towards the shopkeeper.",
+        "\"Oh, yeah! She comes by often,\" the shopkeeper said cheerfully.",
+        "\"Always looking for some new pet to tag along with her to those concerts, I guess.\""
+      ],
+      "secrets": [
+        "The morning began with a visit to the local pet store, where Letti, a groupie with a penchant for exotic decor, was often spotted buying various animals.",
+        "According to her housekeeper, it was such place which Charlotte and Letti had been seen alone, sharing the early dinner Charlotte had invited her over for.",
+        "Next, he turned towards a report stating Letti had recently signed up for self-defense classes - the kind that teaches stun gun usage.",
+        "His trail returning him to the pet store, Winston had found out that Letti had been at Charlotte's earlier in the day, according to a tip from a disgruntled neighbor."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          7
+        ],
+        "secrets": [
+          4,
+          11,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "name": "Deborah",
+      "role": "Deborah",
+      "public_statement": "I was the last person to see Charlotte. I found her in the kitchen. We were discussing her plans for the day, and then she just... wasn't feeling well. I helped her get to the kitchen, and that was the last I saw of her.",
+      "alibi_claim": "I was scheduled to drive Charlotte, but she insisted on walking to the kitchen instead. She was always so independent.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Apparently, Deborah had been scheduled to drive Charlotte that very day; a service she always offered.",
+        "In all honesty, it seemed Deborah was Charlotte's only method of transportation.",
+        "Deborah's fear seemed to have had a history of manifesting physically.",
+        "Strange how life can take unexpected turns, Winston thought.",
+        "\"Deborah,\" Winston started, his tone soothing, \"can you tell me what exactly happened when Charlotte... died?\"",
+        "\"Well, I...\" she stammered, \"I, um, was the last person to see her. I...",
+        "I found her... in the kitchen.\"",
+        "Her voice was barely audible, a whisper barely able to carry the weight of her confession.",
+        "After all, the puzzle of the case was only just beginning to reveal itself."
+      ],
+      "secrets": [
+        "Deborah was shaking, a pitiful sight, as she repeated her claim: \"I was scared, I was really scared of her.\"",
+        "She was a mess, with trembling hands and a trembling voice, but Winston had seen the proof of her fear in the way Charlotte treated her.",
+        "Harsh treatment by a woman, once her employer and now her victim.",
+        "Was it because of Charlotte's abusive behavior, evidenced by bruises and the testimonies of her neighbors?",
+        "Or was it due to ominous messages that Charlotte had sent Deborah?",
+        "The word was out that she had employed a stun gun in the past, for self-protection as Winston understood.",
+        "Deborah was never far from it, the weapon always at her side.",
+        "Deborah hesitated, her eyes moving towards the stun gun on the table."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          34,
+          40,
+          41,
+          44,
+          45,
+          46,
+          50
+        ],
+        "secrets": [
+          26,
+          27,
+          28,
+          32,
+          33,
+          35,
+          36,
+          42
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Letti",
+      "description": "The shopkeeper's face contorted, his smile fading slightly. \"Well... They just disappear, don't they? It's odd.\"",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Suddenly, a lead brought him to a Pawn Shop known for its wide array of self-defense equipment, stun guns in particular.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Letti",
+      "description": "Winston slid the security footage into the player, Letti appearing on the screen, her face a match to the shopkeeper's description.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Letti",
+      "description": "Making an additional discovery, Winston found a newspaper article, along with some concert footage showing Letti using a stun gun effectively for self-defense during a music event. This was all coming together.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Just then, Winston noticed a license on her wall.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "\"Used to be a personal security guard, I see,\" he commented, pointing towards it.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Deborah",
+      "description": "An eerily similar device was collected from the crime scene.",
+      "implicates": "Deborah",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    }
+  ],
+  "case_notes": [
+    "His eyes narrowed in on a peculiar piece of information; Charlotte, the victim, had reportedly been stuffed.",
+    "Winston was met with a distressed and nervous-looking woman when he arrived at Charlotte's house."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "His eyes narrowed in on a peculiar piece of information; Charlotte, the victim, had reportedly been stuffed.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The morning began with a visit to the local pet store, where Letti, a groupie with a penchant for exotic decor, was often spotted buying various animals.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "\"You've seen this woman before?\" he asked, flashing his badge and a photograph of Letti towards the shopkeeper.",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 6,
+      "text": "\"Oh, yeah! She comes by often,\" the shopkeeper said cheerfully.",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "\"Always looking for some new pet to tag along with her to those concerts, I guess.\"",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "The shopkeeper's face contorted, his smile fading slightly. \"Well... They just disappear, don't they? It's odd.\"",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "His next stop was the scene of the murder: a secluded kitchen in Charlotte's home.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "According to her housekeeper, it was such place which Charlotte and Letti had been seen alone, sharing the early dinner Charlotte had invited her over for.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "Suddenly, a lead brought him to a Pawn Shop known for its wide array of self-defense equipment, stun guns in particular.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "Winston slid the security footage into the player, Letti appearing on the screen, her face a match to the shopkeeper's description.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "She was seen making a purchase, a stun gun catching his trained eye.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Making an additional discovery, Winston found a newspaper article, along with some concert footage showing Letti using a stun gun effectively for self-defense during a music event. This was all coming together.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "Next, he turned towards a report stating Letti had recently signed up for self-defense classes - the kind that teaches stun gun usage.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "His trail returning him to the pet store, Winston had found out that Letti had been at Charlotte's earlier in the day, according to a tip from a disgruntled neighbor.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 25,
+      "text": "Winston was met with a distressed and nervous-looking woman when he arrived at Charlotte's house.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Deborah was shaking, a pitiful sight, as she repeated her claim: \"I was scared, I was really scared of her.\"",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "She was a mess, with trembling hands and a trembling voice, but Winston had seen the proof of her fear in the way Charlotte treated her.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Harsh treatment by a woman, once her employer and now her victim.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Apparently, Deborah had been scheduled to drive Charlotte that very day; a service she always offered.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "In all honesty, it seemed Deborah was Charlotte's only method of transportation.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Was it because of Charlotte's abusive behavior, evidenced by bruises and the testimonies of her neighbors?",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Or was it due to ominous messages that Charlotte had sent Deborah?",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Deborah's fear seemed to have had a history of manifesting physically.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "The word was out that she had employed a stun gun in the past, for self-protection as Winston understood.",
+      "about": "Deborah",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "Deborah was never far from it, the weapon always at her side.",
+      "about": "Deborah",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Just then, Winston noticed a license on her wall.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "\"Used to be a personal security guard, I see,\" he commented, pointing towards it.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "Strange how life can take unexpected turns, Winston thought.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"Deborah,\" Winston started, his tone soothing, \"can you tell me what exactly happened when Charlotte... died?\"",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 42,
+      "text": "Deborah hesitated, her eyes moving towards the stun gun on the table.",
+      "about": "Deborah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "An eerily similar device was collected from the crime scene.",
+      "about": "Deborah",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "\"Well, I...\" she stammered, \"I, um, was the last person to see her. I...",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 45,
+      "text": "I found her... in the kitchen.\"",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 46,
+      "text": "Her voice was barely audible, a whisper barely able to carry the weight of her confession.",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 50,
+      "text": "After all, the puzzle of the case was only just beginning to reveal itself.",
+      "about": "Deborah",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

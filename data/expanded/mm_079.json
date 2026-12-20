@@ -1,0 +1,415 @@
+{
+  "case_id": "mm_079",
+  "suspects_order": [
+    "Naomi",
+    "Lloyd"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Russell",
+  "weapon": "shovel",
+  "crime_scene": "mountain cabin",
+  "police_report": "In the isolated serenity of a mountain cabin, tragedy strikes when Russell is discovered lifelessly slain, a shovel being the weapon of choice, prompting the seasoned Detective Winston to investigate the surrounding suspects, Naomi and Lloyd. Russell was found dead at the mountain cabin; the weapon was shovel.",
+  "suspects": [
+    {
+      "name": "Naomi",
+      "role": "Naomi",
+      "public_statement": "I've always been passionate about gardening, and I've been working on a new project at home. I spend afternoons in the local park and take midnight walks, as my neighbor has reported. My hands are quite calloused from all the gardening work, and I wanted to mention that to help with any evidence they might be looking into.",
+      "alibi_claim": "I was at home working on my gardening project and in the park in the afternoons. I also took midnight walks as reported by my neighbor.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston made a mental note; Naomi had started a new gardening project at her home recently.",
+        "Over coffee, Winston learned about Naomi's recent solitary hobbies.",
+        "She told him about spending afternoons in the local park.",
+        "Her neighbor had reported her midnight walks to the police.",
+        "Also noted her hands hardened and calloused from vigorous gardening work, reminded him of the footage.",
+        "Time to go meet with her neighbor, perhaps they noticed something Naomi missed."
+      ],
+      "secrets": [
+        "The last thing Russell saw might have been rather ironic for him - the very shovel he used to help dig holes for his mother's flowers.",
+        "The next morning after grabbing a coffee to go, Winston pulled up to Naomi’s house.",
+        "And her recent shunning of social events.",
+        "Odd behavior, he debated, for a woman who just lost her son.",
+        "“Russell came by the cabin last weekend.",
+        "I had inherited it from my parents and was there alone all weekend. I had invited him over…”"
+      ],
+      "refs": {
+        "knowledge": [
+          40,
+          47,
+          48,
+          49,
+          52,
+          58
+        ],
+        "secrets": [
+          41,
+          42,
+          50,
+          51,
+          53,
+          54
+        ]
+      }
+    },
+    {
+      "name": "Lloyd",
+      "role": "Lloyd",
+      "public_statement": "I can't believe this is happening. I was at home all night, working on some landscaping projects for a friend. Carrying a shovel is just part of the job.",
+      "alibi_claim": "I was at my friend's place, helping with some yard work. My friend can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Lloyd, a local musician, and past resident of the rehab centers spread across the state, had been called in for questioning about the murder of Russell.",
+        "His friends had vouched for him, saying that carrying a shovel made sense given his past in landscaping, but those could easily be false confirmations.",
+        "\"Oh, that..\" Lloyd shifted, seeming almost proud.",
+        "\"That comes from my past, you see.",
+        "Been involved in many a landscaping project.",
+        "Old habits hardly die, I guess.\"",
+        "I fought so hard to keep that past behind,\" Lloyd murmured.",
+        "\"Those letters... they held my life's biggest regrets.\""
+      ],
+      "secrets": [
+        "After a couple of moments, the door creaked open and in stepped Lloyd, his eyes darting round the dull police office.",
+        "Lloyd distinctly bore an air of normalcy, with nothing damning about him--except, perhaps, the recent discovery of a shovel in the car he'd apparently been spotted outside a local hardware store with.",
+        "\"Apparently, you were with Russell up at that mountainside cabin, weren't ya?\" Lloyd swallowed audibly, then nodded.",
+        "\"I... I was.\" Lloyd confirmed. \"He invited me for a weekend.",
+        "I accepted and stayed there, sir.\"",
+        "\"And do you happen to remember if there was anyone else there?\" Winston's question pierced the room.",
+        "He would expose your drug addiction to the band if you didn't step down,\" he probed, shuffling the documents as Lloyd's face turned pale.",
+        "Russell, another good man gone too soon."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          10,
+          12,
+          13,
+          14,
+          15,
+          27,
+          28
+        ],
+        "secrets": [
+          3,
+          9,
+          17,
+          18,
+          19,
+          20,
+          25,
+          34
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Lloyd",
+      "description": "\"What's a musician doing with a shovel in his car?\" Winston mused aloud.",
+      "implicates": "Lloyd",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "\"No, sir. Just Russell and me. No one else.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "\"Russell was threatening to disclose these letters, wasn't he?",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Lloyd",
+      "description": "Reminiscing over evidence photos, he couldn’t help but eye the shovel.",
+      "implicates": "Lloyd",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Lloyd",
+      "description": "There it was, the suspected murder weapon itself.",
+      "implicates": "Lloyd",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Lloyd",
+      "description": "Unforeseen, such an everyday tool, now stained with malice.",
+      "implicates": "Lloyd",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Naomi",
+      "description": "Pulling up security camera footage on his laptop, he saw Naomi, Russell’s mother, digging in her garden.",
+      "implicates": "Naomi",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Naomi",
+      "description": "The timestamp indicated it was just the day before Russell’s murder.",
+      "implicates": "Naomi",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Naomi",
+      "description": "Her voice dropped, “And then I found him. Evidently when I was gardening...”",
+      "implicates": "Naomi",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Lloyd, a local musician, and past resident of the rehab centers spread across the state, had been called in for questioning about the murder of Russell.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "After a couple of moments, the door creaked open and in stepped Lloyd, his eyes darting round the dull police office.",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Lloyd distinctly bore an air of normalcy, with nothing damning about him--except, perhaps, the recent discovery of a shovel in the car he'd apparently been spotted outside a local hardware store with.",
+      "about": "Lloyd",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "His friends had vouched for him, saying that carrying a shovel made sense given his past in landscaping, but those could easily be false confirmations.",
+      "about": "Lloyd",
+      "kind": "alibi"
+    },
+    {
+      "id": 11,
+      "text": "\"What's a musician doing with a shovel in his car?\" Winston mused aloud.",
+      "about": "Lloyd",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "\"Oh, that..\" Lloyd shifted, seeming almost proud.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"That comes from my past, you see.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Been involved in many a landscaping project.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Old habits hardly die, I guess.\"",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"Apparently, you were with Russell up at that mountainside cabin, weren't ya?\" Lloyd swallowed audibly, then nodded.",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "\"I... I was.\" Lloyd confirmed. \"He invited me for a weekend.",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "I accepted and stayed there, sir.\"",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "\"And do you happen to remember if there was anyone else there?\" Winston's question pierced the room.",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "\"No, sir. Just Russell and me. No one else.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "\"Russell was threatening to disclose these letters, wasn't he?",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "He would expose your drug addiction to the band if you didn't step down,\" he probed, shuffling the documents as Lloyd's face turned pale.",
+      "about": "Lloyd",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "I fought so hard to keep that past behind,\" Lloyd murmured.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "\"Those letters... they held my life's biggest regrets.\"",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Russell, another good man gone too soon.",
+      "about": "Lloyd",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Reminiscing over evidence photos, he couldn’t help but eye the shovel.",
+      "about": "Lloyd",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "There it was, the suspected murder weapon itself.",
+      "about": "Lloyd",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "Unforeseen, such an everyday tool, now stained with malice.",
+      "about": "Lloyd",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "Pulling up security camera footage on his laptop, he saw Naomi, Russell’s mother, digging in her garden.",
+      "about": "Naomi",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "The timestamp indicated it was just the day before Russell’s murder.",
+      "about": "Naomi",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "Winston made a mental note; Naomi had started a new gardening project at her home recently.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "The last thing Russell saw might have been rather ironic for him - the very shovel he used to help dig holes for his mother's flowers.",
+      "about": "Naomi",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "The next morning after grabbing a coffee to go, Winston pulled up to Naomi’s house.",
+      "about": "Naomi",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "Over coffee, Winston learned about Naomi's recent solitary hobbies.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "She told him about spending afternoons in the local park.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Her neighbor had reported her midnight walks to the police.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "And her recent shunning of social events.",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Odd behavior, he debated, for a woman who just lost her son.",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Also noted her hands hardened and calloused from vigorous gardening work, reminded him of the footage.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "“Russell came by the cabin last weekend.",
+      "about": "Naomi",
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "I had inherited it from my parents and was there alone all weekend. I had invited him over…”",
+      "about": "Naomi",
+      "kind": "opportunity"
+    },
+    {
+      "id": 55,
+      "text": "Her voice dropped, “And then I found him. Evidently when I was gardening...”",
+      "about": "Naomi",
+      "kind": "evidence"
+    },
+    {
+      "id": 58,
+      "text": "Time to go meet with her neighbor, perhaps they noticed something Naomi missed.",
+      "about": "Naomi",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

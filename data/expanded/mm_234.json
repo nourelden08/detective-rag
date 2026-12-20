@@ -1,0 +1,333 @@
+{
+  "case_id": "mm_234",
+  "suspects_order": [
+    "Tiffany",
+    "Theresa"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Cecil",
+  "weapon": "bullet",
+  "crime_scene": "brawling wrestling ring",
+  "police_report": "In the heart of a brawling wrestling ring, Cecil lay lifeless, a bullet his final opponent, marking the onset of a complex investigation for Detective Winston with suspects Tiffany and Theresa under the spotlight. Cecil was found dead at the brawling wrestling ring; the weapon was bullet.",
+  "suspects": [
+    {
+      "name": "Tiffany",
+      "role": "Tiffany",
+      "public_statement": "I do what I can to keep the doors open, detective. I was here until the wrestling match ended, just like always.",
+      "alibi_claim": "After the match, I cleaned up and locked up the bar. I was the last one here that night, just like Winston mentioned. I can confirm that I was here the entire time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As the place was empty, it was clear that Tiffany, the bartender, would have cleaned up after the wrestling match and night's business.",
+        "Winston remembered hearing from the other staffers how Tiffany was always the last to leave, her commitment ensuring that she was there till the bar was ready for the next day.",
+        "A fact usually ignored by regular folks but not by a detective like Winston, \"It’s quite a setup you have behind the counter.",
+        "How often do you get such rowdy patrons that you need to pack heat?\"",
+        "He'd been in bars where wrestling matches were held before, but there was a unique allure to this joint.",
+        "It embraced the rough and tumble nature of such events, welcoming the wrestling matches as part of the nightlife.",
+        "\"Tiffany, you have an interesting gig,” Winston remarked, “Hosting wrestling matches at the bar, well, given the scene, it does seem fitting.”"
+      ],
+      "secrets": [
+        "Winston couldn't help but remember that, according to the witnesses, Tiffany was still at work even after the wrestling match was over and the bar should've been closed.",
+        "Also, there was talk about Tiffany serving alcohol beyond the mandated hours, to which Cecil himself was privy to.",
+        "Cecil had planned to expose this, which Winston found interesting.",
+        "However, Winston was left without much to say when he found a silver pistol tucked away in one of the storage rooms of the bar.",
+        "A chill ran down his spine as he recognized that it was the weapon that ended Cecil's life.",
+        "Tiffany responded, \"Only to ensure safety.\"",
+        "He glanced back at the bar, his gaze falling on Tiffany still behind the counter, alone with the closing rituals."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          27,
+          38,
+          39,
+          42,
+          43,
+          44
+        ],
+        "secrets": [
+          28,
+          30,
+          32,
+          34,
+          35,
+          40,
+          47
+        ]
+      }
+    },
+    {
+      "name": "Theresa",
+      "role": "Theresa",
+      "public_statement": "I was at the local park for a walk when the detective approached me. I had no idea anything had happened until he mentioned Cecil's name.",
+      "alibi_claim": "I was at the park from 10 PM to 11 PM, and I was alone. The park is a quiet place, and I didn't see anyone else there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston decided to pay a visit to Theresa, a flower girl, and a recent ex-girlfriend of Cecil.",
+        "She lived alone, in a house far from the usual hustle and bustle of the city.",
+        "Winston noticed the extraordinary silence that surrounded her home; no visitors and probably no witnesses.",
+        "Winston quickly introduced himself and asked for Theresa.",
+        "It was while they waited together for Theresa, the mother casually mentioned how she pushed Theresa to take a gun safety course when she borrowed her off-duty pistol for protection purposes.",
+        "Theresa was a regular at the local park, where Winston managed to find her later that day.",
+        "As the cold moonlight filtered through the grimy windows onto the still darkened bar, Winston swung open the door.",
+        "The dim street outside was almost as quiet as the bar.",
+        "The wrestling ring in the corner of the bar silently reminded Winston of Cecil's tragic end that happened shortly after the last gig."
+      ],
+      "secrets": [
+        "As he waited for her to answer the door, he noticed a course completion certificate for gun safety framed on her wall. It was dated last year.",
+        "He was surprised to see her all alone in the green expanse, devoid of any human interaction.",
+        "\"A lot of those, recently,\" she confessed and Winston noted how Cecil's recent break-up with her had her on an edge.",
+        "He delved into the night of the murder, asking her where she was that evening.",
+        "\"Well, I uh... I found myself at the wrestling ring that night.",
+        "As she spoke, Winston could sense the heavy emotional burden she was carrying.",
+        "The mat, the spotlight, and Cecil wrestling that night – it all reminded her of times that once were but would never be again."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          22,
+          23,
+          24
+        ],
+        "secrets": [
+          6,
+          12,
+          15,
+          16,
+          17,
+          20,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Tiffany",
+      "description": "Winston asked, showing the service permit Tiffany had applied for her concealed carry.",
+      "implicates": "Tiffany",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    }
+  ],
+  "case_notes": [
+    "In the heart of a brawling wrestling ring, Cecil lay lifeless, a bullet his final opponent, marking the onset of a complex investigation for Detective Winston with suspects Tiffany and Theresa under the spotlight.",
+    "The murder had taken place in a wrestling ring, and Winston had a connection with the victim, Cecil.",
+    "Her mother, a police officer herself, opened the door."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of a brawling wrestling ring, Cecil lay lifeless, a bullet his final opponent, marking the onset of a complex investigation for Detective Winston with suspects Tiffany and Theresa under the spotlight.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The murder had taken place in a wrestling ring, and Winston had a connection with the victim, Cecil.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Winston decided to pay a visit to Theresa, a flower girl, and a recent ex-girlfriend of Cecil.",
+      "about": "Theresa",
+      "kind": "alibi"
+    },
+    {
+      "id": 4,
+      "text": "She lived alone, in a house far from the usual hustle and bustle of the city.",
+      "about": "Theresa",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Winston noticed the extraordinary silence that surrounded her home; no visitors and probably no witnesses.",
+      "about": "Theresa",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "As he waited for her to answer the door, he noticed a course completion certificate for gun safety framed on her wall. It was dated last year.",
+      "about": "Theresa",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "Her mother, a police officer herself, opened the door.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Winston quickly introduced himself and asked for Theresa.",
+      "about": "Theresa",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "It was while they waited together for Theresa, the mother casually mentioned how she pushed Theresa to take a gun safety course when she borrowed her off-duty pistol for protection purposes.",
+      "about": "Theresa",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Theresa was a regular at the local park, where Winston managed to find her later that day.",
+      "about": "Theresa",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "He was surprised to see her all alone in the green expanse, devoid of any human interaction.",
+      "about": "Theresa",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "\"A lot of those, recently,\" she confessed and Winston noted how Cecil's recent break-up with her had her on an edge.",
+      "about": "Theresa",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "He delved into the night of the murder, asking her where she was that evening.",
+      "about": "Theresa",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "\"Well, I uh... I found myself at the wrestling ring that night.",
+      "about": "Theresa",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "As she spoke, Winston could sense the heavy emotional burden she was carrying.",
+      "about": "Theresa",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "The mat, the spotlight, and Cecil wrestling that night – it all reminded her of times that once were but would never be again.",
+      "about": "Theresa",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "As the cold moonlight filtered through the grimy windows onto the still darkened bar, Winston swung open the door.",
+      "about": "Theresa",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "The dim street outside was almost as quiet as the bar.",
+      "about": "Theresa",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "The wrestling ring in the corner of the bar silently reminded Winston of Cecil's tragic end that happened shortly after the last gig.",
+      "about": "Theresa",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "As the place was empty, it was clear that Tiffany, the bartender, would have cleaned up after the wrestling match and night's business.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Winston remembered hearing from the other staffers how Tiffany was always the last to leave, her commitment ensuring that she was there till the bar was ready for the next day.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Winston couldn't help but remember that, according to the witnesses, Tiffany was still at work even after the wrestling match was over and the bar should've been closed.",
+      "about": "Tiffany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Also, there was talk about Tiffany serving alcohol beyond the mandated hours, to which Cecil himself was privy to.",
+      "about": "Tiffany",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Cecil had planned to expose this, which Winston found interesting.",
+      "about": "Tiffany",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "However, Winston was left without much to say when he found a silver pistol tucked away in one of the storage rooms of the bar.",
+      "about": "Tiffany",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "A chill ran down his spine as he recognized that it was the weapon that ended Cecil's life.",
+      "about": "Tiffany",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Winston asked, showing the service permit Tiffany had applied for her concealed carry.",
+      "about": "Tiffany",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "A fact usually ignored by regular folks but not by a detective like Winston, \"It’s quite a setup you have behind the counter.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "How often do you get such rowdy patrons that you need to pack heat?\"",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Tiffany responded, \"Only to ensure safety.\"",
+      "about": "Tiffany",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "He'd been in bars where wrestling matches were held before, but there was a unique allure to this joint.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "It embraced the rough and tumble nature of such events, welcoming the wrestling matches as part of the nightlife.",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"Tiffany, you have an interesting gig,” Winston remarked, “Hosting wrestling matches at the bar, well, given the scene, it does seem fitting.”",
+      "about": "Tiffany",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "He glanced back at the bar, his gaze falling on Tiffany still behind the counter, alone with the closing rituals.",
+      "about": "Tiffany",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

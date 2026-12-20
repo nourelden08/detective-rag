@@ -1,0 +1,401 @@
+{
+  "case_id": "mm_076",
+  "suspects_order": [
+    "Zara",
+    "Catherine"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Floyd",
+  "weapon": "shiv",
+  "crime_scene": "library",
+  "police_report": "In the hushed silence of the library, Floyd lay dead with a shiv protruding from his chest, prompting Detective Winston to weave through the labyrinth of books and suspicion, targeting his primary suspects, Zara and Catherine. Floyd was found dead at the library; the weapon was shiv.",
+  "suspects": [
+    {
+      "name": "Zara",
+      "role": "Zara",
+      "public_statement": "I was at the library all day, just like Floyd. We both spent most of our time there, researching and working on our projects. I can't believe this is happening.",
+      "alibi_claim": "I have a witness, a librarian who can confirm I was in the library from 10 AM to 5 PM. I was there for a design project and had no reason to harm anyone.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The video stream showed Zara, a local fashion designer known for her extravagant style and equally extravagant temper, walking in and out of the library on the day of the crime.",
+        "Winston flicked through more notes - Zara had been spending a frightening amount of money on drugs, and her erratic behavior had seen her lose more than one important contract.",
+        "He remembered Zara from a case a year ago- a dispute with a rival designer.",
+        "Floyd was no different, he also spent a majority of his day there, lost between the shelves of literature."
+      ],
+      "secrets": [
+        "That wouldn't normally place her as a suspect... if it hadn't been for the fact that Floyd and Zara didn't exactly get along.",
+        "Floyd had told friends on numerous occasions how Zara had asked him for money, a request he'd always refused.",
+        "He clicked his pen thoughtfully. Zara was well-known for her intricate designs and elaborate fabric work, often using scissors and needles, objects commonly found in her toolkit.",
+        "It didn't take a seasoned detective to figure out that, with enough motivation, any of these objects could be easily reshaped into a makeshift weapon.",
+        "She seemed on edge, showing the typical nervous energy of someone under the influence of drugs.",
+        "She had improved her status in the fashion industry immensely since then, but her life clearly had a negative twist.",
+        "\"You said Zara often works with sharp tools, right?\"",
+        "\"Yes, scissors, needles... she says they give her the precision she needs for her work.\""
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          36,
+          42,
+          46
+        ],
+        "secrets": [
+          34,
+          35,
+          37,
+          38,
+          41,
+          43,
+          48,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Catherine",
+      "role": "Catherine",
+      "public_statement": "Yes, that's me.",
+      "alibi_claim": "I was at home, going through my scrapbook. The house was quiet, almost too quiet, like it often is when I get lost in the past. I understand, detective.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Her house felt quiet, almost sparse, a faint memory of better times perhaps reflected in something he noticed frequently in the past few weeks - her obsessively reading through her scrapbook, scanning, examining, dwelling in her past.",
+        "It was hard to imagine a woman like Catherine having to sell her own plane, but interestingly enough, substantial debt and strain could cause people to do things they wouldn't ordinarily consider.",
+        "It was clear that the scrapbook activity was a frequent one.",
+        "Her military background had made her adept at it, and she had never stopped carrying one, even after leaving the service.",
+        "\"Catherine?\" Winston asked, subtly studying her.",
+        "\"You were in the military, right?\"",
+        "\"Correct. Piloting planes wasn't my start.\"",
+        "\"Of course, detective. I understand,\" Catherine said, her rigid military bearing showing through."
+      ],
+      "secrets": [
+        "Floyd had refused to give up on collecting from Catherine, an airline pilot who had fallen on some hard times with missed mortgage payment after missed mortgage payment.",
+        "The other hand held a familiar object – a pair of scissors – as she cut out pieces of articles to add to her collection.",
+        "Task completed, she then tucked the scissors back into a bag that also concealed a shiv.",
+        "Catherine felt a certain sense of comfort and preparedness when she had her shiv at hand.",
+        "She retorted, the scars of battles both physical and mental marked meditatively on her persona.",
+        "Indeed, she was an unlikely debtor, having once been highly trained personnel in military combat – the shiv was her preferred weapon, which she'd practiced with consistently after her service days.",
+        "It was evident Floyd's continuous demand for money had stirred up enough frustration and desperation within Catherine, and the fact that he was planning to take legal action against her only added fuel to the fire.",
+        "In Catherine’s case, she was always prepared to do either, hence the shiv in her bag.",
+        "With her financial situation forcing her into a corner, it seemed like fight was becoming her only option.",
+        "The victim, Floyd, was found dead in the library, dead from puncture and cut wounds, potentially from a shiv- an easy enough weapon to make or find."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          12,
+          15,
+          16,
+          18,
+          19,
+          26
+        ],
+        "secrets": [
+          3,
+          10,
+          13,
+          14,
+          20,
+          21,
+          23,
+          28,
+          29,
+          31
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the hushed silence of the library, Floyd lay dead with a shiv protruding from his chest, prompting Detective Winston to weave through the labyrinth of books and suspicion, targeting his primary suspects, Zara and Catherine.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "The victim, Floyd, lay lifeless on the floor, an unlikely end to his ruthless pursuit of money.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Catherine",
+      "description": "Catherine was holding her well-thumbed scrapbook in one hand, and newspaper clippings and obituaries littered the ground around her.",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Catherine",
+      "description": "A more careful look revealed an extensive collection of obituaries forming a large part of her scrapbook.",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Catherine",
+      "description": "And discarded scrap clippings ferried by the breeze were scattered about.",
+      "implicates": "Catherine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Zara",
+      "description": "He looked again at the CCTV recording of Zara.",
+      "implicates": "Zara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Zara",
+      "description": "Zara, on five separate occasions, was caught on the CCTV entering and exiting the library.",
+      "implicates": "Zara",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the hushed silence of the library, Floyd lay dead with a shiv protruding from his chest, prompting Detective Winston to weave through the labyrinth of books and suspicion, targeting his primary suspects, Zara and Catherine.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "The victim, Floyd, lay lifeless on the floor, an unlikely end to his ruthless pursuit of money.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Floyd had refused to give up on collecting from Catherine, an airline pilot who had fallen on some hard times with missed mortgage payment after missed mortgage payment.",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Her house felt quiet, almost sparse, a faint memory of better times perhaps reflected in something he noticed frequently in the past few weeks - her obsessively reading through her scrapbook, scanning, examining, dwelling in her past.",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "It was hard to imagine a woman like Catherine having to sell her own plane, but interestingly enough, substantial debt and strain could cause people to do things they wouldn't ordinarily consider.",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Catherine was holding her well-thumbed scrapbook in one hand, and newspaper clippings and obituaries littered the ground around her.",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "A more careful look revealed an extensive collection of obituaries forming a large part of her scrapbook.",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "The other hand held a familiar object – a pair of scissors – as she cut out pieces of articles to add to her collection.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "And discarded scrap clippings ferried by the breeze were scattered about.",
+      "about": "Catherine",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "It was clear that the scrapbook activity was a frequent one.",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Task completed, she then tucked the scissors back into a bag that also concealed a shiv.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Catherine felt a certain sense of comfort and preparedness when she had her shiv at hand.",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Her military background had made her adept at it, and she had never stopped carrying one, even after leaving the service.",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"Catherine?\" Winston asked, subtly studying her.",
+      "about": "Catherine",
+      "kind": "alibi"
+    },
+    {
+      "id": 18,
+      "text": "\"You were in the military, right?\"",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"Correct. Piloting planes wasn't my start.\"",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "She retorted, the scars of battles both physical and mental marked meditatively on her persona.",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Indeed, she was an unlikely debtor, having once been highly trained personnel in military combat – the shiv was her preferred weapon, which she'd practiced with consistently after her service days.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "It was evident Floyd's continuous demand for money had stirred up enough frustration and desperation within Catherine, and the fact that he was planning to take legal action against her only added fuel to the fire.",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "\"Of course, detective. I understand,\" Catherine said, her rigid military bearing showing through.",
+      "about": "Catherine",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "In Catherine’s case, she was always prepared to do either, hence the shiv in her bag.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "With her financial situation forcing her into a corner, it seemed like fight was becoming her only option.",
+      "about": "Catherine",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "The victim, Floyd, was found dead in the library, dead from puncture and cut wounds, potentially from a shiv- an easy enough weapon to make or find.",
+      "about": "Catherine",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "The video stream showed Zara, a local fashion designer known for her extravagant style and equally extravagant temper, walking in and out of the library on the day of the crime.",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "That wouldn't normally place her as a suspect... if it hadn't been for the fact that Floyd and Zara didn't exactly get along.",
+      "about": "Zara",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Floyd had told friends on numerous occasions how Zara had asked him for money, a request he'd always refused.",
+      "about": "Zara",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "Winston flicked through more notes - Zara had been spending a frightening amount of money on drugs, and her erratic behavior had seen her lose more than one important contract.",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "He clicked his pen thoughtfully. Zara was well-known for her intricate designs and elaborate fabric work, often using scissors and needles, objects commonly found in her toolkit.",
+      "about": "Zara",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "It didn't take a seasoned detective to figure out that, with enough motivation, any of these objects could be easily reshaped into a makeshift weapon.",
+      "about": "Zara",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "He looked again at the CCTV recording of Zara.",
+      "about": "Zara",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "She seemed on edge, showing the typical nervous energy of someone under the influence of drugs.",
+      "about": "Zara",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "He remembered Zara from a case a year ago- a dispute with a rival designer.",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "She had improved her status in the fashion industry immensely since then, but her life clearly had a negative twist.",
+      "about": "Zara",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Zara, on five separate occasions, was caught on the CCTV entering and exiting the library.",
+      "about": "Zara",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Floyd was no different, he also spent a majority of his day there, lost between the shelves of literature.",
+      "about": "Zara",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "\"You said Zara often works with sharp tools, right?\"",
+      "about": "Zara",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "\"Yes, scissors, needles... she says they give her the precision she needs for her work.\"",
+      "about": "Zara",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,388 @@
+{
+  "case_id": "mm_044",
+  "suspects_order": [
+    "Peyton",
+    "Isolde"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "sai",
+  "crime_scene": "city mall",
+  "police_report": "In the bustling mayhem of the city mall, a man falls fatally to the seldom-seen weapon of a sai; it's up to the cunning and relentless Detective Winston to interrogate his only leads, Peyton and Isolde.",
+  "suspects": [
+    {
+      "name": "Peyton",
+      "role": "Peyton",
+      "public_statement": "I can't believe this is happening. I had no idea what was going on with the victim. I was just trying to do my job and keep my life private.",
+      "alibi_claim": "I was at the cafe on Main Street from 3 PM to 6 PM. I had a meeting with a client to discuss my project.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston moved on to Peyton's employment status. She worked daytime shifts.",
+        "Her secret was something she was desperate to keep hidden."
+      ],
+      "secrets": [
+        "Upon inquiring further into the murder weapon, he found out about a certain niece, Peyton, who was identified as a collector of such items.",
+        "Weapons, all different kinds, were Peyton's obsession.",
+        "Her fixation was so strong that it even crossed over to her recreational time, she took martial arts classes weekly.",
+        "A thought popped into Winston's mind and he felt a sudden rush of adrenaline; Peyton was also proficient with the sai.",
+        "The words of her martial arts instructor echoed in his mind, \"Peyton is proficient with the sai and many other weapons.",
+        "She almost scared me with her skill.\"",
+        "Recalling a statement of one of Guy's friends, he said, 'Guy told me he was planning to expose Peyton's secret'.",
+        "Guy was about to spill Peyton's secret, and she had reacted to this threat fearfully, as if something precious was at stake.",
+        "Winston remembered hearing the intense words Peyton had uttered \"I won't let you ruin me, Guy!\""
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          15
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13,
+          14
+        ]
+      }
+    },
+    {
+      "name": "Isolde",
+      "role": "Isolde",
+      "public_statement": "I was at the bar all evening, working and talking to customers. I didn't see anything suspicious, and I can confirm that I was focused on the bartender, Isolde, the whole time. She's a good friend of mine and we often discuss martial arts movies.",
+      "alibi_claim": "I was at the bar from 7 PM to 11 PM, serving drinks and chatting with customers. I can provide my colleagues as witnesses.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His eyes were focused on the bartender - a stern-looking woman named Isolde.",
+        "He had heard the rumors about her refusing service to customers from Guy's ethnic background, and those claims had piqued his interest.",
+        "Guy himself had complained to his family about this, and the distaste in their voices as they spewed recounts of the tales was a clear indicator of the gravity of the situation.",
+        "Isolde's expression was guarded as she glanced at him once, appearing hesitant because of the past.",
+        "Guy's coworkers, who frequented the very bar, had shared stories of hearing racial slurs she had thrown at Guy.",
+        "They had also relayed these offensive exchanges to Guy's family, fueling the flame that Winston was now looking into.",
+        "He recognized her from those recounts, the complaints about the woman named Isolde vivid in his memory.",
+        "\"Into martial arts movies, I see.\"",
+        "She was known to vouch for these movies, frequently recommending them to curious customers, as she did now with him.",
+        "Her deep love for these films was quite apparent as she quoted lines from them frequently, the quotes seamlessly merging into her bar-side conversations.",
+        "Do you also train with these?\"",
+        "\"Always,\" Isolde responded while working on his drink, pride apparent in her voice.",
+        "\"I hold a pretty high rank at my martial arts school.\"",
+        "Winston sighed, thinking about Guy and his coworkers, who had overheard the hostile conversations during their visits."
+      ],
+      "secrets": [
+        "Isolde was not just known for her reputation as a martinet bartender but was also notable for her martial arts prowess, evident when she was seen practicing with sai at her martial arts school.",
+        "Meeting her gaze, he gestured to the collection of martial arts DVDs displayed at one corner of the bar.",
+        "The rumor circulating was that the sai reported as Guy's murder weapon had eerily similar markings as the ones in Isolde's set.",
+        "He mentioned seeing a few of her offensive posts on social media.",
+        "Public posts that specialized in racial slander, foul comments directed towards members of Guy's race.",
+        "Guy had told him about these posts, how they pained him to see such a blatant display of disrespect.",
+        "They had all heard these derogatory comments, remembered her posting them on that unusually loud megaphone of hers - the internet.",
+        "Isolde noticeably stiffened but kept her silence, surely aware that these open refusals to serve customers, based on their ethnic backgrounds, had led to a flurry of complaints.",
+        "He exited quietly, leaving Isolde to mull over their conversation and the consequences that might ensue."
+      ],
+      "refs": {
+        "knowledge": [
+          21,
+          22,
+          23,
+          27,
+          28,
+          29,
+          30,
+          32,
+          35,
+          36,
+          42,
+          43,
+          44,
+          52
+        ],
+        "secrets": [
+          24,
+          31,
+          40,
+          46,
+          47,
+          48,
+          49,
+          50,
+          56
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "A quick brushing of the autopsy report led him to understand the brutal nature of Guy's death... by way of a Sai.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Observing the martial arts weapons mounted on the walls behind the bar, Winston's eyes landed on a wall-mounted sai set.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Distinctively, a vacant slot stood in the otherwise complete collection.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "During the investigation in her bar, a sai from the set was found missing.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "A quick brushing of the autopsy report led him to understand the brutal nature of Guy's death... by way of a Sai.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Upon inquiring further into the murder weapon, he found out about a certain niece, Peyton, who was identified as a collector of such items.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "Weapons, all different kinds, were Peyton's obsession.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Her fixation was so strong that it even crossed over to her recreational time, she took martial arts classes weekly.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "A thought popped into Winston's mind and he felt a sudden rush of adrenaline; Peyton was also proficient with the sai.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "The words of her martial arts instructor echoed in his mind, \"Peyton is proficient with the sai and many other weapons.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "She almost scared me with her skill.\"",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston moved on to Peyton's employment status. She worked daytime shifts.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Recalling a statement of one of Guy's friends, he said, 'Guy told me he was planning to expose Peyton's secret'.",
+      "about": "Peyton",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Guy was about to spill Peyton's secret, and she had reacted to this threat fearfully, as if something precious was at stake.",
+      "about": "Peyton",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Winston remembered hearing the intense words Peyton had uttered \"I won't let you ruin me, Guy!\"",
+      "about": "Peyton",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Her secret was something she was desperate to keep hidden.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "His eyes were focused on the bartender - a stern-looking woman named Isolde.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "He had heard the rumors about her refusing service to customers from Guy's ethnic background, and those claims had piqued his interest.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Guy himself had complained to his family about this, and the distaste in their voices as they spewed recounts of the tales was a clear indicator of the gravity of the situation.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Isolde was not just known for her reputation as a martinet bartender but was also notable for her martial arts prowess, evident when she was seen practicing with sai at her martial arts school.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "Isolde's expression was guarded as she glanced at him once, appearing hesitant because of the past.",
+      "about": "Isolde",
+      "kind": "alibi"
+    },
+    {
+      "id": 28,
+      "text": "Guy's coworkers, who frequented the very bar, had shared stories of hearing racial slurs she had thrown at Guy.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "They had also relayed these offensive exchanges to Guy's family, fueling the flame that Winston was now looking into.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "He recognized her from those recounts, the complaints about the woman named Isolde vivid in his memory.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Meeting her gaze, he gestured to the collection of martial arts DVDs displayed at one corner of the bar.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "\"Into martial arts movies, I see.\"",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "She was known to vouch for these movies, frequently recommending them to curious customers, as she did now with him.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Her deep love for these films was quite apparent as she quoted lines from them frequently, the quotes seamlessly merging into her bar-side conversations.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Observing the martial arts weapons mounted on the walls behind the bar, Winston's eyes landed on a wall-mounted sai set.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "Distinctively, a vacant slot stood in the otherwise complete collection.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "During the investigation in her bar, a sai from the set was found missing.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "The rumor circulating was that the sai reported as Guy's murder weapon had eerily similar markings as the ones in Isolde's set.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Do you also train with these?\"",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"Always,\" Isolde responded while working on his drink, pride apparent in her voice.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"I hold a pretty high rank at my martial arts school.\"",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "He mentioned seeing a few of her offensive posts on social media.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Public posts that specialized in racial slander, foul comments directed towards members of Guy's race.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Guy had told him about these posts, how they pained him to see such a blatant display of disrespect.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "They had all heard these derogatory comments, remembered her posting them on that unusually loud megaphone of hers - the internet.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "Isolde noticeably stiffened but kept her silence, surely aware that these open refusals to serve customers, based on their ethnic backgrounds, had led to a flurry of complaints.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Winston sighed, thinking about Guy and his coworkers, who had overheard the hostile conversations during their visits.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "He exited quietly, leaving Isolde to mull over their conversation and the consequences that might ensue.",
+      "about": "Isolde",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

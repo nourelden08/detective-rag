@@ -1,0 +1,473 @@
+{
+  "case_id": "mm_171",
+  "suspects_order": [
+    "Hailey",
+    "Angela"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Derek",
+  "weapon": "harpoon",
+  "crime_scene": "synagogue",
+  "police_report": "In the hallowed silence of a synagogue, a shocking murder unfolds as Derek is impaled by a harpoon, leaving Detective Winston with two unlikely suspects – Hailey and Angela. Derek was found dead at the synagogue; the weapon was harpoon.",
+  "suspects": [
+    {
+      "name": "Hailey",
+      "role": "Hailey",
+      "public_statement": "I see your job keeps you in shape,",
+      "alibi_claim": "I was at the synagogue for my evening study session. I was there until around 9 PM and left right after. They know I was there, and I have a coworker who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"I see your job keeps you in shape,\" Winston stated, noting her above-average strength with a subconscious nod.",
+        "In response, Hailey shrugged, \"It pays, and the work isn't half bad.\"",
+        "Hailey radiated an aura of authority.",
+        "This was her world, she belonged here and the others respected her.",
+        "One of her coworkers passed by, tipping his head in acknowledgement towards Hailey, \"Evening, sister,\" he greeted.",
+        "Winston noticed the respect she commanded.",
+        "He also noticed the way her colleagues avoided looking at her—or rather, the tattoo inked to her arm.",
+        "Taking a closer look before departing the apartment, he realized it was \"The Psychology of Criminal Minds\", a book known for its study on famous serial killers.",
+        "Noticing his focus on the book, Hailey nonchalantly yawned, indicating a late-night reading habit and added, \"Gets me through the night when I can't sleep. Weird preference for late-night read?\"",
+        "Winston found himself entering the grand synagogue.",
+        "A revered place of worship that gathered a tight-knit community."
+      ],
+      "secrets": [
+        "\"Yeah and nobody likes the movies I pick but it's my house so it's my rules.\"",
+        "\"They don’t usually complain when they don't have the remote though, do they?\" he asked, pointing towards the small device.",
+        "She shrugged as if it were nothing, the faintest spark of defiance reflecting in her steely eyes.",
+        "Before Winston could get a word in, a fellow gang member approached Hailey, muttering something about Derek’s latest public speech disrespecting their gang. Her face stiffened.",
+        "\"We'll deal with it,\" Hailey said, her voice tightening, her demeanor shifting.",
+        "She glanced briefly at Winston, quickly reading his inquisitive expression, and added, \"It's not good to let people trash talk your family.\"",
+        "As Winston loaded up into his car, his thoughts traveled to her book and her expertise with rope ties.",
+        "The knots were made by someone who knew their way around a rope, and her job on the fishing vessel could’ve easily taught her that.",
+        "The murder of Derek had sent shockwaves through the community, threatening to disrupt the tranquility of the sacred space."
+      ],
+      "refs": {
+        "knowledge": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          28,
+          29,
+          38,
+          39
+        ],
+        "secrets": [
+          22,
+          25,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          40
+        ]
+      }
+    },
+    {
+      "name": "Angela",
+      "role": "Angela",
+      "public_statement": "You see, Detective... Derek, he... knew something.",
+      "alibi_claim": "I was just visiting the community hall, admiring the dome and catching up with old friends. I was there the whole time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Standing under the magnificent dome, Winston noticed Angela, Derek's grandmother who was a highly respected member of the community.",
+        "\"My apologies for the intrusion, Ma’am.",
+        "Her robustness was plausibly from her fishing background.",
+        "Was this betrayal solely related to the fishing competitions or was there something even more sinister?",
+        "As Winston prepared to leave, Angela asked, \"Do you think this could have escalated beyond our fishing rivalry?"
+      ],
+      "secrets": [
+        "Even though her face remained neutral, the flinch in her eyes revealed her disturbance.",
+        "Upon asking, he discovered Angela has been an avid fisherwoman since she was a child and had won many titles at local fishing competitions.",
+        "Despite her attempt to evade pressing questions, Angela seemed uncomfortable and hastily brought the conversation to her past and future challenges in the fishing competitions with Derek.",
+        "Her anxiety seemed tied to the challenges Derek brought forward and the atmosphere would tense every time Derek's challenge escalated.",
+        "Derek really got to Angela, making her feel threatened and pushed at her limits in these competitions.",
+        "He confronted me about it, claimed he would tell everyone if I didn't stop it. I would lose everything.\"",
+        "She had unwittingly given him the most crucial lead.",
+        "Derek confronting me about the bets and all...\"",
+        "But the words lingered in his mind long after he left the synagogue.",
+        "The certainty was that Angela's secret was at risk of exposure.",
+        "Derek knew, confronted her, had proof, and threatened to share it.",
+        "As he stared pensively at the large synagogue receding in his rear-view mirror, Winston pieced together the web of events and motives pointing at Angela.",
+        "Derek's death in the synagogue, Angela's robust fishing skills, her betrayal, Derek’s confrontations, the high-stakes competition, the key, and her fear—it seemed like the seemingly kind grandmother Angela was not as innocent as he initially thought."
+      ],
+      "refs": {
+        "knowledge": [
+          41,
+          45,
+          51,
+          62,
+          63
+        ],
+        "secrets": [
+          47,
+          50,
+          52,
+          53,
+          54,
+          59,
+          61,
+          64,
+          66,
+          67,
+          68,
+          70,
+          71
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "His eyes narrowed slightly as he picked up a photo of what could only be a harpoon.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Loosely tethered to the slippery wooden dock with expertly tied knots, the sign of someone familiar with ropes, the fishing vessel stood tall and forbidding, bristling with equipment that included several harpoons.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Hailey",
+      "description": "Amidst all this, Winston noticed a book beneath the coffee table as he turned to leave.",
+      "implicates": "Hailey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Angela",
+      "description": "She was absorbed in polishing a large silver key - clearly bestowed only to trusted insiders of the community.",
+      "implicates": "Angela",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Angela",
+      "description": "\"I remember Derek grinning over that photo; where he caught you secretly betting against him in the last competition,\" Winston probed.",
+      "implicates": "Angela",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Angela",
+      "description": "\"He told me he intended to expose you at the upcoming one.\"",
+      "implicates": "Angela",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Angela",
+      "description": "He found proof of my betrayal.",
+      "implicates": "Angela",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 58
+    }
+  ],
+  "case_notes": [
+    "Winston caught sight of her unusually strong hands and robust arms – strange for an elderly woman in her society."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "His eyes narrowed slightly as he picked up a photo of what could only be a harpoon.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Loosely tethered to the slippery wooden dock with expertly tied knots, the sign of someone familiar with ropes, the fishing vessel stood tall and forbidding, bristling with equipment that included several harpoons.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "\"I see your job keeps you in shape,\" Winston stated, noting her above-average strength with a subconscious nod.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "In response, Hailey shrugged, \"It pays, and the work isn't half bad.\"",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Hailey radiated an aura of authority.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "This was her world, she belonged here and the others respected her.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "One of her coworkers passed by, tipping his head in acknowledgement towards Hailey, \"Evening, sister,\" he greeted.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Winston noticed the respect she commanded.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "He also noticed the way her colleagues avoided looking at her—or rather, the tattoo inked to her arm.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Yeah and nobody likes the movies I pick but it's my house so it's my rules.\"",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "\"They don’t usually complain when they don't have the remote though, do they?\" he asked, pointing towards the small device.",
+      "about": "Hailey",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "Amidst all this, Winston noticed a book beneath the coffee table as he turned to leave.",
+      "about": "Hailey",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Taking a closer look before departing the apartment, he realized it was \"The Psychology of Criminal Minds\", a book known for its study on famous serial killers.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Noticing his focus on the book, Hailey nonchalantly yawned, indicating a late-night reading habit and added, \"Gets me through the night when I can't sleep. Weird preference for late-night read?\"",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "She shrugged as if it were nothing, the faintest spark of defiance reflecting in her steely eyes.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Before Winston could get a word in, a fellow gang member approached Hailey, muttering something about Derek’s latest public speech disrespecting their gang. Her face stiffened.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "\"We'll deal with it,\" Hailey said, her voice tightening, her demeanor shifting.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "She glanced briefly at Winston, quickly reading his inquisitive expression, and added, \"It's not good to let people trash talk your family.\"",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "As Winston loaded up into his car, his thoughts traveled to her book and her expertise with rope ties.",
+      "about": "Hailey",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "The knots were made by someone who knew their way around a rope, and her job on the fishing vessel could’ve easily taught her that.",
+      "about": "Hailey",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "Winston found himself entering the grand synagogue.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "A revered place of worship that gathered a tight-knit community.",
+      "about": "Hailey",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "The murder of Derek had sent shockwaves through the community, threatening to disrupt the tranquility of the sacred space.",
+      "about": "Hailey",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Standing under the magnificent dome, Winston noticed Angela, Derek's grandmother who was a highly respected member of the community.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "She was absorbed in polishing a large silver key - clearly bestowed only to trusted insiders of the community.",
+      "about": "Angela",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "\"My apologies for the intrusion, Ma’am.",
+      "about": "Angela",
+      "kind": "alibi"
+    },
+    {
+      "id": 47,
+      "text": "Even though her face remained neutral, the flinch in her eyes revealed her disturbance.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "Winston caught sight of her unusually strong hands and robust arms – strange for an elderly woman in her society.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Upon asking, he discovered Angela has been an avid fisherwoman since she was a child and had won many titles at local fishing competitions.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Her robustness was plausibly from her fishing background.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Despite her attempt to evade pressing questions, Angela seemed uncomfortable and hastily brought the conversation to her past and future challenges in the fishing competitions with Derek.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "Her anxiety seemed tied to the challenges Derek brought forward and the atmosphere would tense every time Derek's challenge escalated.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Derek really got to Angela, making her feel threatened and pushed at her limits in these competitions.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "\"I remember Derek grinning over that photo; where he caught you secretly betting against him in the last competition,\" Winston probed.",
+      "about": "Angela",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "\"He told me he intended to expose you at the upcoming one.\"",
+      "about": "Angela",
+      "kind": "evidence"
+    },
+    {
+      "id": 58,
+      "text": "He found proof of my betrayal.",
+      "about": "Angela",
+      "kind": "evidence"
+    },
+    {
+      "id": 59,
+      "text": "He confronted me about it, claimed he would tell everyone if I didn't stop it. I would lose everything.\"",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "She had unwittingly given him the most crucial lead.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 62,
+      "text": "Was this betrayal solely related to the fishing competitions or was there something even more sinister?",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 63,
+      "text": "As Winston prepared to leave, Angela asked, \"Do you think this could have escalated beyond our fishing rivalry?",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 64,
+      "text": "Derek confronting me about the bets and all...\"",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 66,
+      "text": "But the words lingered in his mind long after he left the synagogue.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 67,
+      "text": "The certainty was that Angela's secret was at risk of exposure.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 68,
+      "text": "Derek knew, confronted her, had proof, and threatened to share it.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 70,
+      "text": "As he stared pensively at the large synagogue receding in his rear-view mirror, Winston pieced together the web of events and motives pointing at Angela.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 71,
+      "text": "Derek's death in the synagogue, Angela's robust fishing skills, her betrayal, Derek’s confrontations, the high-stakes competition, the key, and her fear—it seemed like the seemingly kind grandmother Angela was not as innocent as he initially thought.",
+      "about": "Angela",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,386 @@
+{
+  "case_id": "mm_064",
+  "suspects_order": [
+    "Rosemary",
+    "Mia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Joel",
+  "weapon": "nunchaku",
+  "crime_scene": "local bowling alley",
+  "police_report": "When Joel's life was abruptly ended by a nunchaku at the local bowling alley, it is up to Detective Winston to interrogate the prime suspects: Rosemary and Mia, in this chilling game of strike or spare. Joel was found dead at the local bowling alley; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Rosemary",
+      "role": "Rosemary",
+      "public_statement": "Yes, that's true. I was just finishing up my shift at the bar when Joel was found. Yes, that's right. I was cleaning the counters and hadn't seen much of Joel that night. It was my usual midnight shift, and after we closed down, there wasn't much else to do.",
+      "alibi_claim": "I was just cleaning the bar when Joel was found. I can't say I saw him much that night, but I was definitely here at the bar, finishing up my shift.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The bartender, one Rosemary – if her nameplate could be trusted – was scrubbing down a countertop at the far corner of the bar.",
+        "Winston walked over, took a seat on one of the bar stools and introduced himself.",
+        "Rosemary looked up, her face impassive, \"Yes, that's true.",
+        "It was my usual midnight shift, and Joel got murdered after we had closed down for the night. Wasn't much else to do.\"",
+        "As Winston stood up to leave, he turned to Rosemary, \"Did you know Joel well?\""
+      ],
+      "secrets": [
+        "\"You seem to have keys to this place,\" Winston noticed, spotting a set of keys on the counter.",
+        "He continued his questions, \"I understand you practice martial arts, Rosemary?\"",
+        "Nunchaku workshops are my favorite,\" she added, her eyes twinkling with something akin to pride.",
+        "A collection of weaponry displayed on a wall.",
+        "Upon closer look, he recognized various martial arts weapons, including a pair of nunchaku.",
+        "She hesitated for a moment, her eyes downcast, \"Joel... he was a good friend. He always wanted to help.",
+        "And he was the one person who could save me from this terrible debt I'm wrestling with.",
+        "But to my despair, he... he said no when I asked him for a loan.\""
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          28,
+          30,
+          31,
+          45
+        ],
+        "secrets": [
+          32,
+          34,
+          37,
+          40,
+          41,
+          46,
+          47,
+          48
+        ]
+      }
+    },
+    {
+      "name": "Mia",
+      "role": "Mia",
+      "public_statement": "I was at the bowling alley during the late shift, working my usual hours. Joel was there as usual, bowling late at night for his private mausoleum project.",
+      "alibi_claim": "I was at the bowling alley from 10 PM to 2 AM, and I can confirm this with the manager.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The late shift was her domain; her eyes, always heavy-lidded with fatigue, had fallen on a familiar figure, Joel, numbingly often.",
+        "The man had his peculiar habits, including late-night bowling.",
+        "Mia had a keen knowledge of that; it wasn’t easy to overlook when they regularly crossed paths during her shifts, Joel’s ball thundering and skidding down the shiny lanes.",
+        "Almost flippantly, she mentioned it was for a private mausoleum in the nearby cemetery.",
+        "The location was within walking distance from her workplace, an old cemetery cloaked in a gloom that seemed centuries old.",
+        "Unraveling further, he found out Mia had been practicing and honing her skills with the nunchaku at home, late into the night.",
+        "For years, she had been devoted to martial arts, with a particular emphasis on the nunchaku, the significance of which crept up on him like a poisonous vine.",
+        "He had ventured into labyrinthian investigations before, but the mystery of Joel's murder felt like uncharted territory.",
+        "An unusual place to be hammered to death, he thought, especially during the graveyard shift, but a good detective never questioned the chosen venues or the hour of the city's grim reaper."
+      ],
+      "secrets": [
+        "His suspect was Mia, a waitress at the bowling alley.",
+        "The eerie part was her odd ritual; post her shift, her coworkers attested to seeing her trudge towards the graveyard regularly, a private pilgrimage in the dead of night.",
+        "Winston vividly remembered his surprise when he had found nunchaku, a pair of them, while searching Mia's home.",
+        "Her gym was known for teaching the use of this weapon.",
+        "\"I suspect you're quite adept at swinging these,\" Winston had said to Mia, gesturing towards the nunchaku that lay on the table between them when he'd confronted her about it later.",
+        "Winston stepped into the dimly lit bowling alley, prowling between lanes like a panther on the hunt.",
+        "Winston surveyed the empty building, the only sound being that of his own boots echoing off the polished hardwood."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          6,
+          9,
+          10,
+          14,
+          15,
+          22,
+          25
+        ],
+        "secrets": [
+          3,
+          11,
+          12,
+          16,
+          17,
+          24,
+          26
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Mia",
+      "description": "He had found the key while cleaning her table after an interview and asked her about it.",
+      "implicates": "Mia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mia",
+      "description": "The available evidence was yet to form a coherent story, but Mia was conspicuous.",
+      "implicates": "Mia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Rosemary",
+      "description": "\"I hear you were working here the night Joel was killed,\" he mentioned, as he watched her movements.",
+      "implicates": "Rosemary",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Rosemary",
+      "description": "Suddenly, a glint at the corner of the room caught his attention.",
+      "implicates": "Rosemary",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Rosemary",
+      "description": "He left me his collection,\" explained Rosemary, noticing his interest.",
+      "implicates": "Rosemary",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Rosemary",
+      "description": "\"In fact, the nunchaku you see hanging on the wall is part of my personal collection.\"",
+      "implicates": "Rosemary",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    }
+  ],
+  "case_notes": [
+    "“My father was a big fan of martial arts."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "His suspect was Mia, a waitress at the bowling alley.",
+      "about": "Mia",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "The late shift was her domain; her eyes, always heavy-lidded with fatigue, had fallen on a familiar figure, Joel, numbingly often.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The man had his peculiar habits, including late-night bowling.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Mia had a keen knowledge of that; it wasn’t easy to overlook when they regularly crossed paths during her shifts, Joel’s ball thundering and skidding down the shiny lanes.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "He had found the key while cleaning her table after an interview and asked her about it.",
+      "about": "Mia",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Almost flippantly, she mentioned it was for a private mausoleum in the nearby cemetery.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "The location was within walking distance from her workplace, an old cemetery cloaked in a gloom that seemed centuries old.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "The eerie part was her odd ritual; post her shift, her coworkers attested to seeing her trudge towards the graveyard regularly, a private pilgrimage in the dead of night.",
+      "about": "Mia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "Winston vividly remembered his surprise when he had found nunchaku, a pair of them, while searching Mia's home.",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Unraveling further, he found out Mia had been practicing and honing her skills with the nunchaku at home, late into the night.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "For years, she had been devoted to martial arts, with a particular emphasis on the nunchaku, the significance of which crept up on him like a poisonous vine.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Her gym was known for teaching the use of this weapon.",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "\"I suspect you're quite adept at swinging these,\" Winston had said to Mia, gesturing towards the nunchaku that lay on the table between them when he'd confronted her about it later.",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "The available evidence was yet to form a coherent story, but Mia was conspicuous.",
+      "about": "Mia",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "He had ventured into labyrinthian investigations before, but the mystery of Joel's murder felt like uncharted territory.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Winston stepped into the dimly lit bowling alley, prowling between lanes like a panther on the hunt.",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "An unusual place to be hammered to death, he thought, especially during the graveyard shift, but a good detective never questioned the chosen venues or the hour of the city's grim reaper.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Winston surveyed the empty building, the only sound being that of his own boots echoing off the polished hardwood.",
+      "about": "Mia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "The bartender, one Rosemary – if her nameplate could be trusted – was scrubbing down a countertop at the far corner of the bar.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Winston walked over, took a seat on one of the bar stools and introduced himself.",
+      "about": "Rosemary",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "\"I hear you were working here the night Joel was killed,\" he mentioned, as he watched her movements.",
+      "about": "Rosemary",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "Rosemary looked up, her face impassive, \"Yes, that's true.",
+      "about": "Rosemary",
+      "kind": "alibi"
+    },
+    {
+      "id": 31,
+      "text": "It was my usual midnight shift, and Joel got murdered after we had closed down for the night. Wasn't much else to do.\"",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"You seem to have keys to this place,\" Winston noticed, spotting a set of keys on the counter.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "He continued his questions, \"I understand you practice martial arts, Rosemary?\"",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Nunchaku workshops are my favorite,\" she added, her eyes twinkling with something akin to pride.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Suddenly, a glint at the corner of the room caught his attention.",
+      "about": "Rosemary",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "A collection of weaponry displayed on a wall.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "Upon closer look, he recognized various martial arts weapons, including a pair of nunchaku.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "“My father was a big fan of martial arts.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "He left me his collection,\" explained Rosemary, noticing his interest.",
+      "about": "Rosemary",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "\"In fact, the nunchaku you see hanging on the wall is part of my personal collection.\"",
+      "about": "Rosemary",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "As Winston stood up to leave, he turned to Rosemary, \"Did you know Joel well?\"",
+      "about": "Rosemary",
+      "kind": "alibi"
+    },
+    {
+      "id": 46,
+      "text": "She hesitated for a moment, her eyes downcast, \"Joel... he was a good friend. He always wanted to help.",
+      "about": "Rosemary",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "And he was the one person who could save me from this terrible debt I'm wrestling with.",
+      "about": "Rosemary",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "But to my despair, he... he said no when I asked him for a loan.\"",
+      "about": "Rosemary",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,354 @@
+{
+  "case_id": "mm_088",
+  "suspects_order": [
+    "Frederick",
+    "Jerome"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Gary",
+  "weapon": "sai",
+  "crime_scene": "unknown",
+  "police_report": "On a night when the roar of go-karts was silenced by a nefarious deed, Detective Winston finds himself investigating the peculiar murder of Gary, slain by a rarely-seen sai with two unlikely suspects: Frederick and Jerome.",
+  "suspects": [
+    {
+      "name": "Frederick",
+      "role": "Frederick",
+      "public_statement": "I've always been passionate about military history and collectibles, but I swear I was at the go-kart track last Thursday at the usual time. I race every Thursday without fail, and it's my only hobby. I can't imagine why anyone would think I'd do something like this.",
+      "alibi_claim": "I was at the go-kart track, racing as usual, from 6 PM to 7 PM on Thursday.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Frederick was a devotee of warfare artifacts.",
+        "From ancient katana to modern assault rifles, Frederick had them all.",
+        "\"Frederick goes for racing during his free time,\" the report read.",
+        "In fact, suspicious activity at the go-kart track was often reported around Frederick's usual racing time.",
+        "Winston remembered Frederick's racing schedule: every Thursday at six, without fail.",
+        "\"But he's just an enthusiast! And skilled, I heard,\" Daniels defended, almost pleadingly.",
+        "Winston only nodded, his mind already spinning with strategies and weak alibis.",
+        "\"He's also a dockworker, known for his strength and dexterity, able to handle heavy cargo safely.\" He paused."
+      ],
+      "secrets": [
+        "\"I bet Frederick's co-workers would tell you about his strength and dexterity.",
+        "The weapon, a sai, was found in Frederick's collection.",
+        "On the day Gary was killed, Frederick and Gary were both at the go-kart track.",
+        "Gary, a joker at heart, was seen messing around with Frederick's go-kart, the very same one that Frederick had previously confronted others about.",
+        "\"Isn't a sai a pretty lightweight weapon?\"",
+        "\"Frederick might have the skill to wield a sai.\"",
+        "Time to pay Frederick a visit."
+      ],
+      "refs": {
+        "knowledge": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          19,
+          20,
+          21
+        ],
+        "secrets": [
+          5,
+          8,
+          15,
+          16,
+          22,
+          24,
+          29
+        ]
+      }
+    },
+    {
+      "name": "Jerome",
+      "role": "Jerome, a local driving instructor",
+      "public_statement": "I was at the go-kart track for the practice session this afternoon. I was focused on my own training and didn't notice any arguments or unusual behavior.",
+      "alibi_claim": "I was at the go-kart track from 2:00 PM to 4:00 PM, practicing and preparing for the upcoming race. I can confirm this with the track officials.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The man was Jerome, a local driving instructor.",
+        "He seemed to be in his own world, unresponsive to those attempting to speak with him.",
+        "Winston couldn’t help but notice the insular behavior of the man.",
+        "Jerome's listless eyes betrayed not apathy but a high passion for go-karting.",
+        "\"In his own world, isn't he?\" commented one of the local racers, watching Winston's attempt to engage Jerome.",
+        "\"I've heard them arguing a lot recently.",
+        "Especially after the last race...\" he glanced at the silent Jerome.",
+        "He was engrossed in his own world even in a crowded gathering."
+      ],
+      "secrets": [
+        "A title that endowed him a sense of invincibility and an obstacle for Jerome, the runner up more times than Jerome cared to admit.",
+        "It was a quirk of Jerome's to carry binoculars, even to social gatherings.",
+        "As Winston approached, he saw numerous people trying to engage with Jerome.",
+        "His attention constantly straying elsewhere, ears tilted towards passing conversations as if eavesdropping.",
+        "Jerome and Gary shared this passion, Winston learned, their go-kart rivalry was quite the spectacle in the local area.",
+        "Contentious races, frequently ending with Gary taking the championship title very heatedly debated, and it was just a week ago when Gary accused Jerome of cheating.",
+        "Winston noted to visit the local gym, where Jerome had been seen practicing fight moves occasionally.",
+        "The man was known to have a certificate of martial arts mastery as well.",
+        "That singled him out, especially considering the nature of the murder weapon, a sai.",
+        "He had seen a receipt in Jerome's office for multiple such weapons, and rumor had it that Jerome had been spotted purchasing multiple sais only a week back.",
+        "As the evening wind picked up, Winston took one last look at the solitary figure of Jerome."
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          39,
+          41,
+          43,
+          46,
+          47,
+          48,
+          55
+        ],
+        "secrets": [
+          33,
+          36,
+          38,
+          40,
+          44,
+          45,
+          49,
+          50,
+          51,
+          53,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [],
+  "case_notes": [
+    "The guy is a dock worker, moved shipping containers around all day.",
+    "Indisputably, Gary was the current go-kart champion of their small town."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The guy is a dock worker, moved shipping containers around all day.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "\"I bet Frederick's co-workers would tell you about his strength and dexterity.",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "The weapon, a sai, was found in Frederick's collection.",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Frederick was a devotee of warfare artifacts.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "From ancient katana to modern assault rifles, Frederick had them all.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "\"Frederick goes for racing during his free time,\" the report read.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "In fact, suspicious activity at the go-kart track was often reported around Frederick's usual racing time.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Winston remembered Frederick's racing schedule: every Thursday at six, without fail.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "On the day Gary was killed, Frederick and Gary were both at the go-kart track.",
+      "about": "Frederick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "Gary, a joker at heart, was seen messing around with Frederick's go-kart, the very same one that Frederick had previously confronted others about.",
+      "about": "Frederick",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "\"But he's just an enthusiast! And skilled, I heard,\" Daniels defended, almost pleadingly.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Winston only nodded, his mind already spinning with strategies and weak alibis.",
+      "about": "Frederick",
+      "kind": "alibi"
+    },
+    {
+      "id": 21,
+      "text": "\"He's also a dockworker, known for his strength and dexterity, able to handle heavy cargo safely.\" He paused.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Isn't a sai a pretty lightweight weapon?\"",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "\"Frederick might have the skill to wield a sai.\"",
+      "about": "Frederick",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "The timelines adding up just so...",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "Time to pay Frederick a visit.",
+      "about": "Frederick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "Indisputably, Gary was the current go-kart champion of their small town.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "A title that endowed him a sense of invincibility and an obstacle for Jerome, the runner up more times than Jerome cared to admit.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Among the crowd, his eyes locked onto a man standing alone, pressing binoculars to his eyes.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "It was a quirk of Jerome's to carry binoculars, even to social gatherings.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "The man was Jerome, a local driving instructor.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "As Winston approached, he saw numerous people trying to engage with Jerome.",
+      "about": "Jerome",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "He seemed to be in his own world, unresponsive to those attempting to speak with him.",
+      "about": "Jerome",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "His attention constantly straying elsewhere, ears tilted towards passing conversations as if eavesdropping.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Winston couldn’t help but notice the insular behavior of the man.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Jerome's listless eyes betrayed not apathy but a high passion for go-karting.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Jerome and Gary shared this passion, Winston learned, their go-kart rivalry was quite the spectacle in the local area.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Contentious races, frequently ending with Gary taking the championship title very heatedly debated, and it was just a week ago when Gary accused Jerome of cheating.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"In his own world, isn't he?\" commented one of the local racers, watching Winston's attempt to engage Jerome.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"I've heard them arguing a lot recently.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Especially after the last race...\" he glanced at the silent Jerome.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Winston noted to visit the local gym, where Jerome had been seen practicing fight moves occasionally.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "The man was known to have a certificate of martial arts mastery as well.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "That singled him out, especially considering the nature of the murder weapon, a sai.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "He had seen a receipt in Jerome's office for multiple such weapons, and rumor had it that Jerome had been spotted purchasing multiple sais only a week back.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "As the evening wind picked up, Winston took one last look at the solitary figure of Jerome.",
+      "about": "Jerome",
+      "kind": "opportunity"
+    },
+    {
+      "id": 55,
+      "text": "He was engrossed in his own world even in a crowded gathering.",
+      "about": "Jerome",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

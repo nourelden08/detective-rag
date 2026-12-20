@@ -1,0 +1,397 @@
+{
+  "case_id": "mm_155",
+  "suspects_order": [
+    "Clayton",
+    "Madelyn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Leroy",
+  "weapon": "sai",
+  "crime_scene": "moonlit swamp",
+  "police_report": "In the eerie silence of a moonlit swamp, Leroy's life was gruesomely ended by a sai, setting the stage for Detective Winston's most perplexing murder investigation yet, with suspects Clayton and Madelyn cloaked in mystery. Leroy was found dead at the moonlit swamp; the weapon was sai.",
+  "suspects": [
+    {
+      "name": "Clayton",
+      "role": "Clayton",
+      "public_statement": "I was out on one of my swamp tours when this happened. I was with Winston the whole time, showing him the best spots in the swamp.",
+      "alibi_claim": "Winston can confirm that I was leading a tour in the Big Cypress Swamp from 7 PM to 10 PM. We stopped at the usual spot by the old sawmill for a break.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Where were you when this happened, Clayton?\"",
+        "Moving to Clayton being a local swamp guide, he touted the detective with a bravado that didn't quite sit well.",
+        "Winston had seen him many times before, on those survival tours he hosted, slogging around in the swamp like a kid in the rain.",
+        "A man of many faces, all too familiar with this swamp.",
+        "While unraveling the connection between Clayton and a known criminal, a top regular directed Winston to a corner of the bar, \"Detective, see there...Clayton with that damn felon, always hissing back and forth.\"",
+        "Moreover, Clayton's complex love life added to the intrigues."
+      ],
+      "secrets": [
+        "Instead of answering directly, Clayton sidestepped the question with whereabouts deflections, \"The swamp is big, detective, could be anywhere...You know my work, survival training and all that.\"",
+        "\"Always visiting this swamp alone, Clayton?",
+        "Even on the day of the murder?\"",
+        "\"Just my daily routine… and solitude helps me cope,\" Clayton barely admitted, implying he spent the entire day of the murder alone.",
+        "Clayton leaving the bar, alone, around the time of the crime was a constant motif he couldn't shake off.",
+        "The quick switch in ex-wife's love from Clayton to Leroy, followed by a swift marriage had wounded Clayton.",
+        "His love for her was clear, and Leroy, well, he was a barrier to their possible reconciliation.",
+        "A small-town rumor that his ex-wife was so taken with Leroy that she had exclaimed, \"I won't even think about patching things up with Clayton as long as Leroy is around!\" ensured Clayton had real reasons to begrudge Leroy.",
+        "He exited the bar, his thoughts jumbled with images of a vengeful Clayton, an infatuated, criminal whispering, and the memory of a solitary figure in the murky swamp, evasive responses hanging in the air.",
+        "His quest for justice uncompromising, as he slipped into the night, the puzzle still seemed incomplete."
+      ],
+      "refs": {
+        "knowledge": [
+          40,
+          42,
+          43,
+          44,
+          52,
+          54
+        ],
+        "secrets": [
+          41,
+          45,
+          46,
+          48,
+          50,
+          55,
+          56,
+          57,
+          59,
+          60
+        ]
+      }
+    },
+    {
+      "name": "Madelyn",
+      "role": "Madelyn",
+      "public_statement": "I've been a personal trainer for martial arts for years, working with Leroy for the past few months. He mentioned he was going to the swamp for some confidential meetings, but I last saw him at the gym. I have no idea what happened to him.",
+      "alibi_claim": "I was at the gym helping a client with their training until the end of my shift. I didn't see Leroy after that.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"How about a tall woman, brunette, goes by the name Madelyn?\" Winston inquired.",
+        "\"Madelyn... oh, she's a personal trainer focused on martial arts.",
+        "Last I saw him, he mentioned heading out to the swamp and planned to meet with my rival for confidential conversations,\" Madelyn replied, not seeming disturbed by the topic.",
+        "Just then a phone rang. Leroy smiled apologetically at Madelyn whose eyes slightly doubt those smiles.",
+        "The conversation he'd overheard and Madelyn's evidently skillful handling of the sai intrigued him.",
+        "He introduced himself and asked for a few minutes of her time.",
+        "\"You've been training Leroy for the past few months, correct?\"",
+        "Madelyn's eyes flickered a hint of surprise, \"Yes, I have. Why do you ask?\"",
+        "Winston left the gym with a budding curiosity, wondering about Madelyn's past friendships and betrayals.",
+        "He had heard through the grapevine and now firsthand from the store owner about Madelyn being betrayed in the past by close friends.",
+        "Winston knew better than most, that old wounds sometimes pushed people over the edge."
+      ],
+      "secrets": [
+        "She bought a pair of sai's from me a while ago.",
+        "Saw her practicing with it at the local gym once,\" The owner shared more,\" I heard her talking about trusting a few close friends who ended up betraying her, which was tough on her.\"",
+        "Upon arrival at the gym, Winston spotted Madelyn in the middle of a training session.",
+        "As he approached, he overheard Madelyn and Leroy, one of her clients with whom she has regular conversations, talking.",
+        "\"Didn't you used to train with Leroy out at the swamp?\" her partner asked, catching his breath in-between sets.",
+        "He excused himself and moved to a corner of the gym but still in sight of Madelyn.",
+        "Leroy talked over the phone with a certain intensity.",
+        "Just as Winston approached Madelyn, she finished demonstrating an exemplary sai technique to her current client.",
+        "She obliged, accompanying him to a quieter corner of the gym.",
+        "He noted that Madelyn seemed to be aware of Leroy's conversation with her rival and that she was around the vicinity that day.",
+        "He vaguely recalled something about Leroy planning to ditch Madelyn as his trainer."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          17,
+          18,
+          23,
+          24,
+          26,
+          27,
+          32,
+          33,
+          34
+        ],
+        "secrets": [
+          9,
+          10,
+          12,
+          13,
+          14,
+          19,
+          20,
+          22,
+          25,
+          30,
+          31
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Trying to find some information about a pair of sai that was purchased from here.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    }
+  ],
+  "case_notes": [
+    "It was a sweltering summer afternoon when Detective Winston strolled into the local martial arts store.",
+    "\"Yeah, I did. We frequented the swamp for some outdoor training.",
+    "But he told me he was thinking about changing trainers."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "It was a sweltering summer afternoon when Detective Winston strolled into the local martial arts store.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Trying to find some information about a pair of sai that was purchased from here.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "\"How about a tall woman, brunette, goes by the name Madelyn?\" Winston inquired.",
+      "about": "Madelyn",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "\"Madelyn... oh, she's a personal trainer focused on martial arts.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "She bought a pair of sai's from me a while ago.",
+      "about": "Madelyn",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Saw her practicing with it at the local gym once,\" The owner shared more,\" I heard her talking about trusting a few close friends who ended up betraying her, which was tough on her.\"",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Upon arrival at the gym, Winston spotted Madelyn in the middle of a training session.",
+      "about": "Madelyn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "As he approached, he overheard Madelyn and Leroy, one of her clients with whom she has regular conversations, talking.",
+      "about": "Madelyn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "\"Didn't you used to train with Leroy out at the swamp?\" her partner asked, catching his breath in-between sets.",
+      "about": "Madelyn",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "\"Yeah, I did. We frequented the swamp for some outdoor training.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "But he told me he was thinking about changing trainers.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Last I saw him, he mentioned heading out to the swamp and planned to meet with my rival for confidential conversations,\" Madelyn replied, not seeming disturbed by the topic.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Just then a phone rang. Leroy smiled apologetically at Madelyn whose eyes slightly doubt those smiles.",
+      "about": "Madelyn",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "He excused himself and moved to a corner of the gym but still in sight of Madelyn.",
+      "about": "Madelyn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "Leroy talked over the phone with a certain intensity.",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Just as Winston approached Madelyn, she finished demonstrating an exemplary sai technique to her current client.",
+      "about": "Madelyn",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "The conversation he'd overheard and Madelyn's evidently skillful handling of the sai intrigued him.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "He introduced himself and asked for a few minutes of her time.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "She obliged, accompanying him to a quieter corner of the gym.",
+      "about": "Madelyn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "\"You've been training Leroy for the past few months, correct?\"",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Madelyn's eyes flickered a hint of surprise, \"Yes, I have. Why do you ask?\"",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "He noted that Madelyn seemed to be aware of Leroy's conversation with her rival and that she was around the vicinity that day.",
+      "about": "Madelyn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "He vaguely recalled something about Leroy planning to ditch Madelyn as his trainer.",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Winston left the gym with a budding curiosity, wondering about Madelyn's past friendships and betrayals.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "He had heard through the grapevine and now firsthand from the store owner about Madelyn being betrayed in the past by close friends.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Winston knew better than most, that old wounds sometimes pushed people over the edge.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Where were you when this happened, Clayton?\"",
+      "about": "Clayton",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "Instead of answering directly, Clayton sidestepped the question with whereabouts deflections, \"The swamp is big, detective, could be anywhere...You know my work, survival training and all that.\"",
+      "about": "Clayton",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Moving to Clayton being a local swamp guide, he touted the detective with a bravado that didn't quite sit well.",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Winston had seen him many times before, on those survival tours he hosted, slogging around in the swamp like a kid in the rain.",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "A man of many faces, all too familiar with this swamp.",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"Always visiting this swamp alone, Clayton?",
+      "about": "Clayton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 46,
+      "text": "Even on the day of the murder?\"",
+      "about": "Clayton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 48,
+      "text": "\"Just my daily routine… and solitude helps me cope,\" Clayton barely admitted, implying he spent the entire day of the murder alone.",
+      "about": "Clayton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "Clayton leaving the bar, alone, around the time of the crime was a constant motif he couldn't shake off.",
+      "about": "Clayton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 52,
+      "text": "While unraveling the connection between Clayton and a known criminal, a top regular directed Winston to a corner of the bar, \"Detective, see there...Clayton with that damn felon, always hissing back and forth.\"",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Moreover, Clayton's complex love life added to the intrigues.",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "The quick switch in ex-wife's love from Clayton to Leroy, followed by a swift marriage had wounded Clayton.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "His love for her was clear, and Leroy, well, he was a barrier to their possible reconciliation.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "A small-town rumor that his ex-wife was so taken with Leroy that she had exclaimed, \"I won't even think about patching things up with Clayton as long as Leroy is around!\" ensured Clayton had real reasons to begrudge Leroy.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "He exited the bar, his thoughts jumbled with images of a vengeful Clayton, an infatuated, criminal whispering, and the memory of a solitary figure in the murky swamp, evasive responses hanging in the air.",
+      "about": "Clayton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 60,
+      "text": "His quest for justice uncompromising, as he slipped into the night, the puzzle still seemed incomplete.",
+      "about": "Clayton",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

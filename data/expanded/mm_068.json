@@ -1,0 +1,446 @@
+{
+  "case_id": "mm_068",
+  "suspects_order": [
+    "Paige",
+    "Marianne"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Renee",
+  "weapon": "flamethrower",
+  "crime_scene": "desert",
+  "police_report": "In the sweltering heat of the desert, Detective Winston finds himself amid the ashes of the flamethrower murder of Renee, with Paige and Marianne emerging as the prime suspects. Renee was found dead at the desert; the weapon was flamethrower.",
+  "suspects": [
+    {
+      "name": "Paige",
+      "role": "Paige",
+      "public_statement": "Yes, detective, I was, and yes, that's correct. I work in special effects, you see. I deal with all sorts of contraptions, including flamethrowers, but they're not as deadly as they seem, only in the wrong hands. She was special to me, but I would never hurt her.",
+      "alibi_claim": "As Winston was leaving, I followed his gaze to the window, just watching the sunset. I can't say where exactly I was focused, but I was definitely not anywhere near the victim.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Yes, detective, I was,\" Paige answered.",
+        "\"You see, I work in special effects.",
+        "I deal with all sorts of contraptions, including flamethrowers.",
+        "They're not as deadly as they seem, you know? Only in the wrong hands...\"",
+        "\"She was special to me, you know.",
+        "As Winston was leaving, Paige's gaze followed him."
+      ],
+      "secrets": [
+        "\"Heard you requested a flamethrower for your workshop,\" Winston started as he visited Paige, Renee's mentee, at her special effects shop.",
+        "She let him in, even showing him around her tools which included a newly acquired flamethrower for realistic movie effects, which she was seen handling just a few days ago.",
+        "Winston remembered walking by the open garage door and catching a glimpse of Paige playing with the flamethrower, her face what he could only describe as an excited child with a new toy.",
+        "\"May I ask if you were the last person seen with Renee?\" Winston asked.",
+        "Seeing no reason to evade the question, Paige mentioned how she repeatedly advised Renee to retire from her line of work.",
+        "\"She was always stubborn and distant, especially with me,\" Paige shared, an indication of Renee trying to distance herself.",
+        "\"She was in her sixties but she refused to slow down, causing me to feel constant frustration and would frequently make me lash out,\" Paige confided.",
+        "\"It always upset me,\" she further admitted her thoughts, letting Winston understand the volatile mentor-protege relationship dynamics.",
+        "\"I have found out from the delivery company that a flamethrower was delivered to this workshop recently. Was it yours? The one you ordered?\"",
+        "\"Oh, it's easily accessible. I often take a walk to clear my head,\" she replied, \"And Renee knew about my frequent trips there, that's why it wasn't unusual for her when I told her I wanted to show her something in the desert.\"",
+        "Paige's love for Renee was well known and she wasn't ready to hide it when asked.",
+        "Among the many things he had gathered, a fact that stuck to him was the requested flamethrower, seen in Paige's possession a few days ago, was also the murder weapon used in this case, delivered right at Paige's workshop.",
+        "She had a look of a woman caught in a tale of true obsession."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          15,
+          16,
+          17,
+          22,
+          27
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          13,
+          20,
+          21,
+          26,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Marianne",
+      "role": "Marianne",
+      "public_statement": "I was just at the café getting a coffee. I needed a job, and this one did me good.",
+      "alibi_claim": "I went straight home after work.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Marianne.\" He called to the barista working behind the counter.",
+        "\"Yes sir, what can I get you?\"",
+        "She looked up with a plastered service smile that Winston had seen more often than he'd like to admit.",
+        "\"Coffee, black,\" he added.",
+        "Marianne was usually a woman of few words.",
+        "It was already known in the café that Marianne, although a people person during work hours, preferred solitude outside of work.",
+        "She was somewhat enigmatic, leaving work as soon as her shift ended without any explanation about her after-work plans.",
+        "It was a habit she diligently stuck to, against curious coworkers who often loiter around longer.",
+        "\"Winston, aren't you?\" She handed over the coffee, her facial expression gave away nothing.",
+        "She had a breed of indifference that he found puzzling.",
+        "\"So, how'd you end up here?\"",
+        "\"Needed a job, this did me good,\" she stated curtly, keeping it decidedly professional.",
+        "\"I hear you gotta get fire safety certification to keep the espresso machines running and avoid mishaps. That true?\" He ventured further.",
+        "\"Yeah, mandatory stuff.\" She added, the impenetrable exterior still intact.",
+        "\"That's neat, handy skills I reckon.\"",
+        "That's when he remembered the rumors – Marianne had been arrested for a theft charge.",
+        "Worse yet, she was found guilty and now, a court date next week awaiting sentencing.",
+        "It all seemed to tie back to an unfortunate event in the desert involving an individual named Renee, who had testified against Marianne in court.",
+        "Not just a common run-in-the-mill victim, but linked to Marianne with a web of unknown connections.",
+        "\"I...like to go straight home.\" She fumbled her words."
+      ],
+      "secrets": [
+        "\"What time do you get off work?\"",
+        "After a small chat about the dry weather, Winston mentioned he was headed to the pawn shop down the road, on the trail of the missing flamethrower, leaving a hint of a departing farewell.",
+        "She visibly winced, although she recovered quickly, her unusually bright eyes watched him with a hint of alarm as he walked out.",
+        "She turned to the wall clock as soon as the shop door jingled shut - the end of her shift almost due.",
+        "Winston absorbed this behavior, letting his gaze linger for one more moment before setting off."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          45,
+          47,
+          48,
+          49,
+          50,
+          52,
+          53,
+          54,
+          55,
+          58
+        ],
+        "secrets": [
+          56,
+          60,
+          61,
+          62,
+          63
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Marianne",
+      "description": "Rumor has it that Marianne had been spotted frequenting a local pawn shop on her way from work.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Marianne",
+      "description": "Curiously, after one of her visits, a flamethrower was found missing from the shop - the owner had confirmed it himself, ruffling through the shop inventory in disbelief.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    }
+  ],
+  "case_notes": [
+    "As he smoothed the slightly wrinkled photograph of the victim, he couldn't help but acknowledge the gravity of the murder that had taken place out in the desolate stretches of the desert."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "As he smoothed the slightly wrinkled photograph of the victim, he couldn't help but acknowledge the gravity of the murder that had taken place out in the desolate stretches of the desert.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "\"Heard you requested a flamethrower for your workshop,\" Winston started as he visited Paige, Renee's mentee, at her special effects shop.",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "She let him in, even showing him around her tools which included a newly acquired flamethrower for realistic movie effects, which she was seen handling just a few days ago.",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Winston remembered walking by the open garage door and catching a glimpse of Paige playing with the flamethrower, her face what he could only describe as an excited child with a new toy.",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "\"May I ask if you were the last person seen with Renee?\" Winston asked.",
+      "about": "Paige",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "\"Yes, detective, I was,\" Paige answered.",
+      "about": "Paige",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "Seeing no reason to evade the question, Paige mentioned how she repeatedly advised Renee to retire from her line of work.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "\"She was always stubborn and distant, especially with me,\" Paige shared, an indication of Renee trying to distance herself.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "\"She was in her sixties but she refused to slow down, causing me to feel constant frustration and would frequently make me lash out,\" Paige confided.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "\"It always upset me,\" she further admitted her thoughts, letting Winston understand the volatile mentor-protege relationship dynamics.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"I have found out from the delivery company that a flamethrower was delivered to this workshop recently. Was it yours? The one you ordered?\"",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "\"You see, I work in special effects.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "I deal with all sorts of contraptions, including flamethrowers.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "They're not as deadly as they seem, you know? Only in the wrong hands...\"",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"Oh, it's easily accessible. I often take a walk to clear my head,\" she replied, \"And Renee knew about my frequent trips there, that's why it wasn't unusual for her when I told her I wanted to show her something in the desert.\"",
+      "about": "Paige",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "Paige's love for Renee was well known and she wasn't ready to hide it when asked.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "\"She was special to me, you know.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Among the many things he had gathered, a fact that stuck to him was the requested flamethrower, seen in Paige's possession a few days ago, was also the murder weapon used in this case, delivered right at Paige's workshop.",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "As Winston was leaving, Paige's gaze followed him.",
+      "about": "Paige",
+      "kind": "alibi"
+    },
+    {
+      "id": 28,
+      "text": "She had a look of a woman caught in a tale of true obsession.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "\"Marianne.\" He called to the barista working behind the counter.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"Yes sir, what can I get you?\"",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "She looked up with a plastered service smile that Winston had seen more often than he'd like to admit.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"Coffee, black,\" he added.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Marianne was usually a woman of few words.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "It was already known in the café that Marianne, although a people person during work hours, preferred solitude outside of work.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "She was somewhat enigmatic, leaving work as soon as her shift ended without any explanation about her after-work plans.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "It was a habit she diligently stuck to, against curious coworkers who often loiter around longer.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"Winston, aren't you?\" She handed over the coffee, her facial expression gave away nothing.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "She had a breed of indifference that he found puzzling.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Rumor has it that Marianne had been spotted frequenting a local pawn shop on her way from work.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Curiously, after one of her visits, a flamethrower was found missing from the shop - the owner had confirmed it himself, ruffling through the shop inventory in disbelief.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "\"So, how'd you end up here?\"",
+      "about": "Marianne",
+      "kind": "alibi"
+    },
+    {
+      "id": 47,
+      "text": "\"Needed a job, this did me good,\" she stated curtly, keeping it decidedly professional.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "\"I hear you gotta get fire safety certification to keep the espresso machines running and avoid mishaps. That true?\" He ventured further.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "\"Yeah, mandatory stuff.\" She added, the impenetrable exterior still intact.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "\"That's neat, handy skills I reckon.\"",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "That's when he remembered the rumors – Marianne had been arrested for a theft charge.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Worse yet, she was found guilty and now, a court date next week awaiting sentencing.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "It all seemed to tie back to an unfortunate event in the desert involving an individual named Renee, who had testified against Marianne in court.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Not just a common run-in-the-mill victim, but linked to Marianne with a web of unknown connections.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"What time do you get off work?\"",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 58,
+      "text": "\"I...like to go straight home.\" She fumbled her words.",
+      "about": "Marianne",
+      "kind": "alibi"
+    },
+    {
+      "id": 60,
+      "text": "After a small chat about the dry weather, Winston mentioned he was headed to the pawn shop down the road, on the trail of the missing flamethrower, leaving a hint of a departing farewell.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 61,
+      "text": "She visibly winced, although she recovered quickly, her unusually bright eyes watched him with a hint of alarm as he walked out.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 62,
+      "text": "She turned to the wall clock as soon as the shop door jingled shut - the end of her shift almost due.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    },
+    {
+      "id": 63,
+      "text": "Winston absorbed this behavior, letting his gaze linger for one more moment before setting off.",
+      "about": "Marianne",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

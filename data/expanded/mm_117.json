@@ -1,0 +1,353 @@
+{
+  "case_id": "mm_117",
+  "suspects_order": [
+    "Sam",
+    "Steve"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jesse",
+  "weapon": "lawnmower",
+  "crime_scene": "rainforest",
+  "police_report": "In the heart of the rainforest, Jesse meets his gruesome end by a lawnmower, leaving Detective Winston embarked on a puzzling quest with suspects - Sam and Steve. Jesse was found dead at the rainforest; the weapon was lawnmower.",
+  "suspects": [
+    {
+      "name": "Sam",
+      "role": "Sam",
+      "public_statement": "I was at the school library during the time of the incident, working on a project with some classmates.",
+      "alibi_claim": "I can confirm that I was in the library with Sarah and Mike from 2 PM to 4 PM. We were studying together and I have no idea what happened to Jesse.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Sam was among them, having also been given special privileges, being the only student allowed to access the lost and found box.",
+        "Conversations with Sam, his fellow schoolmate's murder, confessions from his girlfriend, and peculiar facts from a field trip in the rainforest."
+      ],
+      "secrets": [
+        "One suspect was Jesse's fellow schoolmate, Sam.",
+        "His name had surfaced around the investigation thanks to a tip-off from the school janitor.",
+        "It appears that Sam had found some incriminating texts on his girlfriend's phone, all of which were sent by Jesse.",
+        "When confronted, Sam's girlfriend confessed that she had been seeing Jesse behind Sam's back.",
+        "This all coincided with the fact that Sam had access to paper and pen during his visit to the lost and found desk.",
+        "The field trip group Sam and Jesse were part of were the only ones in the rainforest that day.",
+        "As the victims' details appeared on his screen in flickering neon blue, Winston registered one significant point that had yet to be confirmed - the murder weapon was a lawnmower."
+      ],
+      "refs": {
+        "knowledge": [
+          13,
+          24
+        ],
+        "secrets": [
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Steve",
+      "role": "Steve",
+      "public_statement": "I can assure you, Winston, I was at the synagogue all day. Jesse and I had a meeting planned, but it was just to discuss some community projects. He was always so ambitious, always trying to expand his business at the expense of others. I was there the entire time, praying and working on some texts.",
+      "alibi_claim": "I was at the synagogue from 10 AM to 5 PM, attending services and working on religious texts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It was time to pay a visit to the prime suspect, Steve, a dedicated Rabbi trying to make ends meet.",
+        "While Steve rambled, Winston learned more about Jesse's aggressive approach to business.",
+        "\"Jesse... he had an ambitious streak.",
+        "Winston, maintaining a stone face, asked about Steve's activities on the day of the murder."
+      ],
+      "secrets": [
+        "To the unsuspecting, Steve was a devout religious leader and a generous individual who devoted his time to frequent forest clean-ups, never too busy to lend a hand with his own set of lawnmowers.",
+        "\"Lately, my congregation has been dwindling, \" Steve confessed.",
+        "\"I had to set up a lawn care business to support myself and the synagogue.\"",
+        "I couldn't compete,\" Steve admitted, \"He was systematically undercutting my prices, offering ridiculous summer discounts and premium services.\"",
+        "This confirmed Winston's suspicion that Jesse had not only been a rival but was planning to put Steve out of business. Steve, however, was not unaware.",
+        "Steve's business was shrinking while Jesse's was blooming, a fact evidenced by the bitterness lurking in the Steve's voice whenever Jesse was mentioned.",
+        "As if on cue, Steve informed him that there was a clean-up event on that same fateful day, occurring at the exact time Jesse met his grisly end.",
+        "Officers at the scene had confirmed the unusual chains of Steve's lawnmower as the cause of death.",
+        "Oddly enough, Steve owned several lawnmowers, all part of his lawn care business, and he was more than proficient in their operation.",
+        "With Steve's confession, Jesse's ambitious undercutting plan, Steve's rapidly decreasing list of clientele, and the coinciding timing of the clean-up event, this case was far from over."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          37,
+          38,
+          43
+        ],
+        "secrets": [
+          34,
+          35,
+          36,
+          39,
+          40,
+          42,
+          44,
+          45,
+          46,
+          48
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The body of Jesse, a young boy, had been found.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "The murder weapon, found near his body, was a lawnmower, an odd choice for a murder weapon, especially in a rainforest.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Sam",
+      "description": "Winston also learned that the numbers from the confiscated phones were noted down on a piece of paper.",
+      "implicates": "Sam",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Sam",
+      "description": "\"Just wanted you to know, we've seized the phones. The numbers were written down.\"",
+      "implicates": "Sam",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Sam",
+      "description": "The detective nodded, \"Yeah. At the lost and found desk, from what we've heard.\"",
+      "implicates": "Sam",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Sam",
+      "description": "A call had come in, a body, Jesse's, found in the woods.",
+      "implicates": "Sam",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Steve",
+      "description": "He suspected Jesse of stealing his clientele and provided evidence to Winston.",
+      "implicates": "Steve",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    }
+  ],
+  "case_notes": [
+    "In the heart of the rainforest, Jesse meets his gruesome end by a lawnmower, leaving Detective Winston embarked on a puzzling quest with suspects - Sam and Steve."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of the rainforest, Jesse meets his gruesome end by a lawnmower, leaving Detective Winston embarked on a puzzling quest with suspects - Sam and Steve.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The body of Jesse, a young boy, had been found.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "The murder weapon, found near his body, was a lawnmower, an odd choice for a murder weapon, especially in a rainforest.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "One suspect was Jesse's fellow schoolmate, Sam.",
+      "about": "Sam",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "His name had surfaced around the investigation thanks to a tip-off from the school janitor.",
+      "about": "Sam",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "It appears that Sam had found some incriminating texts on his girlfriend's phone, all of which were sent by Jesse.",
+      "about": "Sam",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "When confronted, Sam's girlfriend confessed that she had been seeing Jesse behind Sam's back.",
+      "about": "Sam",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "This all coincided with the fact that Sam had access to paper and pen during his visit to the lost and found desk.",
+      "about": "Sam",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Winston also learned that the numbers from the confiscated phones were noted down on a piece of paper.",
+      "about": "Sam",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "The field trip group Sam and Jesse were part of were the only ones in the rainforest that day.",
+      "about": "Sam",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Sam was among them, having also been given special privileges, being the only student allowed to access the lost and found box.",
+      "about": "Sam",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"Just wanted you to know, we've seized the phones. The numbers were written down.\"",
+      "about": "Sam",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "The detective nodded, \"Yeah. At the lost and found desk, from what we've heard.\"",
+      "about": "Sam",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "Conversations with Sam, his fellow schoolmate's murder, confessions from his girlfriend, and peculiar facts from a field trip in the rainforest.",
+      "about": "Sam",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "A call had come in, a body, Jesse's, found in the woods.",
+      "about": "Sam",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "As the victims' details appeared on his screen in flickering neon blue, Winston registered one significant point that had yet to be confirmed - the murder weapon was a lawnmower.",
+      "about": "Sam",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "It was time to pay a visit to the prime suspect, Steve, a dedicated Rabbi trying to make ends meet.",
+      "about": "Steve",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "To the unsuspecting, Steve was a devout religious leader and a generous individual who devoted his time to frequent forest clean-ups, never too busy to lend a hand with his own set of lawnmowers.",
+      "about": "Steve",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "\"Lately, my congregation has been dwindling, \" Steve confessed.",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "\"I had to set up a lawn care business to support myself and the synagogue.\"",
+      "about": "Steve",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "While Steve rambled, Winston learned more about Jesse's aggressive approach to business.",
+      "about": "Steve",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"Jesse... he had an ambitious streak.",
+      "about": "Steve",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "I couldn't compete,\" Steve admitted, \"He was systematically undercutting my prices, offering ridiculous summer discounts and premium services.\"",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "This confirmed Winston's suspicion that Jesse had not only been a rival but was planning to put Steve out of business. Steve, however, was not unaware.",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "He suspected Jesse of stealing his clientele and provided evidence to Winston.",
+      "about": "Steve",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "Steve's business was shrinking while Jesse's was blooming, a fact evidenced by the bitterness lurking in the Steve's voice whenever Jesse was mentioned.",
+      "about": "Steve",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Winston, maintaining a stone face, asked about Steve's activities on the day of the murder.",
+      "about": "Steve",
+      "kind": "alibi"
+    },
+    {
+      "id": 44,
+      "text": "As if on cue, Steve informed him that there was a clean-up event on that same fateful day, occurring at the exact time Jesse met his grisly end.",
+      "about": "Steve",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "Officers at the scene had confirmed the unusual chains of Steve's lawnmower as the cause of death.",
+      "about": "Steve",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "Oddly enough, Steve owned several lawnmowers, all part of his lawn care business, and he was more than proficient in their operation.",
+      "about": "Steve",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "With Steve's confession, Jesse's ambitious undercutting plan, Steve's rapidly decreasing list of clientele, and the coinciding timing of the clean-up event, this case was far from over.",
+      "about": "Steve",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

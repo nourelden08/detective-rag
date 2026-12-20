@@ -1,0 +1,400 @@
+{
+  "case_id": "mm_184",
+  "suspects_order": [
+    "Isabelle",
+    "Nicole"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Wilhelmina",
+  "weapon": "crossbow",
+  "crime_scene": "unknown",
+  "police_report": "When Wilhelmina is mysteriously slain by a crossbow in her own kitchen, Detective Winston steps in to question the two primary suspects, Isabelle and Nicole, in this chilling murder mystery.",
+  "suspects": [
+    {
+      "name": "Isabelle",
+      "role": "Isabelle",
+      "public_statement": "I can assure you, Detective, that I have no idea what happened to Wilhelmina. I've been preparing for the yoga sessions and discussing religious teachings with various attendees, but I had no involvement in any harm to Wilhelmina. I was at home, going over some literature related to our yoga group meetings.",
+      "alibi_claim": "I was at home, going over some literature related to our yoga group meetings. I have no contact with anyone who might have had a grudge against Wilhelmina.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Leaning back in his chair, Winston skimmed through recorded transcripts of interviews with the acquaintances, friends, and regular attendees of Wilhelmina's yoga sessions which were led by Isabelle.",
+        "The yoga sessions, under Isabelle's supervision, were attended by various regular attendees including Wilhelmina and took place in various locations within Wilhelmina's house.",
+        "Sitting upright, rubbing his eyes, he recalled the details of the meeting with Isabelle in her house, where they found literature that supported the ideas of religious extremism.",
+        "The vigilant neighbors also reported Isabelle attending a series of meetings with known religious extremist groups."
+      ],
+      "secrets": [
+        "Reports stated that Wilhelmina had a knack for creating controversies with her words, as she used to openly criticize religious groups.",
+        "She noted that she had seen Isabelle in the kitchen during one of the yoga sessions, which coincidentally occurred around the same time as the murder.",
+        "The kitchen where Wilhelmina was murdered was frequently one of these locations.",
+        "She had posted multiple pictures demonstrating her skills with a crossbow and in fact, she even had a post flaunting her own crossbow.",
+        "On top of that, she was part of an archery club which included the use of crossbows."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          40,
+          45,
+          46
+        ],
+        "secrets": [
+          34,
+          39,
+          41,
+          43,
+          44
+        ]
+      }
+    },
+    {
+      "name": "Nicole",
+      "role": "Nicole",
+      "public_statement": "I remember Wilhelmina well, she was a dear friend and a fellow art enthusiast. I invited her for coffee and some snacks at my place today. The art community was all abuzz when she was found dead in her kitchen, and it didn't quite fit the typical mold, which is why Detective Winston is here.",
+      "alibi_claim": "Throughout the day, I didn't leave my house for anything. My friend was here with me, and we were just catching up over some snacks and conversation.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Detective Winston had been studying Nicole for some time now.",
+        "The art community was all abuzz when Wilhelmina, a renowned collector of medieval artifacts, was found dead in her kitchen.",
+        "It didn't quite fit the typical mold, and that's why Winston was on the case.",
+        "Nicole had the appearance of a comfortable art critic.",
+        "She was fairly calm during their first meeting, not a trace of nervousness to be seen.",
+        "She’d greet Winston at the entrance of her well-decorated abode, leading him through the extensive art collection adorning her vast living room.",
+        "“I remember Wilhelmina well,\" Nicole began, her voice a steady lull.",
+        "I invited her for coffee and some snacks.",
+        "Throughout the day, Nicole didn’t leave her house for anything.",
+        "\"Oh, uhh. Well, yes... My friend, she was here...",
+        "Wilhelmina's case stacked on top of some disturbing history from the police department, that every person Nicole had been close to, had died under mysterious circumstances.",
+        "These were especially disturbing as they all were art collectors, similar to Nicole, and their valuable pieces all ended up in Nicole's own extensive collection post mortem.",
+        "\"Thank you for your cooperation, Nicole.\"",
+        "Despite the violent nature of a murder usually committed with a crossbow, the scene was neat, a strangely peaceful sight."
+      ],
+      "secrets": [
+        "She'd been killed with a crossbow, of all things.",
+        "\"She came over on the day of the tragedy.",
+        "She loves-...loved my cookies,\" she said, correcting herself, swallowing hard.",
+        "She was alone until Wilhelmina came over, which made her prime suspect number one, especially given her past.",
+        "\"Ah, yes. I frequent those quite often...,” she admitted."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          16,
+          21,
+          24,
+          25,
+          30,
+          32
+        ],
+        "secrets": [
+          3,
+          9,
+          12,
+          17,
+          28
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Nicole",
+      "description": "I had been shopping recently and noticed they had her favorites.",
+      "implicates": "Nicole",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Nicole",
+      "description": "I did happen across a grocery receipt, showing the purchase of snacks matching the preference of the victim, dated for earlier that day.\"",
+      "implicates": "Nicole",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Nicole",
+      "description": "Umm, she was looking up some artist on my computer...",
+      "implicates": "Nicole",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Nicole",
+      "description": "Detective Winston was studying the photos of the crime scene - the kitchen of the late Wilhelmina.",
+      "implicates": "Nicole",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Isabelle",
+      "description": "One of these transcripts included a voice recording.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Isabelle",
+      "description": "From this recording, you could hear the voice of Wilhelmina openly criticizing a certain religious group that Isabelle, her yoga instructor, was associated with.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Scene finding",
+      "description": "Notably, among many others, there was a statement from one of Wilhelmina's housemaids.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Isabelle",
+      "description": "Evidence was meticulously compiled for further discussions with his team.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Detective Winston had been studying Nicole for some time now.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The art community was all abuzz when Wilhelmina, a renowned collector of medieval artifacts, was found dead in her kitchen.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "She'd been killed with a crossbow, of all things.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "It didn't quite fit the typical mold, and that's why Winston was on the case.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Nicole had the appearance of a comfortable art critic.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "She was fairly calm during their first meeting, not a trace of nervousness to be seen.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "She’d greet Winston at the entrance of her well-decorated abode, leading him through the extensive art collection adorning her vast living room.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "“I remember Wilhelmina well,\" Nicole began, her voice a steady lull.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "\"She came over on the day of the tragedy.",
+      "about": "Nicole",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "I invited her for coffee and some snacks.",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 11,
+      "text": "I had been shopping recently and noticed they had her favorites.",
+      "about": "Nicole",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "She loves-...loved my cookies,\" she said, correcting herself, swallowing hard.",
+      "about": "Nicole",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "I did happen across a grocery receipt, showing the purchase of snacks matching the preference of the victim, dated for earlier that day.\"",
+      "about": "Nicole",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "Throughout the day, Nicole didn’t leave her house for anything.",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 17,
+      "text": "She was alone until Wilhelmina came over, which made her prime suspect number one, especially given her past.",
+      "about": "Nicole",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "\"Oh, uhh. Well, yes... My friend, she was here...",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 22,
+      "text": "Umm, she was looking up some artist on my computer...",
+      "about": "Nicole",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "Wilhelmina's case stacked on top of some disturbing history from the police department, that every person Nicole had been close to, had died under mysterious circumstances.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "These were especially disturbing as they all were art collectors, similar to Nicole, and their valuable pieces all ended up in Nicole's own extensive collection post mortem.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "\"Ah, yes. I frequent those quite often...,” she admitted.",
+      "about": "Nicole",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "\"Thank you for your cooperation, Nicole.\"",
+      "about": "Nicole",
+      "kind": "alibi"
+    },
+    {
+      "id": 31,
+      "text": "Detective Winston was studying the photos of the crime scene - the kitchen of the late Wilhelmina.",
+      "about": "Nicole",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Despite the violent nature of a murder usually committed with a crossbow, the scene was neat, a strangely peaceful sight.",
+      "about": "Nicole",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Leaning back in his chair, Winston skimmed through recorded transcripts of interviews with the acquaintances, friends, and regular attendees of Wilhelmina's yoga sessions which were led by Isabelle.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Reports stated that Wilhelmina had a knack for creating controversies with her words, as she used to openly criticize religious groups.",
+      "about": "Isabelle",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "One of these transcripts included a voice recording.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "From this recording, you could hear the voice of Wilhelmina openly criticizing a certain religious group that Isabelle, her yoga instructor, was associated with.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "Notably, among many others, there was a statement from one of Wilhelmina's housemaids.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "She noted that she had seen Isabelle in the kitchen during one of the yoga sessions, which coincidentally occurred around the same time as the murder.",
+      "about": "Isabelle",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "The yoga sessions, under Isabelle's supervision, were attended by various regular attendees including Wilhelmina and took place in various locations within Wilhelmina's house.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "The kitchen where Wilhelmina was murdered was frequently one of these locations.",
+      "about": "Isabelle",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "She had posted multiple pictures demonstrating her skills with a crossbow and in fact, she even had a post flaunting her own crossbow.",
+      "about": "Isabelle",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "On top of that, she was part of an archery club which included the use of crossbows.",
+      "about": "Isabelle",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "Sitting upright, rubbing his eyes, he recalled the details of the meeting with Isabelle in her house, where they found literature that supported the ideas of religious extremism.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "The vigilant neighbors also reported Isabelle attending a series of meetings with known religious extremist groups.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Evidence was meticulously compiled for further discussions with his team.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

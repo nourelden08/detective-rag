@@ -1,0 +1,400 @@
+{
+  "case_id": "mm_011",
+  "suspects_order": [
+    "Unity",
+    "Vivian"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Clarence",
+  "weapon": "trident",
+  "crime_scene": "roller rink",
+  "police_report": "In the eerie silence of a roller rink, a man named Clarence met his startling end by a trident, pulling Detective Winston into a web of enmity and suspicion involving two unusual suspects, Unity and Vivian. Clarence was found dead at the roller rink; the weapon was trident.",
+  "suspects": [
+    {
+      "name": "Unity",
+      "role": "Unity",
+      "public_statement": "I was at the Maritime Museum all evening, giving tours and answering questions about the exhibits. I can confirm that I was here with my colleague, Alex, who can vouch for me.",
+      "alibi_claim": "I was entirely focused on my duties and the visitors throughout the night. I wouldn't have had the time or the inclination to do something like this.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Unity took a moment, her gaze dropping to the ground.",
+        "\"You could say it was my destiny,\" She replied, \"I've always been fascinated with the here, pretending to grasp every bit of maritime history...or at least pretending to do so…”",
+        "Unity took a moment, her gaze deflecting to the ground and then at the tourists’ faces.",
+        "Faking her blithe demeanor, she corroborated, “Indeed, I do.",
+        "As a tour guide, I am responsible for explaining the heritage and significance of these artifacts.. \"",
+        "To an untrained eye, this would've made her look like an industrious professional.",
+        "He had a gut feeling that both Clarence's death and Unity's secret were intertwined that this tour wasn't as benign as it seemed.",
+        "Even as they stood over a murder scene, she maintained the charade, pretending as if nothing had ever happened.",
+        "His mind slowly pieced together the events that led up to this, putting a face to the victim - Clarence, a man known for spending his every Wednesday nights weaving his way around this very rink on roller skates, his love for the sport unparalleled."
+      ],
+      "secrets": [
+        "His primary suspect was Unity, the tour guide who Clarence had recently discovered was faking her knowledge about maritime history and planning to expose her.",
+        "She had the keys to the exhibits and thus unrestricted access to the tridents, a detail unbeknownst to the onlookers but not to Winston.",
+        "These tridents we have here are from various eras—each belonging to a significant point in history and I am trained to handle them with utmost care.",
+        "But Winston noticed her tactical evasion, making him ponder over how Clarence had noticed the same.",
+        "He remembered how Clarence had confessed about Unity's deception before his untimely demise, her feigned knowledge about maritime history, her meticulously concealed secret, her meticulously fabricated response.",
+        "Unity's pride, her faked knowledge, her training with tridents, her constant evasion...",
+        "All the while under the riotous strobe lights, Unity's voice continued to echo through the space, meticulously detailing the care for tridents, her twisted pride in her position unfaltering."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          12,
+          14,
+          15,
+          17,
+          19,
+          23,
+          29,
+          32
+        ],
+        "secrets": [
+          3,
+          5,
+          16,
+          20,
+          21,
+          25,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Vivian",
+      "role": "Vivian",
+      "public_statement": "I find this entire situation quite interesting, Detective. My sister means everything to me, and I would do anything to protect her. It must've been an interesting night for Clarence, given his dedication to his Wednesday night skating sessions. I was at the campus vendor, arranging pretzels, just like usual. Nothing out of the ordinary happened that night.",
+      "alibi_claim": "I was at the campus vendor, arranging pretzels on the tray, from 7:00 PM to 8:00 PM, and my sister confirmed she saw me there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "With a heavy breath, he set towards his first line of inquiry: Vivian, a woman with an affinity to ancient warfare, the campus vendor, who was known more for her expertise in old military tactics than her concessions.",
+        "He found her behind a small food counter, her arms steady as she meticulously arranged pretzels on a tray.",
+        "Is it also true that your sister is your only living relative, and you've had to step in to protect her on a few occasions?",
+        "Like, when a school bully once tormented her?”",
+        "Surprised, Vivian admitted. \"Yes, Detective. My sister means everything to me.",
+        "I stopped that bully, and I would do anything to keep her safe.\"",
+        "Feeling he was making progress, Winston casually unveiled his most delicate inquiry yet, \"By the way, your sister stopped by earlier.\"",
+        "She said it had particularly upset her, knowing how dedicated Clarence is to his Wednesday night skating sessions.\""
+      ],
+      "secrets": [
+        "\"I understand you have an impressive collection of historical artifacts, some of which include ancient weaponry?\" Winston broached the subject delicately.",
+        "\"Yes,\" she conceded, keeping her gaze lowered.",
+        "\"One of the weapons being a trident, if I recall correctly.\"",
+        "I even attended some trident handling courses last summer, part of an educational experience,\" she clarified, her tone suddenly defensive.",
+        "Vivian's back stiffened, a spark of alertness crossing her face. \"She did?\"",
+        "\"She mentioned she’d spoken to you about Clarence sending her some inappropriate messages?",
+        "\"And you happened to be working that evening when the incident occurred?\""
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          34,
+          44,
+          45,
+          46,
+          47,
+          48,
+          52
+        ],
+        "secrets": [
+          38,
+          39,
+          40,
+          42,
+          49,
+          51,
+          55
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "\"I understand you’re in charge of this trident exhibit.”",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Winston pointed to the display case behind her.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Unity",
+      "description": "Unity glanced at the detective, showing a twinkling keychain, nodding. \"Yes, sir.",
+      "implicates": "Unity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Unity",
+      "description": "I am the keeper of the keys around here,\" she confirmed, outwardly displaying a pride in her role.",
+      "implicates": "Unity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Unity",
+      "description": "While they weren't direct evidence, they were leading him somewhere.",
+      "implicates": "Unity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    }
+  ],
+  "case_notes": [
+    "In the eerie silence of a roller rink, a man named Clarence met his startling end by a trident, pulling Detective Winston into a web of enmity and suspicion involving two unusual suspects, Unity and Vivian.",
+    "He always had a knack for ending up in the most bizarre crime scenes, and this one was no different: A man named Clarence ended up dead at a roller rink, and the murder weapon was a trident."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the eerie silence of a roller rink, a man named Clarence met his startling end by a trident, pulling Detective Winston into a web of enmity and suspicion involving two unusual suspects, Unity and Vivian.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "He always had a knack for ending up in the most bizarre crime scenes, and this one was no different: A man named Clarence ended up dead at a roller rink, and the murder weapon was a trident.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "His primary suspect was Unity, the tour guide who Clarence had recently discovered was faking her knowledge about maritime history and planning to expose her.",
+      "about": "Unity",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "She had the keys to the exhibits and thus unrestricted access to the tridents, a detail unbeknownst to the onlookers but not to Winston.",
+      "about": "Unity",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "\"I understand you’re in charge of this trident exhibit.”",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Winston pointed to the display case behind her.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "Unity glanced at the detective, showing a twinkling keychain, nodding. \"Yes, sir.",
+      "about": "Unity",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "I am the keeper of the keys around here,\" she confirmed, outwardly displaying a pride in her role.",
+      "about": "Unity",
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "Unity took a moment, her gaze dropping to the ground.",
+      "about": "Unity",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "\"You could say it was my destiny,\" She replied, \"I've always been fascinated with the here, pretending to grasp every bit of maritime history...or at least pretending to do so…”",
+      "about": "Unity",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Printfessed, Winston furthered his inquiry. “So, you have exclusive access to these tridents, right?” He meditated her reactions.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Unity took a moment, her gaze deflecting to the ground and then at the tourists’ faces.",
+      "about": "Unity",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Faking her blithe demeanor, she corroborated, “Indeed, I do.",
+      "about": "Unity",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "These tridents we have here are from various eras—each belonging to a significant point in history and I am trained to handle them with utmost care.",
+      "about": "Unity",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "As a tour guide, I am responsible for explaining the heritage and significance of these artifacts.. \"",
+      "about": "Unity",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "To an untrained eye, this would've made her look like an industrious professional.",
+      "about": "Unity",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "But Winston noticed her tactical evasion, making him ponder over how Clarence had noticed the same.",
+      "about": "Unity",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "He remembered how Clarence had confessed about Unity's deception before his untimely demise, her feigned knowledge about maritime history, her meticulously concealed secret, her meticulously fabricated response.",
+      "about": "Unity",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "He had a gut feeling that both Clarence's death and Unity's secret were intertwined that this tour wasn't as benign as it seemed.",
+      "about": "Unity",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Unity's pride, her faked knowledge, her training with tridents, her constant evasion...",
+      "about": "Unity",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "While they weren't direct evidence, they were leading him somewhere.",
+      "about": "Unity",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "All the while under the riotous strobe lights, Unity's voice continued to echo through the space, meticulously detailing the care for tridents, her twisted pride in her position unfaltering.",
+      "about": "Unity",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "Even as they stood over a murder scene, she maintained the charade, pretending as if nothing had ever happened.",
+      "about": "Unity",
+      "kind": "alibi"
+    },
+    {
+      "id": 32,
+      "text": "His mind slowly pieced together the events that led up to this, putting a face to the victim - Clarence, a man known for spending his every Wednesday nights weaving his way around this very rink on roller skates, his love for the sport unparalleled.",
+      "about": "Unity",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "With a heavy breath, he set towards his first line of inquiry: Vivian, a woman with an affinity to ancient warfare, the campus vendor, who was known more for her expertise in old military tactics than her concessions.",
+      "about": "Vivian",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He found her behind a small food counter, her arms steady as she meticulously arranged pretzels on a tray.",
+      "about": "Vivian",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"I understand you have an impressive collection of historical artifacts, some of which include ancient weaponry?\" Winston broached the subject delicately.",
+      "about": "Vivian",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "\"Yes,\" she conceded, keeping her gaze lowered.",
+      "about": "Vivian",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "\"One of the weapons being a trident, if I recall correctly.\"",
+      "about": "Vivian",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "I even attended some trident handling courses last summer, part of an educational experience,\" she clarified, her tone suddenly defensive.",
+      "about": "Vivian",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "Is it also true that your sister is your only living relative, and you've had to step in to protect her on a few occasions?",
+      "about": "Vivian",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Like, when a school bully once tormented her?”",
+      "about": "Vivian",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Surprised, Vivian admitted. \"Yes, Detective. My sister means everything to me.",
+      "about": "Vivian",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "I stopped that bully, and I would do anything to keep her safe.\"",
+      "about": "Vivian",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Feeling he was making progress, Winston casually unveiled his most delicate inquiry yet, \"By the way, your sister stopped by earlier.\"",
+      "about": "Vivian",
+      "kind": "alibi"
+    },
+    {
+      "id": 49,
+      "text": "Vivian's back stiffened, a spark of alertness crossing her face. \"She did?\"",
+      "about": "Vivian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "\"She mentioned she’d spoken to you about Clarence sending her some inappropriate messages?",
+      "about": "Vivian",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "She said it had particularly upset her, knowing how dedicated Clarence is to his Wednesday night skating sessions.\"",
+      "about": "Vivian",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "\"And you happened to be working that evening when the incident occurred?\"",
+      "about": "Vivian",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

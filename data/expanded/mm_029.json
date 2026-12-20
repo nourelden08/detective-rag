@@ -1,0 +1,324 @@
+{
+  "case_id": "mm_029",
+  "suspects_order": [
+    "Xochitl",
+    "Martin"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "corkscrew",
+  "crime_scene": "ancient temple",
+  "police_report": "In the hushed sanctity of an ancient temple, the seemingly innocuous corkscrew turns deadly, plunging Detective Winston into a maze of deceit with only two suspects - Xochitl and Martin.",
+  "suspects": [
+    {
+      "name": "Xochitl",
+      "role": "Xochitl",
+      "public_statement": "I've always been passionate about Tarot readings and esoteric practices. It's something that has become a significant part of my life.",
+      "alibi_claim": "I was at home with my sister when the incident is said to have occurred. We were talking and sharing stories about our travels, and I can confirm that I was there the entire time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A town local, known for conducting regular Tarot readings, she was known to have a strong inclination towards rituals and esoteric practices.",
+        "\"It has become a part of me, something very close to my heart.\"",
+        "Conversation shifted, and Xochitl showered her sister with affection.",
+        "The passion with which Xochitl narrated the story was palpable.",
+        "He recalls how the locals often gossiped about Xochitl bringing back a new trinket or souvenir from each trip she made, adding to her ever-growing collection.",
+        "It was the same country that matched one of Xochitl's passport stamps -- a souvenir from her unmarked trips perhaps.",
+        "The details of her travels remained shrouded in mystery, with Xochitl deftly avoiding deeper conversations about these."
+      ],
+      "secrets": [
+        "Instagram photos and notes, discovered by Xochitl, declared that Olivia had intentions to seriously harm Xochitl's sister and ruin her life.",
+        "Olivia's actions had extended to constant harassment, as per statements from numerous local residents.",
+        "The temple was often her stage for spiritual enlightenment, which required the uncorking of ritualistic wine bottles with a trusty corkscrew, a habit she had grown accustomed to.",
+        "Winston approached her while she was meticulously packing away her Tarot cards, her dark, expressive eyes betraying a myriad of deep emotions.",
+        "Xochitl's expression faltered a bit as she looked at him, then away.",
+        "\"They happen now and then,\" she said calmly, swiftly changing the subject to the next upcoming spiritual gathering.",
+        "She shared a story of a recent conflict Olivia had with her sister, one laced with threats to ruin her life."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          10,
+          15,
+          17,
+          20,
+          21,
+          22
+        ],
+        "secrets": [
+          2,
+          3,
+          6,
+          7,
+          12,
+          13,
+          16
+        ]
+      }
+    },
+    {
+      "name": "Martin",
+      "role": "Martin",
+      "public_statement": "I've been trying to wrap up some old business, you know? Just a few deliveries here and there. Nothing out of the ordinary.",
+      "alibi_claim": "I was at the local coffee shop around 3 PM, meeting a client for a package pickup. They can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As he went through his notes, Winston noticed another uncanny resemblance - Olivia was quite similar in appearance to the past victims; young, brunette, and striking eyes."
+      ],
+      "secrets": [
+        "He shuffled through the documents in Martin's file.",
+        "The delivery man, as per his employer’s statement, made regular visits to the temple for his deliveries, which interestingly enough, had also happened on the fateful day Olivia was found dead.",
+        "Today, he was scheduled to deliver a package to none other than Olivia herself.",
+        "Martin had this... peculiar method of opening packages, using a corkscrew.",
+        "Yes, a corkscrew of all things.",
+        "And that was a part of his regular equipment, he would carry it with him every day.",
+        "Quirkily, during an early afternoon surveillance encounter upon one of his visits at the temple on the very day of the murder, Martin was seen carrying his odd tool, the corkscrew.",
+        "\"Our potential serial killer and his corkscrew.\"",
+        "Fingers drumming against the cool, polished surface of his wooden desk, Winston reviewed Martin’s work log.",
+        "It noted the driver was prescheduled enough to have him at the temple around the suspected time of Olivia’s demise that day.",
+        "With furrowed brows, he made note of the temple's solitary condition during the time - not another soul around."
+      ],
+      "refs": {
+        "knowledge": [
+          42
+        ],
+        "secrets": [
+          30,
+          31,
+          32,
+          34,
+          35,
+          36,
+          37,
+          39,
+          43,
+          44,
+          45
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Xochitl",
+      "description": "Winston noted that her trips were far from listed on her nearby calendar, a fact he filed away on his internal docket.",
+      "implicates": "Xochitl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Xochitl",
+      "description": "As Winston was exiting, he caught sight of various trinkets littered around Xochitl's space.",
+      "implicates": "Xochitl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Xochitl",
+      "description": "A glance at one of the suitcase tags confirmed it had an origin from a foreign country.",
+      "implicates": "Xochitl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    }
+  ],
+  "case_notes": [
+    "In the hushed sanctity of an ancient temple, the seemingly innocuous corkscrew turns deadly, plunging Detective Winston into a maze of deceit with only two suspects - Xochitl and Martin.",
+    "With Olivia's murder still fresh, Winston found himself at the local temple, the gusty air bringing an ominous chill."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the hushed sanctity of an ancient temple, the seemingly innocuous corkscrew turns deadly, plunging Detective Winston into a maze of deceit with only two suspects - Xochitl and Martin.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "With Olivia's murder still fresh, Winston found himself at the local temple, the gusty air bringing an ominous chill.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Instagram photos and notes, discovered by Xochitl, declared that Olivia had intentions to seriously harm Xochitl's sister and ruin her life.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Olivia's actions had extended to constant harassment, as per statements from numerous local residents.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "A town local, known for conducting regular Tarot readings, she was known to have a strong inclination towards rituals and esoteric practices.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "The temple was often her stage for spiritual enlightenment, which required the uncorking of ritualistic wine bottles with a trusty corkscrew, a habit she had grown accustomed to.",
+      "about": "Xochitl",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Winston approached her while she was meticulously packing away her Tarot cards, her dark, expressive eyes betraying a myriad of deep emotions.",
+      "about": "Xochitl",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "\"It has become a part of me, something very close to my heart.\"",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Xochitl's expression faltered a bit as she looked at him, then away.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"They happen now and then,\" she said calmly, swiftly changing the subject to the next upcoming spiritual gathering.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Winston noted that her trips were far from listed on her nearby calendar, a fact he filed away on his internal docket.",
+      "about": "Xochitl",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Conversation shifted, and Xochitl showered her sister with affection.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "She shared a story of a recent conflict Olivia had with her sister, one laced with threats to ruin her life.",
+      "about": "Xochitl",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "The passion with which Xochitl narrated the story was palpable.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "As Winston was exiting, he caught sight of various trinkets littered around Xochitl's space.",
+      "about": "Xochitl",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "A glance at one of the suitcase tags confirmed it had an origin from a foreign country.",
+      "about": "Xochitl",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "He recalls how the locals often gossiped about Xochitl bringing back a new trinket or souvenir from each trip she made, adding to her ever-growing collection.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "It was the same country that matched one of Xochitl's passport stamps -- a souvenir from her unmarked trips perhaps.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "The details of her travels remained shrouded in mystery, with Xochitl deftly avoiding deeper conversations about these.",
+      "about": "Xochitl",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "He shuffled through the documents in Martin's file.",
+      "about": "Martin",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "The delivery man, as per his employer’s statement, made regular visits to the temple for his deliveries, which interestingly enough, had also happened on the fateful day Olivia was found dead.",
+      "about": "Martin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "Today, he was scheduled to deliver a package to none other than Olivia herself.",
+      "about": "Martin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "Martin had this... peculiar method of opening packages, using a corkscrew.",
+      "about": "Martin",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "Yes, a corkscrew of all things.",
+      "about": "Martin",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "And that was a part of his regular equipment, he would carry it with him every day.",
+      "about": "Martin",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Quirkily, during an early afternoon surveillance encounter upon one of his visits at the temple on the very day of the murder, Martin was seen carrying his odd tool, the corkscrew.",
+      "about": "Martin",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "\"Our potential serial killer and his corkscrew.\"",
+      "about": "Martin",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "As he went through his notes, Winston noticed another uncanny resemblance - Olivia was quite similar in appearance to the past victims; young, brunette, and striking eyes.",
+      "about": "Martin",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Fingers drumming against the cool, polished surface of his wooden desk, Winston reviewed Martin’s work log.",
+      "about": "Martin",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "It noted the driver was prescheduled enough to have him at the temple around the suspected time of Olivia’s demise that day.",
+      "about": "Martin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "With furrowed brows, he made note of the temple's solitary condition during the time - not another soul around.",
+      "about": "Martin",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

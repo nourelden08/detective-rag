@@ -1,0 +1,418 @@
+{
+  "case_id": "mm_074",
+  "suspects_order": [
+    "Russell",
+    "Alice"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Zoe",
+  "weapon": "bottle of bleach",
+  "crime_scene": "airplane mid-flight",
+  "police_report": "In the cramped confines of an airplane mid-flight, Zoe was slain using a simple bottle of bleach, propelling Detective Winston into a sky-high murder mystery involving two main suspects: Russell and Alice. Zoe was found dead at the airplane mid-flight; the weapon was bottle of bleach.",
+  "suspects": [
+    {
+      "name": "Russell",
+      "role": "Russell",
+      "public_statement": "I was out on the boat, just enjoying the day. Had to visit family, got a ticket for a coastal ride. Nothing out of the ordinary.",
+      "alibi_claim": "I was on the boat near the coast all day, just out for a peaceful ride. I didn't see anyone suspicious, and I was alone the whole time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The boat bobbed upon the serene waves, while a plane passed overhead, reminding Winston of an earlier sighting.",
+        "\"Sure do. Learned that during my ship cleanup training.",
+        "Russell's face hardened a bit as he set the bleach back in place, adding, somewhat awkwardly, \"But what can you do? Matter of training, innit? We all follow procedures.\"",
+        "\"Oh, that?\" Russell scratched his head, \"Nothing much to tell, I don't fly often, water is more my domain.",
+        "But yeah, had to visit family, got a ticket for a coastal ride.\"",
+        "I Received word that she's been contacting the police for quite some time, reporting offenses she's witnessed.”",
+        "As Winston walked away, he marveled at this young woman's knack for uncovering truths and wondered who’d believe that her penchant for justice would lead her down this turbulent path."
+      ],
+      "secrets": [
+        "Detective Winston traced his finger along the cleaning supply shelves on the upper deck of Russell's boat, eyeing the bleach conspicuously nestled between a bucket and a scrub brush.",
+        "He remembered seeing Russell boarding that particular plane; a coincidence which became crucial as the case developed.",
+        "\"Russell,\" Winston began, involuntarily swaying a bit with the boat's movement, \"You use these for cleaning the vessel?\"",
+        "Bleach is requisite for keeping everything in shipshape,\" the sailor responded, stretching a calloused hand to pick up the vessel.",
+        "\"However, I had a bit of an accident with it once, spilled it on my hands causing harsh chemical burns.",
+        "Not pleasant, I can tell you.\"",
+        "\"By coincidence, Zoe was also on that flight, wasn't she?\"",
+        "She was there, sat right beside me for the entirety of the trip.\"",
+        "Russell responded nervously, \"Yeah, heard something similar...It made me uncomfortable, seeing how she started discussing her crime witnessings and all...",
+        "Honestly, it felt as if she had seen right through me.”",
+        "He deduced it resulted from Zoe witnessing his wrongdoings and now disclosing these events to others, especially the police."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          5,
+          9,
+          12,
+          13,
+          19,
+          29
+        ],
+        "secrets": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8,
+          15,
+          17,
+          20,
+          22,
+          24
+        ]
+      }
+    },
+    {
+      "name": "Alice",
+      "role": "Alice, the spiritual guru",
+      "public_statement": "I was traveling with Zoe to a spiritual retreat. We bought our tickets together so we could sit close, as I used to do with my flight attendant passengers to make them feel more comfortable.",
+      "alibi_claim": "I was with Zoe on the flight to the retreat, helping her with her air travel adjustments through my spiritual methods and research on cleansing techniques.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "There, in an almost eerie calm, sat Alice, the spiritual guru making her way to a retreat with Zoe.",
+        "Alice was once a flight attendant and used to her guide her companions while flying, as can be seen by the way she carefully selected seats together while booking tickets for herself and Zoe for this flight.",
+        "\"Alice,\" Winston began, taking the empty seat next to the spiritual guru.",
+        "\"I heard you and Zoe were traveling together for a spiritual retreat.",
+        "And, I remember a gossip at the airport that you specifically saw to it that your seats were together?\"",
+        "\"Yes, that's why we bought the tickets together.",
+        "Being seated close to my companion helps.\"",
+        "\"And you were helping Zoe adjust with air travel like in your flight attendant days, right?\"",
+        "I just comfort her with my spiritual methods.\"",
+        "She nodded hesitatingly, \"For my spiritual practices.",
+        "I was even researching the effects of bleach for cleansing... even after that incident where I accidentally swallowed a sip and had to go to the hospital.",
+        "It got me interested, you see.\"",
+        "The mystery wasn't solved, but the clues were there, and Winston turned away as he received a message on his phone."
+      ],
+      "secrets": [
+        "Before Winston got up to leave, he asked casually, \"Was it you who had an exchange with an infamous drug dealer some time back?",
+        "I believe I saw you handing over some money.\"",
+        "\"That man... he had a history of selling illegal drugs... but I was only buying... I...\""
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          32,
+          33,
+          36,
+          37,
+          39,
+          41,
+          43,
+          45,
+          49,
+          50,
+          51,
+          60
+        ],
+        "secrets": [
+          55,
+          56,
+          58
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Russell",
+      "description": "Feeling the tension growing, Winston quickly shifted subjects, “There was even a time when she accepted a drink from you during the flight, didn’t she?”",
+      "implicates": "Russell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Russell",
+      "description": "Zoe had revealed to a close friend about Russell's suspicious actions that looked a lot like drug smuggling.",
+      "implicates": "Russell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 28
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "The detective's keen eyes took note of the bottles, their familiarity stinging his brain.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Alice",
+      "description": "Essential oil, but what interested Winston was the similarity they shared in shape and size with another bottle, a bleach bottle he remembered Alice once accidentally swallowed from in her past- the incident which maybe even led her towards understanding the spiritual practices involving bleach ingestion.",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Alice",
+      "description": "\"You've got quite the collection of bottles here, Alice.\"",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Alice",
+      "description": "The same beverage, Winston noticed, that was in Alice's bag, suspiciously close to the bleach-shaped bottles.",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Detective Winston traced his finger along the cleaning supply shelves on the upper deck of Russell's boat, eyeing the bleach conspicuously nestled between a bucket and a scrub brush.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 2,
+      "text": "The boat bobbed upon the serene waves, while a plane passed overhead, reminding Winston of an earlier sighting.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "He remembered seeing Russell boarding that particular plane; a coincidence which became crucial as the case developed.",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "\"Russell,\" Winston began, involuntarily swaying a bit with the boat's movement, \"You use these for cleaning the vessel?\"",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "\"Sure do. Learned that during my ship cleanup training.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Bleach is requisite for keeping everything in shipshape,\" the sailor responded, stretching a calloused hand to pick up the vessel.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "\"However, I had a bit of an accident with it once, spilled it on my hands causing harsh chemical burns.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "Not pleasant, I can tell you.\"",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Russell's face hardened a bit as he set the bleach back in place, adding, somewhat awkwardly, \"But what can you do? Matter of training, innit? We all follow procedures.\"",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "\"Oh, that?\" Russell scratched his head, \"Nothing much to tell, I don't fly often, water is more my domain.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "But yeah, had to visit family, got a ticket for a coastal ride.\"",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"By coincidence, Zoe was also on that flight, wasn't she?\"",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "She was there, sat right beside me for the entirety of the trip.\"",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "I Received word that she's been contacting the police for quite some time, reporting offenses she's witnessed.”",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Russell responded nervously, \"Yeah, heard something similar...It made me uncomfortable, seeing how she started discussing her crime witnessings and all...",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Honestly, it felt as if she had seen right through me.”",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "He deduced it resulted from Zoe witnessing his wrongdoings and now disclosing these events to others, especially the police.",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Feeling the tension growing, Winston quickly shifted subjects, “There was even a time when she accepted a drink from you during the flight, didn’t she?”",
+      "about": "Russell",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Zoe had revealed to a close friend about Russell's suspicious actions that looked a lot like drug smuggling.",
+      "about": "Russell",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "As Winston walked away, he marveled at this young woman's knack for uncovering truths and wondered who’d believe that her penchant for justice would lead her down this turbulent path.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "There, in an almost eerie calm, sat Alice, the spiritual guru making her way to a retreat with Zoe.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Alice was once a flight attendant and used to her guide her companions while flying, as can be seen by the way she carefully selected seats together while booking tickets for herself and Zoe for this flight.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"Alice,\" Winston began, taking the empty seat next to the spiritual guru.",
+      "about": "Alice",
+      "kind": "alibi"
+    },
+    {
+      "id": 36,
+      "text": "\"I heard you and Zoe were traveling together for a spiritual retreat.",
+      "about": "Alice",
+      "kind": "alibi"
+    },
+    {
+      "id": 37,
+      "text": "And, I remember a gossip at the airport that you specifically saw to it that your seats were together?\"",
+      "about": "Alice",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "\"Yes, that's why we bought the tickets together.",
+      "about": "Alice",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "Being seated close to my companion helps.\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"And you were helping Zoe adjust with air travel like in your flight attendant days, right?\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "I just comfort her with my spiritual methods.\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "The detective's keen eyes took note of the bottles, their familiarity stinging his brain.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "Essential oil, but what interested Winston was the similarity they shared in shape and size with another bottle, a bleach bottle he remembered Alice once accidentally swallowed from in her past- the incident which maybe even led her towards understanding the spiritual practices involving bleach ingestion.",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "\"You've got quite the collection of bottles here, Alice.\"",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "She nodded hesitatingly, \"For my spiritual practices.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "I was even researching the effects of bleach for cleansing... even after that incident where I accidentally swallowed a sip and had to go to the hospital.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "It got me interested, you see.\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "The same beverage, Winston noticed, that was in Alice's bag, suspiciously close to the bleach-shaped bottles.",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 55,
+      "text": "Before Winston got up to leave, he asked casually, \"Was it you who had an exchange with an infamous drug dealer some time back?",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "I believe I saw you handing over some money.\"",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 58,
+      "text": "\"That man... he had a history of selling illegal drugs... but I was only buying... I...\"",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "The mystery wasn't solved, but the clues were there, and Winston turned away as he received a message on his phone.",
+      "about": "Alice",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

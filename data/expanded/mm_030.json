@@ -1,0 +1,436 @@
+{
+  "case_id": "mm_030",
+  "suspects_order": [
+    "Willard",
+    "Miles"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Sophie",
+  "weapon": "pistol",
+  "crime_scene": "wrestling ring",
+  "police_report": "In the ominous arena of a wrestling ring, Sophie's life was unexpected cut short by the deadly crack of a pistol; now it's up to grizzled Detective Winston to interrogate suspects Willard and Miles, unmasking the murderer among them. Sophie was found dead at the wrestling ring; the weapon was pistol.",
+  "suspects": [
+    {
+      "name": "Willard",
+      "role": "Willard",
+      "public_statement": "I was at the wrestling match that night. I had a front-row ticket and was there to support a friend. The court case, it was... tough on you, wasn't it?",
+      "alibi_claim": "I was watching the match from the front row the entire time. I didn't leave the venue until after the show was over.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston took another sip from his coffee cup as he shuffled through the files, his tired eyes narrowing on the name Willard, the initial suspect for the recent wrestling ring homicide.",
+        "Sophie's death had hit the community like a brick wall, and the press swarmed around it like flies.",
+        "Sophie, a champion wrestler, was shot in the ring while performing one of her signature moves.",
+        "The interviews had a common thread - Willard frequented the wrestling matches.",
+        "Dr. Willard's profile drew Winston's attention.",
+        "It was especially Willard’s second career—his military background—that caught Winston’s eye.",
+        "Winston had heard about Willard's long career in the army.",
+        "I usually go to watch the matches. I had a front-row ticket.\"",
+        "\"The court case, it was... tough on you, wasn't it?\" He asked."
+      ],
+      "secrets": [
+        "The chaos of that night was still reported in the tabloids, time seemed to have stopped, and the investigation was now up to him.",
+        "Sophie had falsely accused Willard of malpractice, however, she won the court case.",
+        "It was an incident that was the talk of the town.",
+        "The accusations, though false, were ratified by court, leaving Willard's career as a chiropractor on thin ice.",
+        "Spotting Willard's front-row wrestling event ticket in the collected evidence file, Winston knew he had been there right at the heart of the event.",
+        "It was well known that mandatory check-ins were required for attendees and part of Willard’s check-in document showed his presence at the entrance of the arena, confirming his presence at that fateful match.",
+        "His career as a chiropractor not only required him using protective tools like support belts and gloves, but also a familiarity with the human anatomy that would be advantageous in a wrestling match.",
+        "The firearm training he got there pulled him back to the murder.",
+        "Poring over reports again, Winston recalled that Willard carried a firearm for protection.",
+        "Meeting Willard at his office, Winston perched himself on the edge of the chiropractic table, looking at the protective gloves and belts hanging on the wall, it was evident that his chiropractic practice required these safety tools.",
+        "\"So, Willard, you were at the wrestling match the night Sophie was shot?\" Winston asked.",
+        "Winston stood up to leave, passing a quick glance over the firearms manual lying on the shelf, and pocketed his notepad."
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          38,
+          39,
+          47,
+          49,
+          51,
+          52,
+          62,
+          64
+        ],
+        "secrets": [
+          40,
+          41,
+          42,
+          43,
+          45,
+          46,
+          50,
+          53,
+          54,
+          57,
+          60,
+          66
+        ]
+      }
+    },
+    {
+      "name": "Miles",
+      "role": "Miles",
+      "public_statement": "I was at the dealership with Winston, just like everyone else. We were discussing the mileage issue, but then Winston got serious and started asking about the storage room. I was just there to check on something and I assure you, I had no part in anything that happened to Sophie.",
+      "alibi_claim": "I was in the dealership with Winston, going over the mileage issues. Then, Winston got serious and started asking about the storage room. I was just there to check on something and I had no involvement in anything that happened to Sophie.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Mr. Miles,\" Winston greeted in his stern tone, interrupting the technical talk about mileage.",
+        "\"Sorry, sir. I'm deep in a conversation,\" he said, not looking up from the customer.",
+        "\"I believe this is more important,\" Winston replied, flashing his badge.",
+        "Entering the secretive area that no other employee had set foot in, Miles seemed visibly unnerved, surrounded by nothing but stacks of tires and car parts.",
+        "\"Is there something wrong, detective?\" He asked, subtly glancing at the locked door behind him.",
+        "I understand you were both in the wrestling match.",
+        "Quite the tough opponent you had there.\" Winston began.",
+        "Miles cleared his throat, \"Well, we were more than just opponents in the ring.",
+        "We've had our issues politically too.\"",
+        "\"I see,\" Winston said calmly assessing the situation, \"It seems no one else knows what you do in this storage room Miles.\"",
+        "As he meandered through the dealership, Winston thought about what Miles had said and not said."
+      ],
+      "secrets": [
+        "His gaze settled on a particular man, who was rather keenly explaining the mileage of a specific model to a customer: Miles.",
+        "Miles made an excuse to the customer and led Winston toward the hidden storage room, away from the prying eyes of the staff and customers.",
+        "\"Sophie possessed evidence against you, she found out about money laundering carried out through this dealership, perhaps?\" Winston probed.",
+        "Miles shifted uncomfortably; his complexion changed and he cast his eyes down nervously.",
+        "Winston sternly replied, \"Sophie planned to reveal these illegal acts. You knew it, didn’t you?",
+        "She was about to expose your whole operation.”",
+        "Deciding to change gears a bit, Winston asked, \"Say, Miles, you sponsor anyone in Sophie's campaign?\"",
+        "Revealed Miles with a mischievous grin, sensing no immediate danger.",
+        "\"Ah, hedging your bets, are we?\" Winston concluded.",
+        "Miles for his time, and walked out of the concealed storage room, leaving Miles behind in the stuffy room of tires and car parts."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          7,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          23,
+          34
+        ],
+        "secrets": [
+          4,
+          8,
+          17,
+          18,
+          20,
+          21,
+          27,
+          29,
+          30,
+          33
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Willard",
+      "description": "Winston had found the receipts and tickets for each event annotated in Willard's handwriting; it was an unquestionable fact.",
+      "implicates": "Willard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Willard",
+      "description": "The firearm was engraved into the case's backbone, another undeniable fact that Winston had to grapple with.",
+      "implicates": "Willard",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    }
+  ],
+  "case_notes": [
+    "“Well, it's my dealership, my storage."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 4,
+      "text": "His gaze settled on a particular man, who was rather keenly explaining the mileage of a specific model to a customer: Miles.",
+      "about": "Miles",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "\"Mr. Miles,\" Winston greeted in his stern tone, interrupting the technical talk about mileage.",
+      "about": "Miles",
+      "kind": "alibi"
+    },
+    {
+      "id": 6,
+      "text": "\"Sorry, sir. I'm deep in a conversation,\" he said, not looking up from the customer.",
+      "about": "Miles",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "\"I believe this is more important,\" Winston replied, flashing his badge.",
+      "about": "Miles",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "Miles made an excuse to the customer and led Winston toward the hidden storage room, away from the prying eyes of the staff and customers.",
+      "about": "Miles",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Entering the secretive area that no other employee had set foot in, Miles seemed visibly unnerved, surrounded by nothing but stacks of tires and car parts.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"Is there something wrong, detective?\" He asked, subtly glancing at the locked door behind him.",
+      "about": "Miles",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "I understand you were both in the wrestling match.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Quite the tough opponent you had there.\" Winston began.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Miles cleared his throat, \"Well, we were more than just opponents in the ring.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "We've had our issues politically too.\"",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"Sophie possessed evidence against you, she found out about money laundering carried out through this dealership, perhaps?\" Winston probed.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "Miles shifted uncomfortably; his complexion changed and he cast his eyes down nervously.",
+      "about": "Miles",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "Winston sternly replied, \"Sophie planned to reveal these illegal acts. You knew it, didn’t you?",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "She was about to expose your whole operation.”",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "\"I see,\" Winston said calmly assessing the situation, \"It seems no one else knows what you do in this storage room Miles.\"",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "“Well, it's my dealership, my storage.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Deciding to change gears a bit, Winston asked, \"Say, Miles, you sponsor anyone in Sophie's campaign?\"",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "\"Actually I do, I have been secretly financing a competing candidate in Sophie's campaign.\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Revealed Miles with a mischievous grin, sensing no immediate danger.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "\"Ah, hedging your bets, are we?\" Winston concluded.",
+      "about": "Miles",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Miles for his time, and walked out of the concealed storage room, leaving Miles behind in the stuffy room of tires and car parts.",
+      "about": "Miles",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "As he meandered through the dealership, Winston thought about what Miles had said and not said.",
+      "about": "Miles",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Winston took another sip from his coffee cup as he shuffled through the files, his tired eyes narrowing on the name Willard, the initial suspect for the recent wrestling ring homicide.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Sophie's death had hit the community like a brick wall, and the press swarmed around it like flies.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Sophie, a champion wrestler, was shot in the ring while performing one of her signature moves.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "The chaos of that night was still reported in the tabloids, time seemed to have stopped, and the investigation was now up to him.",
+      "about": "Willard",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Sophie had falsely accused Willard of malpractice, however, she won the court case.",
+      "about": "Willard",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "It was an incident that was the talk of the town.",
+      "about": "Willard",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "The accusations, though false, were ratified by court, leaving Willard's career as a chiropractor on thin ice.",
+      "about": "Willard",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Spotting Willard's front-row wrestling event ticket in the collected evidence file, Winston knew he had been there right at the heart of the event.",
+      "about": "Willard",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "It was well known that mandatory check-ins were required for attendees and part of Willard’s check-in document showed his presence at the entrance of the arena, confirming his presence at that fateful match.",
+      "about": "Willard",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "The interviews had a common thread - Willard frequented the wrestling matches.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Winston had found the receipts and tickets for each event annotated in Willard's handwriting; it was an unquestionable fact.",
+      "about": "Willard",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Dr. Willard's profile drew Winston's attention.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "His career as a chiropractor not only required him using protective tools like support belts and gloves, but also a familiarity with the human anatomy that would be advantageous in a wrestling match.",
+      "about": "Willard",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "It was especially Willard’s second career—his military background—that caught Winston’s eye.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Winston had heard about Willard's long career in the army.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "The firearm training he got there pulled him back to the murder.",
+      "about": "Willard",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "Poring over reports again, Winston recalled that Willard carried a firearm for protection.",
+      "about": "Willard",
+      "kind": "means"
+    },
+    {
+      "id": 55,
+      "text": "The firearm was engraved into the case's backbone, another undeniable fact that Winston had to grapple with.",
+      "about": "Willard",
+      "kind": "evidence"
+    },
+    {
+      "id": 57,
+      "text": "Meeting Willard at his office, Winston perched himself on the edge of the chiropractic table, looking at the protective gloves and belts hanging on the wall, it was evident that his chiropractic practice required these safety tools.",
+      "about": "Willard",
+      "kind": "means"
+    },
+    {
+      "id": 60,
+      "text": "\"So, Willard, you were at the wrestling match the night Sophie was shot?\" Winston asked.",
+      "about": "Willard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 62,
+      "text": "I usually go to watch the matches. I had a front-row ticket.\"",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 64,
+      "text": "\"The court case, it was... tough on you, wasn't it?\" He asked.",
+      "about": "Willard",
+      "kind": "background"
+    },
+    {
+      "id": 66,
+      "text": "Winston stood up to leave, passing a quick glance over the firearms manual lying on the shelf, and pocketed his notepad.",
+      "about": "Willard",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

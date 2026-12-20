@@ -1,0 +1,403 @@
+{
+  "case_id": "mm_004",
+  "suspects_order": [
+    "Amelia",
+    "Emma"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Daniel",
+  "weapon": "syringe",
+  "crime_scene": "city zoo",
+  "police_report": "In the quiet chaos of the city zoo, Detective Winston finds himself investigating an unusual murder, where Daniel, a zookeeper, was fatally injected by a syringe, with only two suspects in sight: Amelia, the grieving widow, and Emma, the secretive co-worker. Daniel was found dead at the city zoo; the weapon was syringe.",
+  "suspects": [
+    {
+      "name": "Amelia",
+      "role": "Amelia",
+      "public_statement": "Good afternoon, detective. Yes, Daniel was at my bar the night before he was found dead. I use them for some cocktails.",
+      "alibi_claim": "I was at the zoo setting up for a special event early that morning, working on the custom bar I've been using for special occasions.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Daniel had been at Amelia's bar the night before he was found dead.",
+        "Within a corner, separated by the clinking of glasses and the cacophony of laughter, Amelia had noticed Daniel with a friend, showcasing some old pictures on his phone, laughing and boasting about their origin.",
+        "The bartender was a liked figure, as far as Winston had heard from various patrons.",
+        "Her past wasn't a secret per se... it was just unnecessary information for a bartender to share.",
+        "He found himself walking towards the custom bar Amelia had set up early that morning at the zoo.",
+        "Wanting to question her about Daniel's boasting the night before, it served as her temporary workstation for special events.",
+        "Briefly taken aback, Amelia responded. \"I use them for some cocktails."
+      ],
+      "secrets": [
+        "Amongst these, were humiliating photos he had discovered of Amelia from college.",
+        "The surprise jolt she felt when she saw her own face from the past peering back at her.",
+        "She was known for her flawless reputation, partnered with her proficiency in handling syringes - a necessary detail given her innovative drink creations.",
+        "A murder weapon that, undoubtedly, connected to Amelia.",
+        "They had been laughing, Daniel proudly showing off old, humiliating college photos he had found of Amelia.",
+        "There was no one else present there.",
+        "\"And last night, Daniel visited your usual spot, didn't he?\" Winston continued.",
+        "\"One last question,\" Winston said. \"How well're you acquainted with syringes, Amelia?\""
+      ],
+      "refs": {
+        "knowledge": [
+          25,
+          26,
+          29,
+          36,
+          37,
+          38,
+          50
+        ],
+        "secrets": [
+          27,
+          28,
+          30,
+          33,
+          35,
+          40,
+          45,
+          49
+        ]
+      }
+    },
+    {
+      "name": "Emma",
+      "role": "Emma",
+      "public_statement": "I'm here to support Daniel's family and clear my name. I was at the zoo with Daniel that day, organizing his visit as part of his care plan. I introduced myself to everyone there and made sure to get their names. I was just trying to make his stay a bit more enjoyable.",
+      "alibi_claim": "I was at the zoo with Daniel from 10 AM to 3 PM. I can confirm this with the zoo staff and the security footage.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Emma, a nurse, introduced herself as the sister of the victim, Daniel.",
+        "To those present-- mainly strangers, she was a new face.",
+        "Interestingly enough, she made sure to gracefully ask everyone their names.",
+        "Among the crowd were Daniel's family, whom she met for the first time that day, despite his prolonged treatment at the hospital.",
+        "This was an unusual circumstance Winston noted down.",
+        "\"Emma was in charge of Daniel's care,\" Hannah, an admin worker at the hospital, provided when Winston sought better understanding of Emma's relationship to the victim.",
+        "As she spoke, Winston noted down in his leather-bound notebook that Emma was responsible for Daniel's daily schedule due to her duties.",
+        "She's the one who organized that zoo trip for Daniel. His upbeat demeanor that day...",
+        "He was having such a good time away from the hospital.\"",
+        "As Winston visited Emma's residence, her life as a nurse was exhibited by the random nursing memorabilia discarded around the apartment; badges, maps of the hospital wards, even Daniel's daily schedule calendar.",
+        "Emma's career in medicine wasn't surprising, given her fascination with the field.",
+        "While her chosen path was understandable, it did make this case more convoluted than the usual ones Winston had come across."
+      ],
+      "secrets": [
+        "Human tears could be telling. Winston, having seen more than his fair share of grieving families and friends, noticed that Emma's display during Daniel's funeral was peculiar.",
+        "Hers were the only eyes that were excessively wet, her crying far more pronounced than anyone else present.",
+        "It intrigued him that despite this overwhelming show of emotion, nobody from the grieving family seemed to recognize her.",
+        "She was a nurse at the hospital where Daniel was a patient, giving her unrestricted access to his room among others.",
+        "As things were unfolding, Emma seemed like she could be a guardian angel... or perhaps a devil in disguise.",
+        "Early afternoon, he thought to himself. That was when Daniel arrived."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          11,
+          13,
+          14,
+          16,
+          17,
+          19
+        ],
+        "secrets": [
+          7,
+          8,
+          9,
+          18,
+          20,
+          24
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Emma",
+      "description": "Hannah then identified Emma from a picture Winston slid across the table. \"That's her.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Emma",
+      "description": "Hannah pausing to reflect brought further solemnity to the memory of that day when Daniel's body, and a syringe from their hospital, was found at the zoo.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Emma",
+      "description": "Winston pored over the crime scene photos spread haphazardly across his desk.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Emma",
+      "description": "Daniel's body had been found at the zoo, his bright red hat found lodged in a tree by the monkey enclosure caught his eye.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Apparently, Daniel had been killed by a lethal injection, distributed so expertly that there was only one syringe mark on his body.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    }
+  ],
+  "case_notes": [
+    "Then he remembered Daniel's friend mentioning a conversation at the bar... a piecing together of the puzzle."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Emma, a nurse, introduced herself as the sister of the victim, Daniel.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "To those present-- mainly strangers, she was a new face.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Interestingly enough, she made sure to gracefully ask everyone their names.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Among the crowd were Daniel's family, whom she met for the first time that day, despite his prolonged treatment at the hospital.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "This was an unusual circumstance Winston noted down.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Human tears could be telling. Winston, having seen more than his fair share of grieving families and friends, noticed that Emma's display during Daniel's funeral was peculiar.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "Hers were the only eyes that were excessively wet, her crying far more pronounced than anyone else present.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "It intrigued him that despite this overwhelming show of emotion, nobody from the grieving family seemed to recognize her.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "\"Emma was in charge of Daniel's care,\" Hannah, an admin worker at the hospital, provided when Winston sought better understanding of Emma's relationship to the victim.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "As she spoke, Winston noted down in his leather-bound notebook that Emma was responsible for Daniel's daily schedule due to her duties.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Hannah then identified Emma from a picture Winston slid across the table. \"That's her.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "She's the one who organized that zoo trip for Daniel. His upbeat demeanor that day...",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "He was having such a good time away from the hospital.\"",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Hannah pausing to reflect brought further solemnity to the memory of that day when Daniel's body, and a syringe from their hospital, was found at the zoo.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "As Winston visited Emma's residence, her life as a nurse was exhibited by the random nursing memorabilia discarded around the apartment; badges, maps of the hospital wards, even Daniel's daily schedule calendar.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Emma's career in medicine wasn't surprising, given her fascination with the field.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "She was a nurse at the hospital where Daniel was a patient, giving her unrestricted access to his room among others.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "While her chosen path was understandable, it did make this case more convoluted than the usual ones Winston had come across.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "As things were unfolding, Emma seemed like she could be a guardian angel... or perhaps a devil in disguise.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Winston pored over the crime scene photos spread haphazardly across his desk.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "Daniel's body had been found at the zoo, his bright red hat found lodged in a tree by the monkey enclosure caught his eye.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "Early afternoon, he thought to himself. That was when Daniel arrived.",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 25,
+      "text": "Daniel had been at Amelia's bar the night before he was found dead.",
+      "about": "Amelia",
+      "kind": "alibi"
+    },
+    {
+      "id": 26,
+      "text": "Within a corner, separated by the clinking of glasses and the cacophony of laughter, Amelia had noticed Daniel with a friend, showcasing some old pictures on his phone, laughing and boasting about their origin.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Amongst these, were humiliating photos he had discovered of Amelia from college.",
+      "about": "Amelia",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "The surprise jolt she felt when she saw her own face from the past peering back at her.",
+      "about": "Amelia",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "The bartender was a liked figure, as far as Winston had heard from various patrons.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "She was known for her flawless reputation, partnered with her proficiency in handling syringes - a necessary detail given her innovative drink creations.",
+      "about": "Amelia",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "Apparently, Daniel had been killed by a lethal injection, distributed so expertly that there was only one syringe mark on his body.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "A murder weapon that, undoubtedly, connected to Amelia.",
+      "about": "Amelia",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Then he remembered Daniel's friend mentioning a conversation at the bar... a piecing together of the puzzle.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "They had been laughing, Daniel proudly showing off old, humiliating college photos he had found of Amelia.",
+      "about": "Amelia",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "Her past wasn't a secret per se... it was just unnecessary information for a bartender to share.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "He found himself walking towards the custom bar Amelia had set up early that morning at the zoo.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Wanting to question her about Daniel's boasting the night before, it served as her temporary workstation for special events.",
+      "about": "Amelia",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "There was no one else present there.",
+      "about": "Amelia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "\"And last night, Daniel visited your usual spot, didn't he?\" Winston continued.",
+      "about": "Amelia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "\"One last question,\" Winston said. \"How well're you acquainted with syringes, Amelia?\"",
+      "about": "Amelia",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "Briefly taken aback, Amelia responded. \"I use them for some cocktails.",
+      "about": "Amelia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

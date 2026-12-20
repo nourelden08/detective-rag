@@ -1,0 +1,376 @@
+{
+  "case_id": "mm_227",
+  "suspects_order": [
+    "Peyton",
+    "Isolde"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "sai",
+  "crime_scene": "city mall",
+  "police_report": "In the bustling mayhem of the city mall, a man falls fatally to the seldom-seen weapon of a sai; it's up to the cunning and relentless Detective Winston to interrogate his only leads, Peyton and Isolde.",
+  "suspects": [
+    {
+      "name": "Peyton",
+      "role": "Peyton",
+      "public_statement": "Yeah, I've been swamped with the daytime shifts, Uncle Winston. Just trying to keep up with everything.",
+      "alibi_claim": "I was at the Green Meadows Mall all day. I always go there to shop and support local businesses. I was there from noon until the mall closed.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Guy had been killed in a shopping mall, one particularly familiar to Winston's niece Peyton.",
+        "Peyton was always there, in fact, she adored shopping.",
+        "\"So, Peyton,\" Winston started, settling comfortably in the chair offered to him, \"You been busy with work?\"",
+        "Peyton nodded, \"Yeah, just been swamped with the daytime shifts, Uncle Winston.",
+        "It's why I have hardly any time for myself.\"",
+        "\"That's rough,\" Winston empathized, \"Doesn't leave you much time for your martial arts class.\"",
+        "Immediately, Peyton's posture straightened up and she looked offended."
+      ],
+      "secrets": [
+        "The unusual detail was that Guy's murder had taken place during the night.",
+        "With a sigh, Winston pushed this aside for a moment and decided to pay Peyton a visit.",
+        "Upon reaching Peyton's apartment, Winston immediately noticed some sports equipment scattered haphazardly around the place.",
+        "They were shiny and spoke of a fine collection.",
+        "To his surprise, it was a collection of weapons.",
+        "Among them, a pair of sais immediately grasped his attention.",
+        "\"Your instructor was touting your sai-handling skills the other day.\"",
+        "Unavoidable, Winston had to ask, \"Peyton, where did you get those injuries from?\"",
+        "After a few minutes of casual chatter, Winston gave his niece a pat on her arm and excused himself from her apartment, another piece of the puzzle falling into place."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          3,
+          14,
+          15,
+          16,
+          17,
+          24
+        ],
+        "secrets": [
+          4,
+          5,
+          6,
+          10,
+          11,
+          12,
+          20,
+          23,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Isolde",
+      "role": "Isolde",
+      "public_statement": "Yes, Guy was here having a drink, and I was on shift that day. I can confirm he was my regular customer, and we had a friendly relationship. I was busy at the counter, polishing glasses and managing the bar as usual. The night was quiet, and I was the only one who witnessed him leaving.",
+      "alibi_claim": "I was working at the bar counter the entire evening, managing the drinks and ensuring everything ran smoothly. I was focused on my duties and did not leave the premises.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He turned his gaze back to Isolde, the bar's proprietor, who was polishing a glass nonchalantly behind the counter.",
+        "As she spoke, Winston noticed her biceps strain and flex in a well-practiced rhythm, reminding him of her high-ranking position at her martial arts school.",
+        "The night had grown dark, and the bar louder, but Isolde was still there working at the counter, her unfazed expression contradicting the brewing animosity."
+      ],
+      "secrets": [
+        "\"Isolde,\" Winston drawled, \"I understand Guy was at your bar the day of his unfortunate incident.\"",
+        "Trophies for accomplished martial artists, including several for the proficient use of sai, adorned a high shelf, a testament to Isolde's formidable skills.",
+        "Her racially charged statements towards Guy in the past were notorious, often a mainstay in her bar speeches.",
+        "Uncomfortably, he remembered it was this bar that the complaint had been filed against.",
+        "Winston's gaze then moved to the sign above the bar door, 'No (Guy's ethnicity) Allowed', the same bigoted policy Isolde often repeated in her speeches.",
+        "As Winston inspected the items behind the counter, he noticed a vacant space, where a sai from Isolde's collection should have been.",
+        "On Winston's list of places to visit was the town's martial arts school, run by none other than Isolde herself.",
+        "Speaking to one of the students at Isolde's school, he confirmed that she was a high-ranking instructor, who had been seen many times practicing with a sai.",
+        "He confirmed Guy had felt upset by the racial slurs thrown at him by Isolde."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          34,
+          51
+        ],
+        "secrets": [
+          32,
+          35,
+          37,
+          40,
+          42,
+          43,
+          46,
+          47,
+          49
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston filed through his store of details related to the scene of the murder.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Peyton",
+      "description": "Winston noticed a pile of items displayed neatly in the apartment.",
+      "implicates": "Peyton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Isolde",
+      "description": "Isolde didn't skip a beat responded, \"Yes, Guy was here having a drink, and I was on shift that day,\" confirming not only Guy's presence that fateful day, but also her being on duty at the time of Guy's murder.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Isolde",
+      "description": "They were so intense that Guy had felt compelled to file a police report a week prior.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Isolde",
+      "description": "As the conversations in the bar continued, Winston caught snippets of racial slurs punctuating the noisy background, recalling the complaint report from local police that Guy had filed just a week before his death.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Isolde",
+      "description": "The forensic team confirmed that this sai had unique, identifiable characteristics which matched the weapon used in Guy’s murder, indicating that this was the sai that took his life.",
+      "implicates": "Isolde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Winston filed through his store of details related to the scene of the murder.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Guy had been killed in a shopping mall, one particularly familiar to Winston's niece Peyton.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Peyton was always there, in fact, she adored shopping.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The unusual detail was that Guy's murder had taken place during the night.",
+      "about": "Peyton",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "With a sigh, Winston pushed this aside for a moment and decided to pay Peyton a visit.",
+      "about": "Peyton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Upon reaching Peyton's apartment, Winston immediately noticed some sports equipment scattered haphazardly around the place.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston noticed a pile of items displayed neatly in the apartment.",
+      "about": "Peyton",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "They were shiny and spoke of a fine collection.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "To his surprise, it was a collection of weapons.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Among them, a pair of sais immediately grasped his attention.",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "\"So, Peyton,\" Winston started, settling comfortably in the chair offered to him, \"You been busy with work?\"",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Peyton nodded, \"Yeah, just been swamped with the daytime shifts, Uncle Winston.",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "It's why I have hardly any time for myself.\"",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"That's rough,\" Winston empathized, \"Doesn't leave you much time for your martial arts class.\"",
+      "about": "Peyton",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"Your instructor was touting your sai-handling skills the other day.\"",
+      "about": "Peyton",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "Unavoidable, Winston had to ask, \"Peyton, where did you get those injuries from?\"",
+      "about": "Peyton",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "Immediately, Peyton's posture straightened up and she looked offended.",
+      "about": "Peyton",
+      "kind": "alibi"
+    },
+    {
+      "id": 28,
+      "text": "After a few minutes of casual chatter, Winston gave his niece a pat on her arm and excused himself from her apartment, another piece of the puzzle falling into place.",
+      "about": "Peyton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "He turned his gaze back to Isolde, the bar's proprietor, who was polishing a glass nonchalantly behind the counter.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"Isolde,\" Winston drawled, \"I understand Guy was at your bar the day of his unfortunate incident.\"",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Isolde didn't skip a beat responded, \"Yes, Guy was here having a drink, and I was on shift that day,\" confirming not only Guy's presence that fateful day, but also her being on duty at the time of Guy's murder.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "As she spoke, Winston noticed her biceps strain and flex in a well-practiced rhythm, reminding him of her high-ranking position at her martial arts school.",
+      "about": "Isolde",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Trophies for accomplished martial artists, including several for the proficient use of sai, adorned a high shelf, a testament to Isolde's formidable skills.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Her racially charged statements towards Guy in the past were notorious, often a mainstay in her bar speeches.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "They were so intense that Guy had felt compelled to file a police report a week prior.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "As the conversations in the bar continued, Winston caught snippets of racial slurs punctuating the noisy background, recalling the complaint report from local police that Guy had filed just a week before his death.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "Uncomfortably, he remembered it was this bar that the complaint had been filed against.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Winston's gaze then moved to the sign above the bar door, 'No (Guy's ethnicity) Allowed', the same bigoted policy Isolde often repeated in her speeches.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "As Winston inspected the items behind the counter, he noticed a vacant space, where a sai from Isolde's collection should have been.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "The forensic team confirmed that this sai had unique, identifiable characteristics which matched the weapon used in Guy’s murder, indicating that this was the sai that took his life.",
+      "about": "Isolde",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "On Winston's list of places to visit was the town's martial arts school, run by none other than Isolde herself.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "Speaking to one of the students at Isolde's school, he confirmed that she was a high-ranking instructor, who had been seen many times practicing with a sai.",
+      "about": "Isolde",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Before leaving the bar, he got a chance to speak to one of Guy’s closest acquaintances, who looked visibly distressed at the sound of Guy’s name.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "He confirmed Guy had felt upset by the racial slurs thrown at him by Isolde.",
+      "about": "Isolde",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "The night had grown dark, and the bar louder, but Isolde was still there working at the counter, her unfazed expression contradicting the brewing animosity.",
+      "about": "Isolde",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,323 @@
+{
+  "case_id": "mm_119",
+  "suspects_order": [
+    "Salvador",
+    "Wade"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Hugo",
+  "weapon": "unknown",
+  "crime_scene": "campground",
+  "police_report": "When the grisly sight of Hugo's lifeless body, axed to death at a campground, meets Detective Winston's eyes, he finds himself entangled in an unnerving hunt for the truth between two suspects - Salvador and Wade.",
+  "suspects": [
+    {
+      "name": "Salvador",
+      "role": "Salvador",
+      "public_statement": "I've always been dedicated to my job as a driving instructor, but the full moon nights were just too challenging for me and my students. I never wanted anyone to get hurt, so I always rescheduled those classes.",
+      "alibi_claim": "On the night of Hugo's disappearance, I was at home chopping wood, just like I do every evening, to prepare for the next day. My neighbor, Marie, can confirm that I was there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Salvador was unlike most of Winston's prior persons of interest, in part due to his unique claim that he suffered from a rare medical condition which reacted adversely with moonlight.",
+        "While it sounded outlandish to Winston, he did find it odd that Salvador never scheduled any of his driving classes on full moon nights.",
+        "As a driving instructor, it seemed more than a little odd to Winston that Salvador dedicated so much time to wood chopping.",
+        "But Salvador was versatile that way; jumping from being a driving teacher by the day to a lumberjack by evening, all the while feeding a drug addiction that had been spiraling out of control.",
+        "Hugo, Winston recalled from earlier investigations, had been Salvador's drug supplier.",
+        "\"Salvador is really good at what he does,\" she declared.",
+        "\"It just that students complain about not being able to schedule classes during full moon nights and he always deflects questions about it.\""
+      ],
+      "secrets": [
+        "His mind was stuck on Salvador, his primary person of interest.",
+        "\"Lot of freshly chopped wood,\" Winston mused out loud, glancing at a photograph taken of Salvador's backyard, a handaxe casually leaning against the house.",
+        "He had mentioned to more than one associate that he was thinking about cutting Salvador off, tired of the mounting debt that Salvador was accumulating.",
+        "One of those axes could easily be the murder weapon."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          32,
+          35,
+          36,
+          37,
+          42,
+          43
+        ],
+        "secrets": [
+          30,
+          34,
+          38,
+          46
+        ]
+      }
+    },
+    {
+      "name": "Wade",
+      "role": "Wade",
+      "public_statement": "I was out on a routine training climb in the mountains when this happened. I had no reason to be near the campground that night, and I haven't seen Hugo in years.",
+      "alibi_claim": "I was on a solo climb in the northern part of the mountain range, about 10 miles from the campground, when the incident allegedly took place.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As the figure came closer, the face of Wade, a seasoned mountain climber, surfaced.",
+        "Winston had encountered Wade during his previous investigations when he was seen climbing mountains numerous times.",
+        "He always found the man alert, his axe ready and maintained an aura of determined conviction around him.",
+        "As the conversation shifted, Winston subtly inquired about Wade’s sister.",
+        "It was quite apparent from her pale face after each encounter with Hugo.",
+        "Wade was made aware of this predatory stalking by his sister herself.",
+        "\"Wade, did you and your sister camp here recently?\"",
+        "Hugo was present there too, a fact that Winston verified in the campground log."
+      ],
+      "secrets": [
+        "\"Yeah, they do,\" Wade responded, tapping the handle of his axe.",
+        "Winston recalled noticing how commanding the axes looked, how Wade always insisted on carrying them on his adventures, whether it was a nearby cliff or a daunting mountain range.",
+        "The axes served an instrumental role in climbing, but there was a hidden threat about them.",
+        "It was common knowledge in the campground circles that Hugo had a lecherous eye for her.",
+        "The previous day, Hugo was seen lurking ominously near Wade’s sister, arousing fear in her.",
+        "Wade nodded affirmatively, a slight twitch in his eye was visible as he rubbed his hand over the polished surface of his axe.",
+        "He mentioned they were at the campground on the day of the ghastly murder.",
+        "As Winston walked away, he turned back for one final look, noticing the tent Wade pointed at; it was a confirmation that they had been camping in the same vicinity as Hugo when the dreadful event transpired."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          7,
+          13,
+          16,
+          17,
+          18,
+          22
+        ],
+        "secrets": [
+          10,
+          11,
+          12,
+          14,
+          15,
+          20,
+          21,
+          24
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Wade",
+      "description": "Winston ran his fingers over the cold side of his coffee mug, his eyes unfocused, drifting towards the crime scene photos splayed across his desk.",
+      "implicates": "Wade",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Wade",
+      "description": "Hugo's lifeless body was sprawled in a campground, an axe driven into his chest.",
+      "implicates": "Wade",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 28
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Salvador",
+      "description": "The mention of Salvador's moonlight 'allergy' triggered Winston's memory of a piece of evidence in Salvador's house - a unique collection of handaxes.",
+      "implicates": "Salvador",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 4,
+      "text": "He walked over to the climbing area, his eyes locked on the silhouette of a singular climber.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "As the figure came closer, the face of Wade, a seasoned mountain climber, surfaced.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Winston had encountered Wade during his previous investigations when he was seen climbing mountains numerous times.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "He always found the man alert, his axe ready and maintained an aura of determined conviction around him.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"Yeah, they do,\" Wade responded, tapping the handle of his axe.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Winston recalled noticing how commanding the axes looked, how Wade always insisted on carrying them on his adventures, whether it was a nearby cliff or a daunting mountain range.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "The axes served an instrumental role in climbing, but there was a hidden threat about them.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "As the conversation shifted, Winston subtly inquired about Wade’s sister.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "It was common knowledge in the campground circles that Hugo had a lecherous eye for her.",
+      "about": "Wade",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "The previous day, Hugo was seen lurking ominously near Wade’s sister, arousing fear in her.",
+      "about": "Wade",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "It was quite apparent from her pale face after each encounter with Hugo.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Wade was made aware of this predatory stalking by his sister herself.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"Wade, did you and your sister camp here recently?\"",
+      "about": "Wade",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "Wade nodded affirmatively, a slight twitch in his eye was visible as he rubbed his hand over the polished surface of his axe.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "He mentioned they were at the campground on the day of the ghastly murder.",
+      "about": "Wade",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "Hugo was present there too, a fact that Winston verified in the campground log.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "As Winston walked away, he turned back for one final look, noticing the tent Wade pointed at; it was a confirmation that they had been camping in the same vicinity as Hugo when the dreadful event transpired.",
+      "about": "Wade",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "Winston ran his fingers over the cold side of his coffee mug, his eyes unfocused, drifting towards the crime scene photos splayed across his desk.",
+      "about": "Wade",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Hugo's lifeless body was sprawled in a campground, an axe driven into his chest.",
+      "about": "Wade",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "His mind was stuck on Salvador, his primary person of interest.",
+      "about": "Salvador",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Salvador was unlike most of Winston's prior persons of interest, in part due to his unique claim that he suffered from a rare medical condition which reacted adversely with moonlight.",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "While it sounded outlandish to Winston, he did find it odd that Salvador never scheduled any of his driving classes on full moon nights.",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"Lot of freshly chopped wood,\" Winston mused out loud, glancing at a photograph taken of Salvador's backyard, a handaxe casually leaning against the house.",
+      "about": "Salvador",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "As a driving instructor, it seemed more than a little odd to Winston that Salvador dedicated so much time to wood chopping.",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "But Salvador was versatile that way; jumping from being a driving teacher by the day to a lumberjack by evening, all the while feeding a drug addiction that had been spiraling out of control.",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Hugo, Winston recalled from earlier investigations, had been Salvador's drug supplier.",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "He had mentioned to more than one associate that he was thinking about cutting Salvador off, tired of the mounting debt that Salvador was accumulating.",
+      "about": "Salvador",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"Salvador is really good at what he does,\" she declared.",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"It just that students complain about not being able to schedule classes during full moon nights and he always deflects questions about it.\"",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "The mention of Salvador's moonlight 'allergy' triggered Winston's memory of a piece of evidence in Salvador's house - a unique collection of handaxes.",
+      "about": "Salvador",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "One of those axes could easily be the murder weapon.",
+      "about": "Salvador",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

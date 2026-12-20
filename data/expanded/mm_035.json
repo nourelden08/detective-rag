@@ -1,0 +1,467 @@
+{
+  "case_id": "mm_035",
+  "suspects_order": [
+    "Paige",
+    "Alicia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Iris",
+  "weapon": "stun gun",
+  "crime_scene": "lonely parked car",
+  "police_report": "In the chilling aftermath of Iris' untimely death by a stun gun in a lonely parked car, seasoned detective Winston finds himself waist-deep in a web of intrigue involving two prime suspects, Paige and Alicia. Iris was found dead at the lonely parked car; the weapon was stun gun.",
+  "suspects": [
+    {
+      "name": "Paige",
+      "role": "Paige",
+      "public_statement": "I found something weird, but it's not what you think.",
+      "alibi_claim": "I was in the glass cabin meeting with Iris the night she died. A coworker saw us both.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He looked over to Iris's company accounts and noticed a fall in profits that had been happening over some time.",
+        "As Winston dig deeper into the case, he found that Paige, as Iris's direct subordinate, would be the next in line for company leadership.",
+        "He couldn't help but notice she was surrounded by a collection of pens from various meets, a quirk that was both peculiar and endearing.",
+        "Diving into their conversation, Paige admitted that Iris was a dedicated boss, refusing to cut staff numbers and that she kept investing in unsuccessful projects, much to the chagrin of others.",
+        "Paige admitted to knowing about the company's deteriorating health, given Iris's stubborn management methods, yet, she seemed thoroughly sad about her boss's demise.",
+        "A coworker who was pulling out of the lot told Winston about seeing Iris the night she died.",
+        "\"Saw her going into that meeting with Paige; she looked real tense, \" the coworker indicated a glass cabin that evidently served as the meeting room."
+      ],
+      "secrets": [
+        "The emails between Iris and Paige showed a scheduled meeting for the day of the murder.",
+        "\"Is there anyone from Iris's family that could take over the company?\" he asked his  young assistant who was pouring over police reports in the corner.",
+        "Questioning her could give him some more perspective.",
+        "He found her sitting in her office, fiddling with a set of keys.",
+        "\"Do you have a key to Iris's car by any chance?\""
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          6,
+          9,
+          14,
+          15,
+          20,
+          21
+        ],
+        "secrets": [
+          2,
+          4,
+          7,
+          8,
+          23
+        ]
+      }
+    },
+    {
+      "name": "Alicia",
+      "role": "Alicia",
+      "public_statement": "I can confirm that I was at the Grand Blossom Wedding Estate all day, helping with the final preparations for the event. I was in the transportation department, ensuring everything was in order for the big day.",
+      "alibi_claim": "I was last seen at the venue around 6 PM, assisting with the setup for the evening's activities.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "In front of him, there was a landscape photo featuring Alicia in action, surrounded by a sea of flower crowns and women in long dresses.",
+        "She was a wedding planner, overseeing all the details, including the transportation.",
+        "It confirmed what he was told, she did work in such a shop part-time.",
+        "It was Alicia’s job to ensure the car was used appropriately during the grand event.",
+        "It certainly was a grand event, and it was a big payday for Alicia’s business.",
+        "He knew Alicia had studied electrical engineering during her college years.",
+        "She would definitely know how to use it.",
+        "It contained background info on Alicia's financials. A different kind of record...",
+        "Alicia had been borrowing heavily, and mostly not from banks.",
+        "Nontraditional lenders... not an ideal situation to be in.",
+        "There was more to uncover, and Alicia just happened to be at the center of it. Time would reveal the truth."
+      ],
+      "secrets": [
+        "He made his way to Alicia’s apartment.",
+        "The last time they'd been seen together, was leaving the wedding rehearsal.",
+        "The same evening when the incident happened."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          33,
+          35,
+          36,
+          46,
+          47,
+          49,
+          50,
+          51,
+          58
+        ],
+        "secrets": [
+          41,
+          55,
+          56
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Paige",
+      "description": "However, his keen eye was caught by a hair tie that was nestled amongst the pens.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Paige",
+      "description": "\"I found something weird,\" she said, showing Winston something that looked like a keyhole behind a movable panel in Paige’s desk... a stark contrast to the otherwise meticulous space around them.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Paige",
+      "description": "Walking around the company's parking lot, he noticed Iris's car often in the frame of the CCTV footage.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Alicia",
+      "description": "He looked deeper into the photo and noticed an electronic store across the street, where a store associate had reported Alicia making a purchase.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Alicia",
+      "description": "Winston remembered speaking to that associate, who confirmed Alicia bought a stun gun there.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Alicia",
+      "description": "This was a store that also sold stun guns, which had recently been purchased by Alicia.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Alicia",
+      "description": "An officer placed a file on his desk with a 'thump'. Financial statements. Alicia’s business wasn’t doing well.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Alicia",
+      "description": "In fact, it was operating at a loss.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Alicia",
+      "description": "As he walked through the entrance, his gaze fell upon a ledge where the mail was neatly stacked.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Alicia",
+      "description": "He could see a receipt peeping out.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E11",
+      "title": "Finding about Alicia",
+      "description": "With a pair of thin gloves, he picked it up. A receipt from the shop.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E12",
+      "title": "Finding about Alicia",
+      "description": "The same shop where Alicia was seen buying a stun gun.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E13",
+      "title": "Finding about Alicia",
+      "description": "There were multiple eyewitnesses who reported seeing Alicia and Iris together just before the incident.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "In the chilling aftermath of Iris' untimely death by a stun gun in a lonely parked car, seasoned detective Winston finds himself waist-deep in a web of intrigue involving two prime suspects, Paige and Alicia."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the chilling aftermath of Iris' untimely death by a stun gun in a lonely parked car, seasoned detective Winston finds himself waist-deep in a web of intrigue involving two prime suspects, Paige and Alicia.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The emails between Iris and Paige showed a scheduled meeting for the day of the murder.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "He looked over to Iris's company accounts and noticed a fall in profits that had been happening over some time.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "\"Is there anyone from Iris's family that could take over the company?\" he asked his  young assistant who was pouring over police reports in the corner.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "As Winston dig deeper into the case, he found that Paige, as Iris's direct subordinate, would be the next in line for company leadership.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Questioning her could give him some more perspective.",
+      "about": "Paige",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "He found her sitting in her office, fiddling with a set of keys.",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "He couldn't help but notice she was surrounded by a collection of pens from various meets, a quirk that was both peculiar and endearing.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "However, his keen eye was caught by a hair tie that was nestled amongst the pens.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "Diving into their conversation, Paige admitted that Iris was a dedicated boss, refusing to cut staff numbers and that she kept investing in unsuccessful projects, much to the chagrin of others.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Paige admitted to knowing about the company's deteriorating health, given Iris's stubborn management methods, yet, she seemed thoroughly sad about her boss's demise.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"I found something weird,\" she said, showing Winston something that looked like a keyhole behind a movable panel in Paige’s desk... a stark contrast to the otherwise meticulous space around them.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Walking around the company's parking lot, he noticed Iris's car often in the frame of the CCTV footage.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "A coworker who was pulling out of the lot told Winston about seeing Iris the night she died.",
+      "about": "Paige",
+      "kind": "alibi"
+    },
+    {
+      "id": 21,
+      "text": "\"Saw her going into that meeting with Paige; she looked real tense, \" the coworker indicated a glass cabin that evidently served as the meeting room.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"Do you have a key to Iris's car by any chance?\"",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "In front of him, there was a landscape photo featuring Alicia in action, surrounded by a sea of flower crowns and women in long dresses.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "She was a wedding planner, overseeing all the details, including the transportation.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "He looked deeper into the photo and noticed an electronic store across the street, where a store associate had reported Alicia making a purchase.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "Winston remembered speaking to that associate, who confirmed Alicia bought a stun gun there.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "This was a store that also sold stun guns, which had recently been purchased by Alicia.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "It confirmed what he was told, she did work in such a shop part-time.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "It was Alicia’s job to ensure the car was used appropriately during the grand event.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "It certainly was a grand event, and it was a big payday for Alicia’s business.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "An officer placed a file on his desk with a 'thump'. Financial statements. Alicia’s business wasn’t doing well.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "In fact, it was operating at a loss.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "He made his way to Alicia’s apartment.",
+      "about": "Alicia",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "As he walked through the entrance, his gaze fell upon a ledge where the mail was neatly stacked.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "He could see a receipt peeping out.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "With a pair of thin gloves, he picked it up. A receipt from the shop.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "The same shop where Alicia was seen buying a stun gun.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "He knew Alicia had studied electrical engineering during her college years.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "She would definitely know how to use it.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "It contained background info on Alicia's financials. A different kind of record...",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Alicia had been borrowing heavily, and mostly not from banks.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "Nontraditional lenders... not an ideal situation to be in.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "There were multiple eyewitnesses who reported seeing Alicia and Iris together just before the incident.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 55,
+      "text": "The last time they'd been seen together, was leaving the wedding rehearsal.",
+      "about": "Alicia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 56,
+      "text": "The same evening when the incident happened.",
+      "about": "Alicia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 58,
+      "text": "There was more to uncover, and Alicia just happened to be at the center of it. Time would reveal the truth.",
+      "about": "Alicia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

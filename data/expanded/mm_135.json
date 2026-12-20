@@ -1,0 +1,384 @@
+{
+  "case_id": "mm_135",
+  "suspects_order": [
+    "Albert",
+    "Mya"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Skylar",
+  "weapon": "lead pipe",
+  "crime_scene": "dense",
+  "police_report": "In the dense, dank heart of the rainforest, Skylar's life was brutally silenced with a lead pipe, leaving Detective Winston to navigate a labyrinth of lies, offered up by the two prime suspects - Albert and Mya. Skylar was found dead at the dense; the weapon was lead pipe.",
+  "suspects": [
+    {
+      "name": "Albert",
+      "role": "Albert",
+      "public_statement": "We met a few times. I was her cab driver for the day. Never been a fan, detective. Just a thing.",
+      "alibi_claim": "I was driving my cab around the city center during the day. I had a few fares, but nothing out of the ordinary. I was just trying to keep the business afloat.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The driver, Albert, was in the middle of a losing battle with his customer inflow.",
+        "Not that the local populace didn't patronize taxis.",
+        "“Albert, have some free time for a chat?”",
+        "Albert's eyebrows furrowed as he fixated on the cab’s ornament-studded dash. \"We met a few times.",
+        "I was her cab driver for the day. Imagine the luck.”",
+        "“I find it interesting,” he moved on, \"because you have a large collection of shades.",
+        "You know, considering your night job and all…\"",
+        "Winston had quite a lot to ponder over."
+      ],
+      "secrets": [
+        "In fact, Skylar was the sweetheart of the city, everyone in town loved her and seemed to prefer her company rather than Albert’s.",
+        "Winston asked as he leaned into the cab’s open window.",
+        "“Skylar requested you to drive her to the rainforest that day, didn’t she?”",
+        "\"Yes, and I took a detour. Figured it would save time.”",
+        "With a nod, Winston changed topics, \"Did you notice anything strange about Skylar that day? Anything about her demeanor?\"",
+        "As far as anyone knew, nobody else was in the rainforest that day - it was just Albert, Skylar, and a host of unanswered questions."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          36,
+          38,
+          45,
+          46,
+          54,
+          55,
+          67
+        ],
+        "secrets": [
+          37,
+          39,
+          47,
+          49,
+          58,
+          66
+        ]
+      }
+    },
+    {
+      "name": "Mya",
+      "role": "Mya",
+      "public_statement": "I was at the gym when Skylar was found. I've been training there regularly, and my fitness is always a priority. I was there, working out, and my movements were strong and fluid, as usual.",
+      "alibi_claim": "I was at the gym, focusing on my routine, when Skylar was found. I can confirm that I was there, and my fitness level is well-documented.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She was found at her regular gym, her movements were fluid and strong as she exercised, her biceps straining under the weight.",
+        "She was in a very good shape, her fitness wasn't in question, that was sure.",
+        "“Excuse my interruption,\" Winston began, \"I’ve read that you’ve completed quite a few hiking and mountain climbing expeditions?”",
+        "“You met up with Skylar for a camping trip recently?”",
+        "Winston nodded, understanding. He had been briefed about Skylar revealing Mya's secret and how the family had started ostracizing her due to the false accusation."
+      ],
+      "secrets": [
+        "He sat back and scratched his chin thoughtfully as it fell into place with the CCTV footage - Skylar and Mya entering the rainforest alone.",
+        "The footage included one notable item within her gear – a lead pipe, distinct because Mya seemed to pay particular attention to it.",
+        "Winston probed, her eyes flickered away, a troubled expression crossing her face. “Yes, Skylar invited me.\"",
+        "\"I understand there’s been tension in the family recently,\" Winston strayed towards less comfortable territories.",
+        "\"Skylar had revealed something personal about you to your family, is that right?\"",
+        "Mya tensed, glancing sharply at Winston,\"That was absolutely baseless.",
+        "Skylar had no reason to accuse me.”",
+        "She visibly wilted, there was an anger in her voice, fueled by embarrassment.",
+        "“It’s been a dark chapter in my life.”",
+        "Outside the gym, as Winston leaned against his car, one fact bore heavily on his mind - no other cars had been recorded entering or leaving the rainforest by any of the surveillance teams on the day Skylar had been killed."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          9,
+          12,
+          21
+        ],
+        "secrets": [
+          2,
+          4,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          27
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Detective Winston put down Skylar's phone, there was a series of text messages that stood out to him involving an invitation to a camping trip.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mya",
+      "description": "Making a note of this, he remembered another piece of CCTV footage from two days back, showing Mya packing for what seems to be a camping trip.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mya",
+      "description": "As Mya picked up her gym bag to leave, Winston noticed her camping gear in the open compartment.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Mya",
+      "description": "The roll of duct tape, an aluminum water bottle, a headlamp but the lead pipe was missing.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Mya",
+      "description": "The same lead pipe that was seen on the CCTV footage when she was packing.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    }
+  ],
+  "case_notes": [
+    "In the dense, dank heart of the rainforest, Skylar's life was brutally silenced with a lead pipe, leaving Detective Winston to navigate a labyrinth of lies, offered up by the two prime suspects - Albert and Mya.",
+    "\"Skylar seemed to be collecting quite a few of your regulars."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the dense, dank heart of the rainforest, Skylar's life was brutally silenced with a lead pipe, leaving Detective Winston to navigate a labyrinth of lies, offered up by the two prime suspects - Albert and Mya.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Detective Winston put down Skylar's phone, there was a series of text messages that stood out to him involving an invitation to a camping trip.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "He sat back and scratched his chin thoughtfully as it fell into place with the CCTV footage - Skylar and Mya entering the rainforest alone.",
+      "about": "Mya",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "Making a note of this, he remembered another piece of CCTV footage from two days back, showing Mya packing for what seems to be a camping trip.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "The footage included one notable item within her gear – a lead pipe, distinct because Mya seemed to pay particular attention to it.",
+      "about": "Mya",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "She was found at her regular gym, her movements were fluid and strong as she exercised, her biceps straining under the weight.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "She was in a very good shape, her fitness wasn't in question, that was sure.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "“Excuse my interruption,\" Winston began, \"I’ve read that you’ve completed quite a few hiking and mountain climbing expeditions?”",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "“You met up with Skylar for a camping trip recently?”",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Winston probed, her eyes flickered away, a troubled expression crossing her face. “Yes, Skylar invited me.\"",
+      "about": "Mya",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "\"I understand there’s been tension in the family recently,\" Winston strayed towards less comfortable territories.",
+      "about": "Mya",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "\"Skylar had revealed something personal about you to your family, is that right?\"",
+      "about": "Mya",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Mya tensed, glancing sharply at Winston,\"That was absolutely baseless.",
+      "about": "Mya",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "Skylar had no reason to accuse me.”",
+      "about": "Mya",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "She visibly wilted, there was an anger in her voice, fueled by embarrassment.",
+      "about": "Mya",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "“It’s been a dark chapter in my life.”",
+      "about": "Mya",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Winston nodded, understanding. He had been briefed about Skylar revealing Mya's secret and how the family had started ostracizing her due to the false accusation.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "As Mya picked up her gym bag to leave, Winston noticed her camping gear in the open compartment.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "The roll of duct tape, an aluminum water bottle, a headlamp but the lead pipe was missing.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "The same lead pipe that was seen on the CCTV footage when she was packing.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "Outside the gym, as Winston leaned against his car, one fact bore heavily on his mind - no other cars had been recorded entering or leaving the rainforest by any of the surveillance teams on the day Skylar had been killed.",
+      "about": "Mya",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "The driver, Albert, was in the middle of a losing battle with his customer inflow.",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Not that the local populace didn't patronize taxis.",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "In fact, Skylar was the sweetheart of the city, everyone in town loved her and seemed to prefer her company rather than Albert’s.",
+      "about": "Albert",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "“Albert, have some free time for a chat?”",
+      "about": "Albert",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "Winston asked as he leaned into the cab’s open window.",
+      "about": "Albert",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "\"Skylar seemed to be collecting quite a few of your regulars.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "You seemed to think she was taking away your livelihood. Did you know her well?\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Albert's eyebrows furrowed as he fixated on the cab’s ornament-studded dash. \"We met a few times.",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "I was her cab driver for the day. Imagine the luck.”",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "“Skylar requested you to drive her to the rainforest that day, didn’t she?”",
+      "about": "Albert",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "\"Yes, and I took a detour. Figured it would save time.”",
+      "about": "Albert",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "“I find it interesting,” he moved on, \"because you have a large collection of shades.",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "You know, considering your night job and all…\"",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "With a nod, Winston changed topics, \"Did you notice anything strange about Skylar that day? Anything about her demeanor?\"",
+      "about": "Albert",
+      "kind": "opportunity"
+    },
+    {
+      "id": 66,
+      "text": "As far as anyone knew, nobody else was in the rainforest that day - it was just Albert, Skylar, and a host of unanswered questions.",
+      "about": "Albert",
+      "kind": "opportunity"
+    },
+    {
+      "id": 67,
+      "text": "Winston had quite a lot to ponder over.",
+      "about": "Albert",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

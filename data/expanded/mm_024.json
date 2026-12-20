@@ -1,0 +1,382 @@
+{
+  "case_id": "mm_024",
+  "suspects_order": [
+    "Jay",
+    "Autumn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Donald",
+  "weapon": "snake venom",
+  "crime_scene": "secluded bunker",
+  "police_report": "In the chilling underbelly of a secluded bunker, Donald's life was snuffed out by deadly snake venom and now, it's up to the sharp and relentless Detective Winston to shake the truth out of his prime suspects, Jay and Autumn. Donald was found dead at the secluded bunker; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Jay",
+      "role": "Jay",
+      "public_statement": "I was at the bunker all day, working on some old equipment. And isolated… it was a rite of passage, they call it.",
+      "alibi_claim": "I was down in the bunker, helping with some maintenance. I couldn't have been anywhere else.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Oh, those?\" Jay replied, a light airiness showing in his reply.",
+        "\"I spent quite a bit of time down there when I was stationed at this bunker.",
+        "I could still walk through it blindfolded.\"",
+        "It was a known fact that the underground bunker locked from the inside and the only two keys existed – one with Donald and the other with Jay.",
+        "Over there in the region with a high snake population, it’s a trial, a blessing, an exorcism.”",
+        "Winston nodded, \"I've heard it's common among missionaries to learn about snakebite remedies as well.\"",
+        "\"You got trained here, in the bunker."
+      ],
+      "secrets": [
+        "Winston walked down the long, subterranean corridor again, guiding his flashlight along the intricately detailed blueprints of the bunker he held in his hands - blueprints that once belonged to the experienced Jay.",
+        "Once housed in the station, this giant underground maze was a known territory to Jay, of course, but to Winston, it was all foreign.",
+        "Hours later, in a makeshift interrogation center in the surface barracks, Winston eyed the familiar face of the missionary, Jay.",
+        "\"I've seen the blueprints, Jay,\" he said simply, watching the other man's face.",
+        "It had been established earlier that Jay and Donald were the only ones inside the fortified bunker during the time of Donald's death.",
+        "He finally spoke up, \"I guess Donald had started to suspect, huh?",
+        "He confronted me about it a few days ago.\"",
+        "\"You've done some snake handling, haven't you?\" - Winston asked.",
+        "\"A living antidote, in case of a bite, that's not common knowledge.\"- Jay answered, leaning back in his chair.",
+        "\"Were you aware, Jay,\" Winston began, \"that Donald discovered certain… irregularities?\"",
+        "Jay's eyes flickered to Winston's for the first time. \"Irregularities? You mean the smuggling?\" He admitted.",
+        "\"I was using the missions to distribute certain substances, that part is true.\" Jay said.",
+        "Now you distribute substances, in religious ruse. \" His tone turned pointedly menacing.",
+        "He leaned in slightly, resting his elbows on the tabletop, \"Discovery of which, Jay, would do a lot more than tarnish a reputation.\"",
+        "Winston suddenly backed off, taking his notes and exiting the room, leaving Jay alone among his thoughts."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          31,
+          33,
+          40,
+          42,
+          48
+        ],
+        "secrets": [
+          25,
+          26,
+          27,
+          28,
+          34,
+          36,
+          37,
+          38,
+          43,
+          44,
+          45,
+          47,
+          49,
+          50,
+          52
+        ]
+      }
+    },
+    {
+      "name": "Autumn",
+      "role": "Autumn",
+      "public_statement": "I was inside the local café, engrossed in a murder mystery novel when I saw Donald. He was a regular here, and his presence somehow comforted me in a way. Detective work made you appreciate the mundane things about life.",
+      "alibi_claim": "I was at the café from 2 PM to 4 PM, reading and thinking about the case. I left the café and went to the local park for a walk.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "I was inside the local café, mulling over the case when I saw Autumn.",
+        "She was a regular here, always engrossed in a murder mystery novel, which somehow comforted me in a way.",
+        "Detective work made you appreciate the mundane things about life.",
+        "\"He trusted you,\" I said, \"would have let you in the bunker.\"",
+        "\"The bunker? Yeah, I know the place.",
+        "Donald used to talk about it,\" she replied, trying to sound nonchalant.",
+        "But I could discern a hint of unease in her voice, the knowledge of the bunker and everything that had transpired there appeared to weigh heavy on her.",
+        "Autumn had been in a gang with Donald.",
+        "Back in the day, they used to own this town, running around and kicking up dust wherever they went.",
+        "Time moved on, things had changed, but the past lingered in Autumn's fear of her past crimes revealing themselves.",
+        "She had psychic abilities which made her an asset in their criminal past and perhaps, in her current endeavours.",
+        "Along with Autumn, I left the café: one looking to uphold justice, and the other, potentially, to evade it."
+      ],
+      "secrets": [
+        "Donald had confided in me once that he discovered Autumn was still engaging in criminal activities.",
+        "Autumn had left, the sunshine reflected off her hair as she headed down the street, her murder mystery novel tucked securely under her arm."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          2,
+          3,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          24
+        ],
+        "secrets": [
+          19,
+          22
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Autumn",
+      "description": "She took a moment, reached down into her bag, and pulled out a specific thrilling novel titled \"Perfect Crime\".",
+      "implicates": "Autumn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Autumn",
+      "description": "I looked down at her book, the title striking a chord, \"This one any good?\"",
+      "implicates": "Autumn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    }
+  ],
+  "case_notes": [
+    "In the chilling underbelly of a secluded bunker, Donald's life was snuffed out by deadly snake venom and now, it's up to the sharp and relentless Detective Winston to shake the truth out of his prime suspects, Jay and Autumn."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the chilling underbelly of a secluded bunker, Donald's life was snuffed out by deadly snake venom and now, it's up to the sharp and relentless Detective Winston to shake the truth out of his prime suspects, Jay and Autumn.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "I was inside the local café, mulling over the case when I saw Autumn.",
+      "about": "Autumn",
+      "kind": "alibi"
+    },
+    {
+      "id": 2,
+      "text": "She was a regular here, always engrossed in a murder mystery novel, which somehow comforted me in a way.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Detective work made you appreciate the mundane things about life.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "She took a moment, reached down into her bag, and pulled out a specific thrilling novel titled \"Perfect Crime\".",
+      "about": "Autumn",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "I looked down at her book, the title striking a chord, \"This one any good?\"",
+      "about": "Autumn",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "\"He trusted you,\" I said, \"would have let you in the bunker.\"",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"The bunker? Yeah, I know the place.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Donald used to talk about it,\" she replied, trying to sound nonchalant.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "But I could discern a hint of unease in her voice, the knowledge of the bunker and everything that had transpired there appeared to weigh heavy on her.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Autumn had been in a gang with Donald.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Back in the day, they used to own this town, running around and kicking up dust wherever they went.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Time moved on, things had changed, but the past lingered in Autumn's fear of her past crimes revealing themselves.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Donald had confided in me once that he discovered Autumn was still engaging in criminal activities.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "She had psychic abilities which made her an asset in their criminal past and perhaps, in her current endeavours.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Autumn had left, the sunshine reflected off her hair as she headed down the street, her murder mystery novel tucked securely under her arm.",
+      "about": "Autumn",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Along with Autumn, I left the café: one looking to uphold justice, and the other, potentially, to evade it.",
+      "about": "Autumn",
+      "kind": "alibi"
+    },
+    {
+      "id": 25,
+      "text": "Winston walked down the long, subterranean corridor again, guiding his flashlight along the intricately detailed blueprints of the bunker he held in his hands - blueprints that once belonged to the experienced Jay.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "Once housed in the station, this giant underground maze was a known territory to Jay, of course, but to Winston, it was all foreign.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "Hours later, in a makeshift interrogation center in the surface barracks, Winston eyed the familiar face of the missionary, Jay.",
+      "about": "Jay",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "\"I've seen the blueprints, Jay,\" he said simply, watching the other man's face.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "\"Oh, those?\" Jay replied, a light airiness showing in his reply.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "\"I spent quite a bit of time down there when I was stationed at this bunker.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "I could still walk through it blindfolded.\"",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "It was a known fact that the underground bunker locked from the inside and the only two keys existed – one with Donald and the other with Jay.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "It had been established earlier that Jay and Donald were the only ones inside the fortified bunker during the time of Donald's death.",
+      "about": "Jay",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "He finally spoke up, \"I guess Donald had started to suspect, huh?",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "He confronted me about it a few days ago.\"",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "\"You've done some snake handling, haven't you?\" - Winston asked.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Over there in the region with a high snake population, it’s a trial, a blessing, an exorcism.”",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Winston nodded, \"I've heard it's common among missionaries to learn about snakebite remedies as well.\"",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"A living antidote, in case of a bite, that's not common knowledge.\"- Jay answered, leaning back in his chair.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "\"Were you aware, Jay,\" Winston began, \"that Donald discovered certain… irregularities?\"",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Jay's eyes flickered to Winston's for the first time. \"Irregularities? You mean the smuggling?\" He admitted.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "\"I was using the missions to distribute certain substances, that part is true.\" Jay said.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "\"You got trained here, in the bunker.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Now you distribute substances, in religious ruse. \" His tone turned pointedly menacing.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "He leaned in slightly, resting his elbows on the tabletop, \"Discovery of which, Jay, would do a lot more than tarnish a reputation.\"",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Winston suddenly backed off, taking his notes and exiting the room, leaving Jay alone among his thoughts.",
+      "about": "Jay",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,363 @@
+{
+  "case_id": "mm_125",
+  "suspects_order": [
+    "Yvette",
+    "Lillian"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Justin",
+  "weapon": "rope",
+  "crime_scene": "abandoned hockey rink",
+  "police_report": "In the chilling silence of an abandoned hockey rink, Justin was found lifeless, strangled with a rope; Detective Winston now must dissect the truth from suspects, Yvette and Lillian. Justin was found dead at the abandoned hockey rink; the weapon was rope.",
+  "suspects": [
+    {
+      "name": "Yvette",
+      "role": "Yvette",
+      "public_statement": "I was at the rink, overseeing the setup for the show. I confirmed with Winston, who was there to assist with the arrangements.",
+      "alibi_claim": "I was at the rink, working on the setup for the show, and I can confirm that Winston was there to assist with the arrangements.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He was here to talk to Yvette, the choreographer, a key witness who was present at the scene for the setup.",
+        "Yvette, poised and expressionless, stood at a distance overlooking the rink.",
+        "Her stance reflected her dedication to her work - her reputation in choreography was indeed her lifeline.",
+        "\"Always,\" Yvette conceded, then added almost immediately.",
+        "\"I insist on having my private life, so I condense my work.\"",
+        "I need them for my creative process.\"",
+        "\"Lot of work preparing for a show, huh?\"",
+        "Recalling the neighbors' remarks about the unusual quietness at her house, he pondered on it for a moment.",
+        "\"Well, I appreciate your cooperation, Yvette.\""
+      ],
+      "secrets": [
+        "But her presence at the rink during Justin's murder raised alarms in Winston's mind.",
+        "\"Absolutely.\" Yvette replied with a trace of bitterness.",
+        "\"Justin was actually set to give his speech during intermission. I saw an early draft. It was... brutal.\"",
+        "Yvette nodded, adding, \"Justin was planning to insinuate that my choreographies were... stolen.\"",
+        "But facts were facts, and Yvette was found on the crime scene during Justin's murder."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          30,
+          31,
+          36,
+          37,
+          40,
+          42,
+          48,
+          50
+        ],
+        "secrets": [
+          32,
+          43,
+          44,
+          46,
+          53
+        ]
+      }
+    },
+    {
+      "name": "Lillian",
+      "role": "Lillian",
+      "public_statement": "I can assure you, Detective, I had no involvement in anything that would harm Justin. I was at the therapy center all night, just as I always am. My friend mentioned something about a rope, but I swear I didn’t see anything suspicious or out of the ordinary.",
+      "alibi_claim": "I was at the therapy center from 9 PM to 11 PM, then left to go home and spent the rest of the night there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As cold as the rink was, Winston had another colder, less inviting place to visit - Lillian, a self-proclaimed follower of hockey and a big fan of Justin's team.",
+        "Winston arrived at the therapy center where Lillian was a patient.",
+        "The center’s policies were loose, not closely monitoring rope use or restricting patients from borrowing it.",
+        "She mused over a nugget of a conversation Lillian had with a friend she'd come across in her investigation."
+      ],
+      "secrets": [
+        "She'd made her way to the rink too and spent a notable amount of time on the ice when the security cameras had proven to be faulty, no eyes spying her presence.",
+        "The timing of her visits struck Winston as interesting.",
+        "She found Lillian in one of the therapy rooms, working through her regimen, her face a mask of exerted effort as she battled her way through a routine with the ropes.",
+        "\"I would make a better captain than Justin,\" Lillian had bemoaned.",
+        "Winston looked at Lillian, her determination in handling the ropes, her eyes set out on a possible future where she could fill Justin’s skates, and couldn’t help but think of how Justin’s power had irked Lillian."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          10,
+          13,
+          19
+        ],
+        "secrets": [
+          8,
+          9,
+          14,
+          20,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Lillian",
+      "description": "All around her, she saw various intriguing treatments - the use of ropes for exercise prominently in use.",
+      "implicates": "Lillian",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Lillian",
+      "description": "They seemed innocuous, everyday objects one wouldn’t look twice at in this setting, yet she had to remember that one such rope was the murder weapon.",
+      "implicates": "Lillian",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "A quick glance around the rink spotted her immediately.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Yvette",
+      "description": "\"Convenient,\" Winston thought aloud. \"And the dance studio? Neighbors said it's often closed. Unexpectedly.\"",
+      "implicates": "Yvette",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    }
+  ],
+  "case_notes": [
+    "Justin had been such a force in his team, respected, a captain among men, though some might say too powerful.",
+    "Now his power was reduced to the echo of ice skates and a somber memorial created by a grieving fan base.",
+    "Justin had been planning to retire soon.",
+    "The season had been hard on the team, one loss after another piling on each other, and perhaps that weighted on Justin’s mind.",
+    "He spent a lot of time at this rink, long hours practicing, lamenting, dwelling.",
+    "His neighbors had mentioned an unusual quiet at his house recently, which stirred further suspicion.",
+    "The place still held the cold dread one felt when faced with such an incident.",
+    "Earlier, he'd have viewed her differently, a choreographer, a creator."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Justin had been such a force in his team, respected, a captain among men, though some might say too powerful.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Now his power was reduced to the echo of ice skates and a somber memorial created by a grieving fan base.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Justin had been planning to retire soon.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The season had been hard on the team, one loss after another piling on each other, and perhaps that weighted on Justin’s mind.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "He spent a lot of time at this rink, long hours practicing, lamenting, dwelling.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "As cold as the rink was, Winston had another colder, less inviting place to visit - Lillian, a self-proclaimed follower of hockey and a big fan of Justin's team.",
+      "about": "Lillian",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "She'd made her way to the rink too and spent a notable amount of time on the ice when the security cameras had proven to be faulty, no eyes spying her presence.",
+      "about": "Lillian",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "The timing of her visits struck Winston as interesting.",
+      "about": "Lillian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Winston arrived at the therapy center where Lillian was a patient.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "All around her, she saw various intriguing treatments - the use of ropes for exercise prominently in use.",
+      "about": "Lillian",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "They seemed innocuous, everyday objects one wouldn’t look twice at in this setting, yet she had to remember that one such rope was the murder weapon.",
+      "about": "Lillian",
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "The center’s policies were loose, not closely monitoring rope use or restricting patients from borrowing it.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "She found Lillian in one of the therapy rooms, working through her regimen, her face a mask of exerted effort as she battled her way through a routine with the ropes.",
+      "about": "Lillian",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "She mused over a nugget of a conversation Lillian had with a friend she'd come across in her investigation.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"I would make a better captain than Justin,\" Lillian had bemoaned.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Winston looked at Lillian, her determination in handling the ropes, her eyes set out on a possible future where she could fill Justin’s skates, and couldn’t help but think of how Justin’s power had irked Lillian.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "It was here, behind the rink, that Justin had been killed.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "His neighbors had mentioned an unusual quiet at his house recently, which stirred further suspicion.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "The place still held the cold dread one felt when faced with such an incident.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "He was here to talk to Yvette, the choreographer, a key witness who was present at the scene for the setup.",
+      "about": "Yvette",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "A quick glance around the rink spotted her immediately.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "Yvette, poised and expressionless, stood at a distance overlooking the rink.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Her stance reflected her dedication to her work - her reputation in choreography was indeed her lifeline.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "But her presence at the rink during Justin's murder raised alarms in Winston's mind.",
+      "about": "Yvette",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "\"Always,\" Yvette conceded, then added almost immediately.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "\"I insist on having my private life, so I condense my work.\"",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"Convenient,\" Winston thought aloud. \"And the dance studio? Neighbors said it's often closed. Unexpectedly.\"",
+      "about": "Yvette",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "I need them for my creative process.\"",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"Lot of work preparing for a show, huh?\"",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"Absolutely.\" Yvette replied with a trace of bitterness.",
+      "about": "Yvette",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"Justin was actually set to give his speech during intermission. I saw an early draft. It was... brutal.\"",
+      "about": "Yvette",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Yvette nodded, adding, \"Justin was planning to insinuate that my choreographies were... stolen.\"",
+      "about": "Yvette",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Recalling the neighbors' remarks about the unusual quietness at her house, he pondered on it for a moment.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "\"Well, I appreciate your cooperation, Yvette.\"",
+      "about": "Yvette",
+      "kind": "alibi"
+    },
+    {
+      "id": 52,
+      "text": "Earlier, he'd have viewed her differently, a choreographer, a creator.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "But facts were facts, and Yvette was found on the crime scene during Justin's murder.",
+      "about": "Yvette",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,393 @@
+{
+  "case_id": "mm_019",
+  "suspects_order": [
+    "Angela",
+    "Roy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Keira",
+  "weapon": "shotgun",
+  "crime_scene": "airplane bathroom",
+  "police_report": "\"When Keira's lifeless body was discovered in an airplane bathroom, and a shotgun was found tucked beneath a seat, Detective Winston stepped forward to interrogate the only suspects: Angela and Roy.\" Keira was found dead at the airplane bathroom; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Angela",
+      "role": "Angela",
+      "public_statement": "I was at the wedding reception that night, helping with the suitcases. I left around 10 PM to head home.",
+      "alibi_claim": "I can confirm I was at the reception and left shortly after the ceremony ended. I was with the other guests, and we all left together.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Apparently, she had been quite the participant in Keira’s wedding party; even had the responsibility for the suitcases.",
+        "She also had a penchant for hunting... regularly.",
+        "Angela and Keira had been at the same party that night.",
+        "As he stepped into his car, he knew his next move - he had to interview Angela."
+      ],
+      "secrets": [
+        "The wedding party, including Keira and Angela, had travelled together to the destination for the wedding.",
+        "Keira and Angela were reported to have had a fierce argument over Sam, Keira's boyfriend.",
+        "From what he could gather, Angela had more than platonic feelings towards Sam.",
+        "She had been spotted several times, gazing at him at the party with longing in her eyes.",
+        "Keira was planning to dump Sam after their trip, leaving him heartbroken.",
+        "This argument about Sam and Angela's secret feelings towards him, seemed like a potential motive.",
+        "As Winston flipped through the case files, a detail about Angela's past caught his eye. She was an award-winning sharpshooter. Interesting.",
+        "An initial testimony revealed that there had been no security checks for the suitcases and Angela was responsible for managing them.",
+        "Angela left the party late in the night and her departure seemed odd.",
+        "What made it more unsettling was that shortly after Keira was last seen, Angela was sighted entering her house."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          15,
+          21,
+          27
+        ],
+        "secrets": [
+          4,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          17,
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Roy",
+      "role": "Roy",
+      "public_statement": "I was here working on the props for the film, but I can assure you, I had nothing to do with Keira's death. I was just going over some final touches for the next scene when the police arrived.",
+      "alibi_claim": "I was in the prop room, surrounded by all the equipment and props, including the fake shotgun used in the film's latest scene. I was here the entire night, just making sure everything was perfect for the next day's shoot.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "In the room, a plethora of props scattered about - fake wigs, fake blood, all the tools of the trade for making movie magic look real.",
+        "He was here to interview Roy, a makeup artist by title, but wearing many hats in reality.",
+        "Finally, Roy sauntered into the room, looking dishevelled but alert despite the insanely late hour.",
+        "His eyes, through years of experience, immediately began to scrutinize Winston's face as if preparing to apply foundation and concealer.",
+        "\"I understand that it's a part of your job to handle the props in the films you work on, including firearms?\" Winston asked.",
+        "\"There was this scene involving a fired shotgun in the movie we were working on.\"",
+        "Noticing Roy’s quiet discomfort, Winston prodded further, “You were wide awake and idle the night Keira was murdered, weren't you?”"
+      ],
+      "secrets": [
+        "Besides artfully painting faces, he handled the props and was even a certified gun handler, quite an unusual combination of skills, Winston thought not for the first time.",
+        "Roy, could you explain a bit about your relationship with Ms. Keira?\"",
+        "Roy's face muscle twitched noticeably at his question.",
+        "\"Were you two traveling together for the movie shoot?\"",
+        "\"Yeah,\" Roy murmured. \"She was seated near me during the flight.\"",
+        "Roy swallowed hard, \"I confronted her about it, of course.",
+        "But she simply dismissed it as casual flirting, nothing more.\"",
+        "\"To watch someone intimate with another man while ignoring your confrontations.",
+        "You were awake and not busy, is it because you were thinking about the scene you witnessed in the plane?\""
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          31,
+          33,
+          34,
+          45,
+          47,
+          50
+        ],
+        "secrets": [
+          32,
+          36,
+          37,
+          39,
+          40,
+          43,
+          44,
+          53,
+          55
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The crime scene photographs laid out on his desk seemed far-fetched, yet chillingly real.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Angela",
+      "description": "Furthermore, it seemed Angela knew a secret.",
+      "implicates": "Angela",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Roy",
+      "description": "Among them, oddly enough, was a shotgun - a prop for one of the upcoming scenes.",
+      "implicates": "Roy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Roy",
+      "description": "\"The passengers reported seeing Keira being intimate with another man on the flight, a man who was not you. It created quite a commotion.\"",
+      "implicates": "Roy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Roy",
+      "description": "Winston noticed him unholstering his phone to view an incoming message, just like the day when Roy found explicit messages on Keira's phone that confirmed her infidelity.",
+      "implicates": "Roy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "The circumstances were more Hollywood than real life; a body on a plane and a shotgun involved.",
+    "Keira's life seemed to have ended prematurely, and one piece of information struck Winston immediately.",
+    "Personal disagreement, unchecked suitcases, a late-night departure, and a secret crush... Winston knew he needed answers. The puzzle wasn’t complete."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The crime scene photographs laid out on his desk seemed far-fetched, yet chillingly real.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "The circumstances were more Hollywood than real life; a body on a plane and a shotgun involved.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The wedding party, including Keira and Angela, had travelled together to the destination for the wedding.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Apparently, she had been quite the participant in Keira’s wedding party; even had the responsibility for the suitcases.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Keira's life seemed to have ended prematurely, and one piece of information struck Winston immediately.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Keira and Angela were reported to have had a fierce argument over Sam, Keira's boyfriend.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "From what he could gather, Angela had more than platonic feelings towards Sam.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "She had been spotted several times, gazing at him at the party with longing in her eyes.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Furthermore, it seemed Angela knew a secret.",
+      "about": "Angela",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "Keira was planning to dump Sam after their trip, leaving him heartbroken.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "This argument about Sam and Angela's secret feelings towards him, seemed like a potential motive.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "As Winston flipped through the case files, a detail about Angela's past caught his eye. She was an award-winning sharpshooter. Interesting.",
+      "about": "Angela",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "She also had a penchant for hunting... regularly.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "An initial testimony revealed that there had been no security checks for the suitcases and Angela was responsible for managing them.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Angela left the party late in the night and her departure seemed odd.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "What made it more unsettling was that shortly after Keira was last seen, Angela was sighted entering her house.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "Angela and Keira had been at the same party that night.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Personal disagreement, unchecked suitcases, a late-night departure, and a secret crush... Winston knew he needed answers. The puzzle wasn’t complete.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "As he stepped into his car, he knew his next move - he had to interview Angela.",
+      "about": "Angela",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "In the room, a plethora of props scattered about - fake wigs, fake blood, all the tools of the trade for making movie magic look real.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Among them, oddly enough, was a shotgun - a prop for one of the upcoming scenes.",
+      "about": "Roy",
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "He was here to interview Roy, a makeup artist by title, but wearing many hats in reality.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Besides artfully painting faces, he handled the props and was even a certified gun handler, quite an unusual combination of skills, Winston thought not for the first time.",
+      "about": "Roy",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "Finally, Roy sauntered into the room, looking dishevelled but alert despite the insanely late hour.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "His eyes, through years of experience, immediately began to scrutinize Winston's face as if preparing to apply foundation and concealer.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Roy, could you explain a bit about your relationship with Ms. Keira?\"",
+      "about": "Roy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Roy's face muscle twitched noticeably at his question.",
+      "about": "Roy",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "\"Were you two traveling together for the movie shoot?\"",
+      "about": "Roy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "\"Yeah,\" Roy murmured. \"She was seated near me during the flight.\"",
+      "about": "Roy",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"The passengers reported seeing Keira being intimate with another man on the flight, a man who was not you. It created quite a commotion.\"",
+      "about": "Roy",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Roy swallowed hard, \"I confronted her about it, of course.",
+      "about": "Roy",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "But she simply dismissed it as casual flirting, nothing more.\"",
+      "about": "Roy",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "\"I understand that it's a part of your job to handle the props in the films you work on, including firearms?\" Winston asked.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"There was this scene involving a fired shotgun in the movie we were working on.\"",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Winston noticed him unholstering his phone to view an incoming message, just like the day when Roy found explicit messages on Keira's phone that confirmed her infidelity.",
+      "about": "Roy",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "Noticing Roy’s quiet discomfort, Winston prodded further, “You were wide awake and idle the night Keira was murdered, weren't you?”",
+      "about": "Roy",
+      "kind": "alibi"
+    },
+    {
+      "id": 53,
+      "text": "\"To watch someone intimate with another man while ignoring your confrontations.",
+      "about": "Roy",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "You were awake and not busy, is it because you were thinking about the scene you witnessed in the plane?\"",
+      "about": "Roy",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

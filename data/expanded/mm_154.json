@@ -1,0 +1,413 @@
+{
+  "case_id": "mm_154",
+  "suspects_order": [
+    "Clayton",
+    "Madelyn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Leroy",
+  "weapon": "sai",
+  "crime_scene": "moonlit swamp",
+  "police_report": "In the eerie silence of a moonlit swamp, Leroy's life was gruesomely ended by a sai, setting the stage for Detective Winston's most perplexing murder investigation yet, with suspects Clayton and Madelyn cloaked in mystery. Leroy was found dead at the moonlit swamp; the weapon was sai.",
+  "suspects": [
+    {
+      "name": "Clayton",
+      "role": "Clayton",
+      "public_statement": "I have always been passionate about the swamp, it's part of the job. I love exploring it and running survival tours there. I was out in the swamp this evening, just like I do every weekend, but I had no idea what happened to Leroy. It's all a mystery to me.",
+      "alibi_claim": "I was out in the swamp, exploring and running a survival tour as usual.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Memories of how locals had on multiple occasions, narrated tales of Clayton exploring the swamp alone and of how he also ran survival tours there.",
+        "\"It's part of the job,\" Clayton responded as he carefully set down the sai, \"having a wide knowledge of martial arts weaponry.",
+        "But yes, I have developed a personal collection.\"",
+        "Winston ventured further, \"I heard you run survival tours in the swamp.\"",
+        "Clayton chuckled. \"Oh yes. I love exploring the swamp.",
+        "It's like it's a part of me.",
+        "Each corner, each nook, I know all of them like the back of my hand.”"
+      ],
+      "secrets": [
+        "Leroy had gotten married to Clayton's ex-wife shortly after they had filed for divorce.",
+        "Leaving the scene, Winston drove the short distance to the local dojo owned and run by a man by the name of Clayton.",
+        "Clayton was an ex-husband to the recent bride of Leroy, and an avid martial arts instructor.",
+        "According to whispers among the locals, he seemed to be a man still inherently in love with his ex-wife, a flame that lulled even after their love had supposedly extinguished.",
+        "On the day of the murder, many people at the local bar saw Clayton getting into his car alone, painting a picture of his solitary routine.",
+        "Upon arriving, he found Clayton, kneeling before an illustrious collection of martial arts weaponry, that included a sai, the same weapon used in the murder of Leroy.",
+        "Winston then mentioned Clayton's recent loss.",
+        "\"Your ex got married to Leroy shortly after your divorce...",
+        "Must've been a real punch in the gut,\" he said, gauging Clayton’s reaction.",
+        "Clayton grimaced then muttered, \"Well, yeah, of course.",
+        "Can't deny it stung a bit.\"",
+        "Without waiting for Winston to finish, Clayton interjected. \"Yes, I would.",
+        "But she made it clear she doesn't want a reconciliation as long as Leroy is around.\"",
+        "A man still in love with his ex-wife who wed another man right after their divorce, seen alone on the day of her new husband’s murder, with a confession that the ex-wife did not want to reconcile as long as Leroy was alive."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "secrets": [
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          21,
+          22,
+          23,
+          24,
+          25,
+          27,
+          28,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Madelyn",
+      "role": "Madelyn",
+      "public_statement": "I recognize Leroy from the precinct photos, but I have no idea what happened to him. I was at my gym, CrossFit City, during the time of the incident, working out with my regular trainer, Sarah. I had no reason to harm anyone and I would never do something like that.",
+      "alibi_claim": "I was at CrossFit City from 3 PM to 5 PM on the day of the incident. I can confirm this with my trainer, Sarah, and the gym's logbook.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Recognizing her from a picture at his precinct, Winston confirmed it was Madelyn.",
+        "He recalled Leroy’s fitness schedule, and his plans to switch personal trainers, leaving Madelyn for her biggest competitor.",
+        "Friends had mentioned conversations Leroy had with Madelyn's rival.",
+        "Madelyn had a reputation of changing her hair practically every week.",
+        "She seemed to enjoy the variety and surprise.",
+        "The conversation ended on a note of betrayal, with Madelyn softly admitting her inner circle betrayals.",
+        "Irrespective of what she chose to conceal, he believed in the truth unveiling itself, the truth of a victim named Leroy."
+      ],
+      "secrets": [
+        "Winston also knew from his sources, she had been in the vicinity when Leroy was on the phone discussing the change.",
+        "After a sputtered start, Winston was able to get Madelyn talking about her martial arts training, including the sai technique she used in her demonstration.",
+        "A technique he knew was the cause of Leroy’s death.",
+        "Given the dimension of martial arts Madelyn specialized in, he suspected the sai came from her collection."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          35,
+          36,
+          38,
+          39,
+          53,
+          58
+        ],
+        "secrets": [
+          37,
+          43,
+          44,
+          46
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Madelyn",
+      "description": "A confirmed fact when Winston had visited her residential premises discovering several multi-colored wigs.",
+      "implicates": "Madelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Madelyn",
+      "description": "A trip to the local martial arts store had led him to a store owner who confirmed her recent purchase of a pair.",
+      "implicates": "Madelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Madelyn",
+      "description": "As well, the owner remembered seeing Madelyn practicing with her new acquisition at a local gym.",
+      "implicates": "Madelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Madelyn",
+      "description": "He'd found an interesting assortment of passports in various names inside a filing cabinet at Madelyn's house.",
+      "implicates": "Madelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Madelyn",
+      "description": "He recalled her flustered behavior earlier at the post office where she'd been spotted getting passport photos taken.",
+      "implicates": "Madelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "Murder always had a way of turning the beauty of the world eerie, each flutter of nature appearing as if it was whispering the secrets of the dark act committed here."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Murder always had a way of turning the beauty of the world eerie, each flutter of nature appearing as if it was whispering the secrets of the dark act committed here.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "It was a martial arts weapon distinct in its deadly simplicity, known all too well by the martial arts community.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Leroy had gotten married to Clayton's ex-wife shortly after they had filed for divorce.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Leaving the scene, Winston drove the short distance to the local dojo owned and run by a man by the name of Clayton.",
+      "about": "Clayton",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "Clayton was an ex-husband to the recent bride of Leroy, and an avid martial arts instructor.",
+      "about": "Clayton",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "According to whispers among the locals, he seemed to be a man still inherently in love with his ex-wife, a flame that lulled even after their love had supposedly extinguished.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Memories of how locals had on multiple occasions, narrated tales of Clayton exploring the swamp alone and of how he also ran survival tours there.",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "On the day of the murder, many people at the local bar saw Clayton getting into his car alone, painting a picture of his solitary routine.",
+      "about": "Clayton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Upon arriving, he found Clayton, kneeling before an illustrious collection of martial arts weaponry, that included a sai, the same weapon used in the murder of Leroy.",
+      "about": "Clayton",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "\"It's part of the job,\" Clayton responded as he carefully set down the sai, \"having a wide knowledge of martial arts weaponry.",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "But yes, I have developed a personal collection.\"",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Winston ventured further, \"I heard you run survival tours in the swamp.\"",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Clayton chuckled. \"Oh yes. I love exploring the swamp.",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "It's like it's a part of me.",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Each corner, each nook, I know all of them like the back of my hand.”",
+      "about": "Clayton",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Winston then mentioned Clayton's recent loss.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "\"Your ex got married to Leroy shortly after your divorce...",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Must've been a real punch in the gut,\" he said, gauging Clayton’s reaction.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "Clayton grimaced then muttered, \"Well, yeah, of course.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Can't deny it stung a bit.\"",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "\"But you'd want her back--\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Without waiting for Winston to finish, Clayton interjected. \"Yes, I would.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "But she made it clear she doesn't want a reconciliation as long as Leroy is around.\"",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "A man still in love with his ex-wife who wed another man right after their divorce, seen alone on the day of her new husband’s murder, with a confession that the ex-wife did not want to reconcile as long as Leroy was alive.",
+      "about": "Clayton",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "His attention quickly moved to a woman near the back of the room, demonstrating a jarring, yet elegant, technique to her student with a sai.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "Recognizing her from a picture at his precinct, Winston confirmed it was Madelyn.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "He recalled Leroy’s fitness schedule, and his plans to switch personal trainers, leaving Madelyn for her biggest competitor.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Friends had mentioned conversations Leroy had with Madelyn's rival.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Winston also knew from his sources, she had been in the vicinity when Leroy was on the phone discussing the change.",
+      "about": "Madelyn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "Madelyn had a reputation of changing her hair practically every week.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "She seemed to enjoy the variety and surprise.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "A confirmed fact when Winston had visited her residential premises discovering several multi-colored wigs.",
+      "about": "Madelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "After a sputtered start, Winston was able to get Madelyn talking about her martial arts training, including the sai technique she used in her demonstration.",
+      "about": "Madelyn",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "A technique he knew was the cause of Leroy’s death.",
+      "about": "Madelyn",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "Given the dimension of martial arts Madelyn specialized in, he suspected the sai came from her collection.",
+      "about": "Madelyn",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "A trip to the local martial arts store had led him to a store owner who confirmed her recent purchase of a pair.",
+      "about": "Madelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "As well, the owner remembered seeing Madelyn practicing with her new acquisition at a local gym.",
+      "about": "Madelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "He'd found an interesting assortment of passports in various names inside a filing cabinet at Madelyn's house.",
+      "about": "Madelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "He recalled her flustered behavior earlier at the post office where she'd been spotted getting passport photos taken.",
+      "about": "Madelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "The conversation ended on a note of betrayal, with Madelyn softly admitting her inner circle betrayals.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "Irrespective of what she chose to conceal, he believed in the truth unveiling itself, the truth of a victim named Leroy.",
+      "about": "Madelyn",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

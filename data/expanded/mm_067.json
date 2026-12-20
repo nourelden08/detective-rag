@@ -1,0 +1,413 @@
+{
+  "case_id": "mm_067",
+  "suspects_order": [
+    "Malaysia",
+    "Richard"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isabella",
+  "weapon": "nunchaku",
+  "crime_scene": "mosque",
+  "police_report": "In the mystifying quiet of a mosque, Isabella was found lifeless, a nunchaku the lone cause, casting Detective Winston into a whirlwind investigation with suspects Malaysia and Richard at the heart of the mystery. Isabella was found dead at the mosque; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Malaysia",
+      "role": "Malaysia",
+      "public_statement": "Detective, I was at the mosque for the afternoon. I arrived around 2 PM and left around 4 PM. The weather was unpredictable, and I remember there was a lot of talk about rain later in the day. I was there with my family for some peace and quiet.",
+      "alibi_claim": "I was at the mosque from 2 PM to 4 PM. I can confirm this with my family.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston was greeted with a jovial smile when he arrived, and once pleasantries were exchanged, his questions began.",
+        "“Sure do,” she replied cheerfully. “Nothing like a little kick and a punch after a long day, especially after watching a good martial arts movie.”",
+        "“Did you ever take martial arts classes?”",
+        "Malaysia chuckled, “Does high school count?",
+        "I took it for a few years then.",
+        "I was a Bruce Lee in the making.”",
+        "He took a deep breath and continued, “What about your family, Malaysia?”",
+        "Winston asked, trying to dig into her background.",
+        "Speaking of which, I do believe we are in for some rain later today.\"",
+        "\"And your love life, Malaysia?\" he asked.",
+        "\"Oh, it's like 'Gone With The Wind',\" she replied, winking at him. \"An epic which suddenly disappears.",
+        "Like any good movie, wouldn't you agree, Winston?\"",
+        "There was much to unravel about this peculiar woman, and he still couldn’t shake off the uneasy feeling of her jovial exterior that hid a string of suspicious facts.",
+        "Winston eyed the austere environment of the mosque, draped in silence and shadows."
+      ],
+      "secrets": [
+        "Isabella had reported suspicious activity to the authorities, claiming an acquaintance named Malaysia was acting out of sorts.",
+        "Winston knocked on the door of Malaysia's small home, case files in hand.",
+        "She was a hairdresser by trade, known to be a fan of martial arts movies, placing Bruce Lee as her idol, and had a knack for practicing martial arts moves at home. She had purchased nunchaku recently.",
+        "He decided to tread lightly. “You ever practice with nunchaku?”",
+        "Malaysia’s gaze never wavered, “Oh, sure. Bought a pair recently.",
+        "They came in handy when Isabella tried taking my TV."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23,
+          24,
+          31,
+          33
+        ],
+        "secrets": [
+          4,
+          7,
+          8,
+          25,
+          26,
+          27
+        ]
+      }
+    },
+    {
+      "name": "Richard",
+      "role": "Richard",
+      "public_statement": "I've seen you before, Detective. I can't recall exactly where, but it was a few months ago. We must have crossed paths at some point.",
+      "alibi_claim": "I was at the martial arts class that evening. I always go there on Wednesdays. I was there around the time of Isabella's murder, but I assure you, I had nothing to do with it.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston recognized him from his not-so-distant encounter with the law - a case of domestic violence involving him and Isabella.",
+        "Winston nodded, making a mental note of Richard's presence at the mosque during the time of Isabella's murder. \"I've seen you before.",
+        "A martial arts class, wasn't it?\"",
+        "Richard's gaze flickered with surprise before he recovered, his professional mask back in place. \"Yes. Same class as Isabella.\"",
+        "\"Heard you and Isabella trained together.\"",
+        "\"I'm sure,\" Winston agreed. Neighbors had reported frequently hearing the couple arguing, their quarrels escalating in intensity. \"How was Isabella doing?\""
+      ],
+      "secrets": [
+        "Remembering his conversations with Isabella's friends, he couldn't help but recall them saying how determined she was to escape Richard for good.",
+        "Isabella's friends had mentioned her to him - how she told them she intended to finally break free from Richard permanently.",
+        "He decided to talk to Richard, a local waiter who had been working at the mosque during those deserted, deadly hours that took Isabella's life.",
+        "Richard stood by the main entryway, enduring the barrage of lights and unfamiliar faces.",
+        "\"Only serve the occasional visitor during the day. I was alone yesterday. No one else was here.\"",
+        "Winston recalled seeing Richard in that martial arts class, practicing nunchaku - the same weapon that had ended Isabella's life.",
+        "And not too long ago, he had seen him at the local sports equipment store, purchasing a set of nunchaku.",
+        "Richard sighed, his gaze flicked towards the mosque's silent dome. \"Yeah, we both were there.",
+        "Couldn't seem to get away from each other.”",
+        "Richard paused, his brow furrowed. \"She... She was... planning to leave.\"",
+        "\"Leave?\" Winston asked, knowing that Isabella had finally decided to break free from Richard permanently.",
+        "She had even confided in her friends about her escape plans and purchased a ticket for a one-way trip out of the country.",
+        "\"Yes...\" Richard's voice was barely audible. \"Leave me. Leave everything.\""
+      ],
+      "refs": {
+        "knowledge": [
+          39,
+          43,
+          44,
+          45,
+          49,
+          52
+        ],
+        "secrets": [
+          35,
+          36,
+          37,
+          38,
+          42,
+          46,
+          47,
+          50,
+          51,
+          53,
+          54,
+          55,
+          56
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Isabella was a young woman murdered in a mosque with a pair of nunchaku.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Malaysia",
+      "description": "“I noticed a uniform in that bag by your door,” Winston nodded towards the corner of the room. “You do martial arts?”",
+      "implicates": "Malaysia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    }
+  ],
+  "case_notes": [
+    "In the mystifying quiet of a mosque, Isabella was found lifeless, a nunchaku the lone cause, casting Detective Winston into a whirlwind investigation with suspects Malaysia and Richard at the heart of the mystery.",
+    "Her case was sent to him because not only was the method of murder unusual but the strange behavior she'd reported was disconcerting."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the mystifying quiet of a mosque, Isabella was found lifeless, a nunchaku the lone cause, casting Detective Winston into a whirlwind investigation with suspects Malaysia and Richard at the heart of the mystery.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Isabella was a young woman murdered in a mosque with a pair of nunchaku.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Her case was sent to him because not only was the method of murder unusual but the strange behavior she'd reported was disconcerting.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Isabella had reported suspicious activity to the authorities, claiming an acquaintance named Malaysia was acting out of sorts.",
+      "about": "Malaysia",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Winston knocked on the door of Malaysia's small home, case files in hand.",
+      "about": "Malaysia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "She was a hairdresser by trade, known to be a fan of martial arts movies, placing Bruce Lee as her idol, and had a knack for practicing martial arts moves at home. She had purchased nunchaku recently.",
+      "about": "Malaysia",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston was greeted with a jovial smile when he arrived, and once pleasantries were exchanged, his questions began.",
+      "about": "Malaysia",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "“I noticed a uniform in that bag by your door,” Winston nodded towards the corner of the room. “You do martial arts?”",
+      "about": "Malaysia",
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "“Sure do,” she replied cheerfully. “Nothing like a little kick and a punch after a long day, especially after watching a good martial arts movie.”",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "“Did you ever take martial arts classes?”",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Malaysia chuckled, “Does high school count?",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "I took it for a few years then.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "I was a Bruce Lee in the making.”",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "He took a deep breath and continued, “What about your family, Malaysia?”",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Winston asked, trying to dig into her background.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Speaking of which, I do believe we are in for some rain later today.\"",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"And your love life, Malaysia?\" he asked.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"Oh, it's like 'Gone With The Wind',\" she replied, winking at him. \"An epic which suddenly disappears.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Like any good movie, wouldn't you agree, Winston?\"",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "He decided to tread lightly. “You ever practice with nunchaku?”",
+      "about": "Malaysia",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "Malaysia’s gaze never wavered, “Oh, sure. Bought a pair recently.",
+      "about": "Malaysia",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "They came in handy when Isabella tried taking my TV.",
+      "about": "Malaysia",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "There was much to unravel about this peculiar woman, and he still couldn’t shake off the uneasy feeling of her jovial exterior that hid a string of suspicious facts.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Winston eyed the austere environment of the mosque, draped in silence and shadows.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Remembering his conversations with Isabella's friends, he couldn't help but recall them saying how determined she was to escape Richard for good.",
+      "about": "Richard",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "Isabella's friends had mentioned her to him - how she told them she intended to finally break free from Richard permanently.",
+      "about": "Richard",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "He decided to talk to Richard, a local waiter who had been working at the mosque during those deserted, deadly hours that took Isabella's life.",
+      "about": "Richard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "Richard stood by the main entryway, enduring the barrage of lights and unfamiliar faces.",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Winston recognized him from his not-so-distant encounter with the law - a case of domestic violence involving him and Isabella.",
+      "about": "Richard",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"Only serve the occasional visitor during the day. I was alone yesterday. No one else was here.\"",
+      "about": "Richard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "Winston nodded, making a mental note of Richard's presence at the mosque during the time of Isabella's murder. \"I've seen you before.",
+      "about": "Richard",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "A martial arts class, wasn't it?\"",
+      "about": "Richard",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Richard's gaze flickered with surprise before he recovered, his professional mask back in place. \"Yes. Same class as Isabella.\"",
+      "about": "Richard",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Winston recalled seeing Richard in that martial arts class, practicing nunchaku - the same weapon that had ended Isabella's life.",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "And not too long ago, he had seen him at the local sports equipment store, purchasing a set of nunchaku.",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "\"Heard you and Isabella trained together.\"",
+      "about": "Richard",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Richard sighed, his gaze flicked towards the mosque's silent dome. \"Yeah, we both were there.",
+      "about": "Richard",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Couldn't seem to get away from each other.”",
+      "about": "Richard",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "\"I'm sure,\" Winston agreed. Neighbors had reported frequently hearing the couple arguing, their quarrels escalating in intensity. \"How was Isabella doing?\"",
+      "about": "Richard",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Richard paused, his brow furrowed. \"She... She was... planning to leave.\"",
+      "about": "Richard",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "\"Leave?\" Winston asked, knowing that Isabella had finally decided to break free from Richard permanently.",
+      "about": "Richard",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "She had even confided in her friends about her escape plans and purchased a ticket for a one-way trip out of the country.",
+      "about": "Richard",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "\"Yes...\" Richard's voice was barely audible. \"Leave me. Leave everything.\"",
+      "about": "Richard",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

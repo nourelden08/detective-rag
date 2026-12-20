@@ -1,0 +1,469 @@
+{
+  "case_id": "mm_002",
+  "suspects_order": [
+    "Harry",
+    "Rosemary"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Timothy",
+  "weapon": "sai",
+  "crime_scene": "casino",
+  "police_report": "In the haze of neon lights and the serving of a silent hand of fate, Timothy lies dead in a casino, a sai his cruel end, leaving the unruffled Detective Winston to interrogate suspects, Harry and Rosemary. Timothy was found dead at the casino; the weapon was sai.",
+  "suspects": [
+    {
+      "name": "Harry",
+      "role": "Harry",
+      "public_statement": "I've no idea what you're talking about, officer. I was just going about my day, training and taking care of the horses. I swear I had nothing to do with anything that happened to Timothy.",
+      "alibi_claim": "I was at the stables all day, working with the horses and training. I can ask the other trainers and workers there to vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A man in his early thirties, with a life-hardened face glanced out at him skeptically.",
+        "\"Harry, correct?\" Winston asked.",
+        "\"And who's asking?\" came the guarded reply.",
+        "Harry's manner was gruff, but he seemed at home sharing his old days as a martial arts instructor.",
+        "They talked about martial arts, how Harry won several competitions, his daily training routine, which apparently included practicing with the sai regularly.",
+        "Harry's days as a horse trainer surfaced later in the conversation.",
+        "\"Got into any recent arguments?\" Winston asked.",
+        "\"Heard you were giving out loans?' Winston asked."
+      ],
+      "secrets": [
+        "It was late in the day when he finally knocked on Harry's door.",
+        "\"Detective Winston,\" he flashed his badge, \"I'm here to ask you a few questions about Timothy.\"",
+        "Harry's eyes flashed, \"I'm not surprised,\" he grumbled. \"Come on in then.\"",
+        "A typical weapon of the martial arts form Harry used to instruct.",
+        "\"Nice collection.\" Winston gestured towards the sai. \"You instruct?\"",
+        "Harry looked back at the sai, \"Used to.\"",
+        "\"Got dealt a bad hand?\" Winston inquired casually, nodding at the pile of losing horse race betting slips on Harry's coffee table.",
+        "Winston knew Harry only had income from betting on races, and recently he had lost quite a few.",
+        "Harry had a deep gambling debt with Timothy over his betting habits.",
+        "There were rumors that Timothy was planning to expose Harry's debt to the other horse owners, and the situation got tough.",
+        "Harry frowned and averted his eyes, \"Maybe...just one with Timothy at the casino.”",
+        "And that debt wasn't going anywhere, especially with Harry having recently lost his job at the stables.",
+        "Harry's face stiffened, \"He needed money\", he replied, explaining that Timothy had lent him a large sum of money specifically for his betting habit, a haunted expression crossing his face.",
+        "Winston stood up, concluding his visit, \"Just one last thing, Harry,\" Winston queried, \"The VIP lounge, in the casino?",
+        "You're familiar with it, aren't you?\"",
+        "Harry met Winston's gaze, resignation in his eyes, \"Used to spend a lot of time there.\""
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          32,
+          33,
+          41,
+          42,
+          43,
+          50,
+          55
+        ],
+        "secrets": [
+          30,
+          34,
+          35,
+          38,
+          39,
+          40,
+          44,
+          46,
+          47,
+          49,
+          51,
+          54,
+          56,
+          57,
+          58,
+          59
+        ]
+      }
+    },
+    {
+      "name": "Rosemary",
+      "role": "Rosemary",
+      "public_statement": "I was at the restaurant all night, helping in the kitchen. I can confirm I was there and I had no reason to harm Timothy.",
+      "alibi_claim": "I spent the evening working alongside the chefs, preparing dishes and assisting with the service. I can provide the names of the other staff members who were there to verify my presence.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His eyes fell on a seasoned chef, Rosemary, as she deftly wielded her bladed tools — knives, cleavers, graters — with calm precision.",
+        "Watching her, it came as no surprise that Rosemary had clocked several years in this industry.",
+        "\"Rosemary, care to explain what just happened?\"",
+        "He knew how to dance around subjects, but Rosemary seemed skilled at the bucolic ballet of the restaurant business.",
+        "I understand you take a particular interest in Asian culture - antique Asian weapons in particular. I've seen your collection, Rosemary."
+      ],
+      "secrets": [
+        "Rosemary had hurled a metal pot across the room.",
+        "The assistant, who stood close by, looked shocked but unharmed.",
+        "She gave him a guarded look before deliberately changing the subject, \"Did you know Timothy was a fan of my stir fry? Ironic, isn't it?\"",
+        "\"I've heard some disturbing claims, Rosemary,\" Winston brought out his notebook, \"about the threats you've been issuing to Timothy, and your hostility towards people of his nationality.\"",
+        "Sais, even?\" he prodded, hoping for a reaction."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          9,
+          13,
+          20
+        ],
+        "secrets": [
+          6,
+          7,
+          11,
+          14,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Something in the room changed. Shouting ensued, then a loud crash that rang out above the normal kitchen discord.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Rosemary",
+      "description": "\"A public event, not long ago.",
+      "implicates": "Rosemary",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Rosemary",
+      "description": "You spoke openly about your, um-\" Winston glanced down at his notes, \"-'distaste' for Chinese folks,\" he pressed on, \"and you've been caught on tape making similar remarks towards Timothy.\"",
+      "implicates": "Rosemary",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Rosemary",
+      "description": "Winston took a good look at the crime scene, a corner of the bustling casino, cordoned off by the police tape.",
+      "implicates": "Rosemary",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Rosemary",
+      "description": "Something felt grimly out of place among the bright lights and incessant chatter of the casino.",
+      "implicates": "Rosemary",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "As Winston made his way inside, he noticed the place bore a striking resemblance to traditional dojo settings.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Scene finding",
+      "description": "A pair of sai swords caught his eye, arranged carefully on a display holder.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Harry",
+      "description": "Photography was not Winston's hobby, but he recalled Harry's face distinctly in the casino cameras' footage from before the murder took place.",
+      "implicates": "Harry",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [
+    "In the haze of neon lights and the serving of a silent hand of fate, Timothy lies dead in a casino, a sai his cruel end, leaving the unruffled Detective Winston to interrogate suspects, Harry and Rosemary.",
+    "The air was heavy with the scent of fresh coffee and the clamour of a bustling restaurant kitchen."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the haze of neon lights and the serving of a silent hand of fate, Timothy lies dead in a casino, a sai his cruel end, leaving the unruffled Detective Winston to interrogate suspects, Harry and Rosemary.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The air was heavy with the scent of fresh coffee and the clamour of a bustling restaurant kitchen.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "His eyes fell on a seasoned chef, Rosemary, as she deftly wielded her bladed tools — knives, cleavers, graters — with calm precision.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Watching her, it came as no surprise that Rosemary had clocked several years in this industry.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Something in the room changed. Shouting ensued, then a loud crash that rang out above the normal kitchen discord.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "Rosemary had hurled a metal pot across the room.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "The assistant, who stood close by, looked shocked but unharmed.",
+      "about": "Rosemary",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "\"Rosemary, care to explain what just happened?\"",
+      "about": "Rosemary",
+      "kind": "alibi"
+    },
+    {
+      "id": 11,
+      "text": "She gave him a guarded look before deliberately changing the subject, \"Did you know Timothy was a fan of my stir fry? Ironic, isn't it?\"",
+      "about": "Rosemary",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "He knew how to dance around subjects, but Rosemary seemed skilled at the bucolic ballet of the restaurant business.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"I've heard some disturbing claims, Rosemary,\" Winston brought out his notebook, \"about the threats you've been issuing to Timothy, and your hostility towards people of his nationality.\"",
+      "about": "Rosemary",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "\"A public event, not long ago.",
+      "about": "Rosemary",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "You spoke openly about your, um-\" Winston glanced down at his notes, \"-'distaste' for Chinese folks,\" he pressed on, \"and you've been caught on tape making similar remarks towards Timothy.\"",
+      "about": "Rosemary",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "I understand you take a particular interest in Asian culture - antique Asian weapons in particular. I've seen your collection, Rosemary.",
+      "about": "Rosemary",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Sais, even?\" he prodded, hoping for a reaction.",
+      "about": "Rosemary",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "Winston took a good look at the crime scene, a corner of the bustling casino, cordoned off by the police tape.",
+      "about": "Rosemary",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "Something felt grimly out of place among the bright lights and incessant chatter of the casino.",
+      "about": "Rosemary",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "It was late in the day when he finally knocked on Harry's door.",
+      "about": "Harry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "A man in his early thirties, with a life-hardened face glanced out at him skeptically.",
+      "about": "Harry",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"Harry, correct?\" Winston asked.",
+      "about": "Harry",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "\"And who's asking?\" came the guarded reply.",
+      "about": "Harry",
+      "kind": "alibi"
+    },
+    {
+      "id": 34,
+      "text": "\"Detective Winston,\" he flashed his badge, \"I'm here to ask you a few questions about Timothy.\"",
+      "about": "Harry",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Harry's eyes flashed, \"I'm not surprised,\" he grumbled. \"Come on in then.\"",
+      "about": "Harry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "As Winston made his way inside, he noticed the place bore a striking resemblance to traditional dojo settings.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "A pair of sai swords caught his eye, arranged carefully on a display holder.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "A typical weapon of the martial arts form Harry used to instruct.",
+      "about": "Harry",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "\"Nice collection.\" Winston gestured towards the sai. \"You instruct?\"",
+      "about": "Harry",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Harry looked back at the sai, \"Used to.\"",
+      "about": "Harry",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "Harry's manner was gruff, but he seemed at home sharing his old days as a martial arts instructor.",
+      "about": "Harry",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "They talked about martial arts, how Harry won several competitions, his daily training routine, which apparently included practicing with the sai regularly.",
+      "about": "Harry",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Harry's days as a horse trainer surfaced later in the conversation.",
+      "about": "Harry",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"Got dealt a bad hand?\" Winston inquired casually, nodding at the pile of losing horse race betting slips on Harry's coffee table.",
+      "about": "Harry",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Winston knew Harry only had income from betting on races, and recently he had lost quite a few.",
+      "about": "Harry",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Harry had a deep gambling debt with Timothy over his betting habits.",
+      "about": "Harry",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Photography was not Winston's hobby, but he recalled Harry's face distinctly in the casino cameras' footage from before the murder took place.",
+      "about": "Harry",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "There were rumors that Timothy was planning to expose Harry's debt to the other horse owners, and the situation got tough.",
+      "about": "Harry",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "\"Got into any recent arguments?\" Winston asked.",
+      "about": "Harry",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "Harry frowned and averted his eyes, \"Maybe...just one with Timothy at the casino.”",
+      "about": "Harry",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "The timing was unfortunate, he thought.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "And that debt wasn't going anywhere, especially with Harry having recently lost his job at the stables.",
+      "about": "Harry",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "\"Heard you were giving out loans?' Winston asked.",
+      "about": "Harry",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "Harry's face stiffened, \"He needed money\", he replied, explaining that Timothy had lent him a large sum of money specifically for his betting habit, a haunted expression crossing his face.",
+      "about": "Harry",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "Winston stood up, concluding his visit, \"Just one last thing, Harry,\" Winston queried, \"The VIP lounge, in the casino?",
+      "about": "Harry",
+      "kind": "means"
+    },
+    {
+      "id": 58,
+      "text": "You're familiar with it, aren't you?\"",
+      "about": "Harry",
+      "kind": "means"
+    },
+    {
+      "id": 59,
+      "text": "Harry met Winston's gaze, resignation in his eyes, \"Used to spend a lot of time there.\"",
+      "about": "Harry",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

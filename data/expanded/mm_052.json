@@ -1,0 +1,353 @@
+{
+  "case_id": "mm_052",
+  "suspects_order": [
+    "Irving",
+    "Addison"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Uma",
+  "weapon": "vial of acid",
+  "crime_scene": "local gym",
+  "police_report": "When fitness enthusiast Uma is ominously murdered with a vial of acid at her local gym, it's up to seasoned Detective Winston to unravel the mystery between the two prime suspects, Irving and Addison. Uma was found dead at the local gym; the weapon was vial of acid.",
+  "suspects": [
+    {
+      "name": "Irving",
+      "role": "Irving",
+      "public_statement": "I was at the gym late last night, just like usual. I always finish my workout when the place is almost empty.",
+      "alibi_claim": "I was focused on my script work, researching details for a new project. I was there until closing time, working on something important.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "According to the notes, Uma was a trainer and part-time script consultant at the same fitness center where Irving, the suspect, also trained.",
+        "Both typically scheduled their workouts late in the evening, customarily ending when the gym was mostly vacant.",
+        "The stark lighting of the closed gym only added to the chilly atmosphere.",
+        "Apart from his regular gym routine, various aspects of his writing career were catching Winston's eye.",
+        "Irving was known for his precise work on scripts, specifically for his detailed research into harmful substances, even down to their handling and utilization.",
+        "His alarmingly realistic work had earned him a strange kind of reputation, though no one could deny it fascinated viewers."
+      ],
+      "secrets": [
+        "The evening Uma met her untimely demise, irrefutable evidence shows Irving stayed later than she did, apparently relishing the solitude.",
+        "Given this, Uma’s claim that Irving stole her work didn’t seem so far off.",
+        "It seemed like this plagiarism accusation had Irving on edge, a tension that seemed to whisper of something dangerous.",
+        "As he approached the building, he recalled a report of Irving carrying a vial from his car to his apartment.",
+        "The vial itself seemed ordinary but combined with his previous online purchases of corrosive substances from a store, it painted a grim picture.",
+        "Upon reaching the apartment, his observational skills kicked in, the detective noting the absence of lights; Irving had not yet returned home.",
+        "\"Irving went home, got caught in the morning traffic. You guess what he drove?\"",
+        "Irving had a lot to answer for, and that included what happened the tragic night Uma was murdered."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          6,
+          9,
+          10,
+          11
+        ],
+        "secrets": [
+          5,
+          12,
+          14,
+          17,
+          18,
+          19,
+          22,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Addison",
+      "role": "Addison",
+      "public_statement": "I was at the fitness center all day, working with my clients, including Uma.",
+      "alibi_claim": "The management can confirm that I was present and engaged in my duties throughout the day. I was also seen by Winston, who commented on my suit during our conversation.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Addison was a common sight at the fitness center, employed as a personal trainer.",
+        "Winston pondered silently also absorbing the sight of Addison's custom-made suit.",
+        "Quite an unlikely expenditure for a trainer, he thought, especially considering the known fact that Addison was not particularly well paid for his occupation.",
+        "Addison nodded, confirming that Uma was indeed one of his regular clients.",
+        "The management had also noticed the problem, apparently.",
+        "Like if Addison ever needed to travel for work, to which the management and Addison himself confirmed that his job did not entail any work-related travel.",
+        "\"Quite a suit you've got,\" Winston finally commented at the end of their conversation, his gaze traveling over the custom-made suit that Addison had shown off in his recent work presentation."
+      ],
+      "secrets": [
+        "He got to work, starting with the first person on his suspect list - Addison, Uma's trainer.",
+        "He also mentioned how Uma had once publicly praised his honesty.",
+        "Addison entering the gym, nonchalantly, almost cheerfully, shortly before Uma's death.",
+        "And more importantly, Addison was present in the fitness center at the time of the murder. That was no secret."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          37,
+          39,
+          41,
+          47,
+          49,
+          54
+        ],
+        "secrets": [
+          32,
+          42,
+          51,
+          52
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Irving",
+      "description": "Looking closely at her file again, Winston found a direct threat from Uma stating she would expose Irving's deception to the public.",
+      "implicates": "Irving",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Addison",
+      "description": "Just a few days ago, Addison had showcased it during a workout demonstration at the fitness center.",
+      "implicates": "Addison",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Addison",
+      "description": "There were rumors, after all, that it was Uma who had caught Addison stealing expensive equipment from the gym.",
+      "implicates": "Addison",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Addison",
+      "description": "Addison admitted to the gym's problem with missing expensive equipment, his face darkening considerably.",
+      "implicates": "Addison",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "There was the security footage, of course.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    }
+  ],
+  "case_notes": [
+    "He absently flipped through the case file of Uma, somehow the atmosphere matching the mournful story he was reading.",
+    "Winston had been to countless crime scenes before, seen unimaginable horrors, yet the fitness center was an unusual one.",
+    "Uma, one of the well-known fitness enthusiasts had died an inexplicable death."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "He absently flipped through the case file of Uma, somehow the atmosphere matching the mournful story he was reading.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "According to the notes, Uma was a trainer and part-time script consultant at the same fitness center where Irving, the suspect, also trained.",
+      "about": "Irving",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Both typically scheduled their workouts late in the evening, customarily ending when the gym was mostly vacant.",
+      "about": "Irving",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The evening Uma met her untimely demise, irrefutable evidence shows Irving stayed later than she did, apparently relishing the solitude.",
+      "about": "Irving",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "The stark lighting of the closed gym only added to the chilly atmosphere.",
+      "about": "Irving",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Apart from his regular gym routine, various aspects of his writing career were catching Winston's eye.",
+      "about": "Irving",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Irving was known for his precise work on scripts, specifically for his detailed research into harmful substances, even down to their handling and utilization.",
+      "about": "Irving",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "His alarmingly realistic work had earned him a strange kind of reputation, though no one could deny it fascinated viewers.",
+      "about": "Irving",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Given this, Uma’s claim that Irving stole her work didn’t seem so far off.",
+      "about": "Irving",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Looking closely at her file again, Winston found a direct threat from Uma stating she would expose Irving's deception to the public.",
+      "about": "Irving",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "It seemed like this plagiarism accusation had Irving on edge, a tension that seemed to whisper of something dangerous.",
+      "about": "Irving",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "As he approached the building, he recalled a report of Irving carrying a vial from his car to his apartment.",
+      "about": "Irving",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "The vial itself seemed ordinary but combined with his previous online purchases of corrosive substances from a store, it painted a grim picture.",
+      "about": "Irving",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "Upon reaching the apartment, his observational skills kicked in, the detective noting the absence of lights; Irving had not yet returned home.",
+      "about": "Irving",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "\"Irving went home, got caught in the morning traffic. You guess what he drove?\"",
+      "about": "Irving",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "Irving had a lot to answer for, and that included what happened the tragic night Uma was murdered.",
+      "about": "Irving",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Winston had been to countless crime scenes before, seen unimaginable horrors, yet the fitness center was an unusual one.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Uma, one of the well-known fitness enthusiasts had died an inexplicable death.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "He got to work, starting with the first person on his suspect list - Addison, Uma's trainer.",
+      "about": "Addison",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Addison was a common sight at the fitness center, employed as a personal trainer.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Winston pondered silently also absorbing the sight of Addison's custom-made suit.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Just a few days ago, Addison had showcased it during a workout demonstration at the fitness center.",
+      "about": "Addison",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Quite an unlikely expenditure for a trainer, he thought, especially considering the known fact that Addison was not particularly well paid for his occupation.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Addison nodded, confirming that Uma was indeed one of his regular clients.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "He also mentioned how Uma had once publicly praised his honesty.",
+      "about": "Addison",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "There were rumors, after all, that it was Uma who had caught Addison stealing expensive equipment from the gym.",
+      "about": "Addison",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Addison admitted to the gym's problem with missing expensive equipment, his face darkening considerably.",
+      "about": "Addison",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "The management had also noticed the problem, apparently.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Like if Addison ever needed to travel for work, to which the management and Addison himself confirmed that his job did not entail any work-related travel.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "There was the security footage, of course.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "Addison entering the gym, nonchalantly, almost cheerfully, shortly before Uma's death.",
+      "about": "Addison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 52,
+      "text": "And more importantly, Addison was present in the fitness center at the time of the murder. That was no secret.",
+      "about": "Addison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "\"Quite a suit you've got,\" Winston finally commented at the end of their conversation, his gaze traveling over the custom-made suit that Addison had shown off in his recent work presentation.",
+      "about": "Addison",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

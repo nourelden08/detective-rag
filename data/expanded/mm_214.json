@@ -1,0 +1,420 @@
+{
+  "case_id": "mm_214",
+  "suspects_order": [
+    "Alex",
+    "Clyde"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Troy",
+  "weapon": "bear trap",
+  "crime_scene": "bustling shoppers",
+  "police_report": "In the midst of bustling shoppers, Troy meets his untimely demise by a bear trap, thrusting Detective Winston into a perplexing mall investigation with Alex and Clyde as prime subjects. Troy was found dead at the bustling shoppers; the weapon was bear trap.",
+  "suspects": [
+    {
+      "name": "Alex",
+      "role": "Alex",
+      "public_statement": "I can't believe Officer Gordon just said that. I was in Winston's office, but only to discuss the store's inventory, not anything suspicious. Hunting gears and jockeys, you say? That's just a bit of a stretch, isn't it?",
+      "alibi_claim": "I was there to ensure the hunting section was properly stocked and to settle some payments. I was the last one to see Troy, but only because we were discussing the new inventory.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Officer Gordon stuck his head through the door frame of Winston's office and said, \"That's our guy, Alex.",
+        "Well, not ours just yet, not officially.",
+        "Hunting gears and jockeys, a rather unusual combination.",
+        "\"Intense on protecting his business, this Alex, huh?\"",
+        "\"Like a bantam rooster,\"  Gordon replied, allowing a brief smirk.",
+        "\"Where is he now, Gordon?\"",
+        "But, only time would tell if this Alex has more to his story than just an affinity for hunting gears, desperate need for store payments, and a few significant debts."
+      ],
+      "secrets": [
+        "The same kind of bear trap that Alex, the store's owner, had previously confirmed was in his inventory.",
+        "The kind that was used to kill Troy, the political figure who was stirring up legislation that might directly harm Alex's business.",
+        "The same Troy with whom Alex had several disagreements over their contradicting business policies.",
+        "He owns that hunting store and certainly stocks up on various gears including bear traps.",
+        "Bear traps that have a little too much in common with the one that killed Troy.",
+        "Furthermore, Alex not only seeks profit from the sales but also frequently talks about wanting to get payments from the store.\"",
+        "\"Alex was seen there, right on the mall security cameras,\" Gordon continued, flipping through his notebook, \"At the mall, I mean, on the tragic day that Troy was murdered in the same mall. He's there every day, apparently.",
+        "Always, seeking to extract whatever profits he can, for he's constantly paying out more than he's earning.\"",
+        "Winston considered Alex's unpaid bills, the taxes that he feared due to Troy's legislation.",
+        "\"Aggressive, seemingly always under fire from Troy's politics—affecting his particular industry.",
+        "The guy is desperate, seeking any revenue he can squeeze from his daily store visits.\"",
+        "\"In his store, most likely, clinging onto any profits he can manage.",
+        "It's just about the only stability he has given his current financial standing.\"",
+        "Winston hoisted himself up, grasped the photograph of the bear trap in one hand, his coffee in the other, and left the office, off to talk to this Alex character who, if appearances suggested so much, was living life on the edge of bankruptcy because of Troy.",
+        "Confirmation from security footage had ensured him that Troy had been seen here on the day of the murder, the same way he'd bring himself anywhere else he went - frequently and with money in mind."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          12,
+          16,
+          17,
+          20,
+          24
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          8,
+          9,
+          10,
+          13,
+          14,
+          15,
+          18,
+          19,
+          21,
+          22,
+          23,
+          26
+        ]
+      }
+    },
+    {
+      "name": "Clyde",
+      "role": "Clyde",
+      "public_statement": "Well, Howdy there, Detective. I was just in the mall, looking at some new tools for the shop. I heard Troy was in an accident, but I didn't know he was hurt so badly. I was just trying to help out my workers, you know, make sure they had what they needed to keep the shop running.",
+      "alibi_claim": "I was in the mall all afternoon, looking for new equipment for the shop. My workers can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A particular one popped out - Clyde's Auto Shop, conveniently situated just a stone's throw away from the mall. A frown creased Winston's brow.",
+        "The same Clyde that was in his little black notebook, the same Clyde who had close business interactions with Troy.",
+        "Inside his little black notebook, Winston had noted that Clyde had previously loaned Troy, a regular customer, money for repairs on his car.",
+        "The shop was a wrenching sight.",
+        "Machines of various shapes and sizes lay strewn about, all producing a clanking noise that threatened to give Winston a headache.",
+        "Clyde was evidently absent from his place behind the counter, but his workers pointed him out in the mall, where they claimed he was buying new equipment for his struggling auto shop.",
+        "Winston definitely noticed the familiarity Clyde spoke of Troy with.",
+        "There was something brewing, he could sense it.",
+        "Ah, the prison. Winston distinctly remembered Clyde's rather infamous stint at the local prison, where he worked as a corrections officer.",
+        "Apparently, Clyde was infamously frequently absent during his tenure. And that one particular absence...",
+        "It coincided with a notorious inmate's escape, who was serving his sentence for a brutal crime.",
+        "Clyde had claimed he was on duties, doing his rounds, and just did not notice the escape.",
+        "Clyde had left that job later, after facing several complaints about his behaviour.",
+        "After all, they were all characters in this play, but he was the conductor."
+      ],
+      "secrets": [
+        "Winston also knew that Troy was unable to pay Clyde back at the moment, forcing Clyde to struggle financially.",
+        "\"Heard about Troy?\" Winston asked, watching Clyde's reaction closely.",
+        "\"Bloke still owes me money for his car repairs,\" Clyde confessed, \"Struggling as it was, I even gave him loans.",
+        "He was unable to pay me back.\"",
+        "“Work, yeah,” Clyde huffed, “Sure seems there’s always something urgent at the prison.”"
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          31,
+          37,
+          38,
+          39,
+          46,
+          47,
+          49,
+          50,
+          51,
+          52,
+          54,
+          60
+        ],
+        "secrets": [
+          32,
+          43,
+          44,
+          45,
+          48
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "It was a bear trap, photoed very professionally, apparently a purchase option from a hunting gear store.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Clyde",
+      "description": "At the crime scene, a half-removed bear trap looked horrendously out of place amidst the clean tiled floors and tastefully constructed backgrounds that made up the mall's scenery.",
+      "implicates": "Clyde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the midst of bustling shoppers, Troy meets his untimely demise by a bear trap, thrusting Detective Winston into a perplexing mall investigation with Alex and Clyde as prime subjects.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "It was a bear trap, photoed very professionally, apparently a purchase option from a hunting gear store.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "The same kind of bear trap that Alex, the store's owner, had previously confirmed was in his inventory.",
+      "about": "Alex",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "The kind that was used to kill Troy, the political figure who was stirring up legislation that might directly harm Alex's business.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "The same Troy with whom Alex had several disagreements over their contradicting business policies.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Officer Gordon stuck his head through the door frame of Winston's office and said, \"That's our guy, Alex.",
+      "about": "Alex",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "Well, not ours just yet, not officially.",
+      "about": "Alex",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "He owns that hunting store and certainly stocks up on various gears including bear traps.",
+      "about": "Alex",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Bear traps that have a little too much in common with the one that killed Troy.",
+      "about": "Alex",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Furthermore, Alex not only seeks profit from the sales but also frequently talks about wanting to get payments from the store.\"",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Hunting gears and jockeys, a rather unusual combination.",
+      "about": "Alex",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"Alex was seen there, right on the mall security cameras,\" Gordon continued, flipping through his notebook, \"At the mall, I mean, on the tragic day that Troy was murdered in the same mall. He's there every day, apparently.",
+      "about": "Alex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "Always, seeking to extract whatever profits he can, for he's constantly paying out more than he's earning.\"",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Winston considered Alex's unpaid bills, the taxes that he feared due to Troy's legislation.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "\"Intense on protecting his business, this Alex, huh?\"",
+      "about": "Alex",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"Like a bantam rooster,\"  Gordon replied, allowing a brief smirk.",
+      "about": "Alex",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"Aggressive, seemingly always under fire from Troy's politics—affecting his particular industry.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "The guy is desperate, seeking any revenue he can squeeze from his daily store visits.\"",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"Where is he now, Gordon?\"",
+      "about": "Alex",
+      "kind": "alibi"
+    },
+    {
+      "id": 21,
+      "text": "\"In his store, most likely, clinging onto any profits he can manage.",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "It's just about the only stability he has given his current financial standing.\"",
+      "about": "Alex",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Winston hoisted himself up, grasped the photograph of the bear trap in one hand, his coffee in the other, and left the office, off to talk to this Alex character who, if appearances suggested so much, was living life on the edge of bankruptcy because of Troy.",
+      "about": "Alex",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "But, only time would tell if this Alex has more to his story than just an affinity for hunting gears, desperate need for store payments, and a few significant debts.",
+      "about": "Alex",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Confirmation from security footage had ensured him that Troy had been seen here on the day of the murder, the same way he'd bring himself anywhere else he went - frequently and with money in mind.",
+      "about": "Alex",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "A particular one popped out - Clyde's Auto Shop, conveniently situated just a stone's throw away from the mall. A frown creased Winston's brow.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "The same Clyde that was in his little black notebook, the same Clyde who had close business interactions with Troy.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Inside his little black notebook, Winston had noted that Clyde had previously loaned Troy, a regular customer, money for repairs on his car.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Winston also knew that Troy was unable to pay Clyde back at the moment, forcing Clyde to struggle financially.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "At the crime scene, a half-removed bear trap looked horrendously out of place amidst the clean tiled floors and tastefully constructed backgrounds that made up the mall's scenery.",
+      "about": "Clyde",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "The shop was a wrenching sight.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Machines of various shapes and sizes lay strewn about, all producing a clanking noise that threatened to give Winston a headache.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Clyde was evidently absent from his place behind the counter, but his workers pointed him out in the mall, where they claimed he was buying new equipment for his struggling auto shop.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"Heard about Troy?\" Winston asked, watching Clyde's reaction closely.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"Bloke still owes me money for his car repairs,\" Clyde confessed, \"Struggling as it was, I even gave him loans.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "He was unable to pay me back.\"",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Winston definitely noticed the familiarity Clyde spoke of Troy with.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "There was something brewing, he could sense it.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "“Work, yeah,” Clyde huffed, “Sure seems there’s always something urgent at the prison.”",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "Ah, the prison. Winston distinctly remembered Clyde's rather infamous stint at the local prison, where he worked as a corrections officer.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Apparently, Clyde was infamously frequently absent during his tenure. And that one particular absence...",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "It coincided with a notorious inmate's escape, who was serving his sentence for a brutal crime.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Clyde had claimed he was on duties, doing his rounds, and just did not notice the escape.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Clyde had left that job later, after facing several complaints about his behaviour.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "After all, they were all characters in this play, but he was the conductor.",
+      "about": "Clyde",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

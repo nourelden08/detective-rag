@@ -1,0 +1,294 @@
+{
+  "case_id": "mm_238",
+  "suspects_order": [
+    "Shawn",
+    "Octavia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Stuart",
+  "weapon": "lead pipe",
+  "crime_scene": "wrestling ring",
+  "police_report": "In the eerie silence of a wrestling ring, Stuart's life was brutally ended with a lead pipe, leaving Detective Winston with a chilling case and two prime suspects: Shawn and Octavia. Stuart was found dead at the wrestling ring; the weapon was lead pipe.",
+  "suspects": [
+    {
+      "name": "Shawn",
+      "role": "Shawn",
+      "public_statement": "Yes, that's correct. I was at the church refining my sermon after the wrestling match. I have no idea what happened to Stuart.",
+      "alibi_claim": "I was at the church working on my sermon. I was there alone, focusing on my preparation for the next day's service. Stuart and I had some personal issues, but that's all in the past. I was there until around 10 PM and left to go home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His present interviewee, a staunchly religious man by the name of Shawn, was not just any ordinary spectator.",
+        "Shawn was known by many in the community.",
+        "A Theologian of some hard-core sect of Christianity, he was often seen after wrestling matches, conducting sermons in the ring and preaching to his followers or buried in books.",
+        "Winston found Shawn at the church, where he had returned to refine the sermon he had delivered after the match that fateful night.",
+        "Stuart had even attended these after-match sermons sometimes.",
+        "He was going through some tough times and often confided in me.\""
+      ],
+      "secrets": [
+        "On the night of the murder, he was no different.",
+        "\"I understand that you conducted a sermon at the wrestling ring just around the time of Stuart's death,\" Winston began.",
+        "\"Well, wrestling matches usually wrap up late, so my sermon would have been around the approximate time of...you know,\" Shawn trailed off, unable to speak about the tragedy."
+      ],
+      "refs": {
+        "knowledge": [
+          25,
+          26,
+          27,
+          29,
+          32,
+          33
+        ],
+        "secrets": [
+          28,
+          30,
+          35
+        ]
+      }
+    },
+    {
+      "name": "Octavia",
+      "role": "Octavia",
+      "public_statement": "I was at the prison library working on my appeal materials during the time of Stuart's disappearance.",
+      "alibi_claim": "I have a witness, the librarian, who can confirm I was there the entire afternoon.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston swiveled back to his desk and picked up Octavia's prison file. Octavia was no saint either.",
+        "Despite being behind bars, she was a constant thorn in the prison warden's strict regimen.",
+        "She had no history of fancying them recreationally, and the prison file showed no signs of any mental illnesses that might have explained her erratic behavior.",
+        "But it was clear as day that she was in constant turmoil without drugs.",
+        "The file also covered various incidents where her withdrawal symptoms were reported."
+      ],
+      "secrets": [
+        "She was seen trying to steal drugs from the medical ward just last month, and was found alone in her cell during Stuart's murder.",
+        "Evidently, Octavia was granted a rare liberty; she was allowed to join one of the wrestling matches - the same event where Stuart was found lifeless.",
+        "However, there was no apparent reason why Octavia would want drugs."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          15,
+          16,
+          17
+        ],
+        "secrets": [
+          9,
+          13,
+          14
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "There, pinned up in a chaotic array of incident reports, photographs, and clipped newspaper articles, was the ever-growing puzzle that was Stuart's life - and brutal death.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Octavia",
+      "description": "The lack of commotion in the prison that day as recorded by their intensive CCTV coverage was highly suspect.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "The detective further examined the prisoner's file, scrutinizing the day-release pass she received for the wrestling event.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "The warden's signature was clearly visible on the pass.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    }
+  ],
+  "case_notes": [
+    "In the eerie silence of a wrestling ring, Stuart's life was brutally ended with a lead pipe, leaving Detective Winston with a chilling case and two prime suspects: Shawn and Octavia.",
+    "Stuart was no saint. A frequent visitor of weekly wrestling matches, he was well-known for his affinity for the ring's harsh lights and the electrifying atmosphere.",
+    "He wasn't just a wrestling fan.",
+    "Stuart was a former drug runner, who narrowly escaped the long arm of the law.",
+    "He gave up drug smuggling after his last run-in with the cops; a move that caused a few raised eyebrows among his associates."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the eerie silence of a wrestling ring, Stuart's life was brutally ended with a lead pipe, leaving Detective Winston with a chilling case and two prime suspects: Shawn and Octavia.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "There, pinned up in a chaotic array of incident reports, photographs, and clipped newspaper articles, was the ever-growing puzzle that was Stuart's life - and brutal death.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Stuart was no saint. A frequent visitor of weekly wrestling matches, he was well-known for his affinity for the ring's harsh lights and the electrifying atmosphere.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He wasn't just a wrestling fan.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Stuart was a former drug runner, who narrowly escaped the long arm of the law.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "He gave up drug smuggling after his last run-in with the cops; a move that caused a few raised eyebrows among his associates.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Winston swiveled back to his desk and picked up Octavia's prison file. Octavia was no saint either.",
+      "about": "Octavia",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "Despite being behind bars, she was a constant thorn in the prison warden's strict regimen.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "She was seen trying to steal drugs from the medical ward just last month, and was found alone in her cell during Stuart's murder.",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "The lack of commotion in the prison that day as recorded by their intensive CCTV coverage was highly suspect.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "The detective further examined the prisoner's file, scrutinizing the day-release pass she received for the wrestling event.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "The warden's signature was clearly visible on the pass.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "Evidently, Octavia was granted a rare liberty; she was allowed to join one of the wrestling matches - the same event where Stuart was found lifeless.",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "However, there was no apparent reason why Octavia would want drugs.",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "She had no history of fancying them recreationally, and the prison file showed no signs of any mental illnesses that might have explained her erratic behavior.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "But it was clear as day that she was in constant turmoil without drugs.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "The file also covered various incidents where her withdrawal symptoms were reported.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "His present interviewee, a staunchly religious man by the name of Shawn, was not just any ordinary spectator.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Shawn was known by many in the community.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "A Theologian of some hard-core sect of Christianity, he was often seen after wrestling matches, conducting sermons in the ring and preaching to his followers or buried in books.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "On the night of the murder, he was no different.",
+      "about": "Shawn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "Winston found Shawn at the church, where he had returned to refine the sermon he had delivered after the match that fateful night.",
+      "about": "Shawn",
+      "kind": "alibi"
+    },
+    {
+      "id": 30,
+      "text": "\"I understand that you conducted a sermon at the wrestling ring just around the time of Stuart's death,\" Winston began.",
+      "about": "Shawn",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Stuart had even attended these after-match sermons sometimes.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "He was going through some tough times and often confided in me.\"",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "\"And you were there post-match, conducting the sermon when it all happened?\" asked Winston.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "\"Well, wrestling matches usually wrap up late, so my sermon would have been around the approximate time of...you know,\" Shawn trailed off, unable to speak about the tragedy.",
+      "about": "Shawn",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,314 @@
+{
+  "case_id": "mm_109",
+  "suspects_order": [
+    "Nathaniel",
+    "Bridget"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Charlie",
+  "weapon": "crossbow",
+  "crime_scene": "swamp",
+  "police_report": "In the eerie silence of the swamp, Charlie's life was claimed by a crossbow, leaving Detective Winston in a murky world of deception, suspicion and the two possible culprits: Nathaniel and Bridget. Charlie was found dead at the swamp; the weapon was crossbow.",
+  "suspects": [
+    {
+      "name": "Nathaniel",
+      "role": "Nathaniel",
+      "public_statement": "I was at the garbage collection site, as usual, with my usual novel by my side. There's no policy against bringing books, and the higher-ups don't seem to mind.",
+      "alibi_claim": "I was at the garbage collection site, working as normal, with my novel beside my bagged lunch.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "On the way back from their brief conversation, Winston noted something unusual for a garbage collector: an open novel, placed neatly beside Nathaniel’s bagged lunch.",
+        "A genre-specific novel no less; its contents filled with murder and mayhem.",
+        "I often bring these novels to work as well.",
+        "Oddly enough, he rarely brought any other type of books, always favoring murder and mayhem it seemed."
+      ],
+      "secrets": [
+        "Nathaniel was methodically dissecting an entire neighborhood's refuse, picking valuable items that seemed to spark his interest from the detritus he sifted through.",
+        "On Nathaniel’s trash run, he had picked up a wooden stick that sharply resembled a crossbow.",
+        "Nathaniel replied, “Well, yes, as a matter of fact, I am.",
+        "I have a hunting license, and I even won a few archery contests back in the day.”",
+        "Charlie had reported missing valuables, specifically on the days Nathaniel would have his trash collection route.",
+        "Winston also recalled a secondhand report about a public confrontation between Nathaniel and Charlie.",
+        "The report stated that Charlie had \"called out\" Nathaniel for stealing his valuables from his trash.",
+        "Nathaniel was indeed seen sifting through Charlie's trash on multiple occasions, acquiring items of value.",
+        "This linked well with what the confrontation and the report seemed to suggest."
+      ],
+      "refs": {
+        "knowledge": [
+          10,
+          11,
+          15,
+          19
+        ],
+        "secrets": [
+          2,
+          3,
+          6,
+          7,
+          21,
+          22,
+          23,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Bridget",
+      "role": "Bridget",
+      "public_statement": "I can't believe this is happening. Charlie and I used to spend a lot of time out in the swamp, but I had no idea he was there the night he died. Why would anyone think I would do something like that?",
+      "alibi_claim": "I was at home all night, watching some old movies and reading a book. I can't understand why anyone would think I had anything to do with this. Charlie and I were just going through a tough time, but I would never hurt him.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Bridget, the ex-wife of Charlie, who was without an evident alibi for the time of the murder.",
+        "Charlie's life ended tragically in the heart of the swamp, a place where he loved to visit, quite often alone.",
+        "\"Yeah, we used to fish and hunt out there a lot. Charlie loved that place. Why?\" she asked guardedly."
+      ],
+      "secrets": [
+        "He was taken down by a lethal crossbow bolt.",
+        "Recalling that Charlie had changed his will last week without telling Bridget, Winston felt a twinge of unease.",
+        "He found Bridget in her backyard, busy practicing with her crossbow—an activity she was ardently committed to, despite varied environments.",
+        "Her talented handling of the weapon suggested much experience, most likely from her hunting trips to the swamp with her ex-husband, Charlie.",
+        "Lying next to her crossbow was a pack of new bolts, recently purchased, Winston pieced together.",
+        "\"Bridget, it seems like you knew Charlie would be at the swamp the day he was killed,\" he pointed, maintaining eye contact whilst pulling out his notepad."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          34,
+          44
+        ],
+        "secrets": [
+          35,
+          36,
+          38,
+          39,
+          40,
+          43
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Nathaniel",
+      "description": "Intrigued, Winston checked with some of Nathaniel’s colleagues later that day.",
+      "implicates": "Nathaniel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "As Winston's day wore on, he remembered a report he had seen in the precinct earlier, filed by none other than Charlie.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 20
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "\"It says you've been defaulting on your loan repayments lately and your business declared bankruptcy recently.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Bridget",
+      "description": "Winston merely nodded, scribbling a few notes down before leaving Bridget in the backyard next to her fresh set of crossbow bolts.",
+      "implicates": "Bridget",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "In the eerie silence of the swamp, Charlie's life was claimed by a crossbow, leaving Detective Winston in a murky world of deception, suspicion and the two possible culprits: Nathaniel and Bridget.",
+    "Remembering another piece of information he picked up earlier, he roamed to the back alley adjacent to Charlie's house.",
+    "Having a quick glance at his notes, Winston's eyes lingered on some key details about his prime suspect in this murder case."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the eerie silence of the swamp, Charlie's life was claimed by a crossbow, leaving Detective Winston in a murky world of deception, suspicion and the two possible culprits: Nathaniel and Bridget.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Nathaniel was methodically dissecting an entire neighborhood's refuse, picking valuable items that seemed to spark his interest from the detritus he sifted through.",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "On Nathaniel’s trash run, he had picked up a wooden stick that sharply resembled a crossbow.",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Nathaniel replied, “Well, yes, as a matter of fact, I am.",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "I have a hunting license, and I even won a few archery contests back in the day.”",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "On the way back from their brief conversation, Winston noted something unusual for a garbage collector: an open novel, placed neatly beside Nathaniel’s bagged lunch.",
+      "about": "Nathaniel",
+      "kind": "alibi"
+    },
+    {
+      "id": 11,
+      "text": "A genre-specific novel no less; its contents filled with murder and mayhem.",
+      "about": "Nathaniel",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "I often bring these novels to work as well.",
+      "about": "Nathaniel",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Intrigued, Winston checked with some of Nathaniel’s colleagues later that day.",
+      "about": "Nathaniel",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Oddly enough, he rarely brought any other type of books, always favoring murder and mayhem it seemed.",
+      "about": "Nathaniel",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "As Winston's day wore on, he remembered a report he had seen in the precinct earlier, filed by none other than Charlie.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 21,
+      "text": "Charlie had reported missing valuables, specifically on the days Nathaniel would have his trash collection route.",
+      "about": "Nathaniel",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Winston also recalled a secondhand report about a public confrontation between Nathaniel and Charlie.",
+      "about": "Nathaniel",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "The report stated that Charlie had \"called out\" Nathaniel for stealing his valuables from his trash.",
+      "about": "Nathaniel",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Remembering another piece of information he picked up earlier, he roamed to the back alley adjacent to Charlie's house.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Nathaniel was indeed seen sifting through Charlie's trash on multiple occasions, acquiring items of value.",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "This linked well with what the confrontation and the report seemed to suggest.",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "Having a quick glance at his notes, Winston's eyes lingered on some key details about his prime suspect in this murder case.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Bridget, the ex-wife of Charlie, who was without an evident alibi for the time of the murder.",
+      "about": "Bridget",
+      "kind": "alibi"
+    },
+    {
+      "id": 34,
+      "text": "Charlie's life ended tragically in the heart of the swamp, a place where he loved to visit, quite often alone.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "He was taken down by a lethal crossbow bolt.",
+      "about": "Bridget",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "Recalling that Charlie had changed his will last week without telling Bridget, Winston felt a twinge of unease.",
+      "about": "Bridget",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "He found Bridget in her backyard, busy practicing with her crossbow—an activity she was ardently committed to, despite varied environments.",
+      "about": "Bridget",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Her talented handling of the weapon suggested much experience, most likely from her hunting trips to the swamp with her ex-husband, Charlie.",
+      "about": "Bridget",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Lying next to her crossbow was a pack of new bolts, recently purchased, Winston pieced together.",
+      "about": "Bridget",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "\"Bridget, it seems like you knew Charlie would be at the swamp the day he was killed,\" he pointed, maintaining eye contact whilst pulling out his notepad.",
+      "about": "Bridget",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "\"Yeah, we used to fish and hunt out there a lot. Charlie loved that place. Why?\" she asked guardedly.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"It says you've been defaulting on your loan repayments lately and your business declared bankruptcy recently.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Winston merely nodded, scribbling a few notes down before leaving Bridget in the backyard next to her fresh set of crossbow bolts.",
+      "about": "Bridget",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,362 @@
+{
+  "case_id": "mm_083",
+  "suspects_order": [
+    "Stacey",
+    "Hector"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Roxanne",
+  "weapon": "poison from a rare frog",
+  "crime_scene": "local skate park",
+  "police_report": "When Roxanne drops dead at the local skate park, the unlikely cause of death being poison from a rare frog, Detective Winston finds himself mired in questioning two intriguing suspects, Stacey and Hector. Roxanne was found dead at the local skate park; the weapon was poison from a rare frog.",
+  "suspects": [
+    {
+      "name": "Stacey",
+      "role": "Stacey",
+      "public_statement": "I was at the forest reserve all day. I went there to observe the amphibians for my research project. I have proof from my phone and my notes.",
+      "alibi_claim": "I had a meeting with my research group at the forest reserve from 10 AM to 4 PM. My phone logs and notes from the trip can verify my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Glancing at Stacey's social media profile, he noticed posts about her numerous trips to the forests populated with these amphibians.",
+        "Winston found himself flicking through various posts: an essay on the diet of poison dart frogs, vacation videos of her trips, and pictures of her hiking in the rainforest.",
+        "During his investigation, he discovered that Stacey owned a collection of true crime documentaries.",
+        "She spent much of her free time watching these documentaries, studying each event meticulously.",
+        "Winston found it interesting to note that she discussed particular details from her notes with her friends during their local meetings.",
+        "She was also a former skater, well-known for her unique skating design which she seemed to have stopped after a certain point.",
+        "He found some pictures of her in mid-flight, her moves elegant and effortless."
+      ],
+      "secrets": [
+        "A local pet store clerk had confirmed that Stacey had recently bought an unusual pet: a poison dart frog, one of the most venomous amphibians in the world.",
+        "It seemed Roxanne’s rise to fame came shortly after Stacey stopped skating.",
+        "It was public knowledge that Roxanne's sensational success was off the back of what appeared to be Stacey’s unique style.",
+        "There was also talk about how Stacey faced ridicule from friends and acquaintances who used to adore her designs.",
+        "Roxanne had managed to outshine her, using Stacey’s ideas for personal gain for which she took all the credit."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11
+        ],
+        "secrets": [
+          9,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "name": "Hector",
+      "role": "Hector",
+      "public_statement": "I always sign-in at the reception whenever I'm here. My schedule is pretty tight, but I always make sure to follow the rules.",
+      "alibi_claim": "I was just going through my usual routine. I was at the hotel signing in, nothing out of the ordinary.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Hector was a flight attendant, an occupation that requires frequent travel.",
+        "Lately, his route was often to South America, a realm teeming with a wide range of amphibian species, including a certain frog species that produces lethal poison.",
+        "He had no accountable alibi during the time of the murder.",
+        "Despite the demanding schedule, he maintained a remarkable career in the industry.",
+        "Hector then mentioned his usual habit, \"Whenever I come here, I always sign-in at the reception.",
+        "A peculiar thing about Hector was his educational background.",
+        "He wasn't initially an aviation enthusiast; rather, he had a degree in biology, specifically amphibians.",
+        "Lots of them in South America too,\" Hector affirmed with an enthusiastic nod.",
+        "A romantic history, to be precise."
+      ],
+      "secrets": [
+        "Squinting against the harsh sunlight, Detective Winston strolled through the bustling skate park frequently visited by both Hector and his victim, Roxanne.",
+        "Out of the corner of his eye, he spotted a casually dressed man sitting on a wooden ramp, Hector.",
+        "\"I often come here, it's a good distraction,\" he added, something approaching regret marring his features.",
+        "Did the same on the day of the murder and thereafter stayed around the vicinity of the crime scene.\"",
+        "Winston noticed how he specifically mentioned the frogs, especially those indigenous to South America.",
+        "The chill of the evening began to set in, just as their presence near the crime scene did.",
+        "With this in the back of his mind, Winston focused back on Hector. He and Roxanne had history.",
+        "However, their affair was on the verge of exposure —Roxanne had threatened to tell Hector's wife about their infidelity.",
+        "On the day Roxanne died, Hector, having no accountable alibi, had signed in at this very skate park."
+      ],
+      "refs": {
+        "knowledge": [
+          21,
+          22,
+          24,
+          25,
+          31,
+          34,
+          35,
+          39,
+          44
+        ],
+        "secrets": [
+          19,
+          20,
+          30,
+          32,
+          40,
+          41,
+          43,
+          45,
+          46
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Next, he found a pet store receipt.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Stacey",
+      "description": "The pieces of the puzzle began to form a picture, but for now, the detective had to report back to headquarters, leaving the specimen under a magnifying glass, awaiting further analysis.",
+      "implicates": "Stacey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Hector",
+      "description": "Winston discovered this after studying his flight records which showed multiple trips to countries renowned for their amphibian diversity.",
+      "implicates": "Hector",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Hector",
+      "description": "This park was just a stone's throw away from where Roxanne, a promising young soul, met her untimely end due to a peculiar poison – derived from a specific frog, found solely in South America.",
+      "implicates": "Hector",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "When Roxanne drops dead at the local skate park, the unlikely cause of death being poison from a rare frog, Detective Winston finds himself mired in questioning two intriguing suspects, Stacey and Hector.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Glancing at Stacey's social media profile, he noticed posts about her numerous trips to the forests populated with these amphibians.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Winston found himself flicking through various posts: an essay on the diet of poison dart frogs, vacation videos of her trips, and pictures of her hiking in the rainforest.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "During his investigation, he discovered that Stacey owned a collection of true crime documentaries.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "She spent much of her free time watching these documentaries, studying each event meticulously.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Winston found it interesting to note that she discussed particular details from her notes with her friends during their local meetings.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Next, he found a pet store receipt.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "A local pet store clerk had confirmed that Stacey had recently bought an unusual pet: a poison dart frog, one of the most venomous amphibians in the world.",
+      "about": "Stacey",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "She was also a former skater, well-known for her unique skating design which she seemed to have stopped after a certain point.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "He found some pictures of her in mid-flight, her moves elegant and effortless.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "It seemed Roxanne’s rise to fame came shortly after Stacey stopped skating.",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "It was public knowledge that Roxanne's sensational success was off the back of what appeared to be Stacey’s unique style.",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "There was also talk about how Stacey faced ridicule from friends and acquaintances who used to adore her designs.",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Roxanne had managed to outshine her, using Stacey’s ideas for personal gain for which she took all the credit.",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "The pieces of the puzzle began to form a picture, but for now, the detective had to report back to headquarters, leaving the specimen under a magnifying glass, awaiting further analysis.",
+      "about": "Stacey",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Squinting against the harsh sunlight, Detective Winston strolled through the bustling skate park frequently visited by both Hector and his victim, Roxanne.",
+      "about": "Hector",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "Out of the corner of his eye, he spotted a casually dressed man sitting on a wooden ramp, Hector.",
+      "about": "Hector",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "Hector was a flight attendant, an occupation that requires frequent travel.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Lately, his route was often to South America, a realm teeming with a wide range of amphibian species, including a certain frog species that produces lethal poison.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Winston discovered this after studying his flight records which showed multiple trips to countries renowned for their amphibian diversity.",
+      "about": "Hector",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "He had no accountable alibi during the time of the murder.",
+      "about": "Hector",
+      "kind": "alibi"
+    },
+    {
+      "id": 25,
+      "text": "Despite the demanding schedule, he maintained a remarkable career in the industry.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "\"I often come here, it's a good distraction,\" he added, something approaching regret marring his features.",
+      "about": "Hector",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Hector then mentioned his usual habit, \"Whenever I come here, I always sign-in at the reception.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Did the same on the day of the murder and thereafter stayed around the vicinity of the crime scene.\"",
+      "about": "Hector",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "A peculiar thing about Hector was his educational background.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "He wasn't initially an aviation enthusiast; rather, he had a degree in biology, specifically amphibians.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Lots of them in South America too,\" Hector affirmed with an enthusiastic nod.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Winston noticed how he specifically mentioned the frogs, especially those indigenous to South America.",
+      "about": "Hector",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "The chill of the evening began to set in, just as their presence near the crime scene did.",
+      "about": "Hector",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "This park was just a stone's throw away from where Roxanne, a promising young soul, met her untimely end due to a peculiar poison – derived from a specific frog, found solely in South America.",
+      "about": "Hector",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "With this in the back of his mind, Winston focused back on Hector. He and Roxanne had history.",
+      "about": "Hector",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "A romantic history, to be precise.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "However, their affair was on the verge of exposure —Roxanne had threatened to tell Hector's wife about their infidelity.",
+      "about": "Hector",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "On the day Roxanne died, Hector, having no accountable alibi, had signed in at this very skate park.",
+      "about": "Hector",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

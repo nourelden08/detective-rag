@@ -1,0 +1,313 @@
+{
+  "case_id": "mm_150",
+  "suspects_order": [
+    "Bruce",
+    "Norris"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Peyton",
+  "weapon": "hatchet",
+  "crime_scene": "rainforest",
+  "police_report": "In the heart of a rainforest, Peyton's life was brutally ended with a hatchet, pulling grizzled Detective Winston into a twisted web of deceit featuring suspects Bruce and Norris. Peyton was found dead at the rainforest; the weapon was hatchet.",
+  "suspects": [
+    {
+      "name": "Bruce",
+      "role": "Bruce",
+      "public_statement": "I couldn’t find it today, sir. I was in the rainforest as usual, just trying to clear my head.",
+      "alibi_claim": "I was out in the rainforest all day, alone as always.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "While sorting through the information at hand, Winston recalled a bit of crucial info about the suspect - Bruce, Peyton's partner in their shared illicit business.",
+        "He was known to visit the rainforest often, sometimes for solitude, sometimes under the guise of his illicit activities.",
+        "For someone raised in the rainforest, he seemed one with the environment, he was comfortable in it."
+      ],
+      "secrets": [
+        "Bruce had mentioned that the day Peyton was found, he had been alone in the rainforest.",
+        "Nothing about his demeanor suggested guilt.",
+        "Despite fearing the legal consequences of his actions, there was a calm about Bruce.",
+        "Winston asked Bruce about his usual activities in his favorite retreat, prompting him to say, \"I usually just like to be alone here, sir.",
+        "A few chops here and there with my hatchet helps maintain the paths and keeps me busy.\"",
+        "Bruce turned back to Winston and shared, \"Nobody usually notices me here, even when leaving the rainforest. It’s quite secluded.”",
+        "The quiet, confident Bruce, with his missing hatchet, was confirmed to have been alone the last day Peyton was seen alive, and as the jogger had informed, unseen when he left the rainforest; the same day Peyton died."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          7,
+          11
+        ],
+        "secrets": [
+          4,
+          9,
+          10,
+          12,
+          13,
+          19,
+          23
+        ]
+      }
+    },
+    {
+      "name": "Norris",
+      "role": "Norris",
+      "public_statement": "Been doing this job for years, always keeping the ferry in top shape. I was out on the water, making sure everything was running smoothly. Ah, yes. That's Gertrude, my usual spot at the bar. Hmm... Peyton? Yeah, sure, I've heard the name around, but I didn't see her today. I was just focused on getting the ferry ready for the rainforest trip.",
+      "alibi_claim": "I was out on the water, ensuring the ferry was in good condition and ready for the trip to the rainforest. I didn't see Peyton today.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston examined the manifest from Norris's ferry one final time.",
+        "Norris, the ferry captain, had a reputation amongst the barflies at his favorite local watering hole.",
+        "They'd often overheard him detailing possibly too realistic scenes from the books they discussed at his thriller murder novel themed book club.",
+        "Clad in his usual captain's garb and appearing a bit rough around the edges from years of running the ferry.",
+        "\"Been doing this job for years,\" Norris said, a hint of pride reflected in his voice.",
+        "Considering he was the only ferry giving rides to that rainforest, it was crucial Norris kept the ferry in good shape.",
+        "Winston then redirected the conversation, \"We have a record of a Peyton."
+      ],
+      "secrets": [
+        "Norris acted as the key traveling back and forth to the local rainforest, the last known place Peyton was seen alive.",
+        "One item in particular stood out from the rest— a hatchet, well-used and worn, clear evidence of its frequent use in the maintenance of the ship under Norris's experienced hands.",
+        "Took your ferry to the rainforest on the day of the murder. Anything you recall?\"",
+        "He was one of my passengers that day.\""
+      ],
+      "refs": {
+        "knowledge": [
+          24,
+          27,
+          28,
+          31,
+          35,
+          39,
+          40
+        ],
+        "secrets": [
+          32,
+          37,
+          41,
+          43
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The deceased, Peyton, was found with a gruesome hatchet wound deep in the heart of the rainforest.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Bruce",
+      "description": "A rumored confession and potential surrender by Peyton, and the stolen goods Peyton found stashed away, kept echoing in Winston's mind.",
+      "implicates": "Bruce",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Bruce",
+      "description": "Bruce’s answer inclined Winston to inquire, “And where is this hatchet now?”",
+      "implicates": "Bruce",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Bruce",
+      "description": "I usually keep it well maintained and in its usual spot.”",
+      "implicates": "Bruce",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Norris",
+      "description": "It matched up with what he already knew: Peyton had indeed been aboard Norris's ferry on the day he was killed.",
+      "implicates": "Norris",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    }
+  ],
+  "case_notes": [
+    "In the heart of a rainforest, Peyton's life was brutally ended with a hatchet, pulling grizzled Detective Winston into a twisted web of deceit featuring suspects Bruce and Norris."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of a rainforest, Peyton's life was brutally ended with a hatchet, pulling grizzled Detective Winston into a twisted web of deceit featuring suspects Bruce and Norris.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The deceased, Peyton, was found with a gruesome hatchet wound deep in the heart of the rainforest.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "While sorting through the information at hand, Winston recalled a bit of crucial info about the suspect - Bruce, Peyton's partner in their shared illicit business.",
+      "about": "Bruce",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Bruce had mentioned that the day Peyton was found, he had been alone in the rainforest.",
+      "about": "Bruce",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "A rumored confession and potential surrender by Peyton, and the stolen goods Peyton found stashed away, kept echoing in Winston's mind.",
+      "about": "Bruce",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "He was known to visit the rainforest often, sometimes for solitude, sometimes under the guise of his illicit activities.",
+      "about": "Bruce",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Nothing about his demeanor suggested guilt.",
+      "about": "Bruce",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "Despite fearing the legal consequences of his actions, there was a calm about Bruce.",
+      "about": "Bruce",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "For someone raised in the rainforest, he seemed one with the environment, he was comfortable in it.",
+      "about": "Bruce",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston asked Bruce about his usual activities in his favorite retreat, prompting him to say, \"I usually just like to be alone here, sir.",
+      "about": "Bruce",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "A few chops here and there with my hatchet helps maintain the paths and keeps me busy.\"",
+      "about": "Bruce",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Bruce’s answer inclined Winston to inquire, “And where is this hatchet now?”",
+      "about": "Bruce",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "I usually keep it well maintained and in its usual spot.”",
+      "about": "Bruce",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "After briefly chatting about the area and visitor trends they noticed, the jogger mentioned that they hadn't seen anyone else in the rainforest that particular day, let alone someone leaving. The jogger left.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Bruce turned back to Winston and shared, \"Nobody usually notices me here, even when leaving the rainforest. It’s quite secluded.”",
+      "about": "Bruce",
+      "kind": "opportunity"
+    },
+    {
+      "id": 23,
+      "text": "The quiet, confident Bruce, with his missing hatchet, was confirmed to have been alone the last day Peyton was seen alive, and as the jogger had informed, unseen when he left the rainforest; the same day Peyton died.",
+      "about": "Bruce",
+      "kind": "opportunity"
+    },
+    {
+      "id": 24,
+      "text": "Winston examined the manifest from Norris's ferry one final time.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "It matched up with what he already knew: Peyton had indeed been aboard Norris's ferry on the day he was killed.",
+      "about": "Norris",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "Norris, the ferry captain, had a reputation amongst the barflies at his favorite local watering hole.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "They'd often overheard him detailing possibly too realistic scenes from the books they discussed at his thriller murder novel themed book club.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Clad in his usual captain's garb and appearing a bit rough around the edges from years of running the ferry.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Norris acted as the key traveling back and forth to the local rainforest, the last known place Peyton was seen alive.",
+      "about": "Norris",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "\"Been doing this job for years,\" Norris said, a hint of pride reflected in his voice.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "One item in particular stood out from the rest— a hatchet, well-used and worn, clear evidence of its frequent use in the maintenance of the ship under Norris's experienced hands.",
+      "about": "Norris",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Considering he was the only ferry giving rides to that rainforest, it was crucial Norris kept the ferry in good shape.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Winston then redirected the conversation, \"We have a record of a Peyton.",
+      "about": "Norris",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Took your ferry to the rainforest on the day of the murder. Anything you recall?\"",
+      "about": "Norris",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "He was one of my passengers that day.\"",
+      "about": "Norris",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

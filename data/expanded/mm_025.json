@@ -1,0 +1,394 @@
+{
+  "case_id": "mm_025",
+  "suspects_order": [
+    "Jay",
+    "Autumn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Donald",
+  "weapon": "snake venom",
+  "crime_scene": "secluded bunker",
+  "police_report": "In the chilling underbelly of a secluded bunker, Donald's life was snuffed out by deadly snake venom and now, it's up to the sharp and relentless Detective Winston to shake the truth out of his prime suspects, Jay and Autumn. Donald was found dead at the secluded bunker; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Jay",
+      "role": "Jay",
+      "public_statement": "I was at the community center helping with the youth program from 7 PM to 9 PM on the night of the incident.",
+      "alibi_claim": "I can confirm that I was volunteering at the local church hall, assisting with the youth group activity, and I have several witnesses who can vouch for my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Word on the street was that Jay was quite the character.",
+        "Winston lit a cigarette as he thought about Jay's training.",
+        "It seemed unusual for a man of god, but Winston quickly reminded himself that his job was not to question, rather to understand.",
+        "Jay had managed to combine what seemed like an altruistic role of a missionary with illicit activities."
+      ],
+      "secrets": [
+        "A missionary, stationed in a region notorious for snakes, missionaries of that region were trained to extract snake venom due to the frequent encounters with these creatures.",
+        "He had arranged to meet Jay there, hoping to gather some insights to this peculiar case.",
+        "Jay was adjusting the chairs in the church when Winston walked in.",
+        "Despite this, Winston listened attentively. Jay's stories were filled with accounts of handling snakes, a talent he came to master during his time in the region.",
+        "He was in a place full of snakes and had experience handling them.",
+        "Jay was allegedly smuggling drugs during his mission trips.",
+        "It was a serious accusation, but if true, it could certainly pile on disastrous professional and personal consequences.",
+        "The final piece to the puzzle came from James, a local grocery-hand who had heard Donald confront Jay about the drugs. It hadn't gone too well.",
+        "But the question remained--did he escalate these actions to murder?"
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          29,
+          30,
+          49
+        ],
+        "secrets": [
+          28,
+          32,
+          33,
+          36,
+          40,
+          43,
+          44,
+          47,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Autumn",
+      "role": "Autumn",
+      "public_statement": "I can't believe Donald found out about my past. He was the only one who ever trusted me with his secrets, and I never would have hurt him. I was at the library all day, working on some research for a project.",
+      "alibi_claim": "I was at the city library from 10 AM to 5 PM, working on a research project. I have the librarian to vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His latest lead led him to Autumn, the only person Donald would have willingly let inside his survival bunker.",
+        "Before Donald’s unanticipated retreat to his bunker, he had mentioned his intent to her.",
+        "The two of them were old acquaintances, sharing a history few knew of, having been in a criminal gang together.",
+        "Donald was more trusting than most, in fact, Autumn was the only person he would trust when it came to sharing such a secluded spot.",
+        "His survival bunker was his safe haven, where he was known to retreat when the world became too loud.",
+        "Maybe it was her psychic abilities that drew him in - Autumn did have a knack for knowing things before they happened.",
+        "Or maybe it was her unique collection of pets she so lovingly tended to.",
+        "Even fewer knew about Autumn's illicit past, dark secrets tangled up with crimes committed years ago; secrets that could have turned disastrous had they been revealed.",
+        "She feared the consequences that awaited her, fearing her darkest secrets could be unveiled leading to her undoing.",
+        "And then there was Donald. He had always been a reliable man.",
+        "A straight shooter who stood up for what he believed was right, even if it got in the way of his personal well-being.",
+        "Donald's murder was an unusual one, a death by snake venom.",
+        "He had always thought that underground bunkers were safe; this case was proving him wrong."
+      ],
+      "secrets": [
+        "Her pets came with a singular bite, a serpentine collection that few dared to keep.",
+        "As the sole caretaker of these reptiles, she also had intimate knowledge of their venom, which she knew could prove deadly for Donald.",
+        "Autumn's eyes widened just a tiny bit, almost imperceptible, a reaction only someone with Winston's training would catch.",
+        "Donald's fatal allergy to snake venom was not a widely known fact, but one that Autumn was well aware of.",
+        "Yet, Winston couldn't help but notice, but Autumn's snakes seemed to be unfazed and peaceful in their glass enclosures.",
+        "Unusual for creatures known for their deadly bite."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          25,
+          26
+        ],
+        "secrets": [
+          10,
+          11,
+          17,
+          20,
+          21,
+          22
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston squinted in the dim bunker light, glancing around at the empty shelves and overturned furniture; the area decked with caution tapes.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Autumn",
+      "description": "\"I'd heard a rumor, Autumn,\" started Winston, meeting her outside her reptile enclosure, \"Heard that Donald found out you were back to your old tricks.\"",
+      "implicates": "Autumn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Autumn",
+      "description": "\"Imagine his surprise,\" continued Winston, \"down in the bunker alone, knowing his old friend is involved in illegal matters again.\"",
+      "implicates": "Autumn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Autumn",
+      "description": "Winston took another sip of his lukewarm coffee as he glanced upon the crime scene photos spread out on his desk.",
+      "implicates": "Autumn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    }
+  ],
+  "case_notes": [
+    "In the chilling underbelly of a secluded bunker, Donald's life was snuffed out by deadly snake venom and now, it's up to the sharp and relentless Detective Winston to shake the truth out of his prime suspects, Jay and Autumn.",
+    "A conversation with a certain Father McNulty led to a shocking revelation.",
+    "Snakebites remedies were common knowledge among missionaries, it became clear."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the chilling underbelly of a secluded bunker, Donald's life was snuffed out by deadly snake venom and now, it's up to the sharp and relentless Detective Winston to shake the truth out of his prime suspects, Jay and Autumn.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston squinted in the dim bunker light, glancing around at the empty shelves and overturned furniture; the area decked with caution tapes.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "His latest lead led him to Autumn, the only person Donald would have willingly let inside his survival bunker.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Before Donald’s unanticipated retreat to his bunker, he had mentioned his intent to her.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The two of them were old acquaintances, sharing a history few knew of, having been in a criminal gang together.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Donald was more trusting than most, in fact, Autumn was the only person he would trust when it came to sharing such a secluded spot.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "His survival bunker was his safe haven, where he was known to retreat when the world became too loud.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Maybe it was her psychic abilities that drew him in - Autumn did have a knack for knowing things before they happened.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Or maybe it was her unique collection of pets she so lovingly tended to.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Her pets came with a singular bite, a serpentine collection that few dared to keep.",
+      "about": "Autumn",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "As the sole caretaker of these reptiles, she also had intimate knowledge of their venom, which she knew could prove deadly for Donald.",
+      "about": "Autumn",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Even fewer knew about Autumn's illicit past, dark secrets tangled up with crimes committed years ago; secrets that could have turned disastrous had they been revealed.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "She feared the consequences that awaited her, fearing her darkest secrets could be unveiled leading to her undoing.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "And then there was Donald. He had always been a reliable man.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "A straight shooter who stood up for what he believed was right, even if it got in the way of his personal well-being.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"I'd heard a rumor, Autumn,\" started Winston, meeting her outside her reptile enclosure, \"Heard that Donald found out you were back to your old tricks.\"",
+      "about": "Autumn",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "Autumn's eyes widened just a tiny bit, almost imperceptible, a reaction only someone with Winston's training would catch.",
+      "about": "Autumn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "\"Imagine his surprise,\" continued Winston, \"down in the bunker alone, knowing his old friend is involved in illegal matters again.\"",
+      "about": "Autumn",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "Donald's fatal allergy to snake venom was not a widely known fact, but one that Autumn was well aware of.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Yet, Winston couldn't help but notice, but Autumn's snakes seemed to be unfazed and peaceful in their glass enclosures.",
+      "about": "Autumn",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "Unusual for creatures known for their deadly bite.",
+      "about": "Autumn",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Winston took another sip of his lukewarm coffee as he glanced upon the crime scene photos spread out on his desk.",
+      "about": "Autumn",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "Donald's murder was an unusual one, a death by snake venom.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "He had always thought that underground bunkers were safe; this case was proving him wrong.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Word on the street was that Jay was quite the character.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "A missionary, stationed in a region notorious for snakes, missionaries of that region were trained to extract snake venom due to the frequent encounters with these creatures.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "Winston lit a cigarette as he thought about Jay's training.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "It seemed unusual for a man of god, but Winston quickly reminded himself that his job was not to question, rather to understand.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "He had arranged to meet Jay there, hoping to gather some insights to this peculiar case.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Jay was adjusting the chairs in the church when Winston walked in.",
+      "about": "Jay",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "Despite this, Winston listened attentively. Jay's stories were filled with accounts of handling snakes, a talent he came to master during his time in the region.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "He was in a place full of snakes and had experience handling them.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "A conversation with a certain Father McNulty led to a shocking revelation.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Jay was allegedly smuggling drugs during his mission trips.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "It was a serious accusation, but if true, it could certainly pile on disastrous professional and personal consequences.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Snakebites remedies were common knowledge among missionaries, it became clear.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "The final piece to the puzzle came from James, a local grocery-hand who had heard Donald confront Jay about the drugs. It hadn't gone too well.",
+      "about": "Jay",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "Jay had managed to combine what seemed like an altruistic role of a missionary with illicit activities.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "But the question remained--did he escalate these actions to murder?",
+      "about": "Jay",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,483 @@
+{
+  "case_id": "mm_222",
+  "suspects_order": [
+    "Clyde",
+    "Roxanne"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jim",
+  "weapon": "bottle of bleach",
+  "crime_scene": "professional wrestling",
+  "police_report": "\"In the gritty underworld of professional wrestling, Jim's life ends abruptly on the mat with a bottle of bleach; now, it's up to Detective Winston to grapple with suspects, Clyde and Roxanne, to uncover the truth.\" Jim was found dead at the professional wrestling; the weapon was bottle of bleach.",
+  "suspects": [
+    {
+      "name": "Clyde",
+      "role": "Clyde",
+      "public_statement": "Naw, detective. It was late, and most folks had already gone home. Just tidyin' up, you know.",
+      "alibi_claim": "I was just finishing up at Jim's place. We were fixing a leak in the kitchen.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Not to mention, he was a plumber and was therefore in a kind of position that made it hard for people to not remember him.",
+        "Winston, with a voice steady as a rock asked, \"A tad unusual, Clyde, you two leaving together. Was it not?\"",
+        "Clyde shifted uncomfortably, \"Naw, detective. It was late, and most folks had already gone home. Just tidyin' up, you know.\"",
+        "Instead of pushing the issue, Winston decided to turn the conversation towards Clyde’s past."
+      ],
+      "secrets": [
+        "As the man responsible for orchestrating the match, including assigning responsibilities to the referees, the matter had naturally become deeply personal to Clyde.",
+        "The wrestling match was held late at night, when he could manage time from his job, and it just so happened that most people had already left for their homes by the end of it.",
+        "Winston remembered seeing Jim flirting openly with Clyde's ex-girlfriend during the event.",
+        "He picked up his camera bag, preparing for the night’s task.",
+        "It wouldn't be pretty, but it was necessary.",
+        "He was seen leaving the ring after the night's wrestling events with Jim.",
+        "\"Is that so?\" Winston replied. Clyde’s bleach-streaked work clothes were a testament to his plumbing job. Always smelling strongly of bleach.",
+        "\"And don’t plumbers often use bleach for cleaning purposes?\" Winston emphasised his point.",
+        "A shrug from Clyde gave Winston the satisfaction of confirmation. \"It's got plenty uses, detective.",
+        "And yeah, a good clean ain't possible without some bleach.\"",
+        "His coworkers could vouch for his frequent bleach-infused work clothes. A distinct, eye-watering odor.",
+        "He had treated his ex-girlfriends more like possessions than partners and had recently been seen spying on Jim and his ex-girlfriend - a woman Jim had been openly flirting with at the wrestling matches and who had confirmed that she was now dating Jim.",
+        "\"Clyde,\" Winston began, all seriousness, \"we got reports of you looking into Jim and his... interests, other than wrestling, can you shed some light on that?\"",
+        "Clyde shifted again, \"Well, detective, that ain't nothing but...but concern, you see, for my ex.\"",
+        "Letting Clyde make his explanation, was it concern or possessiveness camouflaged? Perhaps a bit of both."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          49,
+          50,
+          58
+        ],
+        "secrets": [
+          34,
+          36,
+          37,
+          39,
+          40,
+          47,
+          51,
+          52,
+          53,
+          54,
+          55,
+          59,
+          60,
+          61,
+          64
+        ]
+      }
+    },
+    {
+      "name": "Roxanne",
+      "role": "Roxanne",
+      "public_statement": "I was at my apartment, nursing a cup of tea, when Winston found me. No neighbors. I move... a lot, so it's hard to keep track of who's around.",
+      "alibi_claim": "I was in my apartment, relaxing with a cup of tea, when Winston arrived. I hadn't seen anyone else all day.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He found Roxanne nursing a cup of tea in a spacious apartment, its décor tinged with layers of transient life.",
+        "She had meticulously planned to attend this wrestling show, as evidenced by the ticket fragments in her drawer.",
+        "\"Looks like you work in healthcare, Roxanne, a nurse, correct?\"",
+        "With a tad of confusion etched on her face, Roxanne admitted as such.",
+        "Despite her career, Winston saw her adeptness in subjects beyond her field.",
+        "He let her know how he came across the information.",
+        "Sighing, Roxanne admitted that things had escalated until she left the location in a huff, ignoring repeated attempts by her family to get back in touch.",
+        "\"No neighbors. I move... a lot,\" Roxanne confessed, changing the topic."
+      ],
+      "secrets": [
+        "He snuffed out his cigarette, pocketed the ticket, and made his way toward his interview with Roxanne.",
+        "She squared her shoulders and admitted, \"Yes, I'm a big fan of wrestling, and Jim always attracted the crowd.\"",
+        "She had done her fair share of questionable research, she knew bleach could be a useful tool, not just for cleaning.",
+        "Roxanne's family had heatedly argued with her."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          10,
+          13,
+          14,
+          15,
+          20,
+          25,
+          26
+        ],
+        "secrets": [
+          3,
+          11,
+          16,
+          23
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston squinted at the wrestling ticket stashed away in an evidence bag, blew a puff of smoke, and looked at the date again.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Roxanne",
+      "description": "Among various moving boxes, catching his attention were the remnants of a ticket in a drawer, aligning precisely with the one he pocketed, indicating it had been retrieved from there before the event.",
+      "implicates": "Roxanne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Roxanne",
+      "description": "He noticed a handful of discarded sim cards on the table, each from a different carrier, indicating she had likely changed her phone number several times.",
+      "implicates": "Roxanne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "\"That wrestling match ticket I found at your place, you attended the same event that Jim did, didn’t you?\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Roxanne",
+      "description": "Winston pushed the evidence bag toward Roxanne.",
+      "implicates": "Roxanne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Roxanne",
+      "description": "Winston received a tip-off about her internet search history pointing toward research on bleach poisoning.",
+      "implicates": "Roxanne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Roxanne",
+      "description": "\"At the pharmacy, where you bought the bleach, the CCTV footage showed you making that purchase.\"",
+      "implicates": "Roxanne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Roxanne",
+      "description": "\"Your family has been trying to reach you,\" Winston gestured towards the stack of letters in the corner.",
+      "implicates": "Roxanne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Clyde",
+      "description": "Winston recognized it as he walked towards him.",
+      "implicates": "Clyde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Clyde",
+      "description": "Yes, he couldn't ignore the strong smell of bleach.",
+      "implicates": "Clyde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 57
+    }
+  ],
+  "case_notes": [
+    "\"In the gritty underworld of professional wrestling, Jim's life ends abruptly on the mat with a bottle of bleach; now, it's up to Detective Winston to grapple with suspects, Clyde and Roxanne, to uncover the truth.\"",
+    "It was the same day Jim, the famous wrestler, had been murdered.",
+    "Snowballing into more dire topics, Winston mentioned a recent spat taking place on her front lawn.",
+    "Winston had spent the day visiting the wrestling ring where Jim’s body had been found."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "\"In the gritty underworld of professional wrestling, Jim's life ends abruptly on the mat with a bottle of bleach; now, it's up to Detective Winston to grapple with suspects, Clyde and Roxanne, to uncover the truth.\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston squinted at the wrestling ticket stashed away in an evidence bag, blew a puff of smoke, and looked at the date again.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "It was the same day Jim, the famous wrestler, had been murdered.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "He snuffed out his cigarette, pocketed the ticket, and made his way toward his interview with Roxanne.",
+      "about": "Roxanne",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "He found Roxanne nursing a cup of tea in a spacious apartment, its décor tinged with layers of transient life.",
+      "about": "Roxanne",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Among various moving boxes, catching his attention were the remnants of a ticket in a drawer, aligning precisely with the one he pocketed, indicating it had been retrieved from there before the event.",
+      "about": "Roxanne",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "He noticed a handful of discarded sim cards on the table, each from a different carrier, indicating she had likely changed her phone number several times.",
+      "about": "Roxanne",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "\"That wrestling match ticket I found at your place, you attended the same event that Jim did, didn’t you?\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Winston pushed the evidence bag toward Roxanne.",
+      "about": "Roxanne",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "She had meticulously planned to attend this wrestling show, as evidenced by the ticket fragments in her drawer.",
+      "about": "Roxanne",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "She squared her shoulders and admitted, \"Yes, I'm a big fan of wrestling, and Jim always attracted the crowd.\"",
+      "about": "Roxanne",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"Looks like you work in healthcare, Roxanne, a nurse, correct?\"",
+      "about": "Roxanne",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "With a tad of confusion etched on her face, Roxanne admitted as such.",
+      "about": "Roxanne",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Despite her career, Winston saw her adeptness in subjects beyond her field.",
+      "about": "Roxanne",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "She had done her fair share of questionable research, she knew bleach could be a useful tool, not just for cleaning.",
+      "about": "Roxanne",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Winston received a tip-off about her internet search history pointing toward research on bleach poisoning.",
+      "about": "Roxanne",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "\"At the pharmacy, where you bought the bleach, the CCTV footage showed you making that purchase.\"",
+      "about": "Roxanne",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "He let her know how he came across the information.",
+      "about": "Roxanne",
+      "kind": "alibi"
+    },
+    {
+      "id": 22,
+      "text": "Snowballing into more dire topics, Winston mentioned a recent spat taking place on her front lawn.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Roxanne's family had heatedly argued with her.",
+      "about": "Roxanne",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "\"Your family has been trying to reach you,\" Winston gestured towards the stack of letters in the corner.",
+      "about": "Roxanne",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "Sighing, Roxanne admitted that things had escalated until she left the location in a huff, ignoring repeated attempts by her family to get back in touch.",
+      "about": "Roxanne",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "\"No neighbors. I move... a lot,\" Roxanne confessed, changing the topic.",
+      "about": "Roxanne",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Winston had spent the day visiting the wrestling ring where Jim’s body had been found.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "As the man responsible for orchestrating the match, including assigning responsibilities to the referees, the matter had naturally become deeply personal to Clyde.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Not to mention, he was a plumber and was therefore in a kind of position that made it hard for people to not remember him.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "The wrestling match was held late at night, when he could manage time from his job, and it just so happened that most people had already left for their homes by the end of it.",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Winston remembered seeing Jim flirting openly with Clyde's ex-girlfriend during the event.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "He picked up his camera bag, preparing for the night’s task.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "It wouldn't be pretty, but it was necessary.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "He was seen leaving the ring after the night's wrestling events with Jim.",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "Winston, with a voice steady as a rock asked, \"A tad unusual, Clyde, you two leaving together. Was it not?\"",
+      "about": "Clyde",
+      "kind": "alibi"
+    },
+    {
+      "id": 50,
+      "text": "Clyde shifted uncomfortably, \"Naw, detective. It was late, and most folks had already gone home. Just tidyin' up, you know.\"",
+      "about": "Clyde",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "\"Is that so?\" Winston replied. Clyde’s bleach-streaked work clothes were a testament to his plumbing job. Always smelling strongly of bleach.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "\"And don’t plumbers often use bleach for cleaning purposes?\" Winston emphasised his point.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "A shrug from Clyde gave Winston the satisfaction of confirmation. \"It's got plenty uses, detective.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "And yeah, a good clean ain't possible without some bleach.\"",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 55,
+      "text": "His coworkers could vouch for his frequent bleach-infused work clothes. A distinct, eye-watering odor.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 56,
+      "text": "Winston recognized it as he walked towards him.",
+      "about": "Clyde",
+      "kind": "evidence"
+    },
+    {
+      "id": 57,
+      "text": "Yes, he couldn't ignore the strong smell of bleach.",
+      "about": "Clyde",
+      "kind": "evidence"
+    },
+    {
+      "id": 58,
+      "text": "Instead of pushing the issue, Winston decided to turn the conversation towards Clyde’s past.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 59,
+      "text": "He had treated his ex-girlfriends more like possessions than partners and had recently been seen spying on Jim and his ex-girlfriend - a woman Jim had been openly flirting with at the wrestling matches and who had confirmed that she was now dating Jim.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "\"Clyde,\" Winston began, all seriousness, \"we got reports of you looking into Jim and his... interests, other than wrestling, can you shed some light on that?\"",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "Clyde shifted again, \"Well, detective, that ain't nothing but...but concern, you see, for my ex.\"",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 64,
+      "text": "Letting Clyde make his explanation, was it concern or possessiveness camouflaged? Perhaps a bit of both.",
+      "about": "Clyde",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,369 @@
+{
+  "case_id": "mm_075",
+  "suspects_order": [
+    "Russell",
+    "Alice"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Zoe",
+  "weapon": "bottle of bleach",
+  "crime_scene": "airplane mid-flight",
+  "police_report": "In the cramped confines of an airplane mid-flight, Zoe was slain using a simple bottle of bleach, propelling Detective Winston into a sky-high murder mystery involving two main suspects: Russell and Alice. Zoe was found dead at the airplane mid-flight; the weapon was bottle of bleach.",
+  "suspects": [
+    {
+      "name": "Russell",
+      "role": "Russell",
+      "public_statement": "I'm here because Winston asked me to come in for a chat, and I have nothing to hide. I was at home, working on my taxidermy workshop, when Zoe was reported missing.",
+      "alibi_claim": "I was in my basement workshop the whole time, probably filled with dust bunnies now. I was working on some animal carcasses I planned to use later.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Zoe, the cheerful flight stewardess was the victim, and he was about to interview one of the contentious suspects - a sailor by trade, a man named Russell.",
+        "Winston didn't believe he had ever come across a more unique assortment of characters in any of his previous investigations.",
+        "Despite the painful memory, it seemed he was determined to keep his ship sparking and sanitary as per his sailor training.",
+        "During their conversation, Russell mentioned his aesthetics and love for taxidermy, a skill he had picked up during one of his various trips abroad, in particular, a trip to Norway.",
+        "He explained how he always tried to learn something new from every country he visited, and Norway taught him taxidermy.",
+        "\"And then there's my taxidermy workshop at home, in the basement,\" Russell revealed, \"...probably filled with dust bunnies now.\"",
+        "He even told Winston about several animal carcasses he planned to work with later that evening in his basement workshop.",
+        "This was slowly shaping up into a complex murder mystery involving a sailor, bleach, taxidermy, and air travel."
+      ],
+      "secrets": [
+        "Detective Winston had seen him earlier that day.",
+        "He was watching from a distance as Russell, with animal carcasses in tow, disappeared into his home.",
+        "He sighed and decided it was time to meet with Russell, his main course of inquiry for the day.",
+        "Confirming with Russell his ticket receipt and presence on the same flight with Zoe, he felt he was making progress.",
+        "An observing officer had provided his statement of seeing Russell board the same plane as Zoe."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          5,
+          10,
+          11,
+          12,
+          13,
+          14,
+          24
+        ],
+        "secrets": [
+          3,
+          4,
+          6,
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "name": "Alice",
+      "role": "Alice, the suspect",
+      "public_statement": "I am here to cooperate fully with the investigation. I have no idea what happened to Zoe, and I am deeply saddened by her passing. I have always been a peaceful person and have no reason to harm anyone, let alone a dear friend like Zoe.",
+      "alibi_claim": "I was on the plane with Zoe, researching a spiritual cleansing practice that involves the ingestion of bleach. I accidentally sipped some bleach once, and the hospital visit wasn't pleasant. I have no motive or reason to hurt Zoe; we were close friends and I would never do anything to harm her.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The piercing glare of Detective Winston enveloped the flamboyant spiritual guru Alice, as she walked towards him under the high terminal ceilings of the airport.",
+        "Clad in flowing robes with bottles of various shapes and sizes dangling from her belt, she confidently greeted him.",
+        "Winston viewed her flamboyant getup briefly and caught sight of the wide variety of bottles she lugged around.",
+        "Alice's past as a flight attendant was no secret.",
+        "Through that career, she also formed a close bond with Zoe.",
+        "They recently boarded a plane together in order to attend a spiritual retreat.",
+        "Alice had been meticulous in arranging the journey, purchasing tickets specifically for seats next to each other.",
+        "Out of curiosity, I researched its effects.",
+        "Nothing serious, just trying to learn more about it.\""
+      ],
+      "secrets": [
+        "Zoe had found documents against Alice; a heap of paperwork that cast these spiritual practices in a harsh and fraudulent light.",
+        "One crucial point Alice admitted to was being present when Zoe discovered these damning papers.",
+        "In the ambiguous silence, Alice poured herself a drink from one of her many bottles.",
+        "The bottles she was carrying flaunts similar size and shape to that of a bleach bottle."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          27,
+          30,
+          32,
+          33,
+          34,
+          35,
+          46,
+          47
+        ],
+        "secrets": [
+          37,
+          38,
+          40,
+          44
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Making his way to the docking area in the early morning light, he spotted a weathered sailor hunching over a bucket filled with cleaning supplies on his trawler.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Bleach was prominent among them, a bottle of it sitting half used on the washed deck.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Alice",
+      "description": "Among them were the weirdly familiar-looking bleach bottles.",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Alice",
+      "description": "A gentle rustling of papers revealed that Alice had also seen Zoe making copies of these records.",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Alice",
+      "description": "She couldn't help but mention Zoe's preference for the same beverage that she carried in the same bag where the bleach-like bottles sat nestled.",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Alice",
+      "description": "\"I accidentally sipped bleach once,\" Alice suddenly offered up, piling pressure on the unsaid words looming between them. \"The hospital visit wasn't pleasant.\"",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Alice",
+      "description": "\"There is this spiritual cleansing practice,\" Alice continued, \"It involves the ingestion of bleach.",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Zoe, the cheerful flight stewardess was the victim, and he was about to interview one of the contentious suspects - a sailor by trade, a man named Russell.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Detective Winston had seen him earlier that day.",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "He was watching from a distance as Russell, with animal carcasses in tow, disappeared into his home.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Winston didn't believe he had ever come across a more unique assortment of characters in any of his previous investigations.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "He sighed and decided it was time to meet with Russell, his main course of inquiry for the day.",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Making his way to the docking area in the early morning light, he spotted a weathered sailor hunching over a bucket filled with cleaning supplies on his trawler.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "Bleach was prominent among them, a bottle of it sitting half used on the washed deck.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "Despite the painful memory, it seemed he was determined to keep his ship sparking and sanitary as per his sailor training.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "During their conversation, Russell mentioned his aesthetics and love for taxidermy, a skill he had picked up during one of his various trips abroad, in particular, a trip to Norway.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "He explained how he always tried to learn something new from every country he visited, and Norway taught him taxidermy.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"And then there's my taxidermy workshop at home, in the basement,\" Russell revealed, \"...probably filled with dust bunnies now.\"",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "He even told Winston about several animal carcasses he planned to work with later that evening in his basement workshop.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Confirming with Russell his ticket receipt and presence on the same flight with Zoe, he felt he was making progress.",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 23,
+      "text": "An observing officer had provided his statement of seeing Russell board the same plane as Zoe.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "This was slowly shaping up into a complex murder mystery involving a sailor, bleach, taxidermy, and air travel.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "The piercing glare of Detective Winston enveloped the flamboyant spiritual guru Alice, as she walked towards him under the high terminal ceilings of the airport.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Clad in flowing robes with bottles of various shapes and sizes dangling from her belt, she confidently greeted him.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Winston viewed her flamboyant getup briefly and caught sight of the wide variety of bottles she lugged around.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Among them were the weirdly familiar-looking bleach bottles.",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Alice's past as a flight attendant was no secret.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Through that career, she also formed a close bond with Zoe.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "They recently boarded a plane together in order to attend a spiritual retreat.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Alice had been meticulous in arranging the journey, purchasing tickets specifically for seats next to each other.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Zoe had found documents against Alice; a heap of paperwork that cast these spiritual practices in a harsh and fraudulent light.",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "One crucial point Alice admitted to was being present when Zoe discovered these damning papers.",
+      "about": "Alice",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "A gentle rustling of papers revealed that Alice had also seen Zoe making copies of these records.",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "In the ambiguous silence, Alice poured herself a drink from one of her many bottles.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "She couldn't help but mention Zoe's preference for the same beverage that she carried in the same bag where the bleach-like bottles sat nestled.",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "\"I accidentally sipped bleach once,\" Alice suddenly offered up, piling pressure on the unsaid words looming between them. \"The hospital visit wasn't pleasant.\"",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "The bottles she was carrying flaunts similar size and shape to that of a bleach bottle.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "\"There is this spiritual cleansing practice,\" Alice continued, \"It involves the ingestion of bleach.",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Out of curiosity, I researched its effects.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Nothing serious, just trying to learn more about it.\"",
+      "about": "Alice",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

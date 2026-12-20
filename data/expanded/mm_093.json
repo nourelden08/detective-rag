@@ -1,0 +1,439 @@
+{
+  "case_id": "mm_093",
+  "suspects_order": [
+    "Madison",
+    "Christine"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Iris",
+  "weapon": "lead pipe",
+  "crime_scene": "bustling casino",
+  "police_report": "In the glitz and glamour of a bustling casino, a deadly secret unfolds as Iris is found lifeless by a lead pipe, leaving Detective Winston with two puzzling suspects - Madison and Christine. Iris was found dead at the bustling casino; the weapon was lead pipe.",
+  "suspects": [
+    {
+      "name": "Madison",
+      "role": "Madison",
+      "public_statement": "I was just looking through some old souvenirs at home when the incident occurred.",
+      "alibi_claim": "I was alone in my apartment, going through a box of old mementos, trying to remember better times.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "There was Madison, peering into what looked like a 'souvenir' box, a curious mix of nostalgia and uncertainty etched on their face.",
+        "Iris and Madison under the same roof.",
+        "Madison, it seemed, had an insight into Iris's late-night gambling endeavors, if only because they both shared the same neighborhood.",
+        "Iris was no ordinary casino patron but a key witness in a court case directly linked to Madison's illegal activities."
+      ],
+      "secrets": [
+        "Subsequent investigation took Winston to Madison's apartment.",
+        "Reports had come in that they were often seen witnessing Iris's Friday night departures for the casino.",
+        "Madison, seen using a key to enter the previous tenant's apartment, raised some questions.",
+        "A favor for an old friend or something more sinister?",
+        "Madison, having received this, was acutely aware of the implications of Iris' testimony.",
+        "A visit to the casino and the courthouse, another twist in the tale, was when Madison's lawyer had to break the news to their client about Iris's damning testimony.",
+        "Pieces were moving, and Winston knew well enough in this game; nothing moved without a reason."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          37,
+          41,
+          52
+        ],
+        "secrets": [
+          39,
+          40,
+          46,
+          49,
+          55,
+          56,
+          60
+        ]
+      }
+    },
+    {
+      "name": "Christine",
+      "role": "Christine",
+      "public_statement": "I can't believe this is happening. I had no idea Iris was involved in anything like this. We were just working on the construction project together, and it was all about teamwork and getting the job done.",
+      "alibi_claim": "I was at the construction site all day. Iris and I worked on the project together, and then we went to the casino for a few hours. We left around 10 PM and headed home. I have no idea what happened after that.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The only real link he had to the case so far was Christine.",
+        "Christine was a solid, muscular woman who worked long hours at a construction site.",
+        "It wasn't just her construction job that kept her fit, it was also the time she spent with Iris working on a shared construction project.",
+        "It was during these long hours they spent together that they built a strong association, a teamwork which often led them to the casino.",
+        "\"Now, Christine, what else did you two discuss when you were working on those projects?\""
+      ],
+      "secrets": [
+        "Iris clearly expressed her intention to report Christine at her next police visit.",
+        "Christine, during one of their teamwork endeavors revealed to Iris her involvement in certain illicit activities.",
+        "Christine certainly had the brawn to wield that pipe.",
+        "\"Spending a lot of time at the casino and the construction site these days?\" He asked.",
+        "We often celebrated our small victories at the casino\" Christine's voice choked a bit on her friend's name.",
+        "\"Iris had planned to turn you in you know?\""
+      ],
+      "refs": {
+        "knowledge": [
+          8,
+          9,
+          10,
+          11,
+          30
+        ],
+        "secrets": [
+          7,
+          12,
+          15,
+          20,
+          22,
+          25
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Sifting through the evidence, Winston's hand found an envelope labeled 'Confidential.'",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Inside, there was a recorded statement Iris had given to a trusted friend a few days before her death.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Christine",
+      "description": "Another peculiar detail, a lead pipe -- the same type as the murder weapon -- was discovered at Christine and Iris's collective work site.",
+      "implicates": "Christine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Christine",
+      "description": "A timestamp in the corner corroborated with his notes -- Christine was present at the casino the night of the murder.",
+      "implicates": "Christine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Christine",
+      "description": "Winston said coolly, fanning out the recorded statement.",
+      "implicates": "Christine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Christine",
+      "description": "\"This was her intention during her upcoming visit to the police station.\"",
+      "implicates": "Christine",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Scene finding",
+      "description": "A separate clip caught Winston's eye, revealing Iris within the casino, merrily wagering lady luck amidst a sea of other gamblers.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Madison",
+      "description": "Madison, just within earshot of Winston's position, seemed to be reminiscing about overhearing Iris's tales of the casino's allure.",
+      "implicates": "Madison",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Madison",
+      "description": "On being questioned about possessing this particular key, Madison nostalgically said, \"Ah, such memories.\"",
+      "implicates": "Madison",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Madison",
+      "description": "The janitor confirmed that Madison had indeed requested a copy of the previous occupant's keys.",
+      "implicates": "Madison",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E11",
+      "title": "Finding about Madison",
+      "description": "Legal terms printed on an eviction notice in Madison's possession stated that any illegal activities could lead to immediate eviction.",
+      "implicates": "Madison",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "In the glitz and glamour of a bustling casino, a deadly secret unfolds as Iris is found lifeless by a lead pipe, leaving Detective Winston with two puzzling suspects - Madison and Christine.",
+    "A sad story really, she was a frequent visitor at the casino, she had the luck of a devil.",
+    "She often walked out of that place with a smile on her face and a hefty amount in her purse...until the night she didn't walk out at all.",
+    "\"Sure, ever since Iris and I started working on that project together.",
+    "\"And during those hours you told Iris about your...extra-curricular activities?\" Winston pressed further."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the glitz and glamour of a bustling casino, a deadly secret unfolds as Iris is found lifeless by a lead pipe, leaving Detective Winston with two puzzling suspects - Madison and Christine.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "A sad story really, she was a frequent visitor at the casino, she had the luck of a devil.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "She often walked out of that place with a smile on her face and a hefty amount in her purse...until the night she didn't walk out at all.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Sifting through the evidence, Winston's hand found an envelope labeled 'Confidential.'",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "Inside, there was a recorded statement Iris had given to a trusted friend a few days before her death.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Iris clearly expressed her intention to report Christine at her next police visit.",
+      "about": "Christine",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "The only real link he had to the case so far was Christine.",
+      "about": "Christine",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Christine was a solid, muscular woman who worked long hours at a construction site.",
+      "about": "Christine",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "It wasn't just her construction job that kept her fit, it was also the time she spent with Iris working on a shared construction project.",
+      "about": "Christine",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "It was during these long hours they spent together that they built a strong association, a teamwork which often led them to the casino.",
+      "about": "Christine",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Christine, during one of their teamwork endeavors revealed to Iris her involvement in certain illicit activities.",
+      "about": "Christine",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Another peculiar detail, a lead pipe -- the same type as the murder weapon -- was discovered at Christine and Iris's collective work site.",
+      "about": "Christine",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Christine certainly had the brawn to wield that pipe.",
+      "about": "Christine",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "A timestamp in the corner corroborated with his notes -- Christine was present at the casino the night of the murder.",
+      "about": "Christine",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "\"Spending a lot of time at the casino and the construction site these days?\" He asked.",
+      "about": "Christine",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "\"Sure, ever since Iris and I started working on that project together.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "We often celebrated our small victories at the casino\" Christine's voice choked a bit on her friend's name.",
+      "about": "Christine",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "\"And during those hours you told Iris about your...extra-curricular activities?\" Winston pressed further.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "\"Iris had planned to turn you in you know?\"",
+      "about": "Christine",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Winston said coolly, fanning out the recorded statement.",
+      "about": "Christine",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "\"This was her intention during her upcoming visit to the police station.\"",
+      "about": "Christine",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "\"I noticed a lead pipe lying around your shared construction site, identical to the murder weapon,\" he pushed further.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "\"Now, Christine, what else did you two discuss when you were working on those projects?\"",
+      "about": "Christine",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "There was Madison, peering into what looked like a 'souvenir' box, a curious mix of nostalgia and uncertainty etched on their face.",
+      "about": "Madison",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "A separate clip caught Winston's eye, revealing Iris within the casino, merrily wagering lady luck amidst a sea of other gamblers.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "Iris and Madison under the same roof.",
+      "about": "Madison",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Subsequent investigation took Winston to Madison's apartment.",
+      "about": "Madison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "Reports had come in that they were often seen witnessing Iris's Friday night departures for the casino.",
+      "about": "Madison",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Madison, it seemed, had an insight into Iris's late-night gambling endeavors, if only because they both shared the same neighborhood.",
+      "about": "Madison",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Madison, just within earshot of Winston's position, seemed to be reminiscing about overhearing Iris's tales of the casino's allure.",
+      "about": "Madison",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Madison, seen using a key to enter the previous tenant's apartment, raised some questions.",
+      "about": "Madison",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "On being questioned about possessing this particular key, Madison nostalgically said, \"Ah, such memories.\"",
+      "about": "Madison",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "The janitor confirmed that Madison had indeed requested a copy of the previous occupant's keys.",
+      "about": "Madison",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "A favor for an old friend or something more sinister?",
+      "about": "Madison",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Iris was no ordinary casino patron but a key witness in a court case directly linked to Madison's illegal activities.",
+      "about": "Madison",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Legal terms printed on an eviction notice in Madison's possession stated that any illegal activities could lead to immediate eviction.",
+      "about": "Madison",
+      "kind": "evidence"
+    },
+    {
+      "id": 55,
+      "text": "Madison, having received this, was acutely aware of the implications of Iris' testimony.",
+      "about": "Madison",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "A visit to the casino and the courthouse, another twist in the tale, was when Madison's lawyer had to break the news to their client about Iris's damning testimony.",
+      "about": "Madison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 60,
+      "text": "Pieces were moving, and Winston knew well enough in this game; nothing moved without a reason.",
+      "about": "Madison",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

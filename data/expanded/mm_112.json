@@ -1,0 +1,317 @@
+{
+  "case_id": "mm_112",
+  "suspects_order": [
+    "Aubrey",
+    "Garry"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Erika",
+  "weapon": "sickle",
+  "crime_scene": "mosque",
+  "police_report": "In the quiet tranquility of a mosque, Erika met her untimely death by a sickle, and it's up to the astute Detective Winston to shine light on the dark secrets guarded by suspects Aubrey and Garry. Erika was found dead at the mosque; the weapon was sickle.",
+  "suspects": [
+    {
+      "name": "Aubrey",
+      "role": "Aubrey",
+      "public_statement": "Winston began, levelly maintaining eye contact, 'Aubrey, unusual setting for you, the mosque. Isn't it?' I go here and there, detective, just attending to my duties as a museum curator. Last year, the museum held a special exhibit on historical farming tools, and I took a workshop to handle them appropriately.",
+      "alibi_claim": "I was at the museum, overseeing the exhibit, the entire evening.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Dabbing at the water forming in her eyes, Fatima confirmed that Erika dutifully attended every evening prayer without fail.",
+        "Aubrey stood there, overseeing the preservation and acquisition of various historical artifacts, his primary duty as a museum curator.",
+        "\"Aubrey,\" Winston began, levelly maintaining eye contact, \"Unusual setting for you, the mosque. Isn't it?\"",
+        "\"Last year,\" Aubrey responded, \"The museum held a special exhibit on historical farming tools.",
+        "I took a workshop to handle them appropriately.\""
+      ],
+      "secrets": [
+        "She insisted on stressing that Aubrey, their mutual acquaintance, had been spotted at the mosque earlier that day during evening prayer, a place Aubrey was not customarily seen.",
+        "In passing, Fatima mentioned that a banker friend of Aubrey's had told her that the repayments on Aubrey's loans were going to double next month.",
+        "Instead, he queried about Erika's visits to the mosque.",
+        "Was it possible then she had met her untimely end during one of these visits?",
+        "Indeed, as per Fatima's earlier account, Aubrey could be seen entering the mosque around the expected time frame.",
+        "As he strolled around the exhibits, he observed a collection of historical farming tools hauled in for display, including a rather menacing collection of sickles.",
+        "Watching Aubrey's carefully calibrated handling of the tools, Winston quizzed him about it."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          16,
+          18,
+          21,
+          22
+        ],
+        "secrets": [
+          4,
+          8,
+          10,
+          12,
+          14,
+          17,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Garry",
+      "role": "Garry, the hotel's highly appreciated concierge",
+      "public_statement": "I've spent years on my farm before this gig, manicuring my own lawn. I have a knack for remembering little details, just like my co-workers noticed with the guests and the documentaries I watch.",
+      "alibi_claim": "I was at the hotel all day, adjusting my work hours to fit my documentary schedule. I can't have been the one who hurt Erika.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It was Garry, the hotel's highly appreciated concierge.",
+        "His co-workers always found it peculiar though, how much detail Garry remembered about the guests and their desires, almost uncomfortably precise details were remembered and shared more than just what was needed for his job.",
+        "Garry had a knack for remembering little details from conversations, often times, trivia from the recent documentaries he watched.",
+        "This troubling affinity for detail chimed with the meticulous calendar filled with documentary premiere dates that Winston found after a quick scan of Garry's desk.",
+        "\"Comes with experience,\" Garry responded with a grin, \"Spent years on my farm before this gig, manicuring my own lawn.",
+        "Lawn care, tool maintenance, harvest, I've done it all.",
+        "Prior to these events, it was common knowledge among the staff that Garry adjusted his work hours to suit his documentary schedule."
+      ],
+      "secrets": [
+        "The sickle was always my tool of choice.",
+        "After all, I’ve been given the task of maintaining all the garden tools in this place, including the sickle.\"",
+        "But the way Garry straightened from leaning on the desk, his light chatter becoming scarce when the name of the victim, Erika, was brought up, caught Winston's attention.",
+        "\"Erika...she did say something about...,\" Garry hesitated, his uncomfortable gaze flicking around, \"...about planning to report my past criminal records to the cops.",
+        "Gave me real shivers, that girl.\"",
+        "But the notable changes during the days following Erika's announcement were peculiar.",
+        "They were stranger still, considering Garry was seen bustling about, polishing tools and manicuring the hotel lawn on the day of Erika's murder.",
+        "There was no denying his past experience with the sickle, but Winston found it hard to believe that he’d go so far as to kill.",
+        "His already gnarled past filled with criminal activities now tangled with Erika's death and his sudden unease when she planned to report him."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          27,
+          28,
+          30,
+          33,
+          34,
+          41
+        ],
+        "secrets": [
+          35,
+          36,
+          38,
+          39,
+          40,
+          42,
+          43,
+          45,
+          46
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Garry",
+      "description": "Winston overheard him regurgitating facts from a documentary about the dangers of farming equipment to a slightly bewildered guest.",
+      "implicates": "Garry",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    }
+  ],
+  "case_notes": [
+    "Erika's friend and consistent prayer companion, Fatima, waited anxiously in his office.",
+    "Erika, in fact, wasn’t just a friend of the thriving museum curator but an investor in his flailing business.",
+    "The way he talked about the sickle, it was clear that he respected the tool, but also was well aware of the dangerous potency from his past farming experience."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "Erika's friend and consistent prayer companion, Fatima, waited anxiously in his office.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "She insisted on stressing that Aubrey, their mutual acquaintance, had been spotted at the mosque earlier that day during evening prayer, a place Aubrey was not customarily seen.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Erika, in fact, wasn’t just a friend of the thriving museum curator but an investor in his flailing business.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "In passing, Fatima mentioned that a banker friend of Aubrey's had told her that the repayments on Aubrey's loans were going to double next month.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "Instead, he queried about Erika's visits to the mosque.",
+      "about": "Aubrey",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Dabbing at the water forming in her eyes, Fatima confirmed that Erika dutifully attended every evening prayer without fail.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Was it possible then she had met her untimely end during one of these visits?",
+      "about": "Aubrey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "Indeed, as per Fatima's earlier account, Aubrey could be seen entering the mosque around the expected time frame.",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "Aubrey stood there, overseeing the preservation and acquisition of various historical artifacts, his primary duty as a museum curator.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "As he strolled around the exhibits, he observed a collection of historical farming tools hauled in for display, including a rather menacing collection of sickles.",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "\"Aubrey,\" Winston began, levelly maintaining eye contact, \"Unusual setting for you, the mosque. Isn't it?\"",
+      "about": "Aubrey",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "Watching Aubrey's carefully calibrated handling of the tools, Winston quizzed him about it.",
+      "about": "Aubrey",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "\"Last year,\" Aubrey responded, \"The museum held a special exhibit on historical farming tools.",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "I took a workshop to handle them appropriately.\"",
+      "about": "Aubrey",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "It was Garry, the hotel's highly appreciated concierge.",
+      "about": "Garry",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "His co-workers always found it peculiar though, how much detail Garry remembered about the guests and their desires, almost uncomfortably precise details were remembered and shared more than just what was needed for his job.",
+      "about": "Garry",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Garry had a knack for remembering little details from conversations, often times, trivia from the recent documentaries he watched.",
+      "about": "Garry",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Winston overheard him regurgitating facts from a documentary about the dangers of farming equipment to a slightly bewildered guest.",
+      "about": "Garry",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "This troubling affinity for detail chimed with the meticulous calendar filled with documentary premiere dates that Winston found after a quick scan of Garry's desk.",
+      "about": "Garry",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"Comes with experience,\" Garry responded with a grin, \"Spent years on my farm before this gig, manicuring my own lawn.",
+      "about": "Garry",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Lawn care, tool maintenance, harvest, I've done it all.",
+      "about": "Garry",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "The sickle was always my tool of choice.",
+      "about": "Garry",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "After all, I’ve been given the task of maintaining all the garden tools in this place, including the sickle.\"",
+      "about": "Garry",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "The way he talked about the sickle, it was clear that he respected the tool, but also was well aware of the dangerous potency from his past farming experience.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "But the way Garry straightened from leaning on the desk, his light chatter becoming scarce when the name of the victim, Erika, was brought up, caught Winston's attention.",
+      "about": "Garry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "\"Erika...she did say something about...,\" Garry hesitated, his uncomfortable gaze flicking around, \"...about planning to report my past criminal records to the cops.",
+      "about": "Garry",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Gave me real shivers, that girl.\"",
+      "about": "Garry",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Prior to these events, it was common knowledge among the staff that Garry adjusted his work hours to suit his documentary schedule.",
+      "about": "Garry",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "But the notable changes during the days following Erika's announcement were peculiar.",
+      "about": "Garry",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "They were stranger still, considering Garry was seen bustling about, polishing tools and manicuring the hotel lawn on the day of Erika's murder.",
+      "about": "Garry",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "There was no denying his past experience with the sickle, but Winston found it hard to believe that he’d go so far as to kill.",
+      "about": "Garry",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "His already gnarled past filled with criminal activities now tangled with Erika's death and his sudden unease when she planned to report him.",
+      "about": "Garry",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

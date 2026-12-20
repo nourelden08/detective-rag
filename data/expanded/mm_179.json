@@ -1,0 +1,417 @@
+{
+  "case_id": "mm_179",
+  "suspects_order": [
+    "Glenn",
+    "Dennis"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Walter",
+  "weapon": "nail gun",
+  "crime_scene": "zoo",
+  "police_report": "In the unsettling calm of the zoo, the peculiar death of Walter by a nail gun sets Detective Winston on a challenging trail of clues, with Glenn and Dennis as prime suspects. Walter was found dead at the zoo; the weapon was nail gun.",
+  "suspects": [
+    {
+      "name": "Glenn",
+      "role": "Glenn",
+      "public_statement": "Winston called out, getting the clerk's attention. You could say that. Took my little girl to the zoo. We've got a membership there. We always watch the monkeys get fed, it's always at the same time.",
+      "alibi_claim": "I took my little girl to the zoo yesterday. We always watch the monkeys get fed at the same time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Here, he observed Glenn greeting customers by different names, which sent his antenna up.",
+        "This detail was also mentioned by Glenn's co-workers who noticed the different names on the rota and found it strange.",
+        "Glenn, slightly bulky and distractedly stacking shelves, worked in the same grocery store.",
+        "Curiously, he made a habit of filling out the work schedule with different names each week, a point his coworkers found as peculiar as Winston did.",
+        "The notes also mentioned that Glenn was a troubleshooter.",
+        "Last winter, instead of hiring a professional, he fixed his leaky roof himself.",
+        "\"Has there, uh, been a murder or something?\" Glenn asked, feigning obliviousness.",
+        "\"You could say that,\" Winston confirmed, \"Could I ask where you were yesterday, Glenn?\"",
+        "Glenn paused, scratching the back of his head before answering, \"Took my little girl to the zoo. We've got a membership there.",
+        "We always watch the monkeys get fed, it's always at the same time.\"",
+        "His latest, involving a man named Walter, was proving rather intriguing."
+      ],
+      "secrets": [
+        "There were five previous sightings of a man at the local zoo, groceries in hand, and each and every one of them connected to one individual - Glenn.",
+        "He also found a receipt from the grocery store where Glenn works, it was a purchase for nails specifically for a nail gun.",
+        "Remembering a recent eyewitness report of a man on the day of the murder, Winston recalled the description of a man being similar to Glenn, who was spotted carrying a bulky tool bag.",
+        "The nails he bought earlier from the store were for this job, but no nail gun.",
+        "He had to buy them from elsewhere because the store didn't sell those.",
+        "\"A tool bag to the zoo, Glenn?\" Winston raised the question.",
+        "Glenn’s smile started to fade, \"I usually carry it around with me for work, it's got all my tools.\"",
+        "Walter had been involved in some questionable business deals... to put it mildly."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          18,
+          19,
+          20,
+          21,
+          29
+        ],
+        "secrets": [
+          2,
+          3,
+          4,
+          12,
+          13,
+          23,
+          24,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Dennis",
+      "role": "Dennis",
+      "public_statement": "Yes, that's correct, Detective. I used to go to the construction site often. Bonding, they call it. Work keeps me busy, you know?",
+      "alibi_claim": "I was at the construction site most of the day. I frequently buy supplies there for my work.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston squinted his eyes at the witness statement in front of him, given by the key character in this tragedy, a man named Dennis.",
+        "Dennis had been living with Walter as a foster son and had been a reluctant observer to Walter's illegal doings.",
+        "He'd had a fear of Walter that was believable in its intensity.",
+        "The young man paused and turned towards him, his face a flicker of honest surprise. \"Oh, hi, detective\", he replied.",
+        "The young man got a far-off look in his eyes, \"Yeah, we used to go often. Bonding.. they call it..\"",
+        "Looking around the site party in admiration and part nostalgia, Winston asked, \"Work keeps you busy?\"",
+        "There was a sense of fear creeping up his spine, not his own but one that belonged to a young construction worker. A troubled foster son. A possible suspect. A probable witness."
+      ],
+      "secrets": [
+        "His words stuttered and shook on the page as he described how Walter threatened him with dire consequences.",
+        "Winston grabbed his keys and headed out to meet with Dennis at his worksite, the lad worked construction, a fact confirmed by Winston's preliminary check.",
+        "Approaching the site, Winston saw Dennis working with a nail gun, a tool that looked like a second skin on the young man's hand.",
+        "\"Dennis\", Winston started, \"Can you confirm that Walter had invited you to the zoo that day?\"",
+        "\"I see,\" Winston responded,\" and about your purchase at the hardware store the day before the visit...\"",
+        "That day, it was a box of nails for my nail gun.\"",
+        "Grinning at that, Dennis said, \"It does, detective, but I had a free day... the day Walter died.\"",
+        "Perfect chance for a murder, he mused, not that Dennis did it. There's plenty yet to uncover.",
+        "His latest query results for Dennis had arrived."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          33,
+          34,
+          40,
+          44,
+          48,
+          60
+        ],
+        "secrets": [
+          35,
+          36,
+          37,
+          41,
+          45,
+          47,
+          49,
+          54,
+          56
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Glenn",
+      "description": "Winston found Glenn at his place of work.",
+      "implicates": "Glenn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Glenn",
+      "description": "\"Winston Phillips, homicide,\" he introduced himself, flashing his badge briefly.",
+      "implicates": "Glenn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Glenn",
+      "description": "Winston's eyebrow lifted slightly. This matches the eyewitness reports placing Glenn at the zoo that day, and another reporting a bulky blue bag on his person.",
+      "implicates": "Glenn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Dennis",
+      "description": "The lad did visit a hardware store the day before Walter's murder.",
+      "implicates": "Dennis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 57
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Dennis",
+      "description": "And the purchase details matched Dennis's account of buying nails for his nail gun.",
+      "implicates": "Dennis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 58
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the unsettling calm of the zoo, the peculiar death of Walter by a nail gun sets Detective Winston on a challenging trail of clues, with Glenn and Dennis as prime suspects.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "There were five previous sightings of a man at the local zoo, groceries in hand, and each and every one of them connected to one individual - Glenn.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "He also found a receipt from the grocery store where Glenn works, it was a purchase for nails specifically for a nail gun.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "Remembering a recent eyewitness report of a man on the day of the murder, Winston recalled the description of a man being similar to Glenn, who was spotted carrying a bulky tool bag.",
+      "about": "Glenn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "Winston found Glenn at his place of work.",
+      "about": "Glenn",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "Here, he observed Glenn greeting customers by different names, which sent his antenna up.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "This detail was also mentioned by Glenn's co-workers who noticed the different names on the rota and found it strange.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Glenn, slightly bulky and distractedly stacking shelves, worked in the same grocery store.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Curiously, he made a habit of filling out the work schedule with different names each week, a point his coworkers found as peculiar as Winston did.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "The notes also mentioned that Glenn was a troubleshooter.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Last winter, instead of hiring a professional, he fixed his leaky roof himself.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "The nails he bought earlier from the store were for this job, but no nail gun.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "He had to buy them from elsewhere because the store didn't sell those.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "\"Winston Phillips, homicide,\" he introduced himself, flashing his badge briefly.",
+      "about": "Glenn",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "\"Has there, uh, been a murder or something?\" Glenn asked, feigning obliviousness.",
+      "about": "Glenn",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "\"You could say that,\" Winston confirmed, \"Could I ask where you were yesterday, Glenn?\"",
+      "about": "Glenn",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "Glenn paused, scratching the back of his head before answering, \"Took my little girl to the zoo. We've got a membership there.",
+      "about": "Glenn",
+      "kind": "alibi"
+    },
+    {
+      "id": 21,
+      "text": "We always watch the monkeys get fed, it's always at the same time.\"",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Winston's eyebrow lifted slightly. This matches the eyewitness reports placing Glenn at the zoo that day, and another reporting a bulky blue bag on his person.",
+      "about": "Glenn",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "\"A tool bag to the zoo, Glenn?\" Winston raised the question.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Glenn’s smile started to fade, \"I usually carry it around with me for work, it's got all my tools.\"",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "His latest, involving a man named Walter, was proving rather intriguing.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Walter had been involved in some questionable business deals... to put it mildly.",
+      "about": "Glenn",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Winston squinted his eyes at the witness statement in front of him, given by the key character in this tragedy, a man named Dennis.",
+      "about": "Dennis",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "Dennis had been living with Walter as a foster son and had been a reluctant observer to Walter's illegal doings.",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He'd had a fear of Walter that was believable in its intensity.",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "His words stuttered and shook on the page as he described how Walter threatened him with dire consequences.",
+      "about": "Dennis",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "Winston grabbed his keys and headed out to meet with Dennis at his worksite, the lad worked construction, a fact confirmed by Winston's preliminary check.",
+      "about": "Dennis",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Approaching the site, Winston saw Dennis working with a nail gun, a tool that looked like a second skin on the young man's hand.",
+      "about": "Dennis",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "The young man paused and turned towards him, his face a flicker of honest surprise. \"Oh, hi, detective\", he replied.",
+      "about": "Dennis",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "\"Dennis\", Winston started, \"Can you confirm that Walter had invited you to the zoo that day?\"",
+      "about": "Dennis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "The young man got a far-off look in his eyes, \"Yeah, we used to go often. Bonding.. they call it..\"",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"I see,\" Winston responded,\" and about your purchase at the hardware store the day before the visit...\"",
+      "about": "Dennis",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "That day, it was a box of nails for my nail gun.\"",
+      "about": "Dennis",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Looking around the site party in admiration and part nostalgia, Winston asked, \"Work keeps you busy?\"",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Grinning at that, Dennis said, \"It does, detective, but I had a free day... the day Walter died.\"",
+      "about": "Dennis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "Perfect chance for a murder, he mused, not that Dennis did it. There's plenty yet to uncover.",
+      "about": "Dennis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 56,
+      "text": "His latest query results for Dennis had arrived.",
+      "about": "Dennis",
+      "kind": "means"
+    },
+    {
+      "id": 57,
+      "text": "The lad did visit a hardware store the day before Walter's murder.",
+      "about": "Dennis",
+      "kind": "evidence"
+    },
+    {
+      "id": 58,
+      "text": "And the purchase details matched Dennis's account of buying nails for his nail gun.",
+      "about": "Dennis",
+      "kind": "evidence"
+    },
+    {
+      "id": 60,
+      "text": "There was a sense of fear creeping up his spine, not his own but one that belonged to a young construction worker. A troubled foster son. A possible suspect. A probable witness.",
+      "about": "Dennis",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

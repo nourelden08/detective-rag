@@ -1,0 +1,340 @@
+{
+  "case_id": "mm_086",
+  "suspects_order": [
+    "Gregory",
+    "Madelyn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Abigail",
+  "weapon": "dagger",
+  "crime_scene": "local jazz club",
+  "police_report": "In the neon-lit labyrinth of a local jazz club, the melody of intrigue rises as Detective Winston interrogates Gregory and Madelyn following the fatal twist of a dagger finding home in Abigail's heart. Abigail was found dead at the local jazz club; the weapon was dagger.",
+  "suspects": [
+    {
+      "name": "Gregory",
+      "role": "Gregory, the auctioneer",
+      "public_statement": "I have always conducted myself with integrity and professionalism. I have no reason to harm anyone, and I was at the jazz club as usual after the auction ended.",
+      "alibi_claim": "I was at the jazz club, a place I frequent regularly, after the auction. The club has a reliable staff that can vouch for my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He watched as Gregory, the auctioneer, went about his usual business.",
+        "Throughout their conversation, Gregory seemed more pressured than typical auctioneers.",
+        "He had learned through his observations that Gregory often stayed behind after auctions to go over the inventory.",
+        "A myriad of items were on display.",
+        "Among them was a dagger that sat ominously in the glass showcase.",
+        "But Gregory was a regular at the jazz club - it was part of his routine after a long day immersed in the busy and intense world of auctions."
+      ],
+      "secrets": [
+        "But Gregory was in the sights.",
+        "He had been observing Gregory for some time now and knew that he frequented the local jazz club just down the street after auction nights.",
+        "In fact, on the night of the murder, Gregory had been seen leaving the auction and going straight to the club.",
+        "Winston glanced down the street at the club's flickering neon sign which was a painful reminder of where Abigail had taken her last breath.",
+        "Winston got the impression that Gregory was worried about something…",
+        "As the lead auctioneer, he had unrestricted access to the dagger collection, even after hours.",
+        "Abigail had arranged a meeting with the regulatory authority, something that would have undoubtedly placed Gregory in hot water.",
+        "If the regulatory body were to uncover the irregularities in his work, he'd face immediate dismissal.",
+        "For Gregory, it was more than just a job he was about to lose; it was his entire life.",
+        "As they talked, Gregory showed Winston an auction that had happened on the night of the murder.",
+        "He knew Abigail was onto Gregory.",
+        "She had unearthed evidence linking him to fraudulent auctions in the past.",
+        "Winston, the seasoned detective, walked into the jazz club where Abigail was found dead, her body marked by a wound that could've only been made by a dagger.",
+        "He took a walk around the club, scanning for anything that might offer valuable information."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          9,
+          11,
+          17,
+          18,
+          23
+        ],
+        "secrets": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          21,
+          22,
+          25,
+          27
+        ]
+      }
+    },
+    {
+      "name": "Madelyn",
+      "role": "Madelyn",
+      "public_statement": "I was at the law firm working late on the criminal case. I left the office around 9 PM and went to a nearby café for a quick meeting before heading home.",
+      "alibi_claim": "I can provide the café staff as witnesses, and my apartment security footage shows me arriving home at 10:30 PM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As he waited for the club owner to gather the employees for him to interview, he scrolled through his phone, reading an article about Madelyn, a lawyer who specialized in high-conflict legal cases.",
+        "He spotted her in a few photos attending court late into the night, a stapled fact rising from the tarmac of her professional biography.",
+        "Madelyn worked hard as a defense lawyer on a high-profile criminal case.",
+        "She was often at the office until late and regularly visited other parts of the city after dark for work.",
+        "Connecting the dots, Madelyn wasn't just a common lawyer.",
+        "While the facts were bone-chilling, the detective knew this information was indispensable in his quest for truth."
+      ],
+      "secrets": [
+        "Because of the nature of her work, she had been targeted in deleterious ways recently, including having her credit card information stolen.",
+        "The detective sifted through more news about her facing some financial peril: Madelyn’s credit card information theft was believed to be done to sabotage her work as a lawyer.",
+        "On top of that, a major lawsuit was looming over her; the lawsuit Abigail was about to slam on her, which could result in financial ruin for the lawyer.",
+        "As a history enthusiast, Madelyn had an interesting hobby – she collected antique daggers, an interest that mirrored the punctured wound on Abigail and piqued Winston's curiosity.",
+        "The threats from unknown sources that tied to her high-conflict cases, her recent credit card theft, and the pending litigation from Abigail turned the situation into more than just a professional dilemma."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          30,
+          32,
+          34,
+          39,
+          42
+        ],
+        "secrets": [
+          33,
+          35,
+          36,
+          38,
+          40
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Gregory",
+      "description": "It was undeniably similar to the one that was used to murder Abigail.",
+      "implicates": "Gregory",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Madelyn",
+      "description": "It was said that due to her involvement in these cases, she had been the recipient of several threats from unknown people looking to intimidate her.",
+      "implicates": "Madelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the neon-lit labyrinth of a local jazz club, the melody of intrigue rises as Detective Winston interrogates Gregory and Madelyn following the fatal twist of a dagger finding home in Abigail's heart.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "He watched as Gregory, the auctioneer, went about his usual business.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "But Gregory was in the sights.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "He had been observing Gregory for some time now and knew that he frequented the local jazz club just down the street after auction nights.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "In fact, on the night of the murder, Gregory had been seen leaving the auction and going straight to the club.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Winston glanced down the street at the club's flickering neon sign which was a painful reminder of where Abigail had taken her last breath.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Throughout their conversation, Gregory seemed more pressured than typical auctioneers.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Winston got the impression that Gregory was worried about something…",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "He had learned through his observations that Gregory often stayed behind after auctions to go over the inventory.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "As the lead auctioneer, he had unrestricted access to the dagger collection, even after hours.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Abigail had arranged a meeting with the regulatory authority, something that would have undoubtedly placed Gregory in hot water.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "If the regulatory body were to uncover the irregularities in his work, he'd face immediate dismissal.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "For Gregory, it was more than just a job he was about to lose; it was his entire life.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "As they talked, Gregory showed Winston an auction that had happened on the night of the murder.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "A myriad of items were on display.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Among them was a dagger that sat ominously in the glass showcase.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "It was undeniably similar to the one that was used to murder Abigail.",
+      "about": "Gregory",
+      "kind": "evidence"
+    },
+    {
+      "id": 21,
+      "text": "He knew Abigail was onto Gregory.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "She had unearthed evidence linking him to fraudulent auctions in the past.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "But Gregory was a regular at the jazz club - it was part of his routine after a long day immersed in the busy and intense world of auctions.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Winston, the seasoned detective, walked into the jazz club where Abigail was found dead, her body marked by a wound that could've only been made by a dagger.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "He took a walk around the club, scanning for anything that might offer valuable information.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "As he waited for the club owner to gather the employees for him to interview, he scrolled through his phone, reading an article about Madelyn, a lawyer who specialized in high-conflict legal cases.",
+      "about": "Madelyn",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "It was said that due to her involvement in these cases, she had been the recipient of several threats from unknown people looking to intimidate her.",
+      "about": "Madelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "He spotted her in a few photos attending court late into the night, a stapled fact rising from the tarmac of her professional biography.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Madelyn worked hard as a defense lawyer on a high-profile criminal case.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Because of the nature of her work, she had been targeted in deleterious ways recently, including having her credit card information stolen.",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "She was often at the office until late and regularly visited other parts of the city after dark for work.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "The detective sifted through more news about her facing some financial peril: Madelyn’s credit card information theft was believed to be done to sabotage her work as a lawyer.",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "On top of that, a major lawsuit was looming over her; the lawsuit Abigail was about to slam on her, which could result in financial ruin for the lawyer.",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "As a history enthusiast, Madelyn had an interesting hobby – she collected antique daggers, an interest that mirrored the punctured wound on Abigail and piqued Winston's curiosity.",
+      "about": "Madelyn",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Connecting the dots, Madelyn wasn't just a common lawyer.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "The threats from unknown sources that tied to her high-conflict cases, her recent credit card theft, and the pending litigation from Abigail turned the situation into more than just a professional dilemma.",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "While the facts were bone-chilling, the detective knew this information was indispensable in his quest for truth.",
+      "about": "Madelyn",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

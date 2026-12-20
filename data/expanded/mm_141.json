@@ -1,0 +1,429 @@
+{
+  "case_id": "mm_141",
+  "suspects_order": [
+    "Leona",
+    "Freya"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jess",
+  "weapon": "sai",
+  "crime_scene": "swamp",
+  "police_report": "In the eerie silence of the swamp, Jess was brutally murdered with a sai, leaving Detective Winston sorting through a mire of secrets and lies involving two prime suspects - Leona and Freya. Jess was found dead at the swamp; the weapon was sai.",
+  "suspects": [
+    {
+      "name": "Leona",
+      "role": "Leona",
+      "public_statement": "I was at the training session with the instructor. After that, I spoke with Winston about crime scenarios and then left the facility.",
+      "alibi_claim": "I was training with the instructor and discussing crime scenarios with Winston. I left the facility around 10 PM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The singer, Leona, was the main attraction.",
+        "Her instructor watched with clear admiration as she dodged blows, her expression intense and focused.",
+        "She slid into stroke, parrying with a level of expertise that implied countless hours of training.",
+        "The instructor had remarked on her swift improvement with the sa, speculating on the freshness of her acquisition.",
+        "After the session, catching her breath with graceful composure, Leona crossed the floor to speak with Winston.",
+        "It was clear she was comfortable, almost enthusiastic, addressing crime scenarios, drawing similarities to real events in the documentaries she frequently watched and wrote about.",
+        "Leona explained the choice, explaining how she loved the allure of the swamp during night, something atmospheric and eerie about the location that added a unique edge to her concerts..."
+      ],
+      "secrets": [
+        "The sai was brand new, still wearing the faint scent of the store – it was witty of Leona to buy it so recently...",
+        "With this new piece of information, he decided to pay the singer a visit during her late-night martial arts class.",
+        "Entering the practice room, Winston noticed Leona in the middle of an intense sparring session.",
+        "He had stumbled upon someone who had noticed Jess, after Leona's performance, walk blissfully towards the swamp, clutching her VIP pass – the scene of her untimely death.",
+        "As Detective Winston thanked Leona for her time, he looked back at the singer, her recently purchased sai cradled in her forearm skillfully as if it were an extension of her own body."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          10,
+          11,
+          12,
+          13,
+          16,
+          21
+        ],
+        "secrets": [
+          6,
+          8,
+          9,
+          24,
+          25
+        ]
+      }
+    },
+    {
+      "name": "Freya",
+      "role": "Freya",
+      "public_statement": "I'm here to clear my name. I have no idea what's going on, and I have a solid alibi for the time of the incident. I was at the local dojo practicing my martial arts, and I can confirm that. The sai in the display case is just a reminder of my training back in the day.",
+      "alibi_claim": "I was at the dojo practicing my martial arts. I can confirm this with the dojo instructor, Sensei Lee, who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston found himself standing in Freya's living room, his eyes quickly falling on a display case filled with various medieval weapons including the peculiar missing spot of a sai.",
+        "A reminder of my martial arts training back in the day.",
+        "\"And you frequent the local dojo, am I correct?\"",
+        "\"And Jess,\" Winston moved on. \"You seem to have spent quite a sum to gain some insight on her.\"",
+        "Flustered, Freya breathed heavily, \"Yes, I hired a private investigator.",
+        "\"How does bird-watching tie into these games?\"",
+        "Taken aback, Freya chuckled awkwardly, \"Well detective, I do frequent the swamp near here to observe the local birdlife.",
+        "As I said, I often go there.",
+        "My father taught me how to navigate those swamps.\"",
+        "Winston watched as Freya's reactions shifted from surprise to anger, to a controlled calm.",
+        "His mind still picking on the revelations, the omissions, the twitches, keeping him aware that the game's just begun."
+      ],
+      "secrets": [
+        "Even last week, I was at the dojo practicing with my favorite, a sai.\"",
+        "\"Yes,\" Freya piped, curious. \"I was there just last week.\"",
+        "Jess started playing games, bragging about dirt she claimed to have on me.\"",
+        "Seizing the moment, Winston probed, \"So you would be quite familiar with navigating the swamplands then?\"",
+        "It spoke volumes more than her carefully composed words, \"Jess threw accusations left and right, yes."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          31,
+          37,
+          39,
+          40,
+          42,
+          44,
+          48,
+          49,
+          51,
+          58
+        ],
+        "secrets": [
+          32,
+          38,
+          41,
+          46,
+          52
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Found dead near the swamp, the victim's pale hand still clutched a crumpled VIP pass to the recent concert.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Leona",
+      "description": "Leona's sai... that was found at the scene.",
+      "implicates": "Leona",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Leona",
+      "description": "As they walked through the venue, Winston observed Leona's possessions, pausing over what appeared to be a well-worn notebook filled with notes upon notes on various crime documentaries.",
+      "implicates": "Leona",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Leona",
+      "description": "He had seen the same notebook in Leona’s hand as she bought her new sai and scribbled away fervently while the documentary ran.",
+      "implicates": "Leona",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Freya",
+      "description": "He peered at the open spot in the case shaping a sai- the exact style like the weapon found in Jess and seemingly missing from the collection.",
+      "implicates": "Freya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Freya",
+      "description": "He remembered the local authorities report about a matching weapon disappearing recently.",
+      "implicates": "Freya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Freya",
+      "description": "And yes, my car was indeed spotted parked there recently.\"",
+      "implicates": "Freya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Scene finding",
+      "description": "Next he opened his folder, producing the letter meant for the local paper, written by Jess.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Freya",
+      "description": "A woman fitting my description was seen heading towards the swamps.”",
+      "implicates": "Freya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    }
+  ],
+  "case_notes": [
+    "The muggy air of the swamp, with its accompanying sounds of buzzing insects and distant croaks of frogs, was a strange backdrop to a brutal crime."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "The muggy air of the swamp, with its accompanying sounds of buzzing insects and distant croaks of frogs, was a strange backdrop to a brutal crime.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Found dead near the swamp, the victim's pale hand still clutched a crumpled VIP pass to the recent concert.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "The singer, Leona, was the main attraction.",
+      "about": "Leona",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Deep in thought, Winston absentmindedly thumbed the murder weapon, a well-crafted sai.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "The sai was brand new, still wearing the faint scent of the store – it was witty of Leona to buy it so recently...",
+      "about": "Leona",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Leona's sai... that was found at the scene.",
+      "about": "Leona",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "With this new piece of information, he decided to pay the singer a visit during her late-night martial arts class.",
+      "about": "Leona",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Entering the practice room, Winston noticed Leona in the middle of an intense sparring session.",
+      "about": "Leona",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Her instructor watched with clear admiration as she dodged blows, her expression intense and focused.",
+      "about": "Leona",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "She slid into stroke, parrying with a level of expertise that implied countless hours of training.",
+      "about": "Leona",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "The instructor had remarked on her swift improvement with the sa, speculating on the freshness of her acquisition.",
+      "about": "Leona",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "After the session, catching her breath with graceful composure, Leona crossed the floor to speak with Winston.",
+      "about": "Leona",
+      "kind": "alibi"
+    },
+    {
+      "id": 16,
+      "text": "It was clear she was comfortable, almost enthusiastic, addressing crime scenarios, drawing similarities to real events in the documentaries she frequently watched and wrote about.",
+      "about": "Leona",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "As they walked through the venue, Winston observed Leona's possessions, pausing over what appeared to be a well-worn notebook filled with notes upon notes on various crime documentaries.",
+      "about": "Leona",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "He had seen the same notebook in Leona’s hand as she bought her new sai and scribbled away fervently while the documentary ran.",
+      "about": "Leona",
+      "kind": "evidence"
+    },
+    {
+      "id": 21,
+      "text": "Leona explained the choice, explaining how she loved the allure of the swamp during night, something atmospheric and eerie about the location that added a unique edge to her concerts...",
+      "about": "Leona",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "He had stumbled upon someone who had noticed Jess, after Leona's performance, walk blissfully towards the swamp, clutching her VIP pass – the scene of her untimely death.",
+      "about": "Leona",
+      "kind": "opportunity"
+    },
+    {
+      "id": 25,
+      "text": "As Detective Winston thanked Leona for her time, he looked back at the singer, her recently purchased sai cradled in her forearm skillfully as if it were an extension of her own body.",
+      "about": "Leona",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "Winston found himself standing in Freya's living room, his eyes quickly falling on a display case filled with various medieval weapons including the peculiar missing spot of a sai.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "A reminder of my martial arts training back in the day.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Even last week, I was at the dojo practicing with my favorite, a sai.\"",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "He peered at the open spot in the case shaping a sai- the exact style like the weapon found in Jess and seemingly missing from the collection.",
+      "about": "Freya",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "He remembered the local authorities report about a matching weapon disappearing recently.",
+      "about": "Freya",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "\"And you frequent the local dojo, am I correct?\"",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"Yes,\" Freya piped, curious. \"I was there just last week.\"",
+      "about": "Freya",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "\"And Jess,\" Winston moved on. \"You seem to have spent quite a sum to gain some insight on her.\"",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Flustered, Freya breathed heavily, \"Yes, I hired a private investigator.",
+      "about": "Freya",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "Jess started playing games, bragging about dirt she claimed to have on me.\"",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"How does bird-watching tie into these games?\"",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Taken aback, Freya chuckled awkwardly, \"Well detective, I do frequent the swamp near here to observe the local birdlife.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "And yes, my car was indeed spotted parked there recently.\"",
+      "about": "Freya",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Seizing the moment, Winston probed, \"So you would be quite familiar with navigating the swamplands then?\"",
+      "about": "Freya",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "As I said, I often go there.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "My father taught me how to navigate those swamps.\"",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Next he opened his folder, producing the letter meant for the local paper, written by Jess.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "Winston watched as Freya's reactions shifted from surprise to anger, to a controlled calm.",
+      "about": "Freya",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "It spoke volumes more than her carefully composed words, \"Jess threw accusations left and right, yes.",
+      "about": "Freya",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "A woman fitting my description was seen heading towards the swamps.”",
+      "about": "Freya",
+      "kind": "evidence"
+    },
+    {
+      "id": 58,
+      "text": "His mind still picking on the revelations, the omissions, the twitches, keeping him aware that the game's just begun.",
+      "about": "Freya",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

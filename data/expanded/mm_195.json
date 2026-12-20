@@ -1,0 +1,375 @@
+{
+  "case_id": "mm_195",
+  "suspects_order": [
+    "Tessa",
+    "Van"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Frederick",
+  "weapon": "corkscrew",
+  "crime_scene": "seedy motel room",
+  "police_report": "In a seedy motel room, Frederick's life was cruelly punctuated with a corkscrew, leaving Detective Winston to unravel the twisted tales of two suspects, Tessa and Van. Frederick was found dead at the seedy motel room; the weapon was corkscrew.",
+  "suspects": [
+    {
+      "name": "Tessa",
+      "role": "Tessa",
+      "public_statement": "I was at the restaurant all evening, working late as usual. I had no reason to harm Frederick, and I was there the entire time.",
+      "alibi_claim": "I can confirm that I was at the upscale restaurant from 7 PM until closing at 11 PM. My coworker can vouch for my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His next interview was with Tessa, a waitress at an upscale restaurant known for its wine selection.",
+        "From feedback he got from Tessa's coworker at the restaurant, she was often seen working late at the office, seemingly entering data that matched known individuals.",
+        "Upon arrival at the restaurant, Winston noticed Tessa.",
+        "\"Like loans?\" Winston questioned further, recalling the pieces of information about her financial struggles and Frederick's awareness of her debt.",
+        "Winston motioned for the officers behind him, leading to Tessa's immediate arrest."
+      ],
+      "secrets": [
+        "The reports he had read clearly stated that Frederick was well aware of Tessa’s burdening financial circumstances, given that she often approached him for loans.",
+        "He made a note of the odd details, like the fact that Tessa always carries a corkscrew for her job.",
+        "As he approached her, he saw her with a corkscrew in hand, opening a bottle of wine with practiced ease.",
+        "As the talk proceeded, Frederick's friend divulged that it was not uncommon to see Tessa asking Frederick for loans.",
+        "Once startled by the thought of being the suspect under arrest, Tessa reached automatically for something in her pocket, pulling out her own corkscrew.",
+        "This time it seemed much more akin to a defensive tool than anything work-related."
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          28,
+          30,
+          45,
+          48
+        ],
+        "secrets": [
+          26,
+          29,
+          31,
+          36,
+          46,
+          47
+        ]
+      }
+    },
+    {
+      "name": "Van",
+      "role": "Van",
+      "public_statement": "I attended the wine event at the Grand Ballroom but left early due to an urgent family matter. I have no idea what happened to Frederick.",
+      "alibi_claim": "I was at the family estate, about 15 miles away, for a brief meeting with my cousin around the time of the incident.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Despite the evening’s high society wine event, it was turning out to be a sobering beginning to their investigation into Frederick’s unexpected and gruesome demise."
+      ],
+      "secrets": [
+        "He had a job to do, clients to talk to, and informants to hear out, but his focus tonight wasn't on the cooperative adults and chatty patrons, it was on Van, the event’s planner.",
+        "Van has a reputation. Not only is he known for organizing these fancy soirees but also for ruthlessly pushing aside any competition.",
+        "Van had an audacious knack of winning over some of Frederick's most valued clients, hence usurping his business.",
+        "This was on top of threats aimed at Frederick, who was also an event organizer and who had recently acquired numerous contracts in the territory.",
+        "Frederick's sudden upturn in business didn't exactly resonate well with Van, who allegedly had gone as far as threatening him to step down.",
+        "\"Van...\", Winston spoke out the minute he caught Van alone and away from his guests.",
+        "But Winston had noticed Van leaving the gala earlier that evening, slipping out shortly before the tragic event had happened.",
+        "Well, he had a thing for these tastings, and he managed to gain some of my clients.",
+        "But, as they gradually realize his events lack the flair mine have, they’re coming back to me.\"",
+        "Winston moved forward with his inquiry, \"What were you doing with this corkscrew?\", pointing towards the table where Van was earlier seen opening wine bottles for thirsty socialites. Van shrugged.",
+        "Winston kept his questions short, not to spook the suspect but enough to get a rough sense of his motives, \"Taking this road home?\", he hinted towards the road leading towards Frederick’s motel, conveniently a 5-minute drive from the venue. Van nodded.",
+        "\"Yeah, it's the quickest route home\" he muttered.",
+        "The wheels in his mind turning constantly, going over the evening's events and the information gathered about Van."
+      ],
+      "refs": {
+        "knowledge": [
+          23
+        ],
+        "secrets": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          12,
+          13,
+          14,
+          16,
+          17,
+          20
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Van",
+      "description": "Van’s explanation of leaving the event early presented no other commitments, his constant threats to Frederick over contracts, and the fact that an autopsy had already confirmed that the puncture wounds on Frederick's body were indeed from a corkscrew; all this weighed heavy on Winston's heart.",
+      "implicates": "Van",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "It was puzzling- Frederick, an affluent man, ended up murdered in a motel with a corkscrew.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Tessa",
+      "description": "Noticing the illuminated screen of Tessa's computer, he quietly waited.",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Tessa",
+      "description": "The screen displayed a private investigator's database, hinting at her unusual extracurricular activities.",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Tessa",
+      "description": "\"Just going over some... Financial issues, Detective,\" she replied, her eyes darting away.",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Tessa",
+      "description": "\"Loans, yes,\" she finally confessed, her discomfort clear as handcuffs cinched around her wrists, her own corkscrew now a piece of evidence.",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Tessa",
+      "description": "Tessa’s financial troubles, her striking familiarity with a corkscrew, and her late-night data entry pointed towards the upcoming climax of the investigation... which was far from clear just yet.",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "In a seedy motel room, Frederick's life was cruelly punctuated with a corkscrew, leaving Detective Winston to unravel the twisted tales of two suspects, Tessa and Van."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In a seedy motel room, Frederick's life was cruelly punctuated with a corkscrew, leaving Detective Winston to unravel the twisted tales of two suspects, Tessa and Van.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "He had a job to do, clients to talk to, and informants to hear out, but his focus tonight wasn't on the cooperative adults and chatty patrons, it was on Van, the event’s planner.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Van has a reputation. Not only is he known for organizing these fancy soirees but also for ruthlessly pushing aside any competition.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Van had an audacious knack of winning over some of Frederick's most valued clients, hence usurping his business.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "This was on top of threats aimed at Frederick, who was also an event organizer and who had recently acquired numerous contracts in the territory.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Frederick's sudden upturn in business didn't exactly resonate well with Van, who allegedly had gone as far as threatening him to step down.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "\"Van...\", Winston spoke out the minute he caught Van alone and away from his guests.",
+      "about": "Van",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "But Winston had noticed Van leaving the gala earlier that evening, slipping out shortly before the tragic event had happened.",
+      "about": "Van",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "\"I hear Frederick was quite a tough competitor, huh?\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Well, he had a thing for these tastings, and he managed to gain some of my clients.",
+      "about": "Van",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "But, as they gradually realize his events lack the flair mine have, they’re coming back to me.\"",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Winston moved forward with his inquiry, \"What were you doing with this corkscrew?\", pointing towards the table where Van was earlier seen opening wine bottles for thirsty socialites. Van shrugged.",
+      "about": "Van",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "Winston kept his questions short, not to spook the suspect but enough to get a rough sense of his motives, \"Taking this road home?\", he hinted towards the road leading towards Frederick’s motel, conveniently a 5-minute drive from the venue. Van nodded.",
+      "about": "Van",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "\"Yeah, it's the quickest route home\" he muttered.",
+      "about": "Van",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "The wheels in his mind turning constantly, going over the evening's events and the information gathered about Van.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Van’s explanation of leaving the event early presented no other commitments, his constant threats to Frederick over contracts, and the fact that an autopsy had already confirmed that the puncture wounds on Frederick's body were indeed from a corkscrew; all this weighed heavy on Winston's heart.",
+      "about": "Van",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "Despite the evening’s high society wine event, it was turning out to be a sobering beginning to their investigation into Frederick’s unexpected and gruesome demise.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "It was puzzling- Frederick, an affluent man, ended up murdered in a motel with a corkscrew.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "The reports he had read clearly stated that Frederick was well aware of Tessa’s burdening financial circumstances, given that she often approached him for loans.",
+      "about": "Tessa",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "His next interview was with Tessa, a waitress at an upscale restaurant known for its wine selection.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "From feedback he got from Tessa's coworker at the restaurant, she was often seen working late at the office, seemingly entering data that matched known individuals.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "He made a note of the odd details, like the fact that Tessa always carries a corkscrew for her job.",
+      "about": "Tessa",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "Upon arrival at the restaurant, Winston noticed Tessa.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "As he approached her, he saw her with a corkscrew in hand, opening a bottle of wine with practiced ease.",
+      "about": "Tessa",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "As the talk proceeded, Frederick's friend divulged that it was not uncommon to see Tessa asking Frederick for loans.",
+      "about": "Tessa",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Noticing the illuminated screen of Tessa's computer, he quietly waited.",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "The screen displayed a private investigator's database, hinting at her unusual extracurricular activities.",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "\"Just going over some... Financial issues, Detective,\" she replied, her eyes darting away.",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "\"Like loans?\" Winston questioned further, recalling the pieces of information about her financial struggles and Frederick's awareness of her debt.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Once startled by the thought of being the suspect under arrest, Tessa reached automatically for something in her pocket, pulling out her own corkscrew.",
+      "about": "Tessa",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "This time it seemed much more akin to a defensive tool than anything work-related.",
+      "about": "Tessa",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Winston motioned for the officers behind him, leading to Tessa's immediate arrest.",
+      "about": "Tessa",
+      "kind": "alibi"
+    },
+    {
+      "id": 49,
+      "text": "\"Loans, yes,\" she finally confessed, her discomfort clear as handcuffs cinched around her wrists, her own corkscrew now a piece of evidence.",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "Tessa’s financial troubles, her striking familiarity with a corkscrew, and her late-night data entry pointed towards the upcoming climax of the investigation... which was far from clear just yet.",
+      "about": "Tessa",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

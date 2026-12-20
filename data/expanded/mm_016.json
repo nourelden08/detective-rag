@@ -1,0 +1,481 @@
+{
+  "case_id": "mm_016",
+  "suspects_order": [
+    "Ruby",
+    "Roscoe"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Chloe",
+  "weapon": "explosion",
+  "crime_scene": "unknown",
+  "police_report": "When the silver screen flickered with an unexpected explosion, claiming the life of innocent Chloe, seasoned Detective Winston stepped in to unravel the deadly scandal entwining suspects Ruby and Roscoe.",
+  "suspects": [
+    {
+      "name": "Ruby",
+      "role": "Ruby",
+      "public_statement": "I went to my brother's house, that's... convenient.",
+      "alibi_claim": "I was with my brother last night, watching a movie and catching up. Chloe and I had planned to see The Scarlet Phoenix, but I left early and went to my brother's place.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Despite the night's residue of tobacco clinging to his garment, Detective Winston took a deep inhale as he approached Ruby.",
+        "\"I understand that you and Chloe had planned a sister-courtship to the movies last night.\"",
+        "Chloe wanted to see that new film, The Scarlet Phoenix.",
+        "“I've heard tales about your psychic abilities, Ruby.",
+        "You tend to see dangerous things.",
+        "Connecting the dots, he continued, \"Did you know that Jake and Chloe were secretly seeing each other?\"",
+        "Chloe told me about it,\" she said, her face growing pale.",
+        "I distinctly remember walking out of the theatre last night, but... alone,\" Ruby said, hinting at her absence following the movie's completion.",
+        "\"I went to my brother's house,\" Ruby's reply was swift, a touch too swift.",
+        "Winston blinked, remembering her brother's notorious reputation as an arms dealer, and Ruby's own military background. \"That's... convenient.\""
+      ],
+      "secrets": [
+        "He pulled out a crumpled picture of Chloe from his pocket and sighed, replaying the explosion at the movie theatre over and over in his mind, as well as the image of Jake, the man he's spotted Chloe with on numerous clandestine dates.",
+        "We enjoyed a night at the theater till the very end.",
+        "Nobody else entered or left the theater during our stay - it was just us.\"",
+        "\"Yes,\" said Ruby hesitatingly,\"We departed together.\"",
+        "Instead, he considered the reported vision of Ruby seeing Chloe kissing another man.",
+        "Another man who turned out to be Jake.",
+        "\"I understand that you might have feelings for Jake. Is that right?\" Winston questioned, watching Ruby carefully.",
+        "Ruby hesitated, playing with the locket around her neck.",
+        "“Yes, I suppose that's true,” she admitted, but never meeting his gaze.",
+        "Your visions included dreadful bomb scenarios back when you were in the military, right?”",
+        "I did see Chloe, Chloe kissing another man... Jake.",
+        "And yes, during my service, I’ve seen how war and destruction unfold, even how to use grenades.\"",
+        "\"Ruby, where did you go after the movie ended?\""
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          4,
+          6,
+          18,
+          19,
+          25,
+          27,
+          31,
+          34,
+          35
+        ],
+        "secrets": [
+          2,
+          7,
+          8,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          20,
+          22,
+          23,
+          33
+        ]
+      }
+    },
+    {
+      "name": "Roscoe",
+      "role": "Roscoe",
+      "public_statement": "I was at the cinema. Same movie as Chloe.",
+      "alibi_claim": "I watched the movie 'Interstellar' at the downtown theater around 9 PM. I have receipts and a witness from the theater who can confirm my presence.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston glanced at the movie ticket stub Roscoe held, noting that it was for the same film as Chloe.",
+        "He squinted at Roscoe, who was a respected astrophysicist and dedicated military officer, but his current disheveled appearance suggested a disconnect.",
+        "More so than before, Winston observed, people tended to notice when someone was deliberately avoiding a topic.",
+        "He recalled a report from resident neighbors as well, Mr. & Mrs.",
+        "Davenport, stating that they've often seen Roscoe limping into his apartment late in the night, disheveled and pained.",
+        "Further arousing suspicion was the doorman’s testimony, reporting a similar disheveled state during the late-night arrivals.",
+        "Remaining cognizant of the consequences to Roscoe’s military career if he were to be caught using drugs, Winston pressed on, \"Roscoe, I've heard you've been behaviorally inconsistent at work lately."
+      ],
+      "secrets": [
+        "Roscoe was indeed there before the movie started, now confirmed by the timing on his ticket.",
+        "\"When the incident occurred during the movie screening. Chloe... She didn't make it.\"",
+        "Winston’s gaze hardened, feeling certain that Roscoe was the name written in secret within Chloe's notebook.",
+        "The one she intended to report for drug usage.",
+        "“I...uh got to use the restroom,\" Roscoe stammered before rushing off, undoubtedly the effects of the drugs kicking in.",
+        "Was Roscoe the reason behind Chloe's demise?",
+        "Was this why he'd jeopardize a promising military career with drug addiction?",
+        "As Winston neared the restroom, he was eerily reminded of the nearly empty crime scene — a movie theatre mid-showing.",
+        "He shuddered at the thought of the panic that ensued when the grenade went off during the screening."
+      ],
+      "refs": {
+        "knowledge": [
+          38,
+          39,
+          49,
+          51,
+          52,
+          53,
+          54
+        ],
+        "secrets": [
+          42,
+          44,
+          58,
+          59,
+          60,
+          62,
+          63,
+          65,
+          66
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Ruby",
+      "description": "\"Interesting,\" muttered Winston. \"And there were eyewitnesses confirming that you were the last person seen with Chloe?\"",
+      "implicates": "Ruby",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Winston asked, gesturing at the ticket.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Roscoe",
+      "description": "Throughout their conversation, Winston noticed a limp in Roscoe's step, bruises, and a sharp wince when he moved a certain way.",
+      "implicates": "Roscoe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Roscoe",
+      "description": "\"Looks like you've got some injuries there,\" Winston remarked casually.",
+      "implicates": "Roscoe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Roscoe",
+      "description": "Trying not to push too far, Winston paused momentarily - but then he remembered the drug bag found in Roscoe’s possession at the theater.",
+      "implicates": "Roscoe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Roscoe",
+      "description": "And there’s the matter of the confiscated drug bag.",
+      "implicates": "Roscoe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Roscoe",
+      "description": "Do you understand the negative implications this could have for your military career?\"",
+      "implicates": "Roscoe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    }
+  ],
+  "case_notes": [
+    "When the silver screen flickered with an unexpected explosion, claiming the life of innocent Chloe, seasoned Detective Winston stepped in to unravel the deadly scandal entwining suspects Ruby and Roscoe."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "When the silver screen flickered with an unexpected explosion, claiming the life of innocent Chloe, seasoned Detective Winston stepped in to unravel the deadly scandal entwining suspects Ruby and Roscoe.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Despite the night's residue of tobacco clinging to his garment, Detective Winston took a deep inhale as he approached Ruby.",
+      "about": "Ruby",
+      "kind": "alibi"
+    },
+    {
+      "id": 2,
+      "text": "He pulled out a crumpled picture of Chloe from his pocket and sighed, replaying the explosion at the movie theatre over and over in his mind, as well as the image of Jake, the man he's spotted Chloe with on numerous clandestine dates.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "\"I understand that you and Chloe had planned a sister-courtship to the movies last night.\"",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Chloe wanted to see that new film, The Scarlet Phoenix.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "We enjoyed a night at the theater till the very end.",
+      "about": "Ruby",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Nobody else entered or left the theater during our stay - it was just us.\"",
+      "about": "Ruby",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "\"Interesting,\" muttered Winston. \"And there were eyewitnesses confirming that you were the last person seen with Chloe?\"",
+      "about": "Ruby",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "\"Yes,\" said Ruby hesitatingly,\"We departed together.\"",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Instead, he considered the reported vision of Ruby seeing Chloe kissing another man.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Another man who turned out to be Jake.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "\"I understand that you might have feelings for Jake. Is that right?\" Winston questioned, watching Ruby carefully.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Ruby hesitated, playing with the locket around her neck.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "“Yes, I suppose that's true,” she admitted, but never meeting his gaze.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "“I've heard tales about your psychic abilities, Ruby.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "You tend to see dangerous things.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Your visions included dreadful bomb scenarios back when you were in the military, right?”",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "I did see Chloe, Chloe kissing another man... Jake.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "And yes, during my service, I’ve seen how war and destruction unfold, even how to use grenades.\"",
+      "about": "Ruby",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "Connecting the dots, he continued, \"Did you know that Jake and Chloe were secretly seeing each other?\"",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Chloe told me about it,\" she said, her face growing pale.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "I distinctly remember walking out of the theatre last night, but... alone,\" Ruby said, hinting at her absence following the movie's completion.",
+      "about": "Ruby",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "\"Ruby, where did you go after the movie ended?\"",
+      "about": "Ruby",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "\"I went to my brother's house,\" Ruby's reply was swift, a touch too swift.",
+      "about": "Ruby",
+      "kind": "alibi"
+    },
+    {
+      "id": 35,
+      "text": "Winston blinked, remembering her brother's notorious reputation as an arms dealer, and Ruby's own military background. \"That's... convenient.\"",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Winston glanced at the movie ticket stub Roscoe held, noting that it was for the same film as Chloe.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "He squinted at Roscoe, who was a respected astrophysicist and dedicated military officer, but his current disheveled appearance suggested a disconnect.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Winston asked, gesturing at the ticket.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "Roscoe was indeed there before the movie started, now confirmed by the timing on his ticket.",
+      "about": "Roscoe",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "\"When the incident occurred during the movie screening. Chloe... She didn't make it.\"",
+      "about": "Roscoe",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Throughout their conversation, Winston noticed a limp in Roscoe's step, bruises, and a sharp wince when he moved a certain way.",
+      "about": "Roscoe",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "\"Looks like you've got some injuries there,\" Winston remarked casually.",
+      "about": "Roscoe",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "More so than before, Winston observed, people tended to notice when someone was deliberately avoiding a topic.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Trying not to push too far, Winston paused momentarily - but then he remembered the drug bag found in Roscoe’s possession at the theater.",
+      "about": "Roscoe",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "He recalled a report from resident neighbors as well, Mr. & Mrs.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Davenport, stating that they've often seen Roscoe limping into his apartment late in the night, disheveled and pained.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Further arousing suspicion was the doorman’s testimony, reporting a similar disheveled state during the late-night arrivals.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Remaining cognizant of the consequences to Roscoe’s military career if he were to be caught using drugs, Winston pressed on, \"Roscoe, I've heard you've been behaviorally inconsistent at work lately.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "And there’s the matter of the confiscated drug bag.",
+      "about": "Roscoe",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "Do you understand the negative implications this could have for your military career?\"",
+      "about": "Roscoe",
+      "kind": "evidence"
+    },
+    {
+      "id": 58,
+      "text": "Winston’s gaze hardened, feeling certain that Roscoe was the name written in secret within Chloe's notebook.",
+      "about": "Roscoe",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "The one she intended to report for drug usage.",
+      "about": "Roscoe",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "“I...uh got to use the restroom,\" Roscoe stammered before rushing off, undoubtedly the effects of the drugs kicking in.",
+      "about": "Roscoe",
+      "kind": "motive"
+    },
+    {
+      "id": 62,
+      "text": "Was Roscoe the reason behind Chloe's demise?",
+      "about": "Roscoe",
+      "kind": "motive"
+    },
+    {
+      "id": 63,
+      "text": "Was this why he'd jeopardize a promising military career with drug addiction?",
+      "about": "Roscoe",
+      "kind": "motive"
+    },
+    {
+      "id": 65,
+      "text": "As Winston neared the restroom, he was eerily reminded of the nearly empty crime scene — a movie theatre mid-showing.",
+      "about": "Roscoe",
+      "kind": "opportunity"
+    },
+    {
+      "id": 66,
+      "text": "He shuddered at the thought of the panic that ensued when the grenade went off during the screening.",
+      "about": "Roscoe",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

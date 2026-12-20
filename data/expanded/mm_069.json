@@ -1,0 +1,351 @@
+{
+  "case_id": "mm_069",
+  "suspects_order": [
+    "Paige",
+    "Marianne"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Renee",
+  "weapon": "flamethrower",
+  "crime_scene": "desert",
+  "police_report": "In the sweltering heat of the desert, Detective Winston finds himself amid the ashes of the flamethrower murder of Renee, with Paige and Marianne emerging as the prime suspects. Renee was found dead at the desert; the weapon was flamethrower.",
+  "suspects": [
+    {
+      "name": "Paige",
+      "role": "Paige",
+      "public_statement": "I was at the library working on my project with Ms. Renee until the library closed at 7 PM on the night of her disappearance.",
+      "alibi_claim": "I have a receipt from the library that confirms my presence there until the library closed. I was helping Ms. Renee with her research, and we stayed late to finish up.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Renee, the mentor of his current subject of interest in this case named Paige, was loved by many.",
+        "She had always guided those under her with kindness but it seems even kindness isn’t enough to buy one safety.",
+        "His meetings with Paige always yielded new, interesting details.",
+        "He noticed the transition of Paige's hair from short during their first encounter, to being long in the recent one.",
+        "Along with that, he also took note of another change in her appearance on Monday - the color of her contacts.",
+        "Something Paige had mentioned stood out to him, her desire to demonstrate something in the desert to Renee, her mentor.",
+        "Winston gazed over the desert horizon, letting his eyes rest on what felt like an infinite sea of sand."
+      ],
+      "secrets": [
+        "Even conveniently situated close to Paige's workshop, it didn't take long for him to drive there.",
+        "Paige was a special effects expert, especially adept at managing flamethrowers, probably a reason for the flamethrower request at her special effects workshop.",
+        "Tired and deep in thought, he took some quiet time to contemplate his findings, particularly about the chilling fact - Paige was the last person to be seen with Renee before she went missing.",
+        "He headed away from the scene, his mind whirling with questions and concerns, to conduct his next interview."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          12,
+          18
+        ],
+        "secrets": [
+          5,
+          11,
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Marianne",
+      "role": "Marianne",
+      "public_statement": "I was at the café all day, just like usual. I had a fire safety course to attend to, and I was sipping my coffee when Officer Winston approached. I can't recall anything out of the ordinary happening. I was just here, doing my job, and wishing Renee good luck with her punishment next week. I keep hearing about this desert route, figured I might give it a shot.",
+      "alibi_claim": "I was at the café all day, attending a fire safety course. I can't recall anything unusual happening.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Marianne, the barista, had a strange calmness about her, despite being awaiting her punishment next week after being found guilty of theft.",
+        "She didn’t flinch when she saw officer Winston approach - instead, she graciously offered him a cup of Joe.",
+        "“Surely does, but we’ve got it under control,” Marianne replied, sipping her coffee, “We've all done a thorough fire safety course.”",
+        "Winston shifted gears again, “Sounds like you have some travel plans? A solo road trip...”",
+        "Marianne shrugged, “I keep hearing about this desert route, figured I might give it a shot.”",
+        "Before he could finish, Marianne held up a hand, “Renee, wasn’t it?",
+        "“Good luck with your punishment next week, Marianne. See you around.”"
+      ],
+      "secrets": [
+        "“Any recent purchases?” Winston asked carefully.",
+        "She testified against me in court if you weren’t aware. Sad news for sure.”"
+      ],
+      "refs": {
+        "knowledge": [
+          22,
+          23,
+          26,
+          32,
+          33,
+          36,
+          40
+        ],
+        "secrets": [
+          30,
+          37
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Paige",
+      "description": "Intriguingly enough, this visit happened on the same day, when a flamethrower was reported to have been delivered to Paige's workshop, according to the delivery company’s records.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Paige",
+      "description": "She was seen wearing blue contacts, unlike the green ones she was wearing during the Wednesday meeting.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Paige",
+      "description": "Upon returning from the desert to Paige's workshop, the tech area was filled with different props and gadgets, all related to special effects.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Paige",
+      "description": "Among all, the flamethrower that she had requested stood out, it was identical to the one she was spotted with a few days back.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Paige",
+      "description": "It was here where Renee's body was found, thoroughly torched, origins of which was thought to be a flamethrower.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Marianne",
+      "description": "Around her, there was no evidence of anyone else's presence.",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Marianne",
+      "description": "“I heard you've recently visited the pawn shop and there seems to be a flamethrower missing after your visit”",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 28
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Marianne",
+      "description": "\"We found a woman's body there terribly torched...\"",
+      "implicates": "Marianne",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    }
+  ],
+  "case_notes": [
+    "With a sigh of empathy, Detective Winston glanced over at a picture of Renee, the victim in his current case.",
+    "Finding more peace in solitude, he decided to pay a visit to the same desert where Renee's charred remains were found."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "With a sigh of empathy, Detective Winston glanced over at a picture of Renee, the victim in his current case.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Renee, the mentor of his current subject of interest in this case named Paige, was loved by many.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "She had always guided those under her with kindness but it seems even kindness isn’t enough to buy one safety.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Finding more peace in solitude, he decided to pay a visit to the same desert where Renee's charred remains were found.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Even conveniently situated close to Paige's workshop, it didn't take long for him to drive there.",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Intriguingly enough, this visit happened on the same day, when a flamethrower was reported to have been delivered to Paige's workshop, according to the delivery company’s records.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "His meetings with Paige always yielded new, interesting details.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "He noticed the transition of Paige's hair from short during their first encounter, to being long in the recent one.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Along with that, he also took note of another change in her appearance on Monday - the color of her contacts.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "She was seen wearing blue contacts, unlike the green ones she was wearing during the Wednesday meeting.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "Paige was a special effects expert, especially adept at managing flamethrowers, probably a reason for the flamethrower request at her special effects workshop.",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Something Paige had mentioned stood out to him, her desire to demonstrate something in the desert to Renee, her mentor.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Upon returning from the desert to Paige's workshop, the tech area was filled with different props and gadgets, all related to special effects.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "Among all, the flamethrower that she had requested stood out, it was identical to the one she was spotted with a few days back.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Tired and deep in thought, he took some quiet time to contemplate his findings, particularly about the chilling fact - Paige was the last person to be seen with Renee before she went missing.",
+      "about": "Paige",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "Winston gazed over the desert horizon, letting his eyes rest on what felt like an infinite sea of sand.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "It was here where Renee's body was found, thoroughly torched, origins of which was thought to be a flamethrower.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "He headed away from the scene, his mind whirling with questions and concerns, to conduct his next interview.",
+      "about": "Paige",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "Marianne, the barista, had a strange calmness about her, despite being awaiting her punishment next week after being found guilty of theft.",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "She didn’t flinch when she saw officer Winston approach - instead, she graciously offered him a cup of Joe.",
+      "about": "Marianne",
+      "kind": "alibi"
+    },
+    {
+      "id": 24,
+      "text": "Around her, there was no evidence of anyone else's presence.",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "“Surely does, but we’ve got it under control,” Marianne replied, sipping her coffee, “We've all done a thorough fire safety course.”",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "“I heard you've recently visited the pawn shop and there seems to be a flamethrower missing after your visit”",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "“Any recent purchases?” Winston asked carefully.",
+      "about": "Marianne",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "Winston shifted gears again, “Sounds like you have some travel plans? A solo road trip...”",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Marianne shrugged, “I keep hearing about this desert route, figured I might give it a shot.”",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "\"We found a woman's body there terribly torched...\"",
+      "about": "Marianne",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Before he could finish, Marianne held up a hand, “Renee, wasn’t it?",
+      "about": "Marianne",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "She testified against me in court if you weren’t aware. Sad news for sure.”",
+      "about": "Marianne",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "“Good luck with your punishment next week, Marianne. See you around.”",
+      "about": "Marianne",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

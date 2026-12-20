@@ -1,0 +1,435 @@
+{
+  "case_id": "mm_012",
+  "suspects_order": [
+    "Milton",
+    "Emma"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Stella",
+  "weapon": "nunchaku",
+  "crime_scene": "Mapleton",
+  "police_report": "In the sleepy town of Mapleton, the unusual murder of Stella by a nunchaku in her own kitchen has set the stage for Detective Winston's most perplexing case yet. Stella was found dead at the Mapleton; the weapon was nunchaku. Two people with ties to the victim are being questioned: Milton and Emma.",
+  "suspects": [
+    {
+      "name": "Milton",
+      "role": "Milton",
+      "public_statement": "Yes, that's correct. I used to visit Stella quite often for dinner. Ah, yes. I train regularly. For about fifteen years now. Got me a certification too.",
+      "alibi_claim": "I was at the gym for most of the evening, getting my certification and keeping up my routine.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Milton nodded, “Yes, that's correct. I used to visit her quite often for dinner.",
+        "She was a dear friend of mine,”.",
+        "\"I hear you’re quite the chemist?\"",
+        "I really enjoy it, makes understanding the world around us a bit easier.\"",
+        "Milton smiled at the fond memory, \"Ah, yes. I train regularly. For about fifteen years now. Got me a certification too.",
+        "Helps keep the mind and body balanced you know.”",
+        "Milton swallowed audibly before answering. \"Yes, Stella had found concrete evidence of my unethical practices at work which she didn’t agree with, and was planning to expose me.",
+        "My dear friend was indeed honorable like that…”"
+      ],
+      "secrets": [
+        "\"Milton, it is my understanding that you were at Stella's for dinner on the night of the murder, which took place in her kitchen. Is that correct?\"",
+        "\"Yes, I've been practicing chemistry for a few decades now.",
+        "He picked it up and inquired.",
+        "On a small table by the window, he spotted a pair of nunchaku.",
+        "\"Martial arts, eh?\" Winston held up the nunchaku, Milton watched with a knowing smile.",
+        "\"Yes, nunchaku is an essential part of martial arts, I practice with those regularly.”",
+        "\"And Milton…,\" Winston leaned forward, \"You were aware that Stella had discovered concrete evidence and was planning to expose your fraudulent practices in your work, weren’t you?\""
+      ],
+      "refs": {
+        "knowledge": [
+          46,
+          47,
+          49,
+          52,
+          56,
+          57,
+          65,
+          66
+        ],
+        "secrets": [
+          45,
+          51,
+          54,
+          59,
+          60,
+          61,
+          64
+        ]
+      }
+    },
+    {
+      "name": "Emma",
+      "role": "Emma",
+      "public_statement": "I was at my studio working late, as usual, when the detective arrived. I had been closing my laptop abruptly because of a misunderstanding with a supplier. I assure you, I was not the one who committed this crime.",
+      "alibi_claim": "I was in my studio, working on designs and closing my laptop due to a misunderstanding. I can confirm that I was there until the detective arrived.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "All of them were pointed at Emma's studio, and all seemed to be focused on the same event, Emma abruptly closing her computer.",
+        "Curious, he viewing the footage retrospectively, and, indeed, she had closed her computer abruptly several times in the past days.",
+        "She appeared from a curtained alcove at the back of the space, shutting her laptop abruptly once more as she noticed the detective’s arrival. Emma, fashion designer extraordinaire.",
+        "\"Why the visit, Winston?\" Her nonchalant tone betrayed a perplexing mix of audacity and unease.",
+        "\"I hear you've been working late nights recently,\" He said, attempting to keep the conversation flowing casually.",
+        "\"Your neighbors mentioned seeing your studio lights on until the early hours.\"",
+        "\"Yeah, you know us designers. Night is when the inspiration hits.\"",
+        "\"Yes. Odd place to hold a fitting, a kitchen.",
+        "She thought I had stolen them, but it was a misunderstanding.",
+        "Winston turned to walk away but paused, \"One final thing, Emma, your business relies heavily on the internet, right?\"",
+        "\"Yes. It's common these days.\"",
+        "\"Mmm. Might want to be careful what you leave open on your computers around here."
+      ],
+      "secrets": [
+        "\"I understand you were at Stella's house today.",
+        "Emma nodded, her eyes flicking to the two college interns hunched over a laptop nearby who abruptly closed their devices and busied themselves with the tasks before them.",
+        "Something about the comfort of her own kitchen,\" Emma said with a distant gaze.",
+        "Odd place to find her too.\"",
+        "\"Have you been accused of plagiarism recently?\"",
+        "\"Well...yes, Stella thought I was copying her designs.",
+        "Stella found my sketches of her upcoming collection when she was at my studio last.",
+        "She threatened to expose me, but I didn't--\"",
+        "Emma was quiet. Winston continued, \"Stella was alone in her kitchen most mornings.",
+        "And that's where she found herself this morning.\"",
+        "I saw the way your assistant and the college interns noticed when you abruptly closed your browser.\""
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          9,
+          10,
+          13,
+          14,
+          15,
+          22,
+          29,
+          37,
+          38,
+          39
+        ],
+        "secrets": [
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          28,
+          30,
+          33,
+          34,
+          40
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Suddenly, Winston caught sight of live security footage from a group of local colleges.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Emma",
+      "description": "\"Just following up on some loose ends,\" he replied, his gaze trained on the computer she just closed and the designs she was now carrying in her arms. He asked to see them.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Emma",
+      "description": "\"Odd,\" Winston interrupted. \"She told me she found something hidden in your studio.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Emma",
+      "description": "Pages from a sketchbook, designs that looked remarkably like her unreleased collection.\"",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Milton",
+      "description": "Winston's attention shifted momentarily to a picture frame on a nearby bookshelf; Milton in a martial arts uniform, multiple medals hanging around his neck.",
+      "implicates": "Milton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 6,
+      "text": "Suddenly, Winston caught sight of live security footage from a group of local colleges.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "All of them were pointed at Emma's studio, and all seemed to be focused on the same event, Emma abruptly closing her computer.",
+      "about": "Emma",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "Curious, he viewing the footage retrospectively, and, indeed, she had closed her computer abruptly several times in the past days.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "She appeared from a curtained alcove at the back of the space, shutting her laptop abruptly once more as she noticed the detective’s arrival. Emma, fashion designer extraordinaire.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"Why the visit, Winston?\" Her nonchalant tone betrayed a perplexing mix of audacity and unease.",
+      "about": "Emma",
+      "kind": "alibi"
+    },
+    {
+      "id": 11,
+      "text": "\"Just following up on some loose ends,\" he replied, his gaze trained on the computer she just closed and the designs she was now carrying in her arms. He asked to see them.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "\"I hear you've been working late nights recently,\" He said, attempting to keep the conversation flowing casually.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"Your neighbors mentioned seeing your studio lights on until the early hours.\"",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"Yeah, you know us designers. Night is when the inspiration hits.\"",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"I understand you were at Stella's house today.",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Emma nodded, her eyes flicking to the two college interns hunched over a laptop nearby who abruptly closed their devices and busied themselves with the tasks before them.",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "Something about the comfort of her own kitchen,\" Emma said with a distant gaze.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "\"Yes. Odd place to hold a fitting, a kitchen.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Odd place to find her too.\"",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "\"Have you been accused of plagiarism recently?\"",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "\"Well...yes, Stella thought I was copying her designs.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Stella found my sketches of her upcoming collection when she was at my studio last.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "She thought I had stolen them, but it was a misunderstanding.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "She threatened to expose me, but I didn't--\"",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "\"Odd,\" Winston interrupted. \"She told me she found something hidden in your studio.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Pages from a sketchbook, designs that looked remarkably like her unreleased collection.\"",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "Emma was quiet. Winston continued, \"Stella was alone in her kitchen most mornings.",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "And that's where she found herself this morning.\"",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Winston turned to walk away but paused, \"One final thing, Emma, your business relies heavily on the internet, right?\"",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"Yes. It's common these days.\"",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"Mmm. Might want to be careful what you leave open on your computers around here.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "I saw the way your assistant and the college interns noticed when you abruptly closed your browser.\"",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "\"Milton, it is my understanding that you were at Stella's for dinner on the night of the murder, which took place in her kitchen. Is that correct?\"",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 46,
+      "text": "Milton nodded, “Yes, that's correct. I used to visit her quite often for dinner.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "She was a dear friend of mine,”.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "\"I hear you’re quite the chemist?\"",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "\"Yes, I've been practicing chemistry for a few decades now.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "I really enjoy it, makes understanding the world around us a bit easier.\"",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Winston's attention shifted momentarily to a picture frame on a nearby bookshelf; Milton in a martial arts uniform, multiple medals hanging around his neck.",
+      "about": "Milton",
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "He picked it up and inquired.",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 56,
+      "text": "Milton smiled at the fond memory, \"Ah, yes. I train regularly. For about fifteen years now. Got me a certification too.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "Helps keep the mind and body balanced you know.”",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 59,
+      "text": "On a small table by the window, he spotted a pair of nunchaku.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 60,
+      "text": "\"Martial arts, eh?\" Winston held up the nunchaku, Milton watched with a knowing smile.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 61,
+      "text": "\"Yes, nunchaku is an essential part of martial arts, I practice with those regularly.”",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 64,
+      "text": "\"And Milton…,\" Winston leaned forward, \"You were aware that Stella had discovered concrete evidence and was planning to expose your fraudulent practices in your work, weren’t you?\"",
+      "about": "Milton",
+      "kind": "motive"
+    },
+    {
+      "id": 65,
+      "text": "Milton swallowed audibly before answering. \"Yes, Stella had found concrete evidence of my unethical practices at work which she didn’t agree with, and was planning to expose me.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 66,
+      "text": "My dear friend was indeed honorable like that…”",
+      "about": "Milton",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

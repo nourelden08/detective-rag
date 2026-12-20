@@ -1,0 +1,337 @@
+{
+  "case_id": "mm_216",
+  "suspects_order": [
+    "Isabelle",
+    "Frank"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Lola",
+  "weapon": "katana",
+  "crime_scene": "Lola's mysterious katana-driven demise at a secluded mountain cabin",
+  "police_report": "In the wake of Lola's mysterious katana-driven demise at a secluded mountain cabin, Detective Winston finds himself entangled in a web of suspicion, with Isabelle and Frank peering anxiously from its corners. Lola was found dead at the Lola's mysterious katana-driven demise at a secluded mountain cabin; the weapon was katana.",
+  "suspects": [
+    {
+      "name": "Isabelle",
+      "role": "Isabelle",
+      "public_statement": "I was at the cabin, as always, just finishing up my routine rock climbing training and enjoying the peace at a higher altitude. I had a call from David, but we were just catching up on our close friendship, nothing out of the ordinary.",
+      "alibi_claim": "I was at the cabin, high up in the mountains, doing my usual rock climbing training and clearing my mind. I had a call from David, but we were just discussing our unconventional friendship, nothing more.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The phone buzzed back into life, David at the other end of the line filling Winston in on his last intimate conversation with Isabelle.",
+        "Their relationship was unconventional - it didn’t seem standard for a life coach to be so close to a friend of their clients.",
+        "She was out of breath and had chalk dusted on her pants, evident either from her routine rock climbing training or her regular hike which she often indulged in.",
+        "It’s quiet and at a considerable altitude, inaccessible without physical fitness, perfect to clear the mind,” Isabelle admitted.",
+        "She described the layout of the cabin in detail, showing her familiarity with the place.",
+        "The conversation then swung to David, and they spoke freely about their close, somewhat unconventional friendship."
+      ],
+      "secrets": [
+        "A set of intimate text messages from Lola to another man caught his attention, reportedly found by Isabelle.",
+        "With a dedication observed during her thrice weekly visits, Isabelle had become a familiar figure in her local dojo, her commitment noted by fellow practitioners.",
+        "Her sensei revealed that Isabelle had been seen sharpening her Katanas after each session.",
+        "David, Lola's life coach, had confided a lot in Isabelle, spending a considerable amount of time alone with her, a fact that Winston found odd.",
+        "Isabelle had not only found some of Lola's intimate messages, but she had also seen Lola kissing the unknown man, making her knowledge even more suspect.",
+        "Winston followed Isabelle into the house and entered a room solely dedicated to her Katana collection.",
+        "“So, you visit Lola’s mountain cabin often?” Winston asked, shifting the conversation.",
+        "But her voice seemed somewhat strained, the memory of seeing Lola and the man in an intimate exchange casting a shadow.",
+        "They talked a while longer about the trails to the cabin, which Winston rightly noted required considerable physical strength.",
+        "Upon his return to the dojo, Winston observed the elegance and precision with which the sensei moved a katana.",
+        "His mind drifted back to the crime scene, Lola’s body lying in an eerily tranquil way, as if her death had been executed by someone trained in a lethal art.",
+        "Back in the car, Winston flicked his cigarette butt into the darkness, a chill passing over him as he thought of Lola, alone in the cabin at the time she was killed."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          12,
+          15,
+          20,
+          21,
+          24
+        ],
+        "secrets": [
+          3,
+          6,
+          8,
+          9,
+          10,
+          16,
+          18,
+          22,
+          23,
+          25,
+          26,
+          27
+        ]
+      }
+    },
+    {
+      "name": "Frank",
+      "role": "Frank",
+      "public_statement": "It's Detective Winston, let's talk.",
+      "alibi_claim": "I was at the lab until 6 PM. My colleagues can vouch for me; they saw me leave with a new batch of samples.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Frank's laboratory colleagues had divulged that he often had a peculiar habit.",
+        "He would abruptly leave work and colleagues found new insect bites on his skin afterwards."
+      ],
+      "secrets": [
+        "She had invited Frank for a work retreat, a secret invitation that he told no one about, and Winston decided that perhaps it was time to visit the suspect.",
+        "As a biologist, Frank was surrounded by microscopes and lab coats by the day, while his nights were spent in a dojo, practicing martial arts.",
+        "Winston had also come across Frank's bank statements, where funds were frequently withdrawn to flight booking sites.",
+        "Curiously, this seemed to coincide with his unusual hobby of abruptly leaving his office and heading in the unknown, Winston made a mental note to investigate Frank's suspicious departures more closely.",
+        "On the day of Lola's murder, Frank's schedule had no entries."
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          38
+        ],
+        "secrets": [
+          31,
+          32,
+          40,
+          43,
+          44
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Pinned to the top was a grim photo of Lola, the victim, marking another life prematurely ended.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Isabelle",
+      "description": "Lower in the pile, there was a picture of Isabelle, his prime suspect.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Isabelle",
+      "description": "Some were ornate, clearly for show, but others showed signs of recent care, with the wear marks from constant sharpening along the blade, the same the sensei had mentioned.",
+      "implicates": "Isabelle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Frank",
+      "description": "A clue that Winston found interesting was the fact that Frank recently acquired a sharpening stone.",
+      "implicates": "Frank",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    }
+  ],
+  "case_notes": [
+    "In the wake of Lola's mysterious katana-driven demise at a secluded mountain cabin, Detective Winston finds himself entangled in a web of suspicion, with Isabelle and Frank peering anxiously from its corners.",
+    "The whole scene of the gruesome act was set in a secluded mountain cabin, salted wounds for the peaceful surroundings."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the wake of Lola's mysterious katana-driven demise at a secluded mountain cabin, Detective Winston finds himself entangled in a web of suspicion, with Isabelle and Frank peering anxiously from its corners.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Pinned to the top was a grim photo of Lola, the victim, marking another life prematurely ended.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "A set of intimate text messages from Lola to another man caught his attention, reportedly found by Isabelle.",
+      "about": "Isabelle",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Lower in the pile, there was a picture of Isabelle, his prime suspect.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "With a dedication observed during her thrice weekly visits, Isabelle had become a familiar figure in her local dojo, her commitment noted by fellow practitioners.",
+      "about": "Isabelle",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "Her sensei revealed that Isabelle had been seen sharpening her Katanas after each session.",
+      "about": "Isabelle",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "David, Lola's life coach, had confided a lot in Isabelle, spending a considerable amount of time alone with her, a fact that Winston found odd.",
+      "about": "Isabelle",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Isabelle had not only found some of Lola's intimate messages, but she had also seen Lola kissing the unknown man, making her knowledge even more suspect.",
+      "about": "Isabelle",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "The phone buzzed back into life, David at the other end of the line filling Winston in on his last intimate conversation with Isabelle.",
+      "about": "Isabelle",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "Their relationship was unconventional - it didn’t seem standard for a life coach to be so close to a friend of their clients.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "She was out of breath and had chalk dusted on her pants, evident either from her routine rock climbing training or her regular hike which she often indulged in.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Winston followed Isabelle into the house and entered a room solely dedicated to her Katana collection.",
+      "about": "Isabelle",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Some were ornate, clearly for show, but others showed signs of recent care, with the wear marks from constant sharpening along the blade, the same the sensei had mentioned.",
+      "about": "Isabelle",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "“So, you visit Lola’s mountain cabin often?” Winston asked, shifting the conversation.",
+      "about": "Isabelle",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "“Yeah, I’ve been up there a handful of times when Lola is alone.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "It’s quiet and at a considerable altitude, inaccessible without physical fitness, perfect to clear the mind,” Isabelle admitted.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "She described the layout of the cabin in detail, showing her familiarity with the place.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "But her voice seemed somewhat strained, the memory of seeing Lola and the man in an intimate exchange casting a shadow.",
+      "about": "Isabelle",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "They talked a while longer about the trails to the cabin, which Winston rightly noted required considerable physical strength.",
+      "about": "Isabelle",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "The conversation then swung to David, and they spoke freely about their close, somewhat unconventional friendship.",
+      "about": "Isabelle",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Upon his return to the dojo, Winston observed the elegance and precision with which the sensei moved a katana.",
+      "about": "Isabelle",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "His mind drifted back to the crime scene, Lola’s body lying in an eerily tranquil way, as if her death had been executed by someone trained in a lethal art.",
+      "about": "Isabelle",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Back in the car, Winston flicked his cigarette butt into the darkness, a chill passing over him as he thought of Lola, alone in the cabin at the time she was killed.",
+      "about": "Isabelle",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "The whole scene of the gruesome act was set in a secluded mountain cabin, salted wounds for the peaceful surroundings.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "She had invited Frank for a work retreat, a secret invitation that he told no one about, and Winston decided that perhaps it was time to visit the suspect.",
+      "about": "Frank",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "As a biologist, Frank was surrounded by microscopes and lab coats by the day, while his nights were spent in a dojo, practicing martial arts.",
+      "about": "Frank",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "A clue that Winston found interesting was the fact that Frank recently acquired a sharpening stone.",
+      "about": "Frank",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "Frank's laboratory colleagues had divulged that he often had a peculiar habit.",
+      "about": "Frank",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "He would abruptly leave work and colleagues found new insect bites on his skin afterwards.",
+      "about": "Frank",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Winston had also come across Frank's bank statements, where funds were frequently withdrawn to flight booking sites.",
+      "about": "Frank",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "Curiously, this seemed to coincide with his unusual hobby of abruptly leaving his office and heading in the unknown, Winston made a mental note to investigate Frank's suspicious departures more closely.",
+      "about": "Frank",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "On the day of Lola's murder, Frank's schedule had no entries.",
+      "about": "Frank",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

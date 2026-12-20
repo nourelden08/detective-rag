@@ -1,0 +1,272 @@
+{
+  "case_id": "mm_034",
+  "suspects_order": [
+    "Paige",
+    "Alicia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Iris",
+  "weapon": "stun gun",
+  "crime_scene": "lonely parked car",
+  "police_report": "In the chilling aftermath of Iris' untimely death by a stun gun in a lonely parked car, seasoned detective Winston finds himself waist-deep in a web of intrigue involving two prime suspects, Paige and Alicia. Iris was found dead at the lonely parked car; the weapon was stun gun.",
+  "suspects": [
+    {
+      "name": "Paige",
+      "role": "Paige",
+      "public_statement": "Detective Winston? Welcome, I find it essential to be clear and cooperative. Safety matters, after all.",
+      "alibi_claim": "I was at the coffee shop downtown from noon until closing. I had a meeting with a client there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Additionally, he held company accounts that show a gradual decline in profits, a likely result of Iris's stubbornness to cut staff numbers and her constant investment in unsuccessful projects."
+      ],
+      "secrets": [
+        "He had also discovered a certificate amongst Paige's belongings that showed she had completed a self-defense course complete with stun gun training.",
+        "He also noticed that as Iris's direct subordinate, Paige was next in line to lead the company, particularly since Iris didn't have any family members who could inherit the role.",
+        "Upon entering, he confirmed with a coworker that the last person to see Iris alive was indeed Paige, taking Iris into a meeting.",
+        "The detective nodded, an unease creeping up on him as he thought about the circumstances surrounding Iris's death, wondering whether the profits would rise once again now that Paige was stepping up."
+      ],
+      "refs": {
+        "knowledge": [
+          5
+        ],
+        "secrets": [
+          3,
+          4,
+          10,
+          14
+        ]
+      }
+    },
+    {
+      "name": "Alicia",
+      "role": "Alicia",
+      "public_statement": "I can assure you, Detective, I was at the office the entire day preparing for the wedding. The event was crucial for my business, and I wouldn't have risked everything for a moment away.",
+      "alibi_claim": "I was in the office from 9 AM to 6 PM, overseeing the final details. My colleagues can verify that I was there the whole time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Alicia must have done a flawless job for a wedding in this grandeurs scale.",
+        "Tagged along in her workspace was her office, filled with numerous taxidermy pufferfish that were unusually large and placed strategically for utmost visibility.",
+        "As the owner and wedding planner, Alicia had to keep track of everything.",
+        "Winston took a mental note of her electrical engineering degree framed on the wall.",
+        "The business' financials weren't good - she was operating at a loss and had to borrow heavily from nontraditional lenders.",
+        "This major wedding event must have been a boost for her, financially speaking."
+      ],
+      "secrets": [
+        "Alicia was there, in the shop that sold stun guns among other things, surrounded by the cluttered mess of wires and bolts.",
+        "Winston picked up her laptop, left casually open on police databases."
+      ],
+      "refs": {
+        "knowledge": [
+          16,
+          19,
+          20,
+          21,
+          31,
+          32
+        ],
+        "secrets": [
+          18,
+          30
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Paige",
+      "description": "In his hands, he held a stack of emails, one of which indicated that Paige had set up a meeting with Iris on the day of her death.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Paige",
+      "description": "An email, a key to Iris's car found among Paige's belongings confirming her access, a timestamp, and a set of scorched fingerprints were all he had.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Paige",
+      "description": "Adding to this, CCTV footage from the company consistently showed Iris's car parked at their workplace confirming her regular presence.",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Paige",
+      "description": "Winston glanced at the trash next to her desk, spotting a receipt from the stun gun shop that coincided with the CCTV footage and asked, \"Have you been keeping up with your stun gun training?\"",
+      "implicates": "Paige",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Alicia",
+      "description": "\"Actually, I'm looking into a case,\" Winston said, sliding the crime scene photos across the counter.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Alicia",
+      "description": "A receipt for a stun gun purchased a week ago.",
+      "implicates": "Alicia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    }
+  ],
+  "case_notes": [
+    "In the chilling aftermath of Iris' untimely death by a stun gun in a lonely parked car, seasoned detective Winston finds himself waist-deep in a web of intrigue involving two prime suspects, Paige and Alicia.",
+    "Making his way out of the police station, Winston found himself in a tall glass building, home to the company that Iris had managed.",
+    "\"So, tell me about this,\" Winston motioned towards the pufferfish on her desk."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the chilling aftermath of Iris' untimely death by a stun gun in a lonely parked car, seasoned detective Winston finds himself waist-deep in a web of intrigue involving two prime suspects, Paige and Alicia.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "In his hands, he held a stack of emails, one of which indicated that Paige had set up a meeting with Iris on the day of her death.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "He had also discovered a certificate amongst Paige's belongings that showed she had completed a self-defense course complete with stun gun training.",
+      "about": "Paige",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "He also noticed that as Iris's direct subordinate, Paige was next in line to lead the company, particularly since Iris didn't have any family members who could inherit the role.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Additionally, he held company accounts that show a gradual decline in profits, a likely result of Iris's stubbornness to cut staff numbers and her constant investment in unsuccessful projects.",
+      "about": "Paige",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "An email, a key to Iris's car found among Paige's belongings confirming her access, a timestamp, and a set of scorched fingerprints were all he had.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Adding to this, CCTV footage from the company consistently showed Iris's car parked at their workplace confirming her regular presence.",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Making his way out of the police station, Winston found himself in a tall glass building, home to the company that Iris had managed.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Upon entering, he confirmed with a coworker that the last person to see Iris alive was indeed Paige, taking Iris into a meeting.",
+      "about": "Paige",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "Winston glanced at the trash next to her desk, spotting a receipt from the stun gun shop that coincided with the CCTV footage and asked, \"Have you been keeping up with your stun gun training?\"",
+      "about": "Paige",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "The detective nodded, an unease creeping up on him as he thought about the circumstances surrounding Iris's death, wondering whether the profits would rise once again now that Paige was stepping up.",
+      "about": "Paige",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Alicia must have done a flawless job for a wedding in this grandeurs scale.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Alicia was there, in the shop that sold stun guns among other things, surrounded by the cluttered mess of wires and bolts.",
+      "about": "Alicia",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "Tagged along in her workspace was her office, filled with numerous taxidermy pufferfish that were unusually large and placed strategically for utmost visibility.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "As the owner and wedding planner, Alicia had to keep track of everything.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Winston took a mental note of her electrical engineering degree framed on the wall.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "\"Actually, I'm looking into a case,\" Winston said, sliding the crime scene photos across the counter.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "A receipt for a stun gun purchased a week ago.",
+      "about": "Alicia",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "\"So, tell me about this,\" Winston motioned towards the pufferfish on her desk.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Winston picked up her laptop, left casually open on police databases.",
+      "about": "Alicia",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "The business' financials weren't good - she was operating at a loss and had to borrow heavily from nontraditional lenders.",
+      "about": "Alicia",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "This major wedding event must have been a boost for her, financially speaking.",
+      "about": "Alicia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

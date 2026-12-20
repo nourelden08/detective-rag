@@ -1,0 +1,384 @@
+{
+  "case_id": "mm_136",
+  "suspects_order": [
+    "Jim",
+    "Woodrow"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Philip",
+  "weapon": "nunchaku",
+  "crime_scene": "unforgiving desert landscape",
+  "police_report": "In the unforgiving desert landscape, Philip's lifeless body was discovered, a nunchaku the ghastly cause of his demise, leaving Detective Winston on a barren hunt, with Jim and Woodrow as his prime suspects. Philip was found dead at the unforgiving desert landscape; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Jim",
+      "role": "Jim",
+      "public_statement": "Wow, Winston, you seem all business today. I was just here at the docks, you know, checking on the shipments. It’s a bit of a change from our usual routine, but it’s good to have a day off from the martial arts center. They get so busy with all the commerce and training sessions.",
+      "alibi_claim": "I was at the docks all day, just checking on the shipments and making sure everything was in order. It’s a bit of a change, but it’s good to have a day off from the martial arts center.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The docks, apart from being a bustling hub of commerce, also had a lesser-known martial arts center."
+      ],
+      "secrets": [
+        "Winston pondered over the crucial facts concerning the deceased Philip, particularly those relating to a certain dockworker, Jim.",
+        "Notably among those was crucial information that it detailed illegal smuggling operations that Jim was involved with at the docks, making the ledger belonging to Jim even more incriminating.",
+        "It was known that Jim often sought solitude in the quiet, sweeping desert that Philip was found.",
+        "In fact, the day of Philip's death, it was known that Jim had spent a significant amount of time there in the desert, with Philip.",
+        "He knew Jim worked there, and was also an active participant in some form of martial arts training.",
+        "Additionally, Jim was known to be struggling under a heavy amount of debt, a large part of which he owed to Philip.",
+        "He couldn't help but wonder if some of the strains from Jim's debt might be channelled into these unlawful acts, particularly the illicit smuggling operations that Jim was deeply entrenched with at the docks.",
+        "Jim's actions had a disciplined, well-practiced grace, something Winston noted was consistent with someone undergoing martial arts training.",
+        "When Winston asked about his training, Jim confirmed it with a simple nod.",
+        "The burden of the enormous debt to Philip weighed heavily on Jim, evidenced by his discomfort.",
+        "“Philip... He came across some... documents,” Jim confessed, his gaze focused elsewhere, “He planned to use them against me. Though, it's irrelevant now.\"",
+        "During their conversation, Winston learned Jim not only lazed around the desert, but on the day of Philip's death, he had spent a significant portion of the day there in the desert with Philip.",
+        "Moreover, that happened to be a day when Jim had no work obligations elsewhere.",
+        "After a moment’s contemplation, he figured his next action would be to visit the desert where Philip’s body was found."
+      ],
+      "refs": {
+        "knowledge": [
+          11
+        ],
+        "secrets": [
+          3,
+          6,
+          7,
+          8,
+          10,
+          12,
+          15,
+          20,
+          21,
+          24,
+          25,
+          26,
+          27,
+          29
+        ]
+      }
+    },
+    {
+      "name": "Woodrow",
+      "role": "Woodrow",
+      "public_statement": "Winston, am I right? I've lived in this small town all my life, and my family means everything to me. I was just discussing park regulations with the officials at the park. After that, I walked towards my house to tend to a few things. Treasures from better times, you know?",
+      "alibi_claim": "I was at the park discussing regulations with officials and then went to my house to clean up. I can provide witnesses from the park.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Woodrow was a frail looking old man.",
+        "However, his frailty was physically deceptive.",
+        "\"Winston, am I right?\" Woodrow asked, nervously shifting his feet and clearing his throat constantly.",
+        "Winston nodded, not missing the unusual behavior, before he cleared his throat and asked, \"You've lived in this small town all your life, Woodrow?\" which the elderly man confirmed, stating that he had strong roots within his family and loved everyone fiercely.",
+        "He had been discussing the local park regulations with the passing-by officials while sipping slowly from the cup.",
+        "After quick introductions and some reluctant banter, they walked towards Woodrow's weather-beaten house just outside the park.",
+        "\"Treasures from better times,\" Woodrow murmured looking at his collection.",
+        "But family is family, you know,\" said Woodrow before he excused himself to wash the coffee stain off his shirt."
+      ],
+      "secrets": [
+        "He was still as spry as a young deer when it came to his martial arts routine, he had been doing it every single day, religiously, after he had retired from forty long years of teaching martial arts.",
+        "Inside, Winston couldn't help but get drawn towards the shelves, which displayed an array of martial arts-related memorabilia, many of which were used by Woodrow himself during his teaching years.",
+        "His eyes fell on a pair of nunchaku kept securely within a glass case.",
+        "Philip, the man who had shown no remorse publicly humiliating Woodrow.",
+        "Philip was a tough bone to crack, his abusive nature had managed to alienate not only Woodrow, but almost every member of their family."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          33,
+          36,
+          38,
+          40,
+          42,
+          45,
+          50
+        ],
+        "secrets": [
+          34,
+          43,
+          44,
+          47,
+          48
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the unforgiving desert landscape, Philip's lifeless body was discovered, a nunchaku the ghastly cause of his demise, leaving Detective Winston on a barren hunt, with Jim and Woodrow as his prime suspects.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "In the dimly lit office of Winston's chosen haven, the world spun as the crime scene photos of Philip were spread across the detective's desk.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Jim",
+      "description": "He was reminded of the small piece of evidence that came along with a ledger found in Philip's frozen hands.",
+      "implicates": "Jim",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Jim",
+      "description": "The ledger chronicled complex illegal smuggling operations.",
+      "implicates": "Jim",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "He noticed all kinds of commodities, including weapons like nunchaku being moved around.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Woodrow",
+      "description": "Winston was left staring at the array of martial arts memorabilia.",
+      "implicates": "Woodrow",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "Alone in the desert, with the grim encore of death, Philip’s fate felt oddly disconnected from the realities of the bustling metropolis."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the unforgiving desert landscape, Philip's lifeless body was discovered, a nunchaku the ghastly cause of his demise, leaving Detective Winston on a barren hunt, with Jim and Woodrow as his prime suspects.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "In the dimly lit office of Winston's chosen haven, the world spun as the crime scene photos of Philip were spread across the detective's desk.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Alone in the desert, with the grim encore of death, Philip’s fate felt oddly disconnected from the realities of the bustling metropolis.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Winston pondered over the crucial facts concerning the deceased Philip, particularly those relating to a certain dockworker, Jim.",
+      "about": "Jim",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "He was reminded of the small piece of evidence that came along with a ledger found in Philip's frozen hands.",
+      "about": "Jim",
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "The ledger chronicled complex illegal smuggling operations.",
+      "about": "Jim",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "Notably among those was crucial information that it detailed illegal smuggling operations that Jim was involved with at the docks, making the ledger belonging to Jim even more incriminating.",
+      "about": "Jim",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "It was known that Jim often sought solitude in the quiet, sweeping desert that Philip was found.",
+      "about": "Jim",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "In fact, the day of Philip's death, it was known that Jim had spent a significant amount of time there in the desert, with Philip.",
+      "about": "Jim",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "He knew Jim worked there, and was also an active participant in some form of martial arts training.",
+      "about": "Jim",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "The docks, apart from being a bustling hub of commerce, also had a lesser-known martial arts center.",
+      "about": "Jim",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Additionally, Jim was known to be struggling under a heavy amount of debt, a large part of which he owed to Philip.",
+      "about": "Jim",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "He noticed all kinds of commodities, including weapons like nunchaku being moved around.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "He couldn't help but wonder if some of the strains from Jim's debt might be channelled into these unlawful acts, particularly the illicit smuggling operations that Jim was deeply entrenched with at the docks.",
+      "about": "Jim",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Jim's actions had a disciplined, well-practiced grace, something Winston noted was consistent with someone undergoing martial arts training.",
+      "about": "Jim",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "When Winston asked about his training, Jim confirmed it with a simple nod.",
+      "about": "Jim",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "“So, what about the money you owed Philip?”",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "The burden of the enormous debt to Philip weighed heavily on Jim, evidenced by his discomfort.",
+      "about": "Jim",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "“Philip... He came across some... documents,” Jim confessed, his gaze focused elsewhere, “He planned to use them against me. Though, it's irrelevant now.\"",
+      "about": "Jim",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "During their conversation, Winston learned Jim not only lazed around the desert, but on the day of Philip's death, he had spent a significant portion of the day there in the desert with Philip.",
+      "about": "Jim",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "Moreover, that happened to be a day when Jim had no work obligations elsewhere.",
+      "about": "Jim",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "After a moment’s contemplation, he figured his next action would be to visit the desert where Philip’s body was found.",
+      "about": "Jim",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "Woodrow was a frail looking old man.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "However, his frailty was physically deceptive.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He was still as spry as a young deer when it came to his martial arts routine, he had been doing it every single day, religiously, after he had retired from forty long years of teaching martial arts.",
+      "about": "Woodrow",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "\"Winston, am I right?\" Woodrow asked, nervously shifting his feet and clearing his throat constantly.",
+      "about": "Woodrow",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "Winston nodded, not missing the unusual behavior, before he cleared his throat and asked, \"You've lived in this small town all your life, Woodrow?\" which the elderly man confirmed, stating that he had strong roots within his family and loved everyone fiercely.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "He had been discussing the local park regulations with the passing-by officials while sipping slowly from the cup.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "After quick introductions and some reluctant banter, they walked towards Woodrow's weather-beaten house just outside the park.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Inside, Winston couldn't help but get drawn towards the shelves, which displayed an array of martial arts-related memorabilia, many of which were used by Woodrow himself during his teaching years.",
+      "about": "Woodrow",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "His eyes fell on a pair of nunchaku kept securely within a glass case.",
+      "about": "Woodrow",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "\"Treasures from better times,\" Woodrow murmured looking at his collection.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Philip, the man who had shown no remorse publicly humiliating Woodrow.",
+      "about": "Woodrow",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Philip was a tough bone to crack, his abusive nature had managed to alienate not only Woodrow, but almost every member of their family.",
+      "about": "Woodrow",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "But family is family, you know,\" said Woodrow before he excused himself to wash the coffee stain off his shirt.",
+      "about": "Woodrow",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "Winston was left staring at the array of martial arts memorabilia.",
+      "about": "Woodrow",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

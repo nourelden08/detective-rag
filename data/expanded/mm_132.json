@@ -1,0 +1,316 @@
+{
+  "case_id": "mm_132",
+  "suspects_order": [
+    "Jesse",
+    "Brian"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isla",
+  "weapon": "lead pipe",
+  "crime_scene": "verdant rainforest",
+  "police_report": "In the heart of a verdant rainforest, Isla had tragically met her end by a lead pipe, prompting Detective Winston to start sifting through the eerie silence, with Jesse and Brian as the prime suspects. Isla was found dead at the verdant rainforest; the weapon was lead pipe.",
+  "suspects": [
+    {
+      "name": "Jesse",
+      "role": "Jesse",
+      "public_statement": "I can't believe this is happening. I've always been a dedicated drummer, spending countless hours perfecting my craft at the old oak grove. I had no idea anything like this could happen. I was there, practicing and composing as usual, and I assure you, I had no idea Isla was there that night.",
+      "alibi_claim": "I was at the old oak grove from 8 PM to 10 PM, working on my latest piece. Anyone who was there can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The source of this daily ritual was Jesse, a powerhouse drummer whose status in the town was akin to that of a local hero—a status enjoyed due to his immense talent on the drums.",
+        "Winston watched Jesse for a moment longer, taking in the muscles that rippled in his arms as he played.",
+        "His talent was undeniable, his every beat pounding out a rhythm that seemed to embody the heart of the community itself.",
+        "He had spent countless hours practicing, strengthening his upper body and arms through his ceaseless devotion to drumming.",
+        "Evidence suggested that Jesse visited this place often—where he drew inspiration from the symphony of nature itself and penned down melodies.",
+        "It was known that his best works as a drummer were composed here.",
+        "His routine entailed hours of practice and composing, maintaining his superiority in the art.",
+        "Jesse's skill was a result of his consistent hard work and dedication, his muscular prowess a testament to both.",
+        "A crime in the community, a rhythm disrupted."
+      ],
+      "secrets": [
+        "A few days ago, Jesse had overheard Isla's nervous whispers about her intent to confess something incriminating to the police, something concerning Jesse himself.",
+        "This was the place where Jesse had learned to customize his drumsticks himself, favoring lead piping instead of the usual.",
+        "Isla's name was written at the top, her connection to Jesse much more than casual.",
+        "Jesse was aware of his imminent predicament—an inevitable reckoning with his secrets, aided by Isla's confessions.",
+        "As he drove away, the murmuring of the locals filled his ears, talking excitedly about Jesse's session for the day."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          27,
+          28,
+          29,
+          31,
+          32,
+          47,
+          48,
+          51
+        ],
+        "secrets": [
+          34,
+          38,
+          41,
+          44,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Brian",
+      "role": "Brian",
+      "public_statement": "Yep, over a decade now, working deep in the jungle. It's quite peaceful here.",
+      "alibi_claim": "I was at my workspace in the jungle all day. The environment is my sanctuary, you know.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His workspace deep in the jungle revealed that he had been working there for many years, in fact, over a decade, blending his job with nature, dirt, and rust.",
+        "\"It's quite peaceful here, you know.\""
+      ],
+      "secrets": [
+        "Winston scanned every photo meticulously, but Brian, who had been a janitor for the family for many years, was nowhere to be found.",
+        "His attention was diverted from the photographs when the back door of the mortuary creaked open, and Brian stepped in hesitantly.",
+        "He seemed self-conscious about his tardiness, his back hunched and his gaze darting around the room.",
+        "Brian wasn’t mentioned as a friend or a relative during the service, but he stayed until the end of the burial, lingering as the crowd started to disperse.",
+        "His aloof demeanor piqued Winston’s interest.",
+        "The next day found Winston scanning the tools in Brian's workspace.",
+        "As per his janitorial duties, Brian handled an assortment of tools, the most common of which were lead pipes.",
+        "As the detective, he mused, \"So, I hear you've been here a while,\" while eyeing Brian maneuver a lead pipe he was using to fix a water valve.",
+        "Winston's gaze lingered on Brian before he divulged, \"You were spotted here around the same time Isla was murdered.\""
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          21
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          18,
+          22
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Brian",
+      "description": "Winston remembered that a witness had seen Brian cleaning in the rainforest, a lead pipe in hand, on the same day Isla’s body was discovered.",
+      "implicates": "Brian",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "An association with a metalworking shop came up during the preliminary investigation.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Jesse",
+      "description": "In her possession were the evidence of Jesse's illegal activities capable of damaging, if not entirely ruining Jesse's career and standing in the community.",
+      "implicates": "Jesse",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    }
+  ],
+  "case_notes": [
+    "In the heart of a verdant rainforest, Isla had tragically met her end by a lead pipe, prompting Detective Winston to start sifting through the eerie silence, with Jesse and Brian as the prime suspects.",
+    "Isla, the beautiful young woman, was the star in almost every picture."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of a verdant rainforest, Isla had tragically met her end by a lead pipe, prompting Detective Winston to start sifting through the eerie silence, with Jesse and Brian as the prime suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Isla, the beautiful young woman, was the star in almost every picture.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Winston scanned every photo meticulously, but Brian, who had been a janitor for the family for many years, was nowhere to be found.",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "His attention was diverted from the photographs when the back door of the mortuary creaked open, and Brian stepped in hesitantly.",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "He seemed self-conscious about his tardiness, his back hunched and his gaze darting around the room.",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Brian wasn’t mentioned as a friend or a relative during the service, but he stayed until the end of the burial, lingering as the crowd started to disperse.",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "His aloof demeanor piqued Winston’s interest.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "The next day found Winston scanning the tools in Brian's workspace.",
+      "about": "Brian",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "As per his janitorial duties, Brian handled an assortment of tools, the most common of which were lead pipes.",
+      "about": "Brian",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "His workspace deep in the jungle revealed that he had been working there for many years, in fact, over a decade, blending his job with nature, dirt, and rust.",
+      "about": "Brian",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston remembered that a witness had seen Brian cleaning in the rainforest, a lead pipe in hand, on the same day Isla’s body was discovered.",
+      "about": "Brian",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "As the detective, he mused, \"So, I hear you've been here a while,\" while eyeing Brian maneuver a lead pipe he was using to fix a water valve.",
+      "about": "Brian",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "\"It's quite peaceful here, you know.\"",
+      "about": "Brian",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Winston's gaze lingered on Brian before he divulged, \"You were spotted here around the same time Isla was murdered.\"",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "The source of this daily ritual was Jesse, a powerhouse drummer whose status in the town was akin to that of a local hero—a status enjoyed due to his immense talent on the drums.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Winston watched Jesse for a moment longer, taking in the muscles that rippled in his arms as he played.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "His talent was undeniable, his every beat pounding out a rhythm that seemed to embody the heart of the community itself.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "He had spent countless hours practicing, strengthening his upper body and arms through his ceaseless devotion to drumming.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Evidence suggested that Jesse visited this place often—where he drew inspiration from the symphony of nature itself and penned down melodies.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "It was known that his best works as a drummer were composed here.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "A few days ago, Jesse had overheard Isla's nervous whispers about her intent to confess something incriminating to the police, something concerning Jesse himself.",
+      "about": "Jesse",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "An association with a metalworking shop came up during the preliminary investigation.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "This was the place where Jesse had learned to customize his drumsticks himself, favoring lead piping instead of the usual.",
+      "about": "Jesse",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "Isla's name was written at the top, her connection to Jesse much more than casual.",
+      "about": "Jesse",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "In her possession were the evidence of Jesse's illegal activities capable of damaging, if not entirely ruining Jesse's career and standing in the community.",
+      "about": "Jesse",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "Jesse was aware of his imminent predicament—an inevitable reckoning with his secrets, aided by Isla's confessions.",
+      "about": "Jesse",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "His routine entailed hours of practice and composing, maintaining his superiority in the art.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Jesse's skill was a result of his consistent hard work and dedication, his muscular prowess a testament to both.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "As he drove away, the murmuring of the locals filled his ears, talking excitedly about Jesse's session for the day.",
+      "about": "Jesse",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "A crime in the community, a rhythm disrupted.",
+      "about": "Jesse",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,446 @@
+{
+  "case_id": "mm_094",
+  "suspects_order": [
+    "Mackenzie",
+    "Erika"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Nelson",
+  "weapon": "axe",
+  "crime_scene": "laser tag arena",
+  "police_report": "In the eerie glow of a laser tag arena, Nelson's life tragically ended with an axe, leaving Detective Winston to navigate a web of deception spun by suspects Mackenzie and Erika. Nelson was found dead at the laser tag arena; the weapon was axe.",
+  "suspects": [
+    {
+      "name": "Mackenzie",
+      "role": "Mackenzie",
+      "public_statement": "I've been a bit overwhelmed with the audit department's workload, but I assure you, I had no involvement in anything like that. The discrepancies must be due to some mix-up or misunderstanding.",
+      "alibi_claim": "I was out in the woods, working as a lumberjack, when it happened. I got used to the quiet out there, you know? It's a peaceful way to clear my head.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The local PD had brought in Mackenzie for questioning.",
+        "Seems they had more in common than he had first thought.",
+        "\"Work must've been tough. Big pressure in the audit department,\" said Winston, maintaining his tone.",
+        "\"A lot of discrepancies for sure,\" Mackenzie replied, her voice a tad more serious this time.",
+        "Interesting. Winston remembered Nelson had filed a complaint about anomalies with the funds in the company.",
+        "\"I used to work as a lumberjack.",
+        "I got used to the quiet, you know?\" she responded, her eyes never leaving his.",
+        "He felt a strange energy from Mackenzie...an air of danger and desperation.",
+        "Nelson was the victim this time."
+      ],
+      "secrets": [
+        "Winston noted she wore an expensive watch, as did Nelson.",
+        "\"Heard you and Nelson went to play laser tag that very day,\" Winston asked, with a neutral expression.",
+        "\"Yeah,\" answered Mackenzie, \"He wanted to blow off some steam after working all day.\"",
+        "You were spotted heading into one of them shortly before the game during which Nelson was murdered, Mackenzie,\" said Winston, watching her face closely.",
+        "\"Used to throw axes in college as part of a sport, so I also went into those areas to relax when I had time between games.\"",
+        "\"I took it with me that day,\" she admitted without hesitation.",
+        "Used to show 'em off back in my lumberjack days.\"",
+        "A flash of a defensive posture wasn't lost on Winston.",
+        "His eyebrows narrowed as he looked at the weapon of question - an axe."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          6,
+          11,
+          12,
+          13,
+          18,
+          19,
+          34,
+          38
+        ],
+        "secrets": [
+          5,
+          9,
+          10,
+          16,
+          20,
+          22,
+          24,
+          29,
+          39
+        ]
+      }
+    },
+    {
+      "name": "Erika",
+      "role": "Erika",
+      "public_statement": "Yes, detective, Nelson and I arrived together and I never left his side until... well, you know the rest.",
+      "alibi_claim": "We were together the whole time. Nelson and I were sightseeing in the park, and I didn't leave his side until the end of the day.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The next part of Winston’s day led him to Erika, Nelson's travel companion and a former lumberjack champion by trade.",
+        "Erika was neither surprised by the detective or the fact he wanted to discuss Nelson's demise.",
+        "\"Yes detective, Nelson and I both arrived together and I never left his side until...,\" she replied in a collected voice.",
+        "Her lumberjack past echoed slightly in her voice as she spoke.",
+        "During his investigation, Winston also found that Erika had a habit of using a VPN when browsing the internet, and that she cleared her browsing history after each session.",
+        "In an age when everyone displayed their lives on social media, Erika's avoidance of the platform was quite unique.",
+        "She blushed, then sheepishly said, \"Yeah, Erika never really cared for social media.",
+        "She's always been a private person.\""
+      ],
+      "secrets": [
+        "\"Erika and Nelson entered the arena together and you were with him the entire time...,\" he asked in a questioning manner.",
+        "She didn't hide that she exhibited high axe-wielding skills - a fact that was common knowledge in her home town.",
+        "She won numerous lumberjack competitions, after all.",
+        "\"Erika, I find it quite peculiar that Nelson was found dead just minutes after you two entered the laser tag arena and were together,\" Winston finally expressed."
+      ],
+      "refs": {
+        "knowledge": [
+          41,
+          42,
+          44,
+          49,
+          52,
+          54,
+          60,
+          61
+        ],
+        "secrets": [
+          43,
+          50,
+          51,
+          62
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Nelson, the financial auditor, was found murdered at a laser tag arena of all places, and the murder weapon: an axe.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mackenzie",
+      "description": "Taking a pause himself, Winston said, \"And this axe you've recently been seen with?\"",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mackenzie",
+      "description": "He skimmed through the contents and glanced up at Mackenzie again, now studying her expensive accessories.",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Mackenzie",
+      "description": "\"Mackenzie, you made several large cash deposits recently,\" Winston said, still casual, \"Uncommon for your pay grade, no?\"",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 28
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Mackenzie",
+      "description": "Winston studied the crime scene report from the laser tag arena.",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Erika",
+      "description": "\"Yes, Detective... I noticed that toolbox.",
+      "implicates": "Erika",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Erika",
+      "description": "I even commented to Nelson about the axe inside it\".",
+      "implicates": "Erika",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Erika",
+      "description": "She stays away from social media, and I've seen her clear her browser history after each use,\" he noted in his conversation with Winston.",
+      "implicates": "Erika",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 58
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Scene finding",
+      "description": "He found that confirmed by her college roommate as well.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 59
+    }
+  ],
+  "case_notes": [
+    "In the eerie glow of a laser tag arena, Nelson's life tragically ended with an axe, leaving Detective Winston to navigate a web of deception spun by suspects Mackenzie and Erika.",
+    "This was far from the norm and even stranger was the timing of the murder, coinciding with a laser tag game Nelson had been participating in."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the eerie glow of a laser tag arena, Nelson's life tragically ended with an axe, leaving Detective Winston to navigate a web of deception spun by suspects Mackenzie and Erika.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Nelson, the financial auditor, was found murdered at a laser tag arena of all places, and the murder weapon: an axe.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "This was far from the norm and even stranger was the timing of the murder, coinciding with a laser tag game Nelson had been participating in.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The local PD had brought in Mackenzie for questioning.",
+      "about": "Mackenzie",
+      "kind": "alibi"
+    },
+    {
+      "id": 5,
+      "text": "Winston noted she wore an expensive watch, as did Nelson.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Seems they had more in common than he had first thought.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "\"Heard you and Nelson went to play laser tag that very day,\" Winston asked, with a neutral expression.",
+      "about": "Mackenzie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "\"Yeah,\" answered Mackenzie, \"He wanted to blow off some steam after working all day.\"",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "\"Work must've been tough. Big pressure in the audit department,\" said Winston, maintaining his tone.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "\"A lot of discrepancies for sure,\" Mackenzie replied, her voice a tad more serious this time.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Interesting. Winston remembered Nelson had filed a complaint about anomalies with the funds in the company.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "You were spotted heading into one of them shortly before the game during which Nelson was murdered, Mackenzie,\" said Winston, watching her face closely.",
+      "about": "Mackenzie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "\"I used to work as a lumberjack.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "I got used to the quiet, you know?\" she responded, her eyes never leaving his.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"Used to throw axes in college as part of a sport, so I also went into those areas to relax when I had time between games.\"",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Taking a pause himself, Winston said, \"And this axe you've recently been seen with?\"",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "\"I took it with me that day,\" she admitted without hesitation.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Used to show 'em off back in my lumberjack days.\"",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "He skimmed through the contents and glanced up at Mackenzie again, now studying her expensive accessories.",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "\"Mackenzie, you made several large cash deposits recently,\" Winston said, still casual, \"Uncommon for your pay grade, no?\"",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "A flash of a defensive posture wasn't lost on Winston.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "He felt a strange energy from Mackenzie...an air of danger and desperation.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Winston studied the crime scene report from the laser tag arena.",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "Nelson was the victim this time.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "His eyebrows narrowed as he looked at the weapon of question - an axe.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "The next part of Winston’s day led him to Erika, Nelson's travel companion and a former lumberjack champion by trade.",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Erika was neither surprised by the detective or the fact he wanted to discuss Nelson's demise.",
+      "about": "Erika",
+      "kind": "alibi"
+    },
+    {
+      "id": 43,
+      "text": "\"Erika and Nelson entered the arena together and you were with him the entire time...,\" he asked in a questioning manner.",
+      "about": "Erika",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "\"Yes detective, Nelson and I both arrived together and I never left his side until...,\" she replied in a collected voice.",
+      "about": "Erika",
+      "kind": "alibi"
+    },
+    {
+      "id": 47,
+      "text": "\"Yes, Detective... I noticed that toolbox.",
+      "about": "Erika",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "I even commented to Nelson about the axe inside it\".",
+      "about": "Erika",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Her lumberjack past echoed slightly in her voice as she spoke.",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "She didn't hide that she exhibited high axe-wielding skills - a fact that was common knowledge in her home town.",
+      "about": "Erika",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "She won numerous lumberjack competitions, after all.",
+      "about": "Erika",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "During his investigation, Winston also found that Erika had a habit of using a VPN when browsing the internet, and that she cleared her browsing history after each session.",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "In an age when everyone displayed their lives on social media, Erika's avoidance of the platform was quite unique.",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "She stays away from social media, and I've seen her clear her browser history after each use,\" he noted in his conversation with Winston.",
+      "about": "Erika",
+      "kind": "evidence"
+    },
+    {
+      "id": 59,
+      "text": "He found that confirmed by her college roommate as well.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 60,
+      "text": "She blushed, then sheepishly said, \"Yeah, Erika never really cared for social media.",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 61,
+      "text": "She's always been a private person.\"",
+      "about": "Erika",
+      "kind": "background"
+    },
+    {
+      "id": 62,
+      "text": "\"Erika, I find it quite peculiar that Nelson was found dead just minutes after you two entered the laser tag arena and were together,\" Winston finally expressed.",
+      "about": "Erika",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

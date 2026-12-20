@@ -1,0 +1,452 @@
+{
+  "case_id": "mm_103",
+  "suspects_order": [
+    "Isla",
+    "Randy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jimmy",
+  "weapon": "revolver",
+  "crime_scene": "rundown motel",
+  "police_report": "In the dimly lit corners of a rundown motel, Jimmy's life was abruptly silenced by the ominous echo of a revolver, leaving Detective Winston with two enigmatic suspects - Isla, with her elusive charm, and Randy, the taciturn stranger. Jimmy was found dead at the rundown motel; the weapon was revolver.",
+  "suspects": [
+    {
+      "name": "Isla",
+      "role": "Isla",
+      "public_statement": "Most of my days may as well start and end here, I'm trying to...get some control over my situation.",
+      "alibi_claim": "I was at the gym, working out and meeting up with my friend. We've met up a few times at the motel downtown.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Yet, here he was, investigating a case that led him to a gym, talking to a woman named Isla.",
+        "Isla. A lean woman with lightened hair that fell to her shoulders.",
+        "She looked like the typical sort to blend into this gym environment, but there was something different about her.",
+        "Not in an obvious sort of way, more like an exception you'd find in an otherwise uniform crowd, hidden at first glance.",
+        "She was talking to her friend nearby, her face wrought with concern and frustration.",
+        "\"Most of my days may as well start and end here,\" Isla ironically chuckled, wiping the sweat from her brow.",
+        "I swear she keeps discussing trace evidence and bullet trajectories while doing her cardio.\"",
+        "Isla looked at him hesitantly before nodding, \"I'm trying to...get some control over my situation,\" she admitted, indirectly revealing her desperation to stop the blackmail.",
+        "Isla appeared defensive, \"We've met up a few times.",
+        "At the motel downtown,\" she added hurriedly as if she wanted to get it out there before Winston asked.",
+        "\"Anyone to vouch for you?\" he continued. She hesitated, \"No...",
+        "No, I was alone,\" she confessed quietly.",
+        "\"Take care of yourself, Isla,\" he said before walking away.",
+        "Now, the puzzle of Jimmy's death was waiting to be solved.",
+        "Even if gym visits were not Winston's preference, he was willing to solve the mystery."
+      ],
+      "secrets": [
+        "As Winston inched closer, he overheard her whispering, \"I can't bear it anymore, Jess...this blackmail from Jimmy....\"",
+        "He watched as Isla swallowed hard and nodded, adjusting the straps of a gym bag which seemed heavier than it should be.",
+        "\"Been here long?\" Winston started, attempting a casual tone.",
+        "He decided to ask her about Jimmy, watching as her eyes showed a flash of fear, \"I heard you and Jimmy were quite close,\" he continued, keeping his tone casual, non-accusatory.",
+        "\"The evening Jimmy died, by any chance were you at the motel?\" Winston asked her.",
+        "\"Motive is often a strong feeling,\" he said, almost to himself more than to her.",
+        "\"Jimmy was blackmailing you, wasn't he? Threatened to expose some photos?\""
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          43,
+          46,
+          48,
+          50,
+          51,
+          54,
+          55,
+          61,
+          63,
+          64
+        ],
+        "secrets": [
+          38,
+          41,
+          42,
+          49,
+          52,
+          56,
+          57
+        ]
+      }
+    },
+    {
+      "name": "Randy",
+      "role": "Randy",
+      "public_statement": "Yeah, I knew Jimmy. We've crossed paths a few times, but that's about it. I can't believe this is happening.",
+      "alibi_claim": "I was at the local café, strumming my guitar for a bit before heading home. Every revolver around here looks like that.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His exceptional dexterity, as he played the guitar, was quite noticeable.",
+        "Randy strummed his guitar a beat longer before halting, looking away before returning his gaze to Winston. \"Yeah, I knew Jimmy.\" He confirmed.",
+        "\"We've crossed paths a few times.\""
+      ],
+      "secrets": [
+        "Not only was he seen at the motel the exact day Jimmy was killed, he was also seen entering Jimmy's room, a fact uncovered from an interrogation of motel guests as there were no CCTV cameras to corroborate their claims.",
+        "Their room keys weren’t distinctly marked either, allowing anyone to access any room if they possessed a similar key.",
+        "Randy, known in circles for his habitual participation in poker games, had gambled away his income putting him in a tough spot financially.",
+        "The man was drowning in debt, unable to pay off his loans and this murder could potentially be tied to his monetary problems.",
+        "Winston stepped into a local dive bar where Randy was performing.",
+        "A guitarist's finger agility and coordination would be beneficial to a shooter.",
+        "With that, Winston left Randy pondering at the bar, lost in his thoughts."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          17,
+          18
+        ],
+        "secrets": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          30
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston flicked through the photos of the seedy motel crime scene, located just out of town.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Randy",
+      "description": "\"A few folks saw you at Jimmy's room at the motel and you were also spotted with a revolver at a concert last month. Anything you'd like to share?\"",
+      "implicates": "Randy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "\"And that revolver, the same you flaunted at the concert last month... was that the one you used at the target range?\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Randy",
+      "description": "I heard he was killed with a revolver.\"",
+      "implicates": "Randy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Randy",
+      "description": "\"Ballistics confirmed the revolver used to kill Jimmy was identical to yours.\"",
+      "implicates": "Randy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Isla",
+      "description": "That’s when Winston noticed the book falling out of her gym bag. 'Forensics for Dummies', it read.",
+      "implicates": "Isla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Scene finding",
+      "description": "\"Interesting read there,\" Winston gestured towards the book.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    }
+  ],
+  "case_notes": [
+    "In the dimly lit corners of a rundown motel, Jimmy's life was abruptly silenced by the ominous echo of a revolver, leaving Detective Winston with two enigmatic suspects - Isla, with her elusive charm, and Randy, the taciturn stranger.",
+    "The murder of Jimmy had taken him by surprise; the wealthy hotelier owned multiple hotels worldwide and was known for his love of high-end luxury, a stark contrast to the modest locale where he met his untimely demise.",
+    "Winston was a beer and steak, sawdust and power-tools kind of man.",
+    "He wasn't familiar with this world of protein shakes, barbells, and sweaty gym enthusiasts."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the dimly lit corners of a rundown motel, Jimmy's life was abruptly silenced by the ominous echo of a revolver, leaving Detective Winston with two enigmatic suspects - Isla, with her elusive charm, and Randy, the taciturn stranger.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston flicked through the photos of the seedy motel crime scene, located just out of town.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "The murder of Jimmy had taken him by surprise; the wealthy hotelier owned multiple hotels worldwide and was known for his love of high-end luxury, a stark contrast to the modest locale where he met his untimely demise.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Not only was he seen at the motel the exact day Jimmy was killed, he was also seen entering Jimmy's room, a fact uncovered from an interrogation of motel guests as there were no CCTV cameras to corroborate their claims.",
+      "about": "Randy",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Their room keys weren’t distinctly marked either, allowing anyone to access any room if they possessed a similar key.",
+      "about": "Randy",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Randy, known in circles for his habitual participation in poker games, had gambled away his income putting him in a tough spot financially.",
+      "about": "Randy",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "The man was drowning in debt, unable to pay off his loans and this murder could potentially be tied to his monetary problems.",
+      "about": "Randy",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "Winston stepped into a local dive bar where Randy was performing.",
+      "about": "Randy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "His exceptional dexterity, as he played the guitar, was quite noticeable.",
+      "about": "Randy",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "A guitarist's finger agility and coordination would be beneficial to a shooter.",
+      "about": "Randy",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "\"A few folks saw you at Jimmy's room at the motel and you were also spotted with a revolver at a concert last month. Anything you'd like to share?\"",
+      "about": "Randy",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "Randy strummed his guitar a beat longer before halting, looking away before returning his gaze to Winston. \"Yeah, I knew Jimmy.\" He confirmed.",
+      "about": "Randy",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"We've crossed paths a few times.\"",
+      "about": "Randy",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"And that revolver, the same you flaunted at the concert last month... was that the one you used at the target range?\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "I heard he was killed with a revolver.\"",
+      "about": "Randy",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "\"Ballistics confirmed the revolver used to kill Jimmy was identical to yours.\"",
+      "about": "Randy",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "With that, Winston left Randy pondering at the bar, lost in his thoughts.",
+      "about": "Randy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Winston was a beer and steak, sawdust and power-tools kind of man.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "He wasn't familiar with this world of protein shakes, barbells, and sweaty gym enthusiasts.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Yet, here he was, investigating a case that led him to a gym, talking to a woman named Isla.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Isla. A lean woman with lightened hair that fell to her shoulders.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "She looked like the typical sort to blend into this gym environment, but there was something different about her.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Not in an obvious sort of way, more like an exception you'd find in an otherwise uniform crowd, hidden at first glance.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "She was talking to her friend nearby, her face wrought with concern and frustration.",
+      "about": "Isla",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "As Winston inched closer, he overheard her whispering, \"I can't bear it anymore, Jess...this blackmail from Jimmy....\"",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "He watched as Isla swallowed hard and nodded, adjusting the straps of a gym bag which seemed heavier than it should be.",
+      "about": "Isla",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "\"Been here long?\" Winston started, attempting a casual tone.",
+      "about": "Isla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "\"Most of my days may as well start and end here,\" Isla ironically chuckled, wiping the sweat from her brow.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "That’s when Winston noticed the book falling out of her gym bag. 'Forensics for Dummies', it read.",
+      "about": "Isla",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "I swear she keeps discussing trace evidence and bullet trajectories while doing her cardio.\"",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"Interesting read there,\" Winston gestured towards the book.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "Isla looked at him hesitantly before nodding, \"I'm trying to...get some control over my situation,\" she admitted, indirectly revealing her desperation to stop the blackmail.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "He decided to ask her about Jimmy, watching as her eyes showed a flash of fear, \"I heard you and Jimmy were quite close,\" he continued, keeping his tone casual, non-accusatory.",
+      "about": "Isla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "Isla appeared defensive, \"We've met up a few times.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "At the motel downtown,\" she added hurriedly as if she wanted to get it out there before Winston asked.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "\"The evening Jimmy died, by any chance were you at the motel?\" Winston asked her.",
+      "about": "Isla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "\"Anyone to vouch for you?\" he continued. She hesitated, \"No...",
+      "about": "Isla",
+      "kind": "alibi"
+    },
+    {
+      "id": 55,
+      "text": "No, I was alone,\" she confessed quietly.",
+      "about": "Isla",
+      "kind": "alibi"
+    },
+    {
+      "id": 56,
+      "text": "\"Motive is often a strong feeling,\" he said, almost to himself more than to her.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "\"Jimmy was blackmailing you, wasn't he? Threatened to expose some photos?\"",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 58,
+      "text": "His question seemed to visibly shake her, \"Yes...those photos...he threatened...,\" she trailed off, looking even more upset than when Winston first laid his eyes on her.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "\"Take care of yourself, Isla,\" he said before walking away.",
+      "about": "Isla",
+      "kind": "alibi"
+    },
+    {
+      "id": 63,
+      "text": "Now, the puzzle of Jimmy's death was waiting to be solved.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 64,
+      "text": "Even if gym visits were not Winston's preference, he was willing to solve the mystery.",
+      "about": "Isla",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

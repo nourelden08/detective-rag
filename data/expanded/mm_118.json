@@ -1,0 +1,412 @@
+{
+  "case_id": "mm_118",
+  "suspects_order": [
+    "Salvador",
+    "Wade"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Hugo",
+  "weapon": "unknown",
+  "crime_scene": "campground",
+  "police_report": "When the grisly sight of Hugo's lifeless body, axed to death at a campground, meets Detective Winston's eyes, he finds himself entangled in an unnerving hunt for the truth between two suspects - Salvador and Wade.",
+  "suspects": [
+    {
+      "name": "Salvador",
+      "role": "Salvador",
+      "public_statement": "Sure, I've got a few minutes.",
+      "alibi_claim": "Yes, indeed, I was at the usual spot, the local diner, having a coffee and reading the paper after my driving lesson with Winston. I always go there, whenever I can, and even to that campground over there, but I was definitely at the diner that night.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "This connection alone might not mean much, but it was a start.",
+        "After the driving lesson ended, Winston introduced himself.",
+        "\"Salvador?\"",
+        "I go regularly, whenever I can... even to that campground over there\".",
+        "Whenever Winston asked him about the night of the murder, Salvador always shrugged, a feeble excuse always at the ready, nothing concrete or credible.",
+        "He didn’t provide any strong alibi for where he was that night."
+      ],
+      "secrets": [
+        "His lead suspect, a man named Salvador, was Hugo's driving instructor.",
+        "Winston took a deep breath, called up the local police and made an appointment to subtly interview Salvador.",
+        "Winston found him at the driving school, hands deftly managing a hairpin turn while teaching a student.",
+        "The image was of a verdant campground, similar to the one where Hugo was killed. \"You like camping, Salvador?\"",
+        "Winston's next stop was Salvador's house; he observed from a safe distance as Salvador fiddled with something in his garage.",
+        "Later, when Salvador had retreated into his house, Winston took a closer look under the cover of darkness.",
+        "He could see an array of axes, various sizes and shapes, displayed proudly on a wall.",
+        "He saw newly chopped wood stacked neatly in the corner of his backyard, evidence of Salvador’s recent chopping endeavours.",
+        "The puzzling thing nagging at Winston's mind was Hugo's recent decision to stop supplying Salvador with drugs.",
+        "Something provoked him to cut off Salvador, who was heavily addicted and relied on those supplies.",
+        "Salvador owed Hugo a considerable sum, standing out amidst all the other jumbled pieces.",
+        "He admitted that he was in the vicinity, at that campground where he regularly camped, but no one witnessed him there.",
+        "It was clear that Salvador knew how to handle an axe, and there was one found at his place that matched the murder weapon."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          38,
+          39,
+          48,
+          66,
+          67
+        ],
+        "secrets": [
+          34,
+          36,
+          37,
+          46,
+          55,
+          56,
+          57,
+          58,
+          62,
+          63,
+          65,
+          68,
+          69
+        ]
+      }
+    },
+    {
+      "name": "Wade",
+      "role": "Wade",
+      "public_statement": "Detective, I was at my usual climbing spot, a few plots away from Hugo's place. We didn't know each other well, just saw each other occasionally. I was there climbing when the incident happened. My bracelet, the blue bead one, is something I wear on every climb—it's my lucky charm. I had no reason to harm Hugo, and I wasn't even aware of his bracelet until now. That's right, I was just getting ready for a climb when I heard about the incident.",
+      "alibi_claim": "I was at my climbing spot, a few plots away from Hugo's place, when the incident occurred. I was there preparing for a climb and had no interaction with Hugo that day.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Along with the axe, a curious detail drew his attention - a blue bead bracelet that Wade wore on every climb.",
+        "\"Detective, I confronted Wade about my bracelet, the one he keeps wearing,\" she said, noticeably upset.",
+        "\"He brushed me off, claiming that it became a necessary memento from an infamous climbing adventure with him.\"",
+        "Wade had worn the same bracelet during many of his climbs since their unfortunate expedition, even calling it his “lucky charm.”",
+        "So much so, that it garnered attention on social media.",
+        "\"My understanding is you venture here quite often for your climbing escapades,\" Winston inquired.",
+        "We were actually just a few plots apart. Didn’t know him well though.”"
+      ],
+      "secrets": [
+        "Detective Winston sat busily in his office, perusing online photos of mountain climbing adventures typical of suspect Wade.",
+        "Eyeing the images, it became immediately apparent among the ropes, carabiners, and pitons that Wade always had one particular piece of gear with him - an axe.",
+        "Scratchy phone recorded deductions hung in the air as a woman's voice filled the room, \"Hugo was said to have checked into the campground... the same day as Wade.\"",
+        "Pulling up to the nearby climbing spot, which was also a well-known campground, he found Wade wiping the sweat off his brow as he examined a climbing route, axe handle sticking out from his backpack.",
+        "The seasoned detective noted that they were at the plot adjacent to where Hugo had camped.",
+        "Winston crossed his arms, gaze lingering on the axe handle.",
+        "\"And these climbs you embark on... they always need an axe, I presume?\"",
+        "“Depends on the route, detective. Good to have it with me though,” Wade replied, clearly more interested in his climbing equipment than the conversation.",
+        "\"You were camping here the same day as Hugo, weren’t you?\"",
+        "“Yeah,” Wade replied, losing his grin, “I believe so.",
+        "His assistant’s bracelet glinted in the sunlight as Wade prepared for his climb."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          5,
+          6,
+          17,
+          18,
+          19,
+          27
+        ],
+        "secrets": [
+          1,
+          2,
+          7,
+          9,
+          10,
+          13,
+          21,
+          23,
+          25,
+          26,
+          29
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston observed the bracelet, recognizing it from the pictures.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Wade",
+      "description": "Winston pointed at the tool that held such relevance.",
+      "implicates": "Wade",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Salvador",
+      "description": "Winston knew convictions weren't made on this sort of circumstantial evidence, but there were threads that linked Salvador to the crime scene.",
+      "implicates": "Salvador",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 70
+    }
+  ],
+  "case_notes": [
+    "The crime scene, a picturesque campground, had been a haven for families just hours before.",
+    "\"Nice day out, isn't it?\" Canvasing the area, Winston's eyes landed on a small poster."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Detective Winston sat busily in his office, perusing online photos of mountain climbing adventures typical of suspect Wade.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 2,
+      "text": "Eyeing the images, it became immediately apparent among the ropes, carabiners, and pitons that Wade always had one particular piece of gear with him - an axe.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "Along with the axe, a curious detail drew his attention - a blue bead bracelet that Wade wore on every climb.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "\"Detective, I confronted Wade about my bracelet, the one he keeps wearing,\" she said, noticeably upset.",
+      "about": "Wade",
+      "kind": "alibi"
+    },
+    {
+      "id": 6,
+      "text": "\"He brushed me off, claiming that it became a necessary memento from an infamous climbing adventure with him.\"",
+      "about": "Wade",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "Scratchy phone recorded deductions hung in the air as a woman's voice filled the room, \"Hugo was said to have checked into the campground... the same day as Wade.\"",
+      "about": "Wade",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Pulling up to the nearby climbing spot, which was also a well-known campground, he found Wade wiping the sweat off his brow as he examined a climbing route, axe handle sticking out from his backpack.",
+      "about": "Wade",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "The seasoned detective noted that they were at the plot adjacent to where Hugo had camped.",
+      "about": "Wade",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Winston crossed his arms, gaze lingering on the axe handle.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "Winston observed the bracelet, recognizing it from the pictures.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "Wade had worn the same bracelet during many of his climbs since their unfortunate expedition, even calling it his “lucky charm.”",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "So much so, that it garnered attention on social media.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"My understanding is you venture here quite often for your climbing escapades,\" Winston inquired.",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "\"And these climbs you embark on... they always need an axe, I presume?\"",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "Winston pointed at the tool that held such relevance.",
+      "about": "Wade",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "“Depends on the route, detective. Good to have it with me though,” Wade replied, clearly more interested in his climbing equipment than the conversation.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "\"You were camping here the same day as Hugo, weren’t you?\"",
+      "about": "Wade",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "“Yeah,” Wade replied, losing his grin, “I believe so.",
+      "about": "Wade",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "We were actually just a few plots apart. Didn’t know him well though.”",
+      "about": "Wade",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "His assistant’s bracelet glinted in the sunlight as Wade prepared for his climb.",
+      "about": "Wade",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "The crime scene, a picturesque campground, had been a haven for families just hours before.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "His lead suspect, a man named Salvador, was Hugo's driving instructor.",
+      "about": "Salvador",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "This connection alone might not mean much, but it was a start.",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Winston took a deep breath, called up the local police and made an appointment to subtly interview Salvador.",
+      "about": "Salvador",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Winston found him at the driving school, hands deftly managing a hairpin turn while teaching a student.",
+      "about": "Salvador",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "After the driving lesson ended, Winston introduced himself.",
+      "about": "Salvador",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "\"Salvador?\"",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"Nice day out, isn't it?\" Canvasing the area, Winston's eyes landed on a small poster.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "The image was of a verdant campground, similar to the one where Hugo was killed. \"You like camping, Salvador?\"",
+      "about": "Salvador",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "I go regularly, whenever I can... even to that campground over there\".",
+      "about": "Salvador",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Winston's next stop was Salvador's house; he observed from a safe distance as Salvador fiddled with something in his garage.",
+      "about": "Salvador",
+      "kind": "means"
+    },
+    {
+      "id": 56,
+      "text": "Later, when Salvador had retreated into his house, Winston took a closer look under the cover of darkness.",
+      "about": "Salvador",
+      "kind": "means"
+    },
+    {
+      "id": 57,
+      "text": "He could see an array of axes, various sizes and shapes, displayed proudly on a wall.",
+      "about": "Salvador",
+      "kind": "means"
+    },
+    {
+      "id": 58,
+      "text": "He saw newly chopped wood stacked neatly in the corner of his backyard, evidence of Salvador’s recent chopping endeavours.",
+      "about": "Salvador",
+      "kind": "means"
+    },
+    {
+      "id": 62,
+      "text": "The puzzling thing nagging at Winston's mind was Hugo's recent decision to stop supplying Salvador with drugs.",
+      "about": "Salvador",
+      "kind": "motive"
+    },
+    {
+      "id": 63,
+      "text": "Something provoked him to cut off Salvador, who was heavily addicted and relied on those supplies.",
+      "about": "Salvador",
+      "kind": "motive"
+    },
+    {
+      "id": 65,
+      "text": "Salvador owed Hugo a considerable sum, standing out amidst all the other jumbled pieces.",
+      "about": "Salvador",
+      "kind": "motive"
+    },
+    {
+      "id": 66,
+      "text": "Whenever Winston asked him about the night of the murder, Salvador always shrugged, a feeble excuse always at the ready, nothing concrete or credible.",
+      "about": "Salvador",
+      "kind": "alibi"
+    },
+    {
+      "id": 67,
+      "text": "He didn’t provide any strong alibi for where he was that night.",
+      "about": "Salvador",
+      "kind": "alibi"
+    },
+    {
+      "id": 68,
+      "text": "He admitted that he was in the vicinity, at that campground where he regularly camped, but no one witnessed him there.",
+      "about": "Salvador",
+      "kind": "opportunity"
+    },
+    {
+      "id": 69,
+      "text": "It was clear that Salvador knew how to handle an axe, and there was one found at his place that matched the murder weapon.",
+      "about": "Salvador",
+      "kind": "means"
+    },
+    {
+      "id": 70,
+      "text": "Winston knew convictions weren't made on this sort of circumstantial evidence, but there were threads that linked Salvador to the crime scene.",
+      "about": "Salvador",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

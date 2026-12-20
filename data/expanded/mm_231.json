@@ -1,0 +1,397 @@
+{
+  "case_id": "mm_231",
+  "suspects_order": [
+    "Harvey",
+    "Sergio"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Rufus",
+  "weapon": "hunting knife",
+  "crime_scene": "local gym",
+  "police_report": "When fitness enthusiast Rufus was found dead from a hunting knife wound at his local gym, it's up to seasoned Detective Winston to interview top suspects Harvey and Sergio in a baffling murder mystery. Rufus was found dead at the local gym; the weapon was hunting knife.",
+  "suspects": [
+    {
+      "name": "Harvey",
+      "role": "Harvey",
+      "public_statement": "I was at the training center all day, focusing on my physical and combat regimen. I spoke with colleagues about space and astronomy, as usual. Nothing out of the ordinary.",
+      "alibi_claim": "I can confirm I was at the training center from 9 AM to 5 PM, working on my astronaut training. I had lunch with Mark and then spent the afternoon on simulations.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Robust and transparent discussions with those familiar with Harvey confirmed Winston's observations.",
+        "Harvey's colleagues reported that despite his extensive reading, he often diverted any conversation to the topic of death, a subject he had a seemingly keen interest in even in a casual setting.",
+        "Winston set the statements to the side and pulled out a notebook, turning to a page marked 'Harvey.'",
+        "At the training center, Winston was made aware of the physical and combat regimen undergone by astronauts such as Harvey.",
+        "Everyone expected Harvey to talk about the cosmos, space, and maybe the aliens he secretly hoped existed.",
+        "Unsettled by the interactions, Winston continued investigating and researched Harvey further.",
+        "Winston couldn't help but focus on the nervous demeanor Harvey displayed."
+      ],
+      "secrets": [
+        "Harvey, the astronaut in question, had been frequently spotted visiting these local bookstores.",
+        "According to various circles, Rufus had some undisclosed material that could potentially harm Harvey's career.",
+        "That was the real elephant in the room no one wanted to acknowledge.",
+        "Earlier that month, Harvey had confided in Winston, voicing his fears about Rufus's potential leverage.",
+        "\"I think Rufus is blackmailing me, Winston,\" Harvey had admitted, distressed by the situation.",
+        "Harvey was a trained astronaut, and Winston wanted to visit his training hall, where astronauts often used sharp objects as part of their tasks.",
+        "The center was a maze of rooms where, amongst the astronaut tools, laid a hunting knife - a personal possession of Harvey's that Winston was familiar with.",
+        "He saw the exact environment where Harvey honed his familiarity with these sharp objects during his extensive training.",
+        "Harvey fidgeted with his cup and looked around the room nervously at the mention of Rufus, confirming yet again how Rufus's potential blackmail had distressed him.",
+        "Instead, he consistently returned the conversation to his favorite topic of death, a topic he apparently enjoyed discussing even more than his job as an astronaut.",
+        "Even as a hardened astronaut, whatever Rufus held over Harvey was enough to visibly shake his otherwise calm demeanor. The late-night study sessions continued..."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          34,
+          35,
+          43,
+          47,
+          49,
+          51
+        ],
+        "secrets": [
+          32,
+          36,
+          37,
+          38,
+          39,
+          41,
+          42,
+          44,
+          46,
+          48,
+          52
+        ]
+      }
+    },
+    {
+      "name": "Sergio",
+      "role": "Sergio",
+      "public_statement": "Oh! We had a massage appointment on the day of...his passing, but I was running a bit late that day. I was trying to balance my work and studies, and it's not easy being a student and a masseur.",
+      "alibi_claim": "I was at the wellness center for the appointment, but I rushed through it and left early. I had to catch up on some medical studies that day.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston found it off that the man was more engrossed in the details of the human body than managing his massage schedule.",
+        "They discussed briefly about his recent activities in the center - appointments, fitness tips, and updates about the clients.",
+        "It turned out, Sergio had comprehensive knowledge when it came to the human body, as any masseur would.",
+        "What was interesting though, was his knowledge extended beyond just massages.",
+        "He had been a medical student once before switching his career path.",
+        "It made sense, given he was the regular masseur for Rufus.",
+        "Sergio then remembered. \"Oh! We had a massage appointment on the day of...his passing,\" he said, with a hint of sadness."
+      ],
+      "secrets": [
+        "Additionally, Rufus had confided in a friend he had noticed Sergio, the fitness center masseur, being unusually close to his wife.",
+        "This same friend also reported Rufus's shock at finding a love letter from Sergio in his wife's purse - all in a scorned husband's day.",
+        "Rufus's wife, a well-known socialite, could lose her reputation and wealthy status if the affair was made public - adding another layer of complexity to the case.",
+        "He made his way towards the fitness center to meet the suspect.",
+        "As he walked into the bustling fitness center, he was immediately directed towards Sergio, who was idly flicking through a book on anatomy.",
+        "In the middle of the conversation, Winston subtly asked about Rufus's regular fitness schedule which Sergio nonchalantly acknowledged he was aware of.",
+        "\"The massage rooms here... They are quite private, yes?.\" Winston asked, looking around.",
+        "\"Yes, indeed. Quite soundproof, too. Folks like their privacy while relaxing,\" Sergio answered, leading Winston to one of the rooms with a confident stride.",
+        "Winston learned about Sergio's passion for hunting and his extensive collection of hunting knives; sharp, ready for hunting.",
+        "To his surprise, Sergio even showed him a photo of his collection, describing each knife as if it was a piece of art.",
+        "Conversation moved to love, wherein Sergio confessed his feelings for Rufus's wife, stating he didn't want to lose her.",
+        "He even conceded that Rufus may have found out about their closeness when he found Sergio's love letter in his wife's purse - something that Rufus had picked up on."
+      ],
+      "refs": {
+        "knowledge": [
+          10,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "secrets": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          17,
+          21,
+          22,
+          24,
+          25,
+          26,
+          27
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "While Winston nursed a brandy, he looked over the sparse evidence.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Harvey",
+      "description": "Harvey's credit card statements tied the pieces of the puzzle more tightly.",
+      "implicates": "Harvey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    }
+  ],
+  "case_notes": [
+    "All he currently had on record was that Rufus was at the fitness center on the day of his murder.",
+    "Winston murmurs to himself, noticing that most of the charges were made to the same handful of bookstores."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "While Winston nursed a brandy, he looked over the sparse evidence.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "All he currently had on record was that Rufus was at the fitness center on the day of his murder.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Additionally, Rufus had confided in a friend he had noticed Sergio, the fitness center masseur, being unusually close to his wife.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "This same friend also reported Rufus's shock at finding a love letter from Sergio in his wife's purse - all in a scorned husband's day.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Rufus's wife, a well-known socialite, could lose her reputation and wealthy status if the affair was made public - adding another layer of complexity to the case.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "He made his way towards the fitness center to meet the suspect.",
+      "about": "Sergio",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "As he walked into the bustling fitness center, he was immediately directed towards Sergio, who was idly flicking through a book on anatomy.",
+      "about": "Sergio",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Winston found it off that the man was more engrossed in the details of the human body than managing his massage schedule.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "They discussed briefly about his recent activities in the center - appointments, fitness tips, and updates about the clients.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "It turned out, Sergio had comprehensive knowledge when it came to the human body, as any masseur would.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "What was interesting though, was his knowledge extended beyond just massages.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "He had been a medical student once before switching his career path.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "In the middle of the conversation, Winston subtly asked about Rufus's regular fitness schedule which Sergio nonchalantly acknowledged he was aware of.",
+      "about": "Sergio",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "It made sense, given he was the regular masseur for Rufus.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Sergio then remembered. \"Oh! We had a massage appointment on the day of...his passing,\" he said, with a hint of sadness.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "\"The massage rooms here... They are quite private, yes?.\" Winston asked, looking around.",
+      "about": "Sergio",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "\"Yes, indeed. Quite soundproof, too. Folks like their privacy while relaxing,\" Sergio answered, leading Winston to one of the rooms with a confident stride.",
+      "about": "Sergio",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Winston learned about Sergio's passion for hunting and his extensive collection of hunting knives; sharp, ready for hunting.",
+      "about": "Sergio",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "To his surprise, Sergio even showed him a photo of his collection, describing each knife as if it was a piece of art.",
+      "about": "Sergio",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "Conversation moved to love, wherein Sergio confessed his feelings for Rufus's wife, stating he didn't want to lose her.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "He even conceded that Rufus may have found out about their closeness when he found Sergio's love letter in his wife's purse - something that Rufus had picked up on.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Winston murmurs to himself, noticing that most of the charges were made to the same handful of bookstores.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Harvey, the astronaut in question, had been frequently spotted visiting these local bookstores.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "Robust and transparent discussions with those familiar with Harvey confirmed Winston's observations.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Harvey's colleagues reported that despite his extensive reading, he often diverted any conversation to the topic of death, a subject he had a seemingly keen interest in even in a casual setting.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Winston set the statements to the side and pulled out a notebook, turning to a page marked 'Harvey.'",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "According to various circles, Rufus had some undisclosed material that could potentially harm Harvey's career.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "That was the real elephant in the room no one wanted to acknowledge.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "Earlier that month, Harvey had confided in Winston, voicing his fears about Rufus's potential leverage.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "\"I think Rufus is blackmailing me, Winston,\" Harvey had admitted, distressed by the situation.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Harvey was a trained astronaut, and Winston wanted to visit his training hall, where astronauts often used sharp objects as part of their tasks.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "The center was a maze of rooms where, amongst the astronaut tools, laid a hunting knife - a personal possession of Harvey's that Winston was familiar with.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "At the training center, Winston was made aware of the physical and combat regimen undergone by astronauts such as Harvey.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "He saw the exact environment where Harvey honed his familiarity with these sharp objects during his extensive training.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "Harvey fidgeted with his cup and looked around the room nervously at the mention of Rufus, confirming yet again how Rufus's potential blackmail had distressed him.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Everyone expected Harvey to talk about the cosmos, space, and maybe the aliens he secretly hoped existed.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Instead, he consistently returned the conversation to his favorite topic of death, a topic he apparently enjoyed discussing even more than his job as an astronaut.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "Unsettled by the interactions, Winston continued investigating and researched Harvey further.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Harvey's credit card statements tied the pieces of the puzzle more tightly.",
+      "about": "Harvey",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "Winston couldn't help but focus on the nervous demeanor Harvey displayed.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Even as a hardened astronaut, whatever Rufus held over Harvey was enough to visibly shake his otherwise calm demeanor. The late-night study sessions continued...",
+      "about": "Harvey",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

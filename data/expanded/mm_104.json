@@ -1,0 +1,383 @@
+{
+  "case_id": "mm_104",
+  "suspects_order": [
+    "Justin",
+    "Frederick"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Marvin",
+  "weapon": "machete",
+  "crime_scene": "hockey rink",
+  "police_report": "In the chilling silence of a hockey rink, Marvin's life was brutally ended with a machete, leaving Detective Winston with two elusive suspects: Justin and Frederick. Marvin was found dead at the hockey rink; the weapon was machete.",
+  "suspects": [
+    {
+      "name": "Justin",
+      "role": "Justin",
+      "public_statement": "I've always been a bit of a recluse, but my piercing studio is just a sanctuary. Marvin and I were acquaintances, but we didn't have any deep connection. I was at the studio all day working, and I can confirm that I was there until closing time. I had no reason to harm anyone.",
+      "alibi_claim": "I was at the studio all day, working on my next big project. I can provide security camera footage and a few regulars who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Justin's piercing studio was like an alternate world.",
+        "Winston struck a direct chord, to which she only nodded, tears welling up in her eyes.",
+        "Marvin was no saint though. Rumors of his volatile behavior had circulated around town for quite some time."
+      ],
+      "secrets": [
+        "His attention fell onto a single name: Justin.",
+        "Leaning back in his chair, Winston found his thoughts weaving around Justin's profession—a piercer; an occupation requiring specific tools like needles and, in Justin's unique case, machetes.",
+        "He recalled his past dealings with Justin, particularly how he demonstrated a morose disposition after his proposal got rejected.",
+        "Winston recalled the desperation in Justin's eyes as he recounted his romantic proposal to Marvin's fiancé.",
+        "Unfortunately for him, the lady chose Marvin over him.",
+        "Justin, who had been frequenting Marvin's hockey games, was there again for the scheduled match.",
+        "When he arrived, he found Justin waiting amidst the empty seats.",
+        "Justin's face distorted with pain as he gave a nod in affirmation, silently communicating his reasons for being there the day of the murder.",
+        "Winston shifted on his feet and continued, \"You were here that day, weren’t you? To watch Marvin play?\"",
+        "Pulling out a photo of a distinct, ornate machete from his coat pocket, he asked: \"Recognize this?",
+        "Winston's next visit would be Justin's piercing parlor.",
+        "Display cases filled with shiny replicas of machetes were fixed on the walls; a reminder of his unique craft.",
+        "An odd weapon for a piercer, but it seems it had become Justin's tool of choice.",
+        "Upon inquiring the staff, he found that only Justin handled these machetes.",
+        "Furthermore, no other employee had access to them.",
+        "\"Justin approached you about not marrying Marvin, didn’t he?\"",
+        "Entering the rink at the time Marvin was scheduled to play, Justin's presence at the murder site, his connection with the weapon, his relations with the victim and Marvin's fiancé - all confirmed by CCTV and forensic evidence, he had gathered ample information."
+      ],
+      "refs": {
+        "knowledge": [
+          21,
+          28,
+          34
+        ],
+        "secrets": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          16,
+          20,
+          22,
+          23,
+          24,
+          25,
+          27,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Frederick",
+      "role": "Frederick",
+      "public_statement": "I was at the museum all night, studying ancient weapons and tombs. Marvin and I were just discussing my collection of ritual artifacts from various cultures, but that's all.",
+      "alibi_claim": "I was at the museum's research wing from 9 PM to 1 AM, and then I left to grab some dinner at the nearby café. I can provide security footage and receipts as proof.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He asked about them and Frederick proudly claimed them to be a part of his vast collection documenting rituals from many different cultures.",
+        "Frederick, seeming desperate to change the topic started talking about his travels, elaborating how he was tasked with visiting and studying the weapons and tombs of ancient cultures."
+      ],
+      "secrets": [
+        "The presence of Frederick's numerous antique machetes at the crime scene was too much of a coincidence to ignore.",
+        "The man had far too many in his collection for it to go unnoticed.",
+        "Frederick, in his role as the curator of the local weapons museum, had unrestricted access to a range of armaments.",
+        "And curiously, Marvin had been killed with a weapon from Frederick's extensive collection.",
+        "Upon reaching the house, Winston noticed Frederick fitting the key into the lock of the cemetery gate, signifying his unrestricted access to the nearby graveyard.",
+        "She was noticeably shaken up from hearing of Marvin's murder, considering that Marvin had recently publicly threatened her.",
+        "As he strolled back to his car, he noted the machete from Frederick's collection stationed in the museum, something he had been specifically overseeing."
+      ],
+      "refs": {
+        "knowledge": [
+          42,
+          47
+        ],
+        "secrets": [
+          36,
+          37,
+          38,
+          39,
+          40,
+          44,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Justin",
+      "description": "Winston took a moment before continuing, \"I have full CCTV footage of you entering the rink at the time of Marvin's scheduled game, and not leaving until an hour after the murder was supposedly committed.\"",
+      "implicates": "Justin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Justin",
+      "description": "CCTV also shows you carrying a bag into the rink of such size and shape, which could've carried this.",
+      "implicates": "Justin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Justin",
+      "description": "And forensics confirmed that this machete, with your piercing studio's distinct engravings, was the murder weapon.\"",
+      "implicates": "Justin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Justin",
+      "description": "The biting chill at the crime scene did nothing to alleviate the morbid spectacle in front of Winston.",
+      "implicates": "Justin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Justin",
+      "description": "Marvin's body, brutally murdered with a machete and left on the icy, hockey rink made for an astonishing scene.",
+      "implicates": "Justin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    }
+  ],
+  "case_notes": [
+    "Winston sifted through the reports on his desk: the hockey rink homicide, the outlandish murder weapon, the victim known as Marvin who was scheduled to play a hockey game that fateful day."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the chilling silence of a hockey rink, Marvin's life was brutally ended with a machete, leaving Detective Winston with two elusive suspects: Justin and Frederick.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 1,
+      "text": "Winston sifted through the reports on his desk: the hockey rink homicide, the outlandish murder weapon, the victim known as Marvin who was scheduled to play a hockey game that fateful day.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "His attention fell onto a single name: Justin.",
+      "about": "Justin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "Leaning back in his chair, Winston found his thoughts weaving around Justin's profession—a piercer; an occupation requiring specific tools like needles and, in Justin's unique case, machetes.",
+      "about": "Justin",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "He recalled his past dealings with Justin, particularly how he demonstrated a morose disposition after his proposal got rejected.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Winston recalled the desperation in Justin's eyes as he recounted his romantic proposal to Marvin's fiancé.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Unfortunately for him, the lady chose Marvin over him.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Justin, who had been frequenting Marvin's hockey games, was there again for the scheduled match.",
+      "about": "Justin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "When he arrived, he found Justin waiting amidst the empty seats.",
+      "about": "Justin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "\"You watched Marvin's hockey game frequently, yeah?\"",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "Justin's face distorted with pain as he gave a nod in affirmation, silently communicating his reasons for being there the day of the murder.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Winston shifted on his feet and continued, \"You were here that day, weren’t you? To watch Marvin play?\"",
+      "about": "Justin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "Winston took a moment before continuing, \"I have full CCTV footage of you entering the rink at the time of Marvin's scheduled game, and not leaving until an hour after the murder was supposedly committed.\"",
+      "about": "Justin",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "Pulling out a photo of a distinct, ornate machete from his coat pocket, he asked: \"Recognize this?",
+      "about": "Justin",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "CCTV also shows you carrying a bag into the rink of such size and shape, which could've carried this.",
+      "about": "Justin",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "And forensics confirmed that this machete, with your piercing studio's distinct engravings, was the murder weapon.\"",
+      "about": "Justin",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "Winston's next visit would be Justin's piercing parlor.",
+      "about": "Justin",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Justin's piercing studio was like an alternate world.",
+      "about": "Justin",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Display cases filled with shiny replicas of machetes were fixed on the walls; a reminder of his unique craft.",
+      "about": "Justin",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "An odd weapon for a piercer, but it seems it had become Justin's tool of choice.",
+      "about": "Justin",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Upon inquiring the staff, he found that only Justin handled these machetes.",
+      "about": "Justin",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "Furthermore, no other employee had access to them.",
+      "about": "Justin",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "\"Justin approached you about not marrying Marvin, didn’t he?\"",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Winston struck a direct chord, to which she only nodded, tears welling up in her eyes.",
+      "about": "Justin",
+      "kind": "alibi"
+    },
+    {
+      "id": 30,
+      "text": "Entering the rink at the time Marvin was scheduled to play, Justin's presence at the murder site, his connection with the weapon, his relations with the victim and Marvin's fiancé - all confirmed by CCTV and forensic evidence, he had gathered ample information.",
+      "about": "Justin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "The biting chill at the crime scene did nothing to alleviate the morbid spectacle in front of Winston.",
+      "about": "Justin",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "Marvin's body, brutally murdered with a machete and left on the icy, hockey rink made for an astonishing scene.",
+      "about": "Justin",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Marvin was no saint though. Rumors of his volatile behavior had circulated around town for quite some time.",
+      "about": "Justin",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "The presence of Frederick's numerous antique machetes at the crime scene was too much of a coincidence to ignore.",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "The man had far too many in his collection for it to go unnoticed.",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "Frederick, in his role as the curator of the local weapons museum, had unrestricted access to a range of armaments.",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "And curiously, Marvin had been killed with a weapon from Frederick's extensive collection.",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Upon reaching the house, Winston noticed Frederick fitting the key into the lock of the cemetery gate, signifying his unrestricted access to the nearby graveyard.",
+      "about": "Frederick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "He asked about them and Frederick proudly claimed them to be a part of his vast collection documenting rituals from many different cultures.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "She was noticeably shaken up from hearing of Marvin's murder, considering that Marvin had recently publicly threatened her.",
+      "about": "Frederick",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Frederick, seeming desperate to change the topic started talking about his travels, elaborating how he was tasked with visiting and studying the weapons and tombs of ancient cultures.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "As he strolled back to his car, he noted the machete from Frederick's collection stationed in the museum, something he had been specifically overseeing.",
+      "about": "Frederick",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

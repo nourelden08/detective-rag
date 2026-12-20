@@ -1,0 +1,392 @@
+{
+  "case_id": "mm_162",
+  "suspects_order": [
+    "Glenn",
+    "Tessa"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ricky",
+  "weapon": "bottle of bleach",
+  "crime_scene": "swamp",
+  "police_report": "In the chilling depths of the swamp, Ricky was found silenced forever by a bottle of bleach, leaving Detective Winston the daunting task of deciphering the lethal motives of the prime suspects, Glenn and Tessa. Ricky was found dead at the swamp; the weapon was bottle of bleach.",
+  "suspects": [
+    {
+      "name": "Glenn",
+      "role": "Glenn",
+      "public_statement": "I am completely innocent of any wrongdoing, Detective. I was birdwatching by the swamp this morning, just as I told Winston. I have always been fascinated by the natural world and its sounds, especially at dawn.",
+      "alibi_claim": "I was out birdwatching near the swamp this morning. I can provide witnesses from the local birdwatching club who can vouch for my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The thick morass of the swamp had been the final resting place for a man who, not more than a few hours ago, was alive and bound for a visit to his dentist, Glenn.",
+        "A swift answer came from an exhausted receptionist, barely managing to croak out that the clinic was nearing insolvency.",
+        "She lamented over her situation, without pay for days, and wondering if she'd be paid at all.",
+        "Winston studied the peculiar tall man standing before him, Glenn, a dentist by profession.",
+        "A professional known to have chosen forensic odontology as a specialty—a pocket of expertise not many in his field would aspire to occupy.",
+        "I find toxicology talks within dental science forums quite engaging.\"",
+        "Before leaving, Winston inquired about Glenn's morning activities, \"I hear you're an avid bird watcher, Glenn?\"",
+        "I have been birdwatching by, funny enough, the swamp, this very morning.\""
+      ],
+      "secrets": [
+        "Upon arrival to the clinic, the tools of Glenn's trade laid out on a steel tray caught his eye.",
+        "Among the collection of dental paraphernalia was a large bottle of bleach, no doubt used for sterilizing his instruments.",
+        "With a hint of sadness, Glenn responded, \"Yes, he only left here yesterday.",
+        "Ricky had you listed as the beneficiary on his life insurance policy.\"",
+        "\"And just last week you mentioned the high monetary benefits that such a policy could bring in, didn't you, Glenn?\""
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          6,
+          7,
+          12,
+          13,
+          16,
+          21,
+          23
+        ],
+        "secrets": [
+          10,
+          11,
+          19,
+          28,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Tessa",
+      "role": "Tessa",
+      "public_statement": "Yeah, dreams... dreams of dying. Dreams of new beginnings. Awfully real. I don't know why, but I felt compelled to share them, almost eagerly. Figured I needed some context to these vivid dreams, so I started visiting the prison library often. In the sections about spiritualism, death rituals, and reincarnation, I believe? Parts of the sections involving death and the afterlife?",
+      "alibi_claim": "I was at the prison library most of the day, researching spiritual topics. I can't prove it, but I was definitely there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As he prepared to interview a potentially connected party — Tessa, a chemistry teacher turned inmate, he ran over the facts in his mind.",
+        "Moreover, she worked on a farm near this very swamp.",
+        "Walking through the steel encased hallways of the prison, Winston arrived at Tessa's workspace.",
+        "Finding her face damp with sweat, the persistent clang of her efforts to clean reverberated in the small and dank concrete space.",
+        "She paused when he called her, \"Tessa,\" Winston began, his tone crisp and official. \"I'm detective Winston.",
+        "I understand you taught chemistry before your unfortunate incarceration.\"",
+        "\"Yeah, I did. Is my knowledge of chemistry a crime now too?\" Tessa paused,-looking at him expectantly.",
+        "\"Awfully close to the prison farm you've been working on.\"",
+        "Ignoring her defensive stance, Winston targeted a more interesting topic, \"Word has it you've been passionately sharing some rather unique dreams with your cell mates?\"",
+        "Tessa stared at Winston blankly, and then nodded. \"Yeah, dreams... dreams of dying. Dreams of new beginnings. Awfully real.",
+        "I don't know why, but I felt compelled to share them, almost eagerly.",
+        "Figured I needed some context to these vivid dreams, so I started visiting the prison library often.\"",
+        "\"In the sections about spiritualism, death rituals, and reincarnation, I believe?",
+        "Parts of the sections involving death and the afterlife?\" Winston queried.",
+        "\"Yeah, that's right. It soothes me, somehow,\" Tessa shrugged, resuming her duties."
+      ],
+      "secrets": [
+        "Her current occupation as a cleaner in the prison's system gave her access to various supplies, cleaning supplies in particular.",
+        "There were rumours of her unauthorized experiments involving bleach which had spiralled her into trouble once."
+      ],
+      "refs": {
+        "knowledge": [
+          36,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "secrets": [
+          37,
+          38
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The crime scene images were grim; a body dumped in a swamp, a fatal dose of bleach poisoning seemingly the cause.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Glenn",
+      "description": "\"Ricky was found dead in the very swamp, you were birdwatching today, killed by bleach,\" he stated matter-of-factly.",
+      "implicates": "Glenn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Glenn",
+      "description": "Winston held out the document from his satchel, showing Glenn the listed beneficent's name was indeed his.",
+      "implicates": "Glenn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Someone had found Ricky's body among the overgrown weeds and murky waters.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Tessa",
+      "description": "\"Investigating a crime scene, Ricky's body was found in a nearby swamp,\" Winston continued ignoring her comments.",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [
+    "Poor Ricky still wore the glazed-over look of surprise.",
+    "An unfortunate end he mused, standing within walking distance of the local prison nearby."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the chilling depths of the swamp, Ricky was found silenced forever by a bottle of bleach, leaving Detective Winston the daunting task of deciphering the lethal motives of the prime suspects, Glenn and Tessa.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "The crime scene images were grim; a body dumped in a swamp, a fatal dose of bleach poisoning seemingly the cause.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Poor Ricky still wore the glazed-over look of surprise.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The thick morass of the swamp had been the final resting place for a man who, not more than a few hours ago, was alive and bound for a visit to his dentist, Glenn.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "A swift answer came from an exhausted receptionist, barely managing to croak out that the clinic was nearing insolvency.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "She lamented over her situation, without pay for days, and wondering if she'd be paid at all.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Upon arrival to the clinic, the tools of Glenn's trade laid out on a steel tray caught his eye.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Among the collection of dental paraphernalia was a large bottle of bleach, no doubt used for sterilizing his instruments.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Winston studied the peculiar tall man standing before him, Glenn, a dentist by profession.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "A professional known to have chosen forensic odontology as a specialty—a pocket of expertise not many in his field would aspire to occupy.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "I find toxicology talks within dental science forums quite engaging.\"",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "With a hint of sadness, Glenn responded, \"Yes, he only left here yesterday.",
+      "about": "Glenn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "Before leaving, Winston inquired about Glenn's morning activities, \"I hear you're an avid bird watcher, Glenn?\"",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "I have been birdwatching by, funny enough, the swamp, this very morning.\"",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "\"Ricky was found dead in the very swamp, you were birdwatching today, killed by bleach,\" he stated matter-of-factly.",
+      "about": "Glenn",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Ricky had you listed as the beneficiary on his life insurance policy.\"",
+      "about": "Glenn",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Winston held out the document from his satchel, showing Glenn the listed beneficent's name was indeed his.",
+      "about": "Glenn",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "\"And just last week you mentioned the high monetary benefits that such a policy could bring in, didn't you, Glenn?\"",
+      "about": "Glenn",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Someone had found Ricky's body among the overgrown weeds and murky waters.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "An unfortunate end he mused, standing within walking distance of the local prison nearby.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "As he prepared to interview a potentially connected party — Tessa, a chemistry teacher turned inmate, he ran over the facts in his mind.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Her current occupation as a cleaner in the prison's system gave her access to various supplies, cleaning supplies in particular.",
+      "about": "Tessa",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "There were rumours of her unauthorized experiments involving bleach which had spiralled her into trouble once.",
+      "about": "Tessa",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Moreover, she worked on a farm near this very swamp.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Walking through the steel encased hallways of the prison, Winston arrived at Tessa's workspace.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Finding her face damp with sweat, the persistent clang of her efforts to clean reverberated in the small and dank concrete space.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "She paused when he called her, \"Tessa,\" Winston began, his tone crisp and official. \"I'm detective Winston.",
+      "about": "Tessa",
+      "kind": "alibi"
+    },
+    {
+      "id": 43,
+      "text": "I understand you taught chemistry before your unfortunate incarceration.\"",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"Yeah, I did. Is my knowledge of chemistry a crime now too?\" Tessa paused,-looking at him expectantly.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"Investigating a crime scene, Ricky's body was found in a nearby swamp,\" Winston continued ignoring her comments.",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "\"Awfully close to the prison farm you've been working on.\"",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Ignoring her defensive stance, Winston targeted a more interesting topic, \"Word has it you've been passionately sharing some rather unique dreams with your cell mates?\"",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Tessa stared at Winston blankly, and then nodded. \"Yeah, dreams... dreams of dying. Dreams of new beginnings. Awfully real.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "I don't know why, but I felt compelled to share them, almost eagerly.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Figured I needed some context to these vivid dreams, so I started visiting the prison library often.\"",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"In the sections about spiritualism, death rituals, and reincarnation, I believe?",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "Parts of the sections involving death and the afterlife?\" Winston queried.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "\"Yeah, that's right. It soothes me, somehow,\" Tessa shrugged, resuming her duties.",
+      "about": "Tessa",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

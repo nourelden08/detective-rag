@@ -1,0 +1,378 @@
+{
+  "case_id": "mm_022",
+  "suspects_order": [
+    "Oscar",
+    "Brianna"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Roderick",
+  "weapon": "pistol",
+  "crime_scene": "luxury restaurant",
+  "police_report": "In the shimmering opulence of a luxury restaurant, Roderick's life was abruptly ended by a pistol's merciless blow; now Detective Winston must untangle the web of Oscar and Brianna's testimonies. Roderick was found dead at the luxury restaurant; the weapon was pistol.",
+  "suspects": [
+    {
+      "name": "Oscar",
+      "role": "Oscar",
+      "public_statement": "I was at a private party at my residence when Roderick was found. Everyone was there, and I had proposed a toast to discuss our divorce. It was a moment of reflection for both of us.",
+      "alibi_claim": "The party started at 7 PM, and I left around 10 PM to drive home. My children can confirm I was there the entire time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "This was a man grappling with a world that was unraveling.",
+        "As he drove to Oscar's residence for an interview, Winston couldn't shake the image of the domestic dispute reports mentioned by Oscar's children.",
+        "They fell into a pattern with Oscar's recent purchase of a gun and his prescribed therapy for divorce-related depression.",
+        "The house was silent, a portrait of a family interrupted.",
+        "Winston couldn't help but glance at a family picture on the wall – Oscar and Roderick, faces beaming, their children huddled close.",
+        "\"We were there for a private party, I'd proposed a toast.",
+        "Had everyone's attention on me for a while... it was supposed to be a chance for Roderick and I to discuss our divorce...\""
+      ],
+      "secrets": [
+        "Winston thought back to the office reports he'd reviewed: Oscar recently losing his job and multiple reports of conflicts at the office.",
+        "Oscar nodded, not meeting Winston's eye. \"Sure has been.\"",
+        "\"Just felt the need to protect my family...I never wanted it to be used...\"",
+        "\"So you two were having marital problems.\"",
+        "\"Yup. We... I mean, I still loved him very much.",
+        "But he was going to leave me.",
+        "I just wanted to talk to him...That’s all.\"",
+        "Here was a man on the brink, a man pushed to the very edge."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          34,
+          35,
+          37,
+          38,
+          47,
+          48
+        ],
+        "secrets": [
+          32,
+          40,
+          43,
+          49,
+          50,
+          51,
+          52,
+          54
+        ]
+      }
+    },
+    {
+      "name": "Brianna",
+      "role": "Brianna",
+      "public_statement": "That's right, I was giving an update on student performance during the meeting.",
+      "alibi_claim": "I was at the school with my colleagues during the time of the incident, just discussing our students' progress.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Detective Winston sat down in the interview room with a sigh, glancing at the woman before him. Brianna, a teacher by profession.",
+        "Her face etched with confusion and a hint of defiance painted an intriguing story.",
+        "\"You work at the local school, is that correct?\"",
+        "\"And during a recent meeting, you were discussing matters about your class?\" Winston asked.",
+        "\"I was giving an update on student performance,\" Brianna responded, her voice strong and assertive.",
+        "Just then, a school official, the school's principal, entered the interview room unexpectedly.",
+        "A look of concern was etched on his face.",
+        "Brianna was present with companions, putting on a friendly face and a casual mask of normalcy. A perfect alibi.",
+        "He recalled a field policeman questioning Brianna about her job as a teacher.",
+        "A brave woman confident in her role, but her world had been recently rocked by disappointment."
+      ],
+      "secrets": [
+        "\"May I have a moment with my staff members, Detective?\" he asked, pleading with his eyes.",
+        "He knew from the principal that not only was Brianna not given the promotion she was considered for, but the decision had come from her colleague Roderick – he had outright refused to consider her for promotion.",
+        "Winston knew, Brianna was capable. She had won several shooting competitions but her recent activity showed a disturbing pattern.",
+        "His colleague had told him earlier that Brianna was seen practicing with a pistol at the shooting range.",
+        "And Brianna, a competitive woman herself, seemed to be harboring some hard feelings.",
+        "Brianna, his current person of interest, had recently purchased the same kind of pistol used in Roderick's murder.",
+        "The sight of Roderick, a successful entrepreneur, found at a luxury restaurant, oddly felt disheartening to Winston."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          2,
+          4,
+          6,
+          7,
+          8,
+          9,
+          18,
+          20,
+          21
+        ],
+        "secrets": [
+          10,
+          12,
+          14,
+          15,
+          23,
+          25,
+          30
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the shimmering opulence of a luxury restaurant, Roderick's life was abruptly ended by a pistol's merciless blow; now Detective Winston must untangle the web of Oscar and Brianna's testimonies.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Brianna",
+      "description": "A pistol that matched the murder weapon used.",
+      "implicates": "Brianna",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Brianna",
+      "description": "Detective Winston sighed as he ran his fingers through his hair looking over the crime scene photographs.",
+      "implicates": "Brianna",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Oscar",
+      "description": "From his collected evidence, a pistol registered to Oscar's name was used to shoot Roderick.",
+      "implicates": "Oscar",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the shimmering opulence of a luxury restaurant, Roderick's life was abruptly ended by a pistol's merciless blow; now Detective Winston must untangle the web of Oscar and Brianna's testimonies.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "Detective Winston sat down in the interview room with a sigh, glancing at the woman before him. Brianna, a teacher by profession.",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Her face etched with confusion and a hint of defiance painted an intriguing story.",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "\"You work at the local school, is that correct?\"",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"And during a recent meeting, you were discussing matters about your class?\" Winston asked.",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "\"I was giving an update on student performance,\" Brianna responded, her voice strong and assertive.",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Just then, a school official, the school's principal, entered the interview room unexpectedly.",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "A look of concern was etched on his face.",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"May I have a moment with my staff members, Detective?\" he asked, pleading with his eyes.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "He knew from the principal that not only was Brianna not given the promotion she was considered for, but the decision had come from her colleague Roderick – he had outright refused to consider her for promotion.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Winston knew, Brianna was capable. She had won several shooting competitions but her recent activity showed a disturbing pattern.",
+      "about": "Brianna",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "His colleague had told him earlier that Brianna was seen practicing with a pistol at the shooting range.",
+      "about": "Brianna",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "A pistol that matched the murder weapon used.",
+      "about": "Brianna",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Brianna was present with companions, putting on a friendly face and a casual mask of normalcy. A perfect alibi.",
+      "about": "Brianna",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "He recalled a field policeman questioning Brianna about her job as a teacher.",
+      "about": "Brianna",
+      "kind": "alibi"
+    },
+    {
+      "id": 21,
+      "text": "A brave woman confident in her role, but her world had been recently rocked by disappointment.",
+      "about": "Brianna",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "A rival teacher had been promoted instead of her.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "And Brianna, a competitive woman herself, seemed to be harboring some hard feelings.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Brianna, his current person of interest, had recently purchased the same kind of pistol used in Roderick's murder.",
+      "about": "Brianna",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "Detective Winston sighed as he ran his fingers through his hair looking over the crime scene photographs.",
+      "about": "Brianna",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "The sight of Roderick, a successful entrepreneur, found at a luxury restaurant, oddly felt disheartening to Winston.",
+      "about": "Brianna",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "From his collected evidence, a pistol registered to Oscar's name was used to shoot Roderick.",
+      "about": "Oscar",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Winston thought back to the office reports he'd reviewed: Oscar recently losing his job and multiple reports of conflicts at the office.",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "This was a man grappling with a world that was unraveling.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "As he drove to Oscar's residence for an interview, Winston couldn't shake the image of the domestic dispute reports mentioned by Oscar's children.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "They fell into a pattern with Oscar's recent purchase of a gun and his prescribed therapy for divorce-related depression.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "The house was silent, a portrait of a family interrupted.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Winston couldn't help but glance at a family picture on the wall – Oscar and Roderick, faces beaming, their children huddled close.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Oscar nodded, not meeting Winston's eye. \"Sure has been.\"",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "\"Just felt the need to protect my family...I never wanted it to be used...\"",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "\"We were there for a private party, I'd proposed a toast.",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Had everyone's attention on me for a while... it was supposed to be a chance for Roderick and I to discuss our divorce...\"",
+      "about": "Oscar",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "\"So you two were having marital problems.\"",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "\"Yup. We... I mean, I still loved him very much.",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "But he was going to leave me.",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "I just wanted to talk to him...That’s all.\"",
+      "about": "Oscar",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Here was a man on the brink, a man pushed to the very edge.",
+      "about": "Oscar",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

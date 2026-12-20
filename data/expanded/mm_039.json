@@ -1,0 +1,309 @@
+{
+  "case_id": "mm_039",
+  "suspects_order": [
+    "Fred",
+    "Imogen"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Giselle",
+  "weapon": "syringe",
+  "crime_scene": "pirouettes and pliés",
+  "police_report": "In the tranquil world of pirouettes and pliés, prima ballerina Giselle is found dead with a syringe at a dance studio and it’s up to the steely-eyed Detective Winston to interrogate two unlikely suspects - Fred and Imogen. Giselle was found dead at the pirouettes and pliés; the weapon was syringe.",
+  "suspects": [
+    {
+      "name": "Fred",
+      "role": "Fred",
+      "public_statement": "I overheard Giselle discussing her plans with the authorities, but that was just a conversation. I had no involvement in anything like that.",
+      "alibi_claim": "I was at the gym from 7 PM to 9 PM, working out and meeting with a client for a business consultation.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He recalled Fred having overheard a personal conversation between Giselle and himself when she had openly voiced her plans to bring her findings about his security lapses to the authorities.",
+        "Fred, tall with broad shoulders and a hard-set face, looked up, his pen momentarily idle.",
+        "Fred chuckled nervously and looked down at his notebook, his eyes lingering on his detailed crime records.",
+        "Intent on keeping a keen eye on each detail, detective Winston left Fred back to recounting the happenings in his notebook, knowing there were a lot more facts to align in this perplexing puzzle.",
+        "He turned his thoughts to Giselle, the victim.",
+        "From all accounts she was a wealthy ballerina, well-loved in the community, rarely seen without a crowd applauding her every move.",
+        "She had no children, but was known to be frugal, having long been building a nest egg for an ambitious future. He grimaced."
+      ],
+      "secrets": [
+        "It was a habit of Fred to discuss the crime, be it casually or at a formal setting like the staff meetings.",
+        "Winston remembered Giselle mentioning Fred's constant references to the crime whenever they had personal interactions.",
+        "Giselle's murder, occurring during a late-night practice at her dance studio when Fred was on his night shift, had flipped their world upside down, and now there was a whole list of strange occurrences.",
+        "Fred had been caught, multiple times, brooding over his notebook scribbling details about the various events.",
+        "Not just during his nightly shifts, but meticulously recording the date, time, and details of each recent crime that took place in and around the dance studio.",
+        "It was strange how quickly Fred had been informed about it, almost as if he had intentionally been listening in.",
+        "\"Yes, updates about Giselle's claim of finding evidence against your nighttime security practices and her plan of taking it to the authorities.",
+        "You knew about it, didn't you?\"",
+        "Nodding, he softly confessed, \"Yes, I overheard her talking about it. Couldn't help but worry, detective.\"",
+        "The future was one thing she no longer had."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          12,
+          17,
+          19,
+          21,
+          22,
+          23
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          15,
+          16,
+          18,
+          24
+        ]
+      }
+    },
+    {
+      "name": "Imogen",
+      "role": "Imogen",
+      "public_statement": "I've always been dedicated to my work, and I can confirm that I was at home with my family all evening. I have no idea what's going on, and I'm cooperating fully with the investigation.",
+      "alibi_claim": "I spent the entire evening at my daughter's school play and then returned home to find everything in order. My family can vouch for my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Among them, he used to find Imogen, a former nurse who likely felt comfortable amidst the syringes, gloves and pill bottles.",
+        "Imogen had worked there long enough to cultivate a reliable reputation, until her recent dismissal."
+      ],
+      "secrets": [
+        "After the hospital, detective Winston drove to Imogen's house.",
+        "Imogen was Giselle’s godmother, and they shared a close bond, so close that Giselle confided in her like no other.",
+        "Imogen was among the few who knew about Giselle’s financial prudence as she saved for the future.",
+        "Giselle treated Imogen like a member of her own family, even extending an implicit trust to her.",
+        "With the pleasantries out of the way, the detective carefully broached the subject of Imogen’s financial struggles.",
+        "He had discovered that Imogen had some rather sizable medical bills to pay.",
+        "These bills burdened her with a severe debt.",
+        "This was no small sum to be owing, especially after losing her job.",
+        "Imogen looked away, nodding and admitting,\"Yes, losing my job was a shock. I asked her for help.\""
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          28
+        ],
+        "secrets": [
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          38,
+          40
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Imogen",
+      "description": "She invited Imogen to her performances and elite parties frequently, detective Winston noted a stack of fancy invitations on Imogen's side table.",
+      "implicates": "Imogen",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    }
+  ],
+  "case_notes": [
+    "In the tranquil world of pirouettes and pliés, prima ballerina Giselle is found dead with a syringe at a dance studio and it’s up to the steely-eyed Detective Winston to interrogate two unlikely suspects - Fred and Imogen."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the tranquil world of pirouettes and pliés, prima ballerina Giselle is found dead with a syringe at a dance studio and it’s up to the steely-eyed Detective Winston to interrogate two unlikely suspects - Fred and Imogen.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "It was a habit of Fred to discuss the crime, be it casually or at a formal setting like the staff meetings.",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Winston remembered Giselle mentioning Fred's constant references to the crime whenever they had personal interactions.",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Giselle's murder, occurring during a late-night practice at her dance studio when Fred was on his night shift, had flipped their world upside down, and now there was a whole list of strange occurrences.",
+      "about": "Fred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Fred had been caught, multiple times, brooding over his notebook scribbling details about the various events.",
+      "about": "Fred",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Not just during his nightly shifts, but meticulously recording the date, time, and details of each recent crime that took place in and around the dance studio.",
+      "about": "Fred",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "He recalled Fred having overheard a personal conversation between Giselle and himself when she had openly voiced her plans to bring her findings about his security lapses to the authorities.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "It was strange how quickly Fred had been informed about it, almost as if he had intentionally been listening in.",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Fred, tall with broad shoulders and a hard-set face, looked up, his pen momentarily idle.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"Yes, updates about Giselle's claim of finding evidence against your nighttime security practices and her plan of taking it to the authorities.",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "You knew about it, didn't you?\"",
+      "about": "Fred",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Fred chuckled nervously and looked down at his notebook, his eyes lingering on his detailed crime records.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Nodding, he softly confessed, \"Yes, I overheard her talking about it. Couldn't help but worry, detective.\"",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Intent on keeping a keen eye on each detail, detective Winston left Fred back to recounting the happenings in his notebook, knowing there were a lot more facts to align in this perplexing puzzle.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "He turned his thoughts to Giselle, the victim.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "From all accounts she was a wealthy ballerina, well-loved in the community, rarely seen without a crowd applauding her every move.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "She had no children, but was known to be frugal, having long been building a nest egg for an ambitious future. He grimaced.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "The future was one thing she no longer had.",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Among them, he used to find Imogen, a former nurse who likely felt comfortable amidst the syringes, gloves and pill bottles.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Imogen had worked there long enough to cultivate a reliable reputation, until her recent dismissal.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "After the hospital, detective Winston drove to Imogen's house.",
+      "about": "Imogen",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Imogen was Giselle’s godmother, and they shared a close bond, so close that Giselle confided in her like no other.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Imogen was among the few who knew about Giselle’s financial prudence as she saved for the future.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Giselle treated Imogen like a member of her own family, even extending an implicit trust to her.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "She invited Imogen to her performances and elite parties frequently, detective Winston noted a stack of fancy invitations on Imogen's side table.",
+      "about": "Imogen",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "With the pleasantries out of the way, the detective carefully broached the subject of Imogen’s financial struggles.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "He had discovered that Imogen had some rather sizable medical bills to pay.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "These bills burdened her with a severe debt.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "This was no small sum to be owing, especially after losing her job.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "“You asked for financial help from Giselle, didn't you?” he asked, choosing his words carefully.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Imogen looked away, nodding and admitting,\"Yes, losing my job was a shock. I asked her for help.\"",
+      "about": "Imogen",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

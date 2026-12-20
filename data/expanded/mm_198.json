@@ -1,0 +1,476 @@
+{
+  "case_id": "mm_198",
+  "suspects_order": [
+    "Priscilla",
+    "Xenia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Charlotte",
+  "weapon": "barbed wire",
+  "crime_scene": "temple",
+  "police_report": "In the tranquil sphere of the temple, Charlotte's demise by barbed wire disrupts the serenity, drawing Detective Winston into a puzzling web woven by suspects Priscilla and Xenia. Charlotte was found dead at the temple; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Priscilla",
+      "role": "Priscilla",
+      "public_statement": "I was at the temple for my meditation class this morning. I always go there on Tuesdays. It's my routine.",
+      "alibi_claim": "I was meditating and praying at the temple when the incident occurred. I have no idea what happened.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The same temple where Charlotte was found, her life taken by barbed wire.",
+        "The trails, all too often, wound their way past the same temple where Charlotte met her end."
+      ],
+      "secrets": [
+        "Eyewitness accounts placed Priscilla at the temple on the day of the crime.",
+        "Winston's gaze drifted towards some photos of the hiking trails Priscilla was known to frequent.",
+        "Priscilla's involvement with certain gang activities was far from a well-kept secret.",
+        "Charlotte, on the other hand, was part of a rival gang, a fact anyone could see from the tags she left behind.",
+        "Winston mused, barbed wire was indeed common along these trails - so much so that Priscilla had even learned to utilize items like it in her own survival knowledge on these hiking expeditions.",
+        "He noted the pair of wire snips she carried.",
+        "Those would be potentially useful in dealing with the surplus of barbed wire on her usual trails.",
+        "Charlotte's time of death matched up too neatly with the time witnesses had spotted Priscilla at the temple that day."
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          39
+        ],
+        "secrets": [
+          36,
+          38,
+          41,
+          43,
+          45,
+          47,
+          48,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Xenia",
+      "role": "Xenia",
+      "public_statement": "Ms. Winston, I came here to discuss Charlotte's wedding. I was responsible for every detail, from setting up the decorations to overseeing the ceremony and ensuring everything went smoothly. I was there before, during, and after the wedding. Anything to help, you know?",
+      "alibi_claim": "I was at the temple for the entire duration of Charlotte's wedding preparations and the ceremony itself. Travelling is sometimes part of the job, but I was there the whole time, ensuring everything was perfect.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A woman known for her fastidiousness and deft hands in crafting seamless events.",
+        "\"Ms. Xenia, I presume?\" Winston asked, entering the wedding planner's office.",
+        "\"I wanted to talk about Charlotte's wedding... a ceremony that was slated to occur at the exact minute of her murder.",
+        "His colleagues had often mentioned seeing this suitcase during their routine meetings with Xenia.",
+        "\"Ever much of a traveler, Xenia?\" Winston asked casually.",
+        "\"Sometimes... it's part of the job.",
+        "Last minute trips for a desired decoration, or perhaps to get a gift. Weekend trips and all.\"",
+        "\"Yeah, like I said, travelling becomes part of the job sometimes,” countered Xenia, smoothly.",
+        "Throughout their conversation about wedding preparations, Xenia specified that she was responsible for every minute detail – setting up and breaking down the décor, liaising with the temple people, overseeing every aspect of the event.",
+        "She emphasized that her duties required her presence before, during, and after the ceremony.",
+        "\"Of course, anything to help,\" Xenia replied softly."
+      ],
+      "secrets": [
+        "Unique also, was the choice of Xenia as the wedding planner.",
+        "In a recent chat with Charlotte before her wedding, she mentioned a peculiar detail regarding a certain secret she was advised by Xenia to keep hidden - her past relationship with Xenia's current partner.",
+        "It was a secret she was planning to unveil at the altar, a revelation that would surely raise a few eyebrows, with Xenia no longer being the lone keeper of it.",
+        "Xenia responded, with a slight surprise in her eyes.",
+        "Noticed anything unusual around those days?” Winston queried.",
+        "The anger simmering in Xenia's eyes was volatile and intense, enough to make anyone uncomfortable.",
+        "Winston mentally jotted this down, noticing how neatly these timings coincided with those of Charlotte's unfortunate fate.",
+        "“Charlotte's passing is shocking, but remember, we rely on trust and reputation in our business. It's all we have.",
+        "Charlotte's confession could have marred that.\""
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          8,
+          11,
+          17,
+          18,
+          20,
+          21,
+          25,
+          26,
+          27,
+          30
+        ],
+        "secrets": [
+          4,
+          6,
+          7,
+          10,
+          12,
+          14,
+          28,
+          31,
+          32
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston unfolded the clipped newspaper announcement of Charlotte's upcoming wedding.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "As they conversed, Winston's attention drifted to an office closet, slightly ajar.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "A suitcase peeked from within, stuffed with neatly folded clothes, almost as though it was constantly ready for a trip.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Xenia",
+      "description": "\"No reason,\" Winston shrugged. \"It’s just that colleagues have mentioned spotting you with your luggage at the airport, and at the train station buying tickets – during work hours.\"",
+      "implicates": "Xenia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Priscilla",
+      "description": "Crime scene photos mixed with witness statements and information on both the victim, Charlotte, and the potential suspect, Priscilla.",
+      "implicates": "Priscilla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "Pushing the papers around, Winston found a report from the local police.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Priscilla",
+      "description": "The faded gang tattoos on Priscilla's skin were testament to her affiliation.",
+      "implicates": "Priscilla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Priscilla",
+      "description": "Photos from the trails Priscilla often hiked showed a significant amount of barbed wire fencing.",
+      "implicates": "Priscilla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Priscilla",
+      "description": "A picture of Priscilla hiking caught Winston's attention.",
+      "implicates": "Priscilla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Priscilla",
+      "description": "He also noted the rough timeline on the police report.",
+      "implicates": "Priscilla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E11",
+      "title": "Finding about Priscilla",
+      "description": "He was determined to learn the truth, one piece of evidence at a time.",
+      "implicates": "Priscilla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    }
+  ],
+  "case_notes": [
+    "In the tranquil sphere of the temple, Charlotte's demise by barbed wire disrupts the serenity, drawing Detective Winston into a puzzling web woven by suspects Priscilla and Xenia.",
+    "The setting was a temple, a peculiar choice within their community."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the tranquil sphere of the temple, Charlotte's demise by barbed wire disrupts the serenity, drawing Detective Winston into a puzzling web woven by suspects Priscilla and Xenia.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston unfolded the clipped newspaper announcement of Charlotte's upcoming wedding.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "The setting was a temple, a peculiar choice within their community.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Unique also, was the choice of Xenia as the wedding planner.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "A woman known for her fastidiousness and deft hands in crafting seamless events.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "In a recent chat with Charlotte before her wedding, she mentioned a peculiar detail regarding a certain secret she was advised by Xenia to keep hidden - her past relationship with Xenia's current partner.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "It was a secret she was planning to unveil at the altar, a revelation that would surely raise a few eyebrows, with Xenia no longer being the lone keeper of it.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "\"Ms. Xenia, I presume?\" Winston asked, entering the wedding planner's office.",
+      "about": "Xenia",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "Xenia responded, with a slight surprise in her eyes.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "\"I wanted to talk about Charlotte's wedding... a ceremony that was slated to occur at the exact minute of her murder.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Noticed anything unusual around those days?” Winston queried.",
+      "about": "Xenia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "The anger simmering in Xenia's eyes was volatile and intense, enough to make anyone uncomfortable.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "As they conversed, Winston's attention drifted to an office closet, slightly ajar.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "A suitcase peeked from within, stuffed with neatly folded clothes, almost as though it was constantly ready for a trip.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "His colleagues had often mentioned seeing this suitcase during their routine meetings with Xenia.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"Ever much of a traveler, Xenia?\" Winston asked casually.",
+      "about": "Xenia",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "\"Sometimes... it's part of the job.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Last minute trips for a desired decoration, or perhaps to get a gift. Weekend trips and all.\"",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "\"No reason,\" Winston shrugged. \"It’s just that colleagues have mentioned spotting you with your luggage at the airport, and at the train station buying tickets – during work hours.\"",
+      "about": "Xenia",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "\"Yeah, like I said, travelling becomes part of the job sometimes,” countered Xenia, smoothly.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Throughout their conversation about wedding preparations, Xenia specified that she was responsible for every minute detail – setting up and breaking down the décor, liaising with the temple people, overseeing every aspect of the event.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "She emphasized that her duties required her presence before, during, and after the ceremony.",
+      "about": "Xenia",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Winston mentally jotted this down, noticing how neatly these timings coincided with those of Charlotte's unfortunate fate.",
+      "about": "Xenia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "\"Of course, anything to help,\" Xenia replied softly.",
+      "about": "Xenia",
+      "kind": "alibi"
+    },
+    {
+      "id": 31,
+      "text": "“Charlotte's passing is shocking, but remember, we rely on trust and reputation in our business. It's all we have.",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Charlotte's confession could have marred that.\"",
+      "about": "Xenia",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Crime scene photos mixed with witness statements and information on both the victim, Charlotte, and the potential suspect, Priscilla.",
+      "about": "Priscilla",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Eyewitness accounts placed Priscilla at the temple on the day of the crime.",
+      "about": "Priscilla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "The same temple where Charlotte was found, her life taken by barbed wire.",
+      "about": "Priscilla",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Winston's gaze drifted towards some photos of the hiking trails Priscilla was known to frequent.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "The trails, all too often, wound their way past the same temple where Charlotte met her end.",
+      "about": "Priscilla",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Pushing the papers around, Winston found a report from the local police.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "Priscilla's involvement with certain gang activities was far from a well-kept secret.",
+      "about": "Priscilla",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "The faded gang tattoos on Priscilla's skin were testament to her affiliation.",
+      "about": "Priscilla",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Charlotte, on the other hand, was part of a rival gang, a fact anyone could see from the tags she left behind.",
+      "about": "Priscilla",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "Photos from the trails Priscilla often hiked showed a significant amount of barbed wire fencing.",
+      "about": "Priscilla",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "Winston mused, barbed wire was indeed common along these trails - so much so that Priscilla had even learned to utilize items like it in her own survival knowledge on these hiking expeditions.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "A picture of Priscilla hiking caught Winston's attention.",
+      "about": "Priscilla",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "He noted the pair of wire snips she carried.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Those would be potentially useful in dealing with the surplus of barbed wire on her usual trails.",
+      "about": "Priscilla",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "He also noted the rough timeline on the police report.",
+      "about": "Priscilla",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "Charlotte's time of death matched up too neatly with the time witnesses had spotted Priscilla at the temple that day.",
+      "about": "Priscilla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 53,
+      "text": "He was determined to learn the truth, one piece of evidence at a time.",
+      "about": "Priscilla",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

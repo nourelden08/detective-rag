@@ -1,0 +1,409 @@
+{
+  "case_id": "mm_236",
+  "suspects_order": [
+    "Penelope",
+    "Francis"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Kaylee",
+  "weapon": "pickaxe",
+  "crime_scene": "abandoned factory",
+  "police_report": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis. Kaylee was found dead at the abandoned factory; the weapon was pickaxe.",
+  "suspects": [
+    {
+      "name": "Penelope",
+      "role": "Penelope",
+      "public_statement": "I can't believe this is happening. I was at the factory meeting with Winston all afternoon. We discussed Kaylee's care and her upcoming school event. I left around 3 PM to head home and spend time with the children at the potter's bowl.",
+      "alibi_claim": "Winston can confirm I was at the factory meeting until 3 PM, and I was seen leaving by several parents who were also there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston furrowed his brows, a nanny meeting her ward at such an odd place and knowing Kaylee, she wouldn't miss any other events or commitments.",
+        "The factory was walking distance from Penelope's potter's bowled house, a home that served as the hub of the community's children.",
+        "It was clear that she valued it more than anything, even more than upholding the law."
+      ],
+      "secrets": [
+        "She had discovered a wicked secret about her nanny, Penelope— a criminal past under the guise of a loving caregiver.",
+        "Not only that, she was resolved in her decision to expose this to her parents and reveal Penelope's true identity.",
+        "The entry mentioned a clandestine meeting with Penelope, at an eerie, desolate place: an abandoned factory.",
+        "He had cross-checked Kaylee's schedule for that day, and there were no appointments or events that could contradict her plan to meet Penelope.",
+        "The diary held more surprises. Kaylee, innocent as she was, declared her intention of revealing Penelope's criminal past to her parents. No doubt Penelope knew.",
+        "The thought of this exposure could overturn her life, costing her job and the respect she held in the community.",
+        "A price too high to pay even for a remorseless criminal.",
+        "Additionally, Penelope was spotted leaving her house around the time of the meeting, walking with a sense of grim purpose.",
+        "In her hand was an age-old pickaxe, which she wielded with an unsettling casualness.",
+        "Penelope could suffer tremendous humiliation and the loss of everything dear to her if her past was revealed to Kaylee's parents.",
+        "But the fact that she valued her job and social standing so severely made her the prime suspect."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          14,
+          23
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11,
+          15,
+          16,
+          21,
+          22
+        ]
+      }
+    },
+    {
+      "name": "Francis",
+      "role": "Francis",
+      "public_statement": "Yes, I worked at the Old Mill factory for years before it closed down. And yes, my daughter stays with me on weekends because she needs me.",
+      "alibi_claim": "On August 5th, I checked in as 'Bill Norman' and on August 12th, I was 'Daniel Smith'. I was just using different names for a personal project I was working on.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Francis had occasionally talked about his days at the factory to his friends.",
+        "Friends had mentioned about Francis reminiscing about his time at Old Mill factory. \"Francis, Bill, Daniel, Frank, Freddy...\"",
+        "He seemed genuinely ready to help in the investigation.",
+        "\"You used to work in the factory?\" he asked, already knowing the answer.",
+        "Francis nodded, \"Yes, worked there for years, before they shut it down.”",
+        "\"And your daughter, she’s been seen with you frequently, stays with you during weekends?”",
+        "Francis shifted uncomfortably. \"Yes, that's...that's correct. She...well, she needs me.\"",
+        "Winston remembered the therapist’s note about Francis's daughter attending regular therapy sessions. It was something to consider.",
+        "Earlier, as he had sifted through the hotel registries, Winston had found Francis's name on two dates.",
+        "On August 5th, Francis had signed as \"Bill Norman\".",
+        "A week later, on August 12th, a \"Daniel Smith\" had checked in. Both operational names of Francis."
+      ],
+      "secrets": [
+        "Deciding to question Francis personally, Winston drove down to the local school where he found Francis engaged in a parent-teacher conference.",
+        "Francis stood up on Winston's arrival, turned to the teacher next to him, Mary, and introduced himself as Freddy.",
+        "Francis had introduced himself to her as Frank.",
+        "They moved to another question. \"Kaylee, was there an issue between your daughter and her?\"",
+        "Francis looked taken aback. \"What? No, not at all. They had... misunderstandings. Normal stuff.”",
+        "During his drive back to the station on the afternoon of August 12, the same unfortunate day Hampton found Kaylee's body in the factory, Winston replayed the meeting in his mind."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          35,
+          40,
+          41,
+          42,
+          43,
+          44,
+          51,
+          52,
+          53
+        ],
+        "secrets": [
+          33,
+          34,
+          37,
+          45,
+          46,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "The diary belonged to Kaylee, the victim, her handwriting tightened with anger in her most recent entry.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Penelope",
+      "description": "Kaylee wrote, \"I must tell mom and dad about Penelope's past. They must know.\"",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "The murder weapon was old and weathered, a mining pickaxe.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Penelope",
+      "description": "The connection was too strong to dismiss- the same pickaxe Penelope was seen carrying before the murder, matched the brutal weapon used in the murder.",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Francis",
+      "description": "Winston remembered a witness account of Kaylee yelling and acting aggressively towards the daughter. \"Are you often in town?\"",
+      "implicates": "Francis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Francis",
+      "description": "Winston parked his car and quietly noted down the date, the same one as the second hotel registry listing Francis - as Daniel Smith - and realized he was seen in town that very day.",
+      "implicates": "Francis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "The diary belonged to Kaylee, the victim, her handwriting tightened with anger in her most recent entry.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "She had discovered a wicked secret about her nanny, Penelope— a criminal past under the guise of a loving caregiver.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Not only that, she was resolved in her decision to expose this to her parents and reveal Penelope's true identity.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "The entry mentioned a clandestine meeting with Penelope, at an eerie, desolate place: an abandoned factory.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Kaylee wrote, \"I must tell mom and dad about Penelope's past. They must know.\"",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Winston furrowed his brows, a nanny meeting her ward at such an odd place and knowing Kaylee, she wouldn't miss any other events or commitments.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "He had cross-checked Kaylee's schedule for that day, and there were no appointments or events that could contradict her plan to meet Penelope.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "The diary held more surprises. Kaylee, innocent as she was, declared her intention of revealing Penelope's criminal past to her parents. No doubt Penelope knew.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "The thought of this exposure could overturn her life, costing her job and the respect she held in the community.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "A price too high to pay even for a remorseless criminal.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "The factory was walking distance from Penelope's potter's bowled house, a home that served as the hub of the community's children.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Additionally, Penelope was spotted leaving her house around the time of the meeting, walking with a sense of grim purpose.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "In her hand was an age-old pickaxe, which she wielded with an unsettling casualness.",
+      "about": "Penelope",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "The murder weapon was old and weathered, a mining pickaxe.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "The connection was too strong to dismiss- the same pickaxe Penelope was seen carrying before the murder, matched the brutal weapon used in the murder.",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 21,
+      "text": "Penelope could suffer tremendous humiliation and the loss of everything dear to her if her past was revealed to Kaylee's parents.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "But the fact that she valued her job and social standing so severely made her the prime suspect.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "It was clear that she valued it more than anything, even more than upholding the law.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Francis had occasionally talked about his days at the factory to his friends.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Friends had mentioned about Francis reminiscing about his time at Old Mill factory. \"Francis, Bill, Daniel, Frank, Freddy...\"",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Deciding to question Francis personally, Winston drove down to the local school where he found Francis engaged in a parent-teacher conference.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "Francis stood up on Winston's arrival, turned to the teacher next to him, Mary, and introduced himself as Freddy.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "He seemed genuinely ready to help in the investigation.",
+      "about": "Francis",
+      "kind": "alibi"
+    },
+    {
+      "id": 37,
+      "text": "Francis had introduced himself to her as Frank.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "\"You used to work in the factory?\" he asked, already knowing the answer.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Francis nodded, \"Yes, worked there for years, before they shut it down.”",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"And your daughter, she’s been seen with you frequently, stays with you during weekends?”",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Francis shifted uncomfortably. \"Yes, that's...that's correct. She...well, she needs me.\"",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Winston remembered the therapist’s note about Francis's daughter attending regular therapy sessions. It was something to consider.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "They moved to another question. \"Kaylee, was there an issue between your daughter and her?\"",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Francis looked taken aback. \"What? No, not at all. They had... misunderstandings. Normal stuff.”",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Winston remembered a witness account of Kaylee yelling and acting aggressively towards the daughter. \"Are you often in town?\"",
+      "about": "Francis",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "Earlier, as he had sifted through the hotel registries, Winston had found Francis's name on two dates.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "On August 5th, Francis had signed as \"Bill Norman\".",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "A week later, on August 12th, a \"Daniel Smith\" had checked in. Both operational names of Francis.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "During his drive back to the station on the afternoon of August 12, the same unfortunate day Hampton found Kaylee's body in the factory, Winston replayed the meeting in his mind.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 56,
+      "text": "Winston parked his car and quietly noted down the date, the same one as the second hotel registry listing Francis - as Daniel Smith - and realized he was seen in town that very day.",
+      "about": "Francis",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

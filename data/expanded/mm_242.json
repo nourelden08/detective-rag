@@ -1,0 +1,386 @@
+{
+  "case_id": "mm_242",
+  "suspects_order": [
+    "Letti",
+    "Deborah"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Charlotte",
+  "weapon": "stun gun",
+  "crime_scene": "kitchen",
+  "police_report": "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah. Charlotte was found dead at the kitchen; the weapon was stun gun.",
+  "suspects": [
+    {
+      "name": "Letti",
+      "role": "Letti",
+      "public_statement": "Good evening, Detective. I had to confess, but I can't believe this is happening. I was in the living room watching TV with my friend when Charlotte called me to the kitchen. I didn't stay long; I just wanted to check on her. I left right after our conversation and went straight home.",
+      "alibi_claim": "I was in the living room watching TV with my friend, and I left the house shortly after Charlotte called me to the kitchen. I can confirm I was at home when the incident occurred.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Detective Winston?\" she sounded concerned, \"It was only Charlotte and Letti in the kitchen that night.\"",
+        "In her early days, she was an energetic groupie.",
+        "The conversation between Charlotte and Letti, as hinted at by Charlotte's friend, had turned into a confession session.",
+        "Letti had given an account of a past crime, a delicate secret that now laid bare between both of them.",
+        "Charlotte's friend also mentioned that Charlotte had expressed her worries about a nosy reporter persistently asking about Letti's secret and the potential damage it could do to her career if it became public.",
+        "Charlotte's kitchen was secluded from the rest of the house.",
+        "A personal sin bin where the victim met her tragic end. Winston could only nod."
+      ],
+      "secrets": [
+        "A woman resembling Letti was seen talking to the storekeeper, a transaction taking place that was later confirmed by the storekeeper to be the purchase of a stun gun.",
+        "A picture of Letti entering Charlotte's house emerged from a Putney slasher camera that was fortuitously pointing towards Charlotte's house. The day?",
+        "His first stop was going to be a chat with Letti.",
+        "He knew from her record that Letti had been taking self-defense classes where they taught her how to use stun guns and other weapons.",
+        "However, in the same lobby surveillance, Winston saw her effectively use a stun gun that she had likely learned from her self-defense classes when confronted by an over-zealous fan.",
+        "Winston's eyes bore into Letti's, which blinked before answering.",
+        "\"She invited me over for dinner,\" Letti's voice was unwavered, \"Call it a friendly chat.\"",
+        "The direction of Winston's investigation was turning towards Letti.",
+        "The focus of reporters - the constant probing about her relationship with Charlotte, the incessant questions about any potential controversies - further added a dimension of urgency to her.",
+        "“The news wasn’t pleasant, and I had to seek advice.”"
+      ],
+      "refs": {
+        "knowledge": [
+          39,
+          48,
+          54,
+          55,
+          56,
+          61,
+          62
+        ],
+        "secrets": [
+          36,
+          42,
+          45,
+          46,
+          49,
+          52,
+          53,
+          57,
+          58,
+          60
+        ]
+      }
+    },
+    {
+      "name": "Deborah",
+      "role": "Deborah",
+      "public_statement": "Winston greeted me as he approached. Charlotte invited me over. She had a job opportunity she wanted to discuss.",
+      "alibi_claim": "I was at Charlotte's house discussing a job opportunity. I was there alone, just talking on my phone.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He needed to talk to the last person to see Charlotte alive - Deborah, the driver that Charlotte had recently hired and brought over explicitly for a job discussion.",
+        "It was well-known that Deborah always had her phone with her, even while chatting with friends - a frequent sight in any social occasion.",
+        "Deborah, still fixed on her phone, shifted uncomfortably. \"Charlotte invited me over.",
+        "She had a job opportunity she wanted to discuss.”",
+        "Winston decided to dive a little deeper into her relationship with Charlotte.",
+        "Immediately, she averted her gaze and fiercely focused on her phone, a clear sign Deborah was uncomfortable with the subject.",
+        "“Makes sense,\" Winston sighed. \"Would you mind telling me how you got in the house?"
+      ],
+      "secrets": [
+        "Stories about how she continually undermined Deborah's skills and how she spread harmful rumors about Deborah echoed in his mind.",
+        "He was aware of Charlotte’s public disdain for Deborah, paying no heed to the curious and concerned stares of onlookers.",
+        "\"We had some disagreements about my preparedness for the job,\" she added, \"I questioned her assessment, but she was adamant, refusing to accept my objections.\"",
+        "\"She never missed a chance to spend me down, even in public places,\" Deborah vented, her eyes briefly meeting Winston's before dropping to the ground - a habit she exhibited when prodded about her private life.",
+        "\"Instead, allow me to share that her mistreatment didn't stop at belittlement.",
+        "She also spread damaging rumors about me.\"",
+        "The front door was found locked from the outside after.”",
+        "Without a word, Deborah produced the keys to Charlotte’s house, jingling them in her hand.",
+        "“And you arrived just prior to the unfortunate incident?”",
+        "\"Yes,\" she swallowed hard, her downcast eyes not leaving the ground, \"I was...",
+        "I guess... the last to see her alive.\""
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          10,
+          15,
+          16,
+          21,
+          22,
+          25
+        ],
+        "secrets": [
+          7,
+          8,
+          18,
+          20,
+          23,
+          24,
+          26,
+          27,
+          29,
+          30,
+          31
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "On his screen was paused security footage from a well-known Pawn Shop around town.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Letti",
+      "description": "Picking up his ringing phone, he heard a shaken voice. Jane, Charlotte's housekeeper.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    }
+  ],
+  "case_notes": [
+    "Through office gossip, Winston had heard about Charlotte’s demeaning behavior."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "A grim thought etched itself into his mind as he thought about the unlocked front door, later found locked from the outside, and the lifeless body of Charlotte inside.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "He needed to talk to the last person to see Charlotte alive - Deborah, the driver that Charlotte had recently hired and brought over explicitly for a job discussion.",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 6,
+      "text": "Through office gossip, Winston had heard about Charlotte’s demeaning behavior.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Stories about how she continually undermined Deborah's skills and how she spread harmful rumors about Deborah echoed in his mind.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "He was aware of Charlotte’s public disdain for Deborah, paying no heed to the curious and concerned stares of onlookers.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "It was well-known that Deborah always had her phone with her, even while chatting with friends - a frequent sight in any social occasion.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Deborah, still fixed on her phone, shifted uncomfortably. \"Charlotte invited me over.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "She had a job opportunity she wanted to discuss.”",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"We had some disagreements about my preparedness for the job,\" she added, \"I questioned her assessment, but she was adamant, refusing to accept my objections.\"",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"She never missed a chance to spend me down, even in public places,\" Deborah vented, her eyes briefly meeting Winston's before dropping to the ground - a habit she exhibited when prodded about her private life.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Winston decided to dive a little deeper into her relationship with Charlotte.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Immediately, she averted her gaze and fiercely focused on her phone, a clear sign Deborah was uncomfortable with the subject.",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 23,
+      "text": "\"Instead, allow me to share that her mistreatment didn't stop at belittlement.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "She also spread damaging rumors about me.\"",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "“Makes sense,\" Winston sighed. \"Would you mind telling me how you got in the house?",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 26,
+      "text": "The front door was found locked from the outside after.”",
+      "about": "Deborah",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "Without a word, Deborah produced the keys to Charlotte’s house, jingling them in her hand.",
+      "about": "Deborah",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "“And you arrived just prior to the unfortunate incident?”",
+      "about": "Deborah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "\"Yes,\" she swallowed hard, her downcast eyes not leaving the ground, \"I was...",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "I guess... the last to see her alive.\"",
+      "about": "Deborah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "On his screen was paused security footage from a well-known Pawn Shop around town.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "A woman resembling Letti was seen talking to the storekeeper, a transaction taking place that was later confirmed by the storekeeper to be the purchase of a stun gun.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "Picking up his ringing phone, he heard a shaken voice. Jane, Charlotte's housekeeper.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "\"Detective Winston?\" she sounded concerned, \"It was only Charlotte and Letti in the kitchen that night.\"",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 42,
+      "text": "A picture of Letti entering Charlotte's house emerged from a Putney slasher camera that was fortuitously pointing towards Charlotte's house. The day?",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "His first stop was going to be a chat with Letti.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 46,
+      "text": "He knew from her record that Letti had been taking self-defense classes where they taught her how to use stun guns and other weapons.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "In her early days, she was an energetic groupie.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "However, in the same lobby surveillance, Winston saw her effectively use a stun gun that she had likely learned from her self-defense classes when confronted by an over-zealous fan.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "Winston's eyes bore into Letti's, which blinked before answering.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 53,
+      "text": "\"She invited me over for dinner,\" Letti's voice was unwavered, \"Call it a friendly chat.\"",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "The conversation between Charlotte and Letti, as hinted at by Charlotte's friend, had turned into a confession session.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Letti had given an account of a past crime, a delicate secret that now laid bare between both of them.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "Charlotte's friend also mentioned that Charlotte had expressed her worries about a nosy reporter persistently asking about Letti's secret and the potential damage it could do to her career if it became public.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "The direction of Winston's investigation was turning towards Letti.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 58,
+      "text": "The focus of reporters - the constant probing about her relationship with Charlotte, the incessant questions about any potential controversies - further added a dimension of urgency to her.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "“The news wasn’t pleasant, and I had to seek advice.”",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "Charlotte's kitchen was secluded from the rest of the house.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 62,
+      "text": "A personal sin bin where the victim met her tragic end. Winston could only nod.",
+      "about": "Letti",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

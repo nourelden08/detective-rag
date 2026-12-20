@@ -1,0 +1,395 @@
+{
+  "case_id": "mm_178",
+  "suspects_order": [
+    "Glenn",
+    "Dennis"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Walter",
+  "weapon": "nail gun",
+  "crime_scene": "zoo",
+  "police_report": "In the unsettling calm of the zoo, the peculiar death of Walter by a nail gun sets Detective Winston on a challenging trail of clues, with Glenn and Dennis as prime suspects. Walter was found dead at the zoo; the weapon was nail gun.",
+  "suspects": [
+    {
+      "name": "Glenn",
+      "role": "Glenn",
+      "public_statement": "Certainly, sir. I've been here at the grocery store most of the day helping out with the monkey feeding. The store was bustling, as it always is on a day like today when most families do their shopping. You know what they say, a stitch in time saves nine, and I've been keeping busy with that as well.",
+      "alibi_claim": "I was at the grocery store all afternoon, helping with the monkey feeding and doing some repairs on my roof. Winston visited my place later, commenting on the new nails I used to fix the leak.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Specifically, Glenn's criminal record stood out among Walter's findings.",
+        "The record spread over a period of eight years and exposed Glenn's previous stint in the prison.",
+        "The grocery store was bustling with activity as it was a grocery shopping day for most families in the neighborhood.",
+        "I've seen Glenn here as well, always around three for the monkey feeding.",
+        "He and his daughter have a membership and visit often.\"",
+        "Later that evening, Winston visited Glenn's home, commenting on how well he repaired the leaky roof from last winter with his previous purchase of nails.",
+        "\"You know what they say, a stitch in time saves nine,\" Glenn said, sounding more relaxed on his home ground.",
+        "With that, Winston took leave, leaving a tense Glenn standing under the roof he had mended himself, feeling the sudden, icy gust of wintry winds."
+      ],
+      "secrets": [
+        "Promptly the next day, Winston decided to visit Glenn at work.",
+        "As Glenn was ringing up a box of high-quality nails, typically used for a nail gun, for a customer, Winston noticed and waited patiently until Glenn got a break from his hectic day to approach him.",
+        "\"Noticed you're in stock with a wide range of nails today,\" Winston pointed towards a packed shelf of nails.",
+        "\"Even for nail guns?\"",
+        "But we don't sell the nail guns themselves here.\"",
+        "\"Do you remember something about him on the day Walter was mur...\"",
+        "\"Yes, actually. He was carrying a bulky bag.",
+        "Winston managed to bring up Walter's conversation with him, \"I heard Walter found out something about your past?\"",
+        "Glenn's smile faded, \"Yes, he did.",
+        "And he told me couldn't keep his secret much longer,\" Glenn replied cautiously."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          27,
+          29,
+          50,
+          51,
+          55,
+          56,
+          60
+        ],
+        "secrets": [
+          28,
+          30,
+          35,
+          38,
+          40,
+          52,
+          53,
+          57,
+          58,
+          59
+        ]
+      }
+    },
+    {
+      "name": "Dennis",
+      "role": "Dennis",
+      "public_statement": "I can hear arguments and fights from my apartment all the time. It's a tough neighborhood. I was at 'The Pit' with some friends until closing time. Stay safe, kid.",
+      "alibi_claim": "I was at 'The Pit' with friends until closing time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He had been a fixture around the city's construction sites for years, including the ongoing project at the zoo.",
+        "Winston turned his attention to Dennis's background.",
+        "Winston also recalled that Dennis had witnessed some of these activities as he was fostered by Walter.",
+        "Disentangling Dennis's post-work life, Winston uncovered a string of connections entwining Dennis with some dubious faces in town.",
+        "Dennis was known to frequent 'The Pit,' a bar notorious for the wrong kind of patrons, where he was seen mingling with known gang members.",
+        "Dennis paused, \"I can hear arguments and fights from my apartment all the time. It's a tough neighborhood.\"",
+        "Winston nodded. There had been three assaults reported just last month from that neighborhood - an uncomfortable backdrop to the unfortunate boy's daily life."
+      ],
+      "secrets": [
+        "Winston set his gaze on the prime suspect...young Dennis.",
+        "Not long ago, Winston remembered seeing him at one of the sites brandishing a nail gun, securing beams and panels with confident gestures.",
+        "Dennis feared Walter, who was known to be involved in some shady activities.",
+        "Walter had tightened a threatening leash on the boy, often bullying him and warning him of severe consequences if Dennis did not follow his orders.",
+        "Pushing further, Winston discovered that Dennis had been seen at a local hardware store the day before the attack, purchasing exactly the same nails as the ones on the receipt.",
+        "\"Anything...unusual. Any fights, perhaps?\"",
+        "His job, for now, was to dig further into the complex web surrounding Walter's murder."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          8,
+          11,
+          13,
+          14,
+          21,
+          22
+        ],
+        "secrets": [
+          3,
+          5,
+          9,
+          10,
+          12,
+          20,
+          24
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Detective Winston received a call about a gruesome crime scene at the zoo.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Walter had been killed, and based on initial investigations, a nail gun was the suspected murder weapon.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Dennis",
+      "description": "As he picked apart the crime scene, Winston found a receipt in one of the toolboxes.",
+      "implicates": "Dennis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Dennis",
+      "description": "It was from a hardware store, listing a box of framing nails bought just a day before Walter's murder.",
+      "implicates": "Dennis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Winston was in the process of sifting through last month's court documents, ones that had been in Walter's possession.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    }
+  ],
+  "case_notes": [
+    "In the unsettling calm of the zoo, the peculiar death of Walter by a nail gun sets Detective Winston on a challenging trail of clues, with Glenn and Dennis as prime suspects."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the unsettling calm of the zoo, the peculiar death of Walter by a nail gun sets Detective Winston on a challenging trail of clues, with Glenn and Dennis as prime suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Detective Winston received a call about a gruesome crime scene at the zoo.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Walter had been killed, and based on initial investigations, a nail gun was the suspected murder weapon.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Winston set his gaze on the prime suspect...young Dennis.",
+      "about": "Dennis",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "He had been a fixture around the city's construction sites for years, including the ongoing project at the zoo.",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Not long ago, Winston remembered seeing him at one of the sites brandishing a nail gun, securing beams and panels with confident gestures.",
+      "about": "Dennis",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "As he picked apart the crime scene, Winston found a receipt in one of the toolboxes.",
+      "about": "Dennis",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "It was from a hardware store, listing a box of framing nails bought just a day before Walter's murder.",
+      "about": "Dennis",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "Winston turned his attention to Dennis's background.",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Dennis feared Walter, who was known to be involved in some shady activities.",
+      "about": "Dennis",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "Walter had tightened a threatening leash on the boy, often bullying him and warning him of severe consequences if Dennis did not follow his orders.",
+      "about": "Dennis",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Winston also recalled that Dennis had witnessed some of these activities as he was fostered by Walter.",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Pushing further, Winston discovered that Dennis had been seen at a local hardware store the day before the attack, purchasing exactly the same nails as the ones on the receipt.",
+      "about": "Dennis",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Disentangling Dennis's post-work life, Winston uncovered a string of connections entwining Dennis with some dubious faces in town.",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Dennis was known to frequent 'The Pit,' a bar notorious for the wrong kind of patrons, where he was seen mingling with known gang members.",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"Anything...unusual. Any fights, perhaps?\"",
+      "about": "Dennis",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Dennis paused, \"I can hear arguments and fights from my apartment all the time. It's a tough neighborhood.\"",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Winston nodded. There had been three assaults reported just last month from that neighborhood - an uncomfortable backdrop to the unfortunate boy's daily life.",
+      "about": "Dennis",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "His job, for now, was to dig further into the complex web surrounding Walter's murder.",
+      "about": "Dennis",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "Winston was in the process of sifting through last month's court documents, ones that had been in Walter's possession.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Specifically, Glenn's criminal record stood out among Walter's findings.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "The record spread over a period of eight years and exposed Glenn's previous stint in the prison.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Promptly the next day, Winston decided to visit Glenn at work.",
+      "about": "Glenn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "The grocery store was bustling with activity as it was a grocery shopping day for most families in the neighborhood.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "As Glenn was ringing up a box of high-quality nails, typically used for a nail gun, for a customer, Winston noticed and waited patiently until Glenn got a break from his hectic day to approach him.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "\"Noticed you're in stock with a wide range of nails today,\" Winston pointed towards a packed shelf of nails.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "\"Even for nail guns?\"",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "But we don't sell the nail guns themselves here.\"",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "I've seen Glenn here as well, always around three for the monkey feeding.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "He and his daughter have a membership and visit often.\"",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "\"Do you remember something about him on the day Walter was mur...\"",
+      "about": "Glenn",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "\"Yes, actually. He was carrying a bulky bag.",
+      "about": "Glenn",
+      "kind": "means"
+    },
+    {
+      "id": 55,
+      "text": "Later that evening, Winston visited Glenn's home, commenting on how well he repaired the leaky roof from last winter with his previous purchase of nails.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"You know what they say, a stitch in time saves nine,\" Glenn said, sounding more relaxed on his home ground.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "Winston managed to bring up Walter's conversation with him, \"I heard Walter found out something about your past?\"",
+      "about": "Glenn",
+      "kind": "motive"
+    },
+    {
+      "id": 58,
+      "text": "Glenn's smile faded, \"Yes, he did.",
+      "about": "Glenn",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "And he told me couldn't keep his secret much longer,\" Glenn replied cautiously.",
+      "about": "Glenn",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "With that, Winston took leave, leaving a tense Glenn standing under the roof he had mended himself, feeling the sudden, icy gust of wintry winds.",
+      "about": "Glenn",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

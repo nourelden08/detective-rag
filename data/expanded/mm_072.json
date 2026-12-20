@@ -1,0 +1,415 @@
+{
+  "case_id": "mm_072",
+  "suspects_order": [
+    "Milton",
+    "Alice"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isaac",
+  "weapon": "shotgun",
+  "crime_scene": "unexpectedly deserted fitness center",
+  "police_report": "In the deafening silence of an unexpectedly deserted fitness center, Detective Winston finds himself staring at a chilling scene - Isaac's lifeless body riddled with shotgun pellets, leaving Milton and Alice as his primary suspects. Isaac was found dead at the unexpectedly deserted fitness center; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Milton",
+      "role": "Milton",
+      "public_statement": "It's my property, Detective, and I've been there every day, just managing things as usual. I was at the fitness center, you know, trying to keep an eye on everything.",
+      "alibi_claim": "I was at the fitness center, checking on the equipment and making sure everything was running smoothly.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "An overcast of suspicion hung over Milton as he owned several other buildings in the area, all implicated in his alleged tax evasion scandal.",
+        "\"Yeah... You knew him well?\"",
+        "\"It's my property, Detective,\" Milton responded dismissively.",
+        "Winston squinted his eyes, scanning the familiar hustle and bustle of the fitness center.",
+        "The crime scene of Isaac's murder was abnormal, the contrast of violence against the backdrop of health and vitality."
+      ],
+      "secrets": [
+        "It also afforded Milton, the alleged tax evader and the building owner, numerous opportunities to encounter Isaac.",
+        "This scheme was alleged to be run by none other than Milton.",
+        "Winston spotted Milton, the robust man in his sixties and owner of the building, emerging from the fitness center.",
+        "Milton, nonchalant as always, simply answered, \"About Isaac?\"",
+        "Milton adjusted the strap of his shotgun before answering, \"He was a tenant. That's all.\"",
+        "\"Indeed,\" Milton declared, \"I even passed the required training course.",
+        "The local authorities granted me a license.\"",
+        "Winston's eyes darted to the keys in the man's hand, \"I see you also have keys to the gym.\"",
+        "Winston sighed, unfazed by Milton's audacity, \"It's undisputed that the gym is never locked yet Isaac was alone last night.",
+        "Thoughts of Isaac's murder - the shotgun wound matching the one Milton regularly carried, Milton's unfazed demeanor despite the possible charges, and Milton's evident firearms training - swarmed his mind."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          13,
+          19,
+          26,
+          27
+        ],
+        "secrets": [
+          4,
+          7,
+          8,
+          12,
+          14,
+          16,
+          17,
+          18,
+          20,
+          24
+        ]
+      }
+    },
+    {
+      "name": "Alice",
+      "role": "Alice",
+      "public_statement": "Hello, Detective. I was at the fitness center, as usual, working out with Isaac. We had a routine together, but I hadn’t seen him in a while. He was always focused on his training, and I remember he used to dodge a stray basketball to get to our usual spot by the bench.",
+      "alibi_claim": "I was at the fitness center from 7:00 PM to 9:00 PM on Tuesday, the night of the incident. I was working out and had a routine with Isaac, but we hadn’t seen each other in a while. I can confirm that I was there the entire time, and I have no reason to harm Isaac.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Dodging a stray basketball, he made his way to the bench where Alice and Isaac used to workout together regularly.",
+        "Alice had a spotless record with the fitness center - seemed she had never missed a month of membership dues.",
+        "As he advanced, he remembered a fact shared by Alice's friends.",
+        "Her movements were graceful as she pulled down the levels, her muscles contracting with every repetition.",
+        "She had been in the military, particularly in a special weapons unit where her training with shotguns had given her an edge.",
+        "\"Hello Alice,\" he initiated the conversation.",
+        "\"Isaac trained right here didn’t he, you guys used to train together?\"",
+        "\"Yes...we had a sort of routine together.\"",
+        "Her friends had mentioned Alice's weekly fight club rendezvous every Tuesday night.",
+        "The tough soldier, habituated to the brutality of the fight club, would invariably return home every Wednesday morning nursing fresh battle sores.",
+        "Her every Tuesday night fights stood out starkly against her normal routine."
+      ],
+      "secrets": [
+        "They had alluded to how Alice sneakily mentioned fight club every Tuesday night, a pattern they had quickly noticed.",
+        "Spotting the middle-aged woman, he strode toward Alice.",
+        "Her fitness regime bore witness to that, and she knew her way around weapons- the shotgun she recently purchased was just a testament to that.",
+        "An aunt, a loyal fitness center member, a fighter, and undoubtedly an experienced shotgun user due to her military background.",
+        "She was a conundrum tightly bound by her routine, fitness center membership, military background, and her recent shotgun purchase.",
+        "\"You know Winston...Isaac was the only family I had left,\" Alice mused, her thoughts clearly going down a memory lane, her fingers tracing her recent shotgun casually.",
+        "The shotgun she had recently purchased was now in her possession."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          30,
+          33,
+          34,
+          36,
+          41,
+          45,
+          47,
+          48,
+          51
+        ],
+        "secrets": [
+          31,
+          32,
+          35,
+          50,
+          52,
+          53,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Milton",
+      "description": "Winston furrowed his brows, \"That shotgun - it's legal!\"",
+      "implicates": "Milton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Milton",
+      "description": "He had potential evidence that could have sent you to prison, Milton.\"",
+      "implicates": "Milton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Milton",
+      "description": "As he mulled over these facts, he made a mental note to delve deeper into Isaac's evidence - the potential key to exposing Milton's illicit activities and ensuring justice.",
+      "implicates": "Milton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Alice",
+      "description": "Alice's face lit up with genuine surprise, her eyes shifting to the shotgun propped at the corner of the bench, its presence undeniable.",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    }
+  ],
+  "case_notes": [
+    "In the deafening silence of an unexpectedly deserted fitness center, Detective Winston finds himself staring at a chilling scene - Isaac's lifeless body riddled with shotgun pellets, leaving Milton and Alice as his primary suspects.",
+    "The old dusty building sat in the middle of downtown, open 24 hours to cater to the city-life fitness enthusiasts.",
+    "The 24-hour timing of the gym provided Isaac a place to be when he was working late.",
+    "For years Winston had known about the gym, a small struggling space owned and operated by Isaac, an IRS agent turned yoga instructor, who had been found dead there the previous night - shot dead with what appeared to be a shotgun."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the deafening silence of an unexpectedly deserted fitness center, Detective Winston finds himself staring at a chilling scene - Isaac's lifeless body riddled with shotgun pellets, leaving Milton and Alice as his primary suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The old dusty building sat in the middle of downtown, open 24 hours to cater to the city-life fitness enthusiasts.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The 24-hour timing of the gym provided Isaac a place to be when he was working late.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "It also afforded Milton, the alleged tax evader and the building owner, numerous opportunities to encounter Isaac.",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "For years Winston had known about the gym, a small struggling space owned and operated by Isaac, an IRS agent turned yoga instructor, who had been found dead there the previous night - shot dead with what appeared to be a shotgun.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Isaac, with his whistleblowing nature, had recently acquired extensive evidence on a tax evasion scheme.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "This scheme was alleged to be run by none other than Milton.",
+      "about": "Milton",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "Winston spotted Milton, the robust man in his sixties and owner of the building, emerging from the fitness center.",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "An overcast of suspicion hung over Milton as he owned several other buildings in the area, all implicated in his alleged tax evasion scandal.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Milton, nonchalant as always, simply answered, \"About Isaac?\"",
+      "about": "Milton",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"Yeah... You knew him well?\"",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Milton adjusted the strap of his shotgun before answering, \"He was a tenant. That's all.\"",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Winston furrowed his brows, \"That shotgun - it's legal!\"",
+      "about": "Milton",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "\"Indeed,\" Milton declared, \"I even passed the required training course.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "The local authorities granted me a license.\"",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "Winston's eyes darted to the keys in the man's hand, \"I see you also have keys to the gym.\"",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "\"It's my property, Detective,\" Milton responded dismissively.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Winston sighed, unfazed by Milton's audacity, \"It's undisputed that the gym is never locked yet Isaac was alone last night.",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "He had potential evidence that could have sent you to prison, Milton.\"",
+      "about": "Milton",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "Thoughts of Isaac's murder - the shotgun wound matching the one Milton regularly carried, Milton's unfazed demeanor despite the possible charges, and Milton's evident firearms training - swarmed his mind.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "As he mulled over these facts, he made a mental note to delve deeper into Isaac's evidence - the potential key to exposing Milton's illicit activities and ensuring justice.",
+      "about": "Milton",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Winston squinted his eyes, scanning the familiar hustle and bustle of the fitness center.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "The crime scene of Isaac's murder was abnormal, the contrast of violence against the backdrop of health and vitality.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Dodging a stray basketball, he made his way to the bench where Alice and Isaac used to workout together regularly.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Alice had a spotless record with the fitness center - seemed she had never missed a month of membership dues.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "As he advanced, he remembered a fact shared by Alice's friends.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "They had alluded to how Alice sneakily mentioned fight club every Tuesday night, a pattern they had quickly noticed.",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Spotting the middle-aged woman, he strode toward Alice.",
+      "about": "Alice",
+      "kind": "opportunity"
+    },
+    {
+      "id": 33,
+      "text": "Her movements were graceful as she pulled down the levels, her muscles contracting with every repetition.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "She had been in the military, particularly in a special weapons unit where her training with shotguns had given her an edge.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Her fitness regime bore witness to that, and she knew her way around weapons- the shotgun she recently purchased was just a testament to that.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "\"Hello Alice,\" he initiated the conversation.",
+      "about": "Alice",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "Alice's face lit up with genuine surprise, her eyes shifting to the shotgun propped at the corner of the bench, its presence undeniable.",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "\"Isaac trained right here didn’t he, you guys used to train together?\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"Yes...we had a sort of routine together.\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Her friends had mentioned Alice's weekly fight club rendezvous every Tuesday night.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "The tough soldier, habituated to the brutality of the fight club, would invariably return home every Wednesday morning nursing fresh battle sores.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "An aunt, a loyal fitness center member, a fighter, and undoubtedly an experienced shotgun user due to her military background.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "Her every Tuesday night fights stood out starkly against her normal routine.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "She was a conundrum tightly bound by her routine, fitness center membership, military background, and her recent shotgun purchase.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "\"You know Winston...Isaac was the only family I had left,\" Alice mused, her thoughts clearly going down a memory lane, her fingers tracing her recent shotgun casually.",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "The shotgun she had recently purchased was now in her possession.",
+      "about": "Alice",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

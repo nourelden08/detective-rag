@@ -1,0 +1,367 @@
+{
+  "case_id": "mm_138",
+  "suspects_order": [
+    "Grace",
+    "Chester"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Heidi",
+  "weapon": "shotgun",
+  "crime_scene": "bustling fitness center",
+  "police_report": "In the heart of a bustling fitness center, Heidi's life was abruptly silenced by a shotgun's blast; now it's up to the astute Detective Winston to round up suspects Grace and Chester and unravel the threads of this complex murder mystery. Heidi was found dead at the bustling fitness center; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Grace",
+      "role": "Grace",
+      "public_statement": "I can assure you, Detective, I had no reason to harm Heidi. We were close friends, and I was at the gym all day on the day of her disappearance. I have no alibi, but I can't imagine why anyone would think I would do something like this to Heidi.",
+      "alibi_claim": "I was at the gym from morning until late afternoon, working out and training for the upcoming hunting trip. I was there alone, focusing on my routine.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "One name stood out - Grace, a longtime companion, or so the notes said.",
+        "Alongside the role of being friends, they spent plenty of time together at the gym.",
+        "Grace herself was a curious dichotomy of strength and insecurity.",
+        "John was well-liked, sociable - a stark contrast to Grace's reserved nature, Winston observed.",
+        "Grace nodded, her face turning a shade paler.",
+        "Parting ways, Winston had a good measure of Grace - someone for whom possessiveness was an umbrella under which she lived.",
+        "The chapter ended there with Winston sitting in his car reflecting on everything he had learned about Grace.",
+        "Trying to reconcile the Grace who loved her friend Heidi, with the Grace who seemed threatened by the emergence of John in her friend’s life.",
+        "All while a hunting trip loomed large in the backdrop.",
+        "Winston had spent a better part of his life investigating murder cases, and the murder of Heidi felt quite familiar."
+      ],
+      "secrets": [
+        "Tracing her down wasn't a difficult task; she was on one of her frequent hunting trips.",
+        "Winston found her in the wilderness, a shotgun in hand.",
+        "Well, Winston thought to himself, looking at the weapon, she certainly had the means to cause harm.",
+        "Winston noticed her looking around anxiously, as if expecting someone else.",
+        "Grace admitted to convincing Heidi to change her late-night workout on the fateful day.",
+        "Her reason: she didn't like Heidi's new companion, John.",
+        "Grace admitted feeling small around him, even confessed to her fear of losing Heidi to him."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          11,
+          18,
+          22,
+          23,
+          26,
+          27,
+          28,
+          29
+        ],
+        "secrets": [
+          8,
+          9,
+          10,
+          12,
+          16,
+          17,
+          19
+        ]
+      }
+    },
+    {
+      "name": "Chester",
+      "role": "Chester",
+      "public_statement": "Yeah, I did. Quite dedicated she was, used to come in every day.",
+      "alibi_claim": "I was at the fitness center every day, helping members find their misplaced items.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Interviewing the staff of the fitness center, Winston got to know about a new jockey, Chester who had joined the staff fortnight ago and also worked out regularly after his shifts.",
+        "\"Yeah, I did. Quite dedicated she was,\" nodded Chester, \"Used to come in every day.",
+        "On further inquiry, Chester admitted that he often comes across items that fitness center members, including Heidi, often misplace or even lose."
+      ],
+      "secrets": [
+        "Winston had seen Chester's gang in town, they were known troublemakers and more than once had been seen flashing their shotguns.",
+        "Nodding towards Chester’s arm, which clearly displayed a shotgun tattoo, Winston began the interview, “Heidi was a regular here.",
+        "I often saw her while I was working out after my shift.\"",
+        "“Interesting. Can you tell me where you were at the time of Heidi's last known appointment at the fitness center?\" asked Winston.",
+        "\"I was at the fitness center, I had started my shift at the same time as Heidi's last known appointment\", Chester replied."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          39,
+          43
+        ],
+        "secrets": [
+          34,
+          37,
+          40,
+          41,
+          42
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Grace",
+      "description": "Back in his car, Winston scrolled through Heidi's recent messages, courtesy of the police tech team.",
+      "implicates": "Grace",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Grace",
+      "description": "There he found a recent development too - Heidi was pursuing a relationship with John.",
+      "implicates": "Grace",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Grace",
+      "description": "She was killed by a shotgun, a chilling detail that was reminiscent of other cases he had investigated.",
+      "implicates": "Grace",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Chester",
+      "description": "In fact, he had a personal collection of these items which he casually pointed toward - a small box that contained a ring that Linda had reported as lost and a necklace that Tom had reported as stolen, among other things.",
+      "implicates": "Chester",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Both had earlier reported a loss of their respective items - a ring and a necklace.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Chester",
+      "description": "Their joyous news was that they had found their missing jewelry in a pawn shop, and that it was sold by Chester's gang, known to frequent the shop.",
+      "implicates": "Chester",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    }
+  ],
+  "case_notes": [
+    "Heidi, the victim, chose to exercise late at night - but took a break from routine on the night she was shot, as informed by the gym staff.",
+    "Conversation moved towards Heidi, with Winston carefully probing for information."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "Heidi, the victim, chose to exercise late at night - but took a break from routine on the night she was shot, as informed by the gym staff.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "One name stood out - Grace, a longtime companion, or so the notes said.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Alongside the role of being friends, they spent plenty of time together at the gym.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Tracing her down wasn't a difficult task; she was on one of her frequent hunting trips.",
+      "about": "Grace",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston found her in the wilderness, a shotgun in hand.",
+      "about": "Grace",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Well, Winston thought to himself, looking at the weapon, she certainly had the means to cause harm.",
+      "about": "Grace",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Grace herself was a curious dichotomy of strength and insecurity.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston noticed her looking around anxiously, as if expecting someone else.",
+      "about": "Grace",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "Conversation moved towards Heidi, with Winston carefully probing for information.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Grace admitted to convincing Heidi to change her late-night workout on the fateful day.",
+      "about": "Grace",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Her reason: she didn't like Heidi's new companion, John.",
+      "about": "Grace",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "John was well-liked, sociable - a stark contrast to Grace's reserved nature, Winston observed.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Grace admitted feeling small around him, even confessed to her fear of losing Heidi to him.",
+      "about": "Grace",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"John... You mean Heidi's new beau?\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Grace nodded, her face turning a shade paler.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Parting ways, Winston had a good measure of Grace - someone for whom possessiveness was an umbrella under which she lived.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Back in his car, Winston scrolled through Heidi's recent messages, courtesy of the police tech team.",
+      "about": "Grace",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "There he found a recent development too - Heidi was pursuing a relationship with John.",
+      "about": "Grace",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "The chapter ended there with Winston sitting in his car reflecting on everything he had learned about Grace.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Trying to reconcile the Grace who loved her friend Heidi, with the Grace who seemed threatened by the emergence of John in her friend’s life.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "All while a hunting trip loomed large in the backdrop.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Winston had spent a better part of his life investigating murder cases, and the murder of Heidi felt quite familiar.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "She was killed by a shotgun, a chilling detail that was reminiscent of other cases he had investigated.",
+      "about": "Grace",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Interviewing the staff of the fitness center, Winston got to know about a new jockey, Chester who had joined the staff fortnight ago and also worked out regularly after his shifts.",
+      "about": "Chester",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Winston had seen Chester's gang in town, they were known troublemakers and more than once had been seen flashing their shotguns.",
+      "about": "Chester",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Nodding towards Chester’s arm, which clearly displayed a shotgun tattoo, Winston began the interview, “Heidi was a regular here.",
+      "about": "Chester",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "\"Yeah, I did. Quite dedicated she was,\" nodded Chester, \"Used to come in every day.",
+      "about": "Chester",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "I often saw her while I was working out after my shift.\"",
+      "about": "Chester",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "“Interesting. Can you tell me where you were at the time of Heidi's last known appointment at the fitness center?\" asked Winston.",
+      "about": "Chester",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "\"I was at the fitness center, I had started my shift at the same time as Heidi's last known appointment\", Chester replied.",
+      "about": "Chester",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "On further inquiry, Chester admitted that he often comes across items that fitness center members, including Heidi, often misplace or even lose.",
+      "about": "Chester",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "In fact, he had a personal collection of these items which he casually pointed toward - a small box that contained a ring that Linda had reported as lost and a necklace that Tom had reported as stolen, among other things.",
+      "about": "Chester",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Both had earlier reported a loss of their respective items - a ring and a necklace.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "Their joyous news was that they had found their missing jewelry in a pawn shop, and that it was sold by Chester's gang, known to frequent the shop.",
+      "about": "Chester",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

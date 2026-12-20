@@ -1,0 +1,486 @@
+{
+  "case_id": "mm_001",
+  "suspects_order": [
+    "Mackenzie",
+    "Ana"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Mack",
+  "weapon": "nunchaku",
+  "crime_scene": "adrenaline inducing bungee jumping site",
+  "police_report": "In an adrenaline inducing bungee jumping site, Mack's thrill-seeking adventure came to a gruesome end by a nunchaku; now, it's up to Detective Winston to unravel the deadly secrets between Mackenzie and Ana. Mack was found dead at the adrenaline inducing bungee jumping site; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Mackenzie",
+      "role": "Mackenzie",
+      "public_statement": "I was at the cyber security meetup all evening. I went home, sat at my desk, and worked on some projects. I can't believe this is happening.",
+      "alibi_claim": "I was at the meetup and then went straight home to work. I was just trying to finish up a project before the weekend.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It had been a long day at the office for Mackenzie and, like clockwork, they were seen taking their customary break on a public bench, working on their laptop.",
+        "Before long, Mackenzie was seen through the partially closed blinds of their apartment, sitting at their desk with their laptop open.",
+        "They had just returned from a local cyber security meetup, a reality Winston discovered after following Mackenzie to the event later that evening.",
+        "As Winston watched, they shifted their body and their eyes darted around, Winston duly noted on Mackenzie's apparent concern for online privacy.",
+        "This gave Winston a clue that his martial arts training includes nunchaku techniques.",
+        "Even more intriguing was when they examined a pair of cufflinks on display with a yearning look, cufflinks Winston knew were identical to a pair Mack frequently flaunted around."
+      ],
+      "secrets": [
+        "Winston sat quietly in an unmarked Ford, parked a block away from Mackenzie's downtown apartment building.",
+        "He observed Mackenzie through his binoculars, watching closely as they hastily unlocked their front door.",
+        "The next morning, Winston watched Mackenzie walk out of a martial arts training center.",
+        "In the picture, Winston could clearly see Mackenzie practicing techniques with the unmistakable form of Mackenzie's sturdy nunchaku resting in the backdrop.",
+        "Winston's interest peaked further when he followed Mackenzie to a local shop where they were seen purchasing a new set of nunchaku.",
+        "It appeared Mack had things that Mackenzie also desired.",
+        "\"Every day,\" Mackenzie replied, \"I can't leave my work at the office.\"",
+        "\"I hear you were recently ... overlooked for a promotion.\"",
+        "At these words, Mackenzie's expression darkened.",
+        "\"I was the top candidate, you know. It should've been mine.",
+        "Mack, the new guy, he is nothing compared to me, but he takes it.",
+        "That promotion, the respect I had.",
+        "Even those cufflinks I have always wanted, somehow Mack always gets to have them.\"",
+        "They turned the conversation to martial arts and during the chat, Mackenzie unintentionally revealed their prowess with nunchaku.",
+        "All he had was an unusual weapon, the nunchaku, not something he’d found at too many crime scenes."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          6,
+          11,
+          13
+        ],
+        "secrets": [
+          1,
+          2,
+          8,
+          10,
+          12,
+          14,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          29,
+          35
+        ]
+      }
+    },
+    {
+      "name": "Ana",
+      "role": "Ana",
+      "public_statement": "I came back from the bungee jumping site late last night, still in shock about Mack’s murder. I practice martial arts there, and I was just trying to process everything. I didn't do anything to hurt him.",
+      "alibi_claim": "I was at the bungee jumping site until midnight, and I can confirm that with my coach. I was just there to practice and clear my head.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Ana Diaz lived here, along with Mack.",
+        "Ana received him with a stoic expression and invited him inside.",
+        "She explained she had come back from the bungee jumping site late last night, still in shock about Mack’s murder.",
+        "She said she practices martial arts at the same bungee jumping location.",
+        "Asked about their shared occupation, she sighed heavily.",
+        "Ana seemed to soften, talking about her faith, her traditions.",
+        "He looked around, the martial arts practice ground nearby held the last piece.",
+        "This was the scene he needed to piece together."
+      ],
+      "secrets": [
+        "Nunchaku lay on the table. Winston noticed, she explained it as the normal household item of a martial artist.",
+        "“Mack loved it, though,\" She said, \"He was the instigator, insisting everyone take the jump.”",
+        "“Bungee jumping, it's against my beliefs,” she admitted, “but I’d signed up too, expecting some ridicule like always.”",
+        "He asked around, among their friends, everyone said the same, Mack liked to joke, to point fun at beliefs. Especially Ana’s it seemed.",
+        "They left together, Ana and Mack, the morning of the murder, people had seen them.",
+        "“He wasn’t too bad,” she replied.",
+        "Only two people there that day, Mack and Ana.",
+        "Nunchaku, a common weapon in martial arts practices.",
+        "He tested one, the weight fitting neatly into his palm while he surveyed the area."
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          39,
+          41,
+          43,
+          44,
+          46,
+          59,
+          62
+        ],
+        "secrets": [
+          42,
+          45,
+          47,
+          49,
+          50,
+          53,
+          58,
+          60,
+          61
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Mackenzie",
+      "description": "As Mackenzie stopped to say goodbye to their instructor, Winston quickly snapped a photo on his phone.",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mackenzie",
+      "description": "Pleasantries were briefly exchanged before Winston's gaze quickly fell on the laptop that was resting by some papers next to an open window.",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mackenzie",
+      "description": "\"You always take this with you to work?\"",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Mackenzie",
+      "description": "Winston inquired, pointing at the laptop.",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Mackenzie",
+      "description": "In a small, hidden compartment in Mackenzie's wardrobe, Winston found the pair of nunchaku that Mackenzie had recently purchased.",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Mackenzie",
+      "description": "He swiftly snapped a picture of this evidence before closing the wardrobe.",
+      "implicates": "Mackenzie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Ana",
+      "description": "Her suitcase was unpacked, strewn helter-skelter around the room.",
+      "implicates": "Ana",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Ana",
+      "description": "Nobody else was documented at the bungee jumping site that day, only Mack and Ana.",
+      "implicates": "Ana",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Winston sat quietly in an unmarked Ford, parked a block away from Mackenzie's downtown apartment building.",
+      "about": "Mackenzie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 2,
+      "text": "He observed Mackenzie through his binoculars, watching closely as they hastily unlocked their front door.",
+      "about": "Mackenzie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "It had been a long day at the office for Mackenzie and, like clockwork, they were seen taking their customary break on a public bench, working on their laptop.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Before long, Mackenzie was seen through the partially closed blinds of their apartment, sitting at their desk with their laptop open.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "They had just returned from a local cyber security meetup, a reality Winston discovered after following Mackenzie to the event later that evening.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "As Winston watched, they shifted their body and their eyes darted around, Winston duly noted on Mackenzie's apparent concern for online privacy.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "The next morning, Winston watched Mackenzie walk out of a martial arts training center.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "As Mackenzie stopped to say goodbye to their instructor, Winston quickly snapped a photo on his phone.",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "In the picture, Winston could clearly see Mackenzie practicing techniques with the unmistakable form of Mackenzie's sturdy nunchaku resting in the backdrop.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "This gave Winston a clue that his martial arts training includes nunchaku techniques.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston's interest peaked further when he followed Mackenzie to a local shop where they were seen purchasing a new set of nunchaku.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Even more intriguing was when they examined a pair of cufflinks on display with a yearning look, cufflinks Winston knew were identical to a pair Mack frequently flaunted around.",
+      "about": "Mackenzie",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "It appeared Mack had things that Mackenzie also desired.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Pleasantries were briefly exchanged before Winston's gaze quickly fell on the laptop that was resting by some papers next to an open window.",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "\"You always take this with you to work?\"",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Winston inquired, pointing at the laptop.",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "\"Every day,\" Mackenzie replied, \"I can't leave my work at the office.\"",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "\"I hear you were recently ... overlooked for a promotion.\"",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "At these words, Mackenzie's expression darkened.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "\"I was the top candidate, you know. It should've been mine.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Mack, the new guy, he is nothing compared to me, but he takes it.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "That promotion, the respect I had.",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Even those cufflinks I have always wanted, somehow Mack always gets to have them.\"",
+      "about": "Mackenzie",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "They turned the conversation to martial arts and during the chat, Mackenzie unintentionally revealed their prowess with nunchaku.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "In a small, hidden compartment in Mackenzie's wardrobe, Winston found the pair of nunchaku that Mackenzie had recently purchased.",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "He swiftly snapped a picture of this evidence before closing the wardrobe.",
+      "about": "Mackenzie",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "All he had was an unusual weapon, the nunchaku, not something he’d found at too many crime scenes.",
+      "about": "Mackenzie",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Ana Diaz lived here, along with Mack.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Ana received him with a stoic expression and invited him inside.",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "Her suitcase was unpacked, strewn helter-skelter around the room.",
+      "about": "Ana",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "She explained she had come back from the bungee jumping site late last night, still in shock about Mack’s murder.",
+      "about": "Ana",
+      "kind": "alibi"
+    },
+    {
+      "id": 42,
+      "text": "Nunchaku lay on the table. Winston noticed, she explained it as the normal household item of a martial artist.",
+      "about": "Ana",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "She said she practices martial arts at the same bungee jumping location.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Asked about their shared occupation, she sighed heavily.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "“Mack loved it, though,\" She said, \"He was the instigator, insisting everyone take the jump.”",
+      "about": "Ana",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Ana seemed to soften, talking about her faith, her traditions.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "“Bungee jumping, it's against my beliefs,” she admitted, “but I’d signed up too, expecting some ridicule like always.”",
+      "about": "Ana",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Ridicule. That was a word Winston had already heard before concerning Mack.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "He asked around, among their friends, everyone said the same, Mack liked to joke, to point fun at beliefs. Especially Ana’s it seemed.",
+      "about": "Ana",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "They left together, Ana and Mack, the morning of the murder, people had seen them.",
+      "about": "Ana",
+      "kind": "opportunity"
+    },
+    {
+      "id": 53,
+      "text": "“He wasn’t too bad,” she replied.",
+      "about": "Ana",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Nobody else was documented at the bungee jumping site that day, only Mack and Ana.",
+      "about": "Ana",
+      "kind": "evidence"
+    },
+    {
+      "id": 58,
+      "text": "Only two people there that day, Mack and Ana.",
+      "about": "Ana",
+      "kind": "opportunity"
+    },
+    {
+      "id": 59,
+      "text": "He looked around, the martial arts practice ground nearby held the last piece.",
+      "about": "Ana",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "Nunchaku, a common weapon in martial arts practices.",
+      "about": "Ana",
+      "kind": "means"
+    },
+    {
+      "id": 61,
+      "text": "He tested one, the weight fitting neatly into his palm while he surveyed the area.",
+      "about": "Ana",
+      "kind": "means"
+    },
+    {
+      "id": 62,
+      "text": "This was the scene he needed to piece together.",
+      "about": "Ana",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

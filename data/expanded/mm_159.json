@@ -1,0 +1,430 @@
+{
+  "case_id": "mm_159",
+  "suspects_order": [
+    "Bryan",
+    "Everett"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Travis",
+  "weapon": "hatchet",
+  "crime_scene": "paragliding",
+  "police_report": "In the picturesque world of paragliding, hidden secrets tumble as Detective Winston investigates the brutal hatchet murder of Travis, with only Bryan and Everett in the center of the storm. Travis was found dead at the paragliding; the weapon was hatchet.",
+  "suspects": [
+    {
+      "name": "Bryan",
+      "role": "Bryan",
+      "public_statement": "I was just doing my delivery rounds that day. I had a few orders for specialized kitchen tools, including some hatchets, but I was nowhere near that cabin you're talking about. Travis is always joking around, but this is ridiculous.",
+      "alibi_claim": "I was delivering orders to several homes in the area that day, and I can provide witnesses from the local grocery store who saw me there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Bryan could frequently be seen by town residents, unloading boxes from his delivery truck into his city home, often containing specialized cooking equipment that he personally ordered for home delivery.",
+        "Winston learned that Bryan had an insatiable thirst for ensuring his kitchen was bursting with the latest culinary tools.",
+        "\"Bryan, what were you doing driving up to this lonely cabin the other day? Delivering more of your tools?\"",
+        "\"Hatchets for food preparation, huh? That sure is an interesting hobby, Bryan.\" Winston mentioned.",
+        "I used to participate lots in hatchet throwin' competitions, you see,\" Bryan said, his eyes now safely back on Winston, the color slowly draining as he spoke.",
+        "Travis, that jolly, carefree soul resorting to humiliation and accusations? Hard to believe."
+      ],
+      "secrets": [
+        "There was a suspect that piqued Winston's interest, Bryan.",
+        "Known all around town for his cookery, especially for his handy use of a hatchet while chopping the hardest of ingredients, sharpened meticulously before each use.",
+        "Further, several witnesses had seen him unloading an array of boxes from his truck into this secluded cabin.",
+        "I've been doin' a lot of grilling up here recently,\" Bryan stuttered, his eyes nervously darted.",
+        "He recalled seeing Bryan the previous day, honing the edge of his hatchet with precision.",
+        "Interesting, Winston thought. \"Tell me, Bryan. Were Travis's pranks bothering you?",
+        "Those about you dipping into the petty cash?\"",
+        "\"About all of his mockery... it's been tough,\" Bryan said, avoiding Winston's gaze.",
+        "\"He's been parading around, telling everyone that I've been stealing.",
+        "He even found a way to publicize I've been dipping into our petty cash.\"",
+        "Bryan faltered, his hand instinctively brushing over his jeans where Winston could spot the handle of his sharpened hatchet, just peeking out, its shine all too prominent."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          7,
+          8,
+          12,
+          15,
+          23
+        ],
+        "secrets": [
+          3,
+          4,
+          6,
+          11,
+          13,
+          16,
+          17,
+          19,
+          20,
+          21,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Everett",
+      "role": "Everett",
+      "public_statement": "I've always been passionate about woodworking and was at the museum that day, giving a tour to Detective Winston. I can assure you I had no involvement with anything untoward.",
+      "alibi_claim": "I was at the museum, giving a tour to Detective Winston, and then attended a paragliding event in the afternoon.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Everett, a curator with a keen interest in woodworking, worked at a museum dedicated to the craft.",
+        "Coincidently the same place where a paragliding event was held that day.",
+        "“Detective Winston,” Everett greeted him, offering a firm, rugged handshake. “Care for a tour?”"
+      ],
+      "secrets": [
+        "It belonged to Everett, who managed his own private collection of woodworking tools.",
+        "Travis, the victim, was a paragliding aficionado who had recently earned an international award within the sport—a revered distinction that Everett had also vied for failing to clinch.",
+        "It seemed Everett struggled for the same acclaim, without much luck.",
+        "This was where Travis had met his end.",
+        "Whilst there, he noticed Everett skilfully fashioning a piece of wood into a bird’s wing.",
+        "Winston declined the offer. “I hear you and Travis were at the same paragliding meetup that day,” Winston started with a nonchalant shrug of his shoulders.",
+        "Everett, with a somber nod, confirmed his attendance at said meetup.",
+        "He muttered something about always being in Travis’ shadow, causing Winston to raise his brow in intrigue."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          41,
+          45
+        ],
+        "secrets": [
+          32,
+          37,
+          38,
+          40,
+          43,
+          46,
+          47,
+          48
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Travis, found dead, his face cleaved into an unfamiliar version of the joy-filled man he was known to be.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "They were in evidence bags, cataloged meticulously.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "A particular hatchet caught his eye, one that lab results had confirmed as the murder weapon.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Everett",
+      "description": "His tools, his museum job, the woodworking... along with these, evidence bags with Everett's paragliding equipment caught Winston's eye.",
+      "implicates": "Everett",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Everett",
+      "description": "They were marked as found at the murder site, logged and stored.",
+      "implicates": "Everett",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Everett",
+      "description": "Everett's paragliding equipment, now part of the collected evidence from the murder site, was a strong indictor.",
+      "implicates": "Everett",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Everett",
+      "description": "Maybe it was the context, but it struck him the resemblance it bore to a paraglider's wing.",
+      "implicates": "Everett",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Everett",
+      "description": "To his surprise, all of them recalled seeing Everett’s vehicle parked at the site of the meetup that day, matching the timings of the murder deeds.",
+      "implicates": "Everett",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Everett",
+      "description": "With the image of the hatchet from Everett's collection - the very one identified as the murder weapon - Everett's paragliding gear found at the crime scene, and the chilling timeline coming together, Winston stepped back into the early evening humidity, a new sense of the suspect's world giving weight to his thoughts.",
+      "implicates": "Everett",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "Winston settled in at his desk, running his fingers over the cold, metallic edges of the woodworking tools that lay strewn across his workspace.",
+    "Before leaving the museum, he waved down a few visitors, asking if they also shared an interest in paragliding."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Travis, found dead, his face cleaved into an unfamiliar version of the joy-filled man he was known to be.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "There was a suspect that piqued Winston's interest, Bryan.",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Known all around town for his cookery, especially for his handy use of a hatchet while chopping the hardest of ingredients, sharpened meticulously before each use.",
+      "about": "Bryan",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Bryan could frequently be seen by town residents, unloading boxes from his delivery truck into his city home, often containing specialized cooking equipment that he personally ordered for home delivery.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Further, several witnesses had seen him unloading an array of boxes from his truck into this secluded cabin.",
+      "about": "Bryan",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Winston learned that Bryan had an insatiable thirst for ensuring his kitchen was bursting with the latest culinary tools.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "\"Bryan, what were you doing driving up to this lonely cabin the other day? Delivering more of your tools?\"",
+      "about": "Bryan",
+      "kind": "alibi"
+    },
+    {
+      "id": 11,
+      "text": "I've been doin' a lot of grilling up here recently,\" Bryan stuttered, his eyes nervously darted.",
+      "about": "Bryan",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "\"Hatchets for food preparation, huh? That sure is an interesting hobby, Bryan.\" Winston mentioned.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "He recalled seeing Bryan the previous day, honing the edge of his hatchet with precision.",
+      "about": "Bryan",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "I used to participate lots in hatchet throwin' competitions, you see,\" Bryan said, his eyes now safely back on Winston, the color slowly draining as he spoke.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Interesting, Winston thought. \"Tell me, Bryan. Were Travis's pranks bothering you?",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Those about you dipping into the petty cash?\"",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "\"About all of his mockery... it's been tough,\" Bryan said, avoiding Winston's gaze.",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"He's been parading around, telling everyone that I've been stealing.",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "He even found a way to publicize I've been dipping into our petty cash.\"",
+      "about": "Bryan",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Travis, that jolly, carefree soul resorting to humiliation and accusations? Hard to believe.",
+      "about": "Bryan",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Bryan faltered, his hand instinctively brushing over his jeans where Winston could spot the handle of his sharpened hatchet, just peeking out, its shine all too prominent.",
+      "about": "Bryan",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "Winston settled in at his desk, running his fingers over the cold, metallic edges of the woodworking tools that lay strewn across his workspace.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "They were in evidence bags, cataloged meticulously.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 31,
+      "text": "A particular hatchet caught his eye, one that lab results had confirmed as the murder weapon.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "It belonged to Everett, who managed his own private collection of woodworking tools.",
+      "about": "Everett",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "Everett, a curator with a keen interest in woodworking, worked at a museum dedicated to the craft.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "His tools, his museum job, the woodworking... along with these, evidence bags with Everett's paragliding equipment caught Winston's eye.",
+      "about": "Everett",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "They were marked as found at the murder site, logged and stored.",
+      "about": "Everett",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "Travis, the victim, was a paragliding aficionado who had recently earned an international award within the sport—a revered distinction that Everett had also vied for failing to clinch.",
+      "about": "Everett",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "It seemed Everett struggled for the same acclaim, without much luck.",
+      "about": "Everett",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Everett's paragliding equipment, now part of the collected evidence from the murder site, was a strong indictor.",
+      "about": "Everett",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "This was where Travis had met his end.",
+      "about": "Everett",
+      "kind": "opportunity"
+    },
+    {
+      "id": 41,
+      "text": "Coincidently the same place where a paragliding event was held that day.",
+      "about": "Everett",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Whilst there, he noticed Everett skilfully fashioning a piece of wood into a bird’s wing.",
+      "about": "Everett",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "Maybe it was the context, but it struck him the resemblance it bore to a paraglider's wing.",
+      "about": "Everett",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "“Detective Winston,” Everett greeted him, offering a firm, rugged handshake. “Care for a tour?”",
+      "about": "Everett",
+      "kind": "alibi"
+    },
+    {
+      "id": 46,
+      "text": "Winston declined the offer. “I hear you and Travis were at the same paragliding meetup that day,” Winston started with a nonchalant shrug of his shoulders.",
+      "about": "Everett",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "Everett, with a somber nod, confirmed his attendance at said meetup.",
+      "about": "Everett",
+      "kind": "opportunity"
+    },
+    {
+      "id": 48,
+      "text": "He muttered something about always being in Travis’ shadow, causing Winston to raise his brow in intrigue.",
+      "about": "Everett",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "Before leaving the museum, he waved down a few visitors, asking if they also shared an interest in paragliding.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "To his surprise, all of them recalled seeing Everett’s vehicle parked at the site of the meetup that day, matching the timings of the murder deeds.",
+      "about": "Everett",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "With the image of the hatchet from Everett's collection - the very one identified as the murder weapon - Everett's paragliding gear found at the crime scene, and the chilling timeline coming together, Winston stepped back into the early evening humidity, a new sense of the suspect's world giving weight to his thoughts.",
+      "about": "Everett",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

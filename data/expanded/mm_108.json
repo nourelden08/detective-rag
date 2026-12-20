@@ -1,0 +1,381 @@
+{
+  "case_id": "mm_108",
+  "suspects_order": [
+    "Nathaniel",
+    "Bridget"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Charlie",
+  "weapon": "crossbow",
+  "crime_scene": "swamp",
+  "police_report": "In the eerie silence of the swamp, Charlie's life was claimed by a crossbow, leaving Detective Winston in a murky world of deception, suspicion and the two possible culprits: Nathaniel and Bridget. Charlie was found dead at the swamp; the weapon was crossbow.",
+  "suspects": [
+    {
+      "name": "Nathaniel",
+      "role": "person of interest",
+      "public_statement": "Can't complain, can't complain. Just daily discard. But sometimes, even useful ones. He did... confronted me in front of everyone,",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "story_quotes",
+      "private_knowledge": [
+        "Winston was intrigued by Nathaniel, a seemingly innocuous garbage man if you didn't know better.",
+        "Winston could easily recall the then-scrawny Nathaniel from their younger days, confidently hitting bullseyes with eerie accuracy in local competitions.",
+        "Winston made a note of this in his mind, knowing that Nathaniel also held a hunting license.",
+        "With his background in archery, a crossbow would certainly be of interest to him.",
+        "Nathaniel exhaled in resignation. \"He did... confronted me in front of everyone,\" he revealed, his voice sounding restrained."
+      ],
+      "secrets": [
+        "But he was already fully aware of the man's impressive archery prowess.",
+        "A few steps away from the trashcan, exactly where Nathaniel usually invoked curiosity among his neighbors by meticulously sorting his collection, stood the very man himself.",
+        "Winston's memory was unfailing. It prompted him to remember that, disturbingly often when he saw Nathaniel in Charlie's vicinity, he was rummaging through Charlie's garbage.",
+        "He'd heard Charlie say on multiple occasions that Nathaniel had been stealing things from his bin, which Charlie once confronted him about publicly.",
+        "The other day I even found a crossbow, still in perfect condition, just tossed away.\"",
+        "Sensing a shift in Nathaniel's demeanor, Winston asked, \"Didn't Charlie make a scene about his missing items, that time?\"",
+        "\"And that day... that day he was found dead, it was just another workday for me.",
+        "I had my morning round, like every other day.\"",
+        "Nathaniel glanced at the detective, confirming, \"Yes, the swamp isn't too far from the regular route, it's included.\"",
+        "As his boots squished back towards the swamp, he couldn't shake off an eerie feeling about Nathaniel – the ordinary garbage man with a mix of archery skills, hunting licenses, and curious finds.",
+        "For now, though, the murky waters of the swamp commanded his attention. At least until tomorrow."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          30,
+          42,
+          43,
+          45
+        ],
+        "secrets": [
+          29,
+          31,
+          35,
+          36,
+          41,
+          44,
+          47,
+          48,
+          51,
+          53,
+          54
+        ]
+      }
+    },
+    {
+      "name": "Bridget",
+      "role": "Bridget",
+      "public_statement": "I was at the bookstore all afternoon, browsing and buying books. I even met Winston there for a quick chat.",
+      "alibi_claim": "I can confirm I was at the local bookstore from 2 PM to 5 PM. Winston can vouch for our conversation.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Ironically, the swamp was a familiar terrain for Bridget.",
+        "Before their marriage had crumbled, Bridget and Charlie used to share outdoor hobbies.",
+        "Over the years, Bridget had become more than familiar with the contours and curves of the landscape.",
+        "Per the information provided by some of the locals, Winston discovered that Bridget was a thanatology specialist, a discipline she studied in school.",
+        "It was not every day he met someone who was an expert in understanding death and dying.",
+        "Yet what was intriguing about Bridget was her constant voracious appetite for books she often purchased from the bookstore.",
+        "More often than not, the subjects of these books would smoothly slide into regular conversation with Bridget.",
+        "And she made no attempts to hide these books.",
+        "An array of them can easily be found nesting on the shelves in her living room."
+      ],
+      "secrets": [
+        "Liaising with Charlie's lawyer revealed that Charlie had altered his will just last week, although interestingly had chosen not to inform Bridget of the adjustments.",
+        "Unlike the familiarity of his desk, even with a manila folder full of cold, hard facts, Winston found himself thinking about the case in the midst of the swamp, the location of Charlie’s demise.",
+        "Coupled with regular sightings of her in various terrains with her crossbow, it wasn't hard to conclude that she adapted to different environments exceptionally well.",
+        "Her business had recently gone bankrupt, and she was regularly lagging on her loan repayments.",
+        "Bridget was often seen in the backyard, practicing with her crossbow, her aim true time and time again.",
+        "He had word that Bridget had recently purchased a new set of crossbow bolts.",
+        "Coupled with her financial trappings, it felt ominously grim.",
+        "Winston leaned against the board, squinting at a photo of Bridget, crossbow in her capable hands in a rugged, unfamiliar terrain.",
+        "But then, death by crossbow point in a swamp was far from standard."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          17,
+          18,
+          19,
+          20
+        ],
+        "secrets": [
+          2,
+          3,
+          7,
+          11,
+          13,
+          15,
+          16,
+          21,
+          23
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "One of her favorite pastimes coincidentally revolved around the crossbow, the same weapon which had caused Charlie his final breath.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Bridget",
+      "description": "His sharp eyes darted to and fro, the paleness of Charlie's lifeless body in strong contrast to the murky waters.",
+      "implicates": "Bridget",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Nathaniel",
+      "description": "More compelling was that Charlie had reported valuables missing from his home coincidentally on days that lined up with Nathaniel's collection rounds.",
+      "implicates": "Nathaniel",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    }
+  ],
+  "case_notes": [
+    "In the eerie silence of the swamp, Charlie's life was claimed by a crossbow, leaving Detective Winston in a murky world of deception, suspicion and the two possible culprits: Nathaniel and Bridget."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the eerie silence of the swamp, Charlie's life was claimed by a crossbow, leaving Detective Winston in a murky world of deception, suspicion and the two possible culprits: Nathaniel and Bridget.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Liaising with Charlie's lawyer revealed that Charlie had altered his will just last week, although interestingly had chosen not to inform Bridget of the adjustments.",
+      "about": "Bridget",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Unlike the familiarity of his desk, even with a manila folder full of cold, hard facts, Winston found himself thinking about the case in the midst of the swamp, the location of Charlie’s demise.",
+      "about": "Bridget",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "Ironically, the swamp was a familiar terrain for Bridget.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Before their marriage had crumbled, Bridget and Charlie used to share outdoor hobbies.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Over the years, Bridget had become more than familiar with the contours and curves of the landscape.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Coupled with regular sightings of her in various terrains with her crossbow, it wasn't hard to conclude that she adapted to different environments exceptionally well.",
+      "about": "Bridget",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "Per the information provided by some of the locals, Winston discovered that Bridget was a thanatology specialist, a discipline she studied in school.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "It was not every day he met someone who was an expert in understanding death and dying.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Her business had recently gone bankrupt, and she was regularly lagging on her loan repayments.",
+      "about": "Bridget",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "One of her favorite pastimes coincidentally revolved around the crossbow, the same weapon which had caused Charlie his final breath.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "Bridget was often seen in the backyard, practicing with her crossbow, her aim true time and time again.",
+      "about": "Bridget",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "He had word that Bridget had recently purchased a new set of crossbow bolts.",
+      "about": "Bridget",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "Coupled with her financial trappings, it felt ominously grim.",
+      "about": "Bridget",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Yet what was intriguing about Bridget was her constant voracious appetite for books she often purchased from the bookstore.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "More often than not, the subjects of these books would smoothly slide into regular conversation with Bridget.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "And she made no attempts to hide these books.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "An array of them can easily be found nesting on the shelves in her living room.",
+      "about": "Bridget",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Winston leaned against the board, squinting at a photo of Bridget, crossbow in her capable hands in a rugged, unfamiliar terrain.",
+      "about": "Bridget",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "But then, death by crossbow point in a swamp was far from standard.",
+      "about": "Bridget",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "His sharp eyes darted to and fro, the paleness of Charlie's lifeless body in strong contrast to the murky waters.",
+      "about": "Bridget",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Winston was intrigued by Nathaniel, a seemingly innocuous garbage man if you didn't know better.",
+      "about": "Nathaniel",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "But he was already fully aware of the man's impressive archery prowess.",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "Winston could easily recall the then-scrawny Nathaniel from their younger days, confidently hitting bullseyes with eerie accuracy in local competitions.",
+      "about": "Nathaniel",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "A few steps away from the trashcan, exactly where Nathaniel usually invoked curiosity among his neighbors by meticulously sorting his collection, stood the very man himself.",
+      "about": "Nathaniel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "Winston's memory was unfailing. It prompted him to remember that, disturbingly often when he saw Nathaniel in Charlie's vicinity, he was rummaging through Charlie's garbage.",
+      "about": "Nathaniel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "He'd heard Charlie say on multiple occasions that Nathaniel had been stealing things from his bin, which Charlie once confronted him about publicly.",
+      "about": "Nathaniel",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "More compelling was that Charlie had reported valuables missing from his home coincidentally on days that lined up with Nathaniel's collection rounds.",
+      "about": "Nathaniel",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "The other day I even found a crossbow, still in perfect condition, just tossed away.\"",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Winston made a note of this in his mind, knowing that Nathaniel also held a hunting license.",
+      "about": "Nathaniel",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "With his background in archery, a crossbow would certainly be of interest to him.",
+      "about": "Nathaniel",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Sensing a shift in Nathaniel's demeanor, Winston asked, \"Didn't Charlie make a scene about his missing items, that time?\"",
+      "about": "Nathaniel",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Nathaniel exhaled in resignation. \"He did... confronted me in front of everyone,\" he revealed, his voice sounding restrained.",
+      "about": "Nathaniel",
+      "kind": "alibi"
+    },
+    {
+      "id": 47,
+      "text": "\"And that day... that day he was found dead, it was just another workday for me.",
+      "about": "Nathaniel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 48,
+      "text": "I had my morning round, like every other day.\"",
+      "about": "Nathaniel",
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "Nathaniel glanced at the detective, confirming, \"Yes, the swamp isn't too far from the regular route, it's included.\"",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "As his boots squished back towards the swamp, he couldn't shake off an eerie feeling about Nathaniel – the ordinary garbage man with a mix of archery skills, hunting licenses, and curious finds.",
+      "about": "Nathaniel",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "For now, though, the murky waters of the swamp commanded his attention. At least until tomorrow.",
+      "about": "Nathaniel",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

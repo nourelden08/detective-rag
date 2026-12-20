@@ -1,0 +1,385 @@
+{
+  "case_id": "mm_009",
+  "suspects_order": [
+    "Ronald",
+    "Julia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Kent",
+  "weapon": "snake venom",
+  "crime_scene": "mosque",
+  "police_report": "In the hushed sanctity of a mosque, Kent falls victim to a deadly snake venom, leaving Detective Winston with two prime suspects: Ronald and Julia. Kent was found dead at the mosque; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Ronald",
+      "role": "Ronald",
+      "public_statement": "I was at the conference center that night, doing my security duties. Kent was there too, and I recognized him easily in his uniform.",
+      "alibi_claim": "I was on duty at the entrance, making sure everyone was where they should be.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Ronald, the man he had come to see, was easy to spot - standing tall in his uniform as security for the event."
+      ],
+      "secrets": [
+        "\"Ronald?\" Winston called out after weaving through the crowd of cotton-candy eaters and parched parents.",
+        "A sharp look from Ronald confirmed his identity.",
+        "\"I hear you’re pretty experienced with snakes.",
+        "Handle 'em at the zoo, right?",
+        "A zoo with quite a variety of venomous snakes, so I've heard.\"",
+        "A flicker of pride sparked in Ronald's eyes. \"Yes, that's right.",
+        "From rattlers to mambas, we have them all.",
+        "I have the keys to all animal enclosures, even the Venomous Serpent Exhibit.\"",
+        "\"Especially with the variety of venomous species you have.",
+        "They can be lethal with their venom.\"",
+        "\"You bet. But it's all about understanding and respect,\" Ronald’s eyes reflected the love for his job.",
+        "Before he even finished his sentence, the color drained from Ronald’s face.",
+        "The denial came swift and in violence. \"This is preposterous!",
+        "That man was maligning me; I did nothing wrong!”",
+        "By the time the wooden cars clattered to a stop, Ronald was sprinting the other way.",
+        "Ronald was spooked, and even the deadliest snake wouldn't strike unless cornered."
+      ],
+      "refs": {
+        "knowledge": [
+          25
+        ],
+        "secrets": [
+          26,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          36,
+          37,
+          38,
+          41,
+          44,
+          45,
+          47,
+          51
+        ]
+      }
+    },
+    {
+      "name": "Julia",
+      "role": "Julia",
+      "public_statement": "I was at the mosque that day, just like the reports say. I was there for my cousin Kent's final prayers. We always went together, but that was the last time I saw him. I have no idea what happened to him.",
+      "alibi_claim": "I was at the mosque the entire time with Kent. We prayed together and then left together. There were several people who can vouch for us being there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston fished the statement reports from his pile of case files, which stated that Kent and Julia were last seen together at the mosque.",
+        "His victim, Kent, was Julia's cousin and had last been seen at the mosque with her before he met his unfortunate fate.",
+        "Silicon Valley, estate of one Julia.",
+        "From their exchange, he learned that she was currently tangled up in a knotty lawsuit, where the opposing party had a good deal to gain, financially that is.",
+        "As they moved past countless terrariums, Winston paused in front of a portrait on the mantel. “That’s Kent,” Julia sighed.",
+        "“Always the favored one, especially by Grandpa.",
+        "In his latest will, everything was left to him.",
+        "The will was initially expected to be in my favor, but, he bypassed me completely,\" Julia said.",
+        "Her voice turned bitter as she revealed these shocking discoveries about her cousin, Kent.",
+        "Changing the topic to something less contentious, she mentioned that both of them used to frequent the same mosque for prayers, the very place where Kent was last seen alive by people, before she added, \"And we were together at the mosque that same day.\""
+      ],
+      "secrets": [
+        "Kent had been poisoned with snake venom, a tricky murder weapon to trace.",
+        "Julia was trained as a herpetologist and her job involved working with venomous snakes, she explained this to Winston while also showing him her work with venomous snakes.",
+        "Her tone hardened as she described an altercation with Kent she had had earlier that day at the mosque.",
+        "The tension was palpable as she revealed her own cousin had been secretly helping the opposition in the ongoing legal battle."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          4,
+          6,
+          8,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "secrets": [
+          3,
+          11,
+          18,
+          19
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the hushed sanctity of a mosque, Kent falls victim to a deadly snake venom, leaving Detective Winston with two prime suspects: Ronald and Julia.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Julia",
+      "description": "Inside, he found Julia embroiled in what seemed an exhaustive pile of legal documents.",
+      "implicates": "Julia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Labeled samples cluttered the table, one of which was a snake venom sample.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Ronald",
+      "description": "\"Documents linking you to past misdemeanors.",
+      "implicates": "Ronald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Ronald",
+      "description": "They were found on a man named Kent.\"",
+      "implicates": "Ronald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the hushed sanctity of a mosque, Kent falls victim to a deadly snake venom, leaving Detective Winston with two prime suspects: Ronald and Julia.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Winston fished the statement reports from his pile of case files, which stated that Kent and Julia were last seen together at the mosque.",
+      "about": "Julia",
+      "kind": "alibi"
+    },
+    {
+      "id": 3,
+      "text": "Kent had been poisoned with snake venom, a tricky murder weapon to trace.",
+      "about": "Julia",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "His victim, Kent, was Julia's cousin and had last been seen at the mosque with her before he met his unfortunate fate.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Silicon Valley, estate of one Julia.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Inside, he found Julia embroiled in what seemed an exhaustive pile of legal documents.",
+      "about": "Julia",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "From their exchange, he learned that she was currently tangled up in a knotty lawsuit, where the opposing party had a good deal to gain, financially that is.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Labeled samples cluttered the table, one of which was a snake venom sample.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "Julia was trained as a herpetologist and her job involved working with venomous snakes, she explained this to Winston while also showing him her work with venomous snakes.",
+      "about": "Julia",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "As they moved past countless terrariums, Winston paused in front of a portrait on the mantel. “That’s Kent,” Julia sighed.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "“Always the favored one, especially by Grandpa.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "In his latest will, everything was left to him.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "The will was initially expected to be in my favor, but, he bypassed me completely,\" Julia said.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Her voice turned bitter as she revealed these shocking discoveries about her cousin, Kent.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Changing the topic to something less contentious, she mentioned that both of them used to frequent the same mosque for prayers, the very place where Kent was last seen alive by people, before she added, \"And we were together at the mosque that same day.\"",
+      "about": "Julia",
+      "kind": "alibi"
+    },
+    {
+      "id": 18,
+      "text": "Her tone hardened as she described an altercation with Kent she had had earlier that day at the mosque.",
+      "about": "Julia",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "The tension was palpable as she revealed her own cousin had been secretly helping the opposition in the ongoing legal battle.",
+      "about": "Julia",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Ronald, the man he had come to see, was easy to spot - standing tall in his uniform as security for the event.",
+      "about": "Ronald",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "\"Ronald?\" Winston called out after weaving through the crowd of cotton-candy eaters and parched parents.",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "A sharp look from Ronald confirmed his identity.",
+      "about": "Ronald",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "\"I hear you’re pretty experienced with snakes.",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "Handle 'em at the zoo, right?",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "A zoo with quite a variety of venomous snakes, so I've heard.\"",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "A flicker of pride sparked in Ronald's eyes. \"Yes, that's right.",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "From rattlers to mambas, we have them all.",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "I have the keys to all animal enclosures, even the Venomous Serpent Exhibit.\"",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "\"Especially with the variety of venomous species you have.",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "They can be lethal with their venom.\"",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "\"You bet. But it's all about understanding and respect,\" Ronald’s eyes reflected the love for his job.",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "Before he even finished his sentence, the color drained from Ronald’s face.",
+      "about": "Ronald",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"Documents linking you to past misdemeanors.",
+      "about": "Ronald",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "They were found on a man named Kent.\"",
+      "about": "Ronald",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "The denial came swift and in violence. \"This is preposterous!",
+      "about": "Ronald",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "That man was maligning me; I did nothing wrong!”",
+      "about": "Ronald",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "By the time the wooden cars clattered to a stop, Ronald was sprinting the other way.",
+      "about": "Ronald",
+      "kind": "opportunity"
+    },
+    {
+      "id": 48,
+      "text": "He was no longer at his post, no longer within sight, and no longer within Winston’s reach for further questions. For now.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "Ronald was spooked, and even the deadliest snake wouldn't strike unless cornered.",
+      "about": "Ronald",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

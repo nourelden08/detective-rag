@@ -1,0 +1,372 @@
+{
+  "case_id": "mm_038",
+  "suspects_order": [
+    "Fred",
+    "Imogen"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Giselle",
+  "weapon": "syringe",
+  "crime_scene": "pirouettes and pliés",
+  "police_report": "In the tranquil world of pirouettes and pliés, prima ballerina Giselle is found dead with a syringe at a dance studio and it’s up to the steely-eyed Detective Winston to interrogate two unlikely suspects - Fred and Imogen. Giselle was found dead at the pirouettes and pliés; the weapon was syringe.",
+  "suspects": [
+    {
+      "name": "Fred",
+      "role": "Fred",
+      "public_statement": "Giselle... she was a hell of a dancer, but that doesn't mean anything happened to her. I was at the security office all night, just like I always am. I have no idea what's going on.",
+      "alibi_claim": "I was in the security office from 10 PM to 6 AM, going over reports and making rounds. I have no connection to this.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Giselle...she was a hell of a dancer,\" Fred said, stepping away to look the dance floor.",
+        "He was a night guard, in charge of property management.",
+        "He was more connected to the case than he probably would have liked.",
+        "The victim's godmother was waiting for him at her current workplace - the local hospital where she works as a nurse in her effort to pay off her debts, despite having lost her nursing job at a different hospital recently."
+      ],
+      "secrets": [
+        "The security guard for the night, Fred, was now on the detective's radar.",
+        "Guarding the studio, running its lost and found, working around the property, Fred had a significant hold on the location.",
+        "Fred seemed more nervous than an employee should be given the circumstances.",
+        "Scheduled to check properties during the time Giselle was practicing, he would have had the opportunity to interact with her.",
+        "\"Here late most nights, always the last to leave.\"",
+        "He hesitated before continuing, \"She...she threatened to go to the authorities, about...about some things.\"",
+        "Giselle had found out about a few security lapses in the studio, and Fred was aware she had the evidence.",
+        "She had threatened to report him, to show up his glaring disregard for the job he was responsible for.",
+        "He had access to the studio, the found syringe, knowledge of Giselle's plans.",
+        "Glancing back at the dance floor, Fred stared long and hard at the place where Giselle's body had been found.",
+        "Winston gave him a nod, made his notes before stepping out of the dance studio, leaving Fred alone with the haunting echo of Giselle's dance."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          16,
+          18,
+          26
+        ],
+        "secrets": [
+          3,
+          4,
+          7,
+          8,
+          10,
+          11,
+          13,
+          14,
+          17,
+          19,
+          22
+        ]
+      }
+    },
+    {
+      "name": "Imogen",
+      "role": "Imogen",
+      "public_statement": "I've always been a tenacious dancer, and my life hasn't exactly gone according to plan. I used to be a respected nurse at St. Mary's Hospital, but now I'm struggling with severe debt and medical expenses. I was at the new hospital today, but I didn't use any of the keys I had with me—they were just a set I found lying around. I swear, I had no idea they matched the ones from my old hospital until someone pointed it out.",
+      "alibi_claim": "I was at the new hospital all day, attending to patients and doing my job. I didn't leave until the end of my shift, and I can confirm with my colleagues that I was there the entire time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Imogen's life hadn't exactly gone according to plan.",
+        "She used to be a respected nurse at another hospital, with a stable income, but now, despite her job at a new hospital, she was still struggling with severe debt, worsened by medical expenses she could hardly afford.",
+        "One day, someone noticed Imogen with a set of keys that had been laying around the hospital.",
+        "They were of a decidedly peculiar design, matching those from her former hospital.",
+        "According to some people’s reports, they were similar to the ones used in prisons.",
+        "She was a middle-aged woman with worry lines that were etched deep into her face, a contrast from her professional demeanor at the hospital.",
+        "Despite her situation, her eyes held a fierce spark of determination and resilience.",
+        "\"She was a tenacious dancer, no children to her name, but wealthy nonetheless.\"",
+        "She didn’t hide the fact that she had recently lost her job at the other hospital.",
+        "Imogen shared a story about an escape plan she cooked up once.",
+        "It was detailed and quite intricate, considering it was made up on the spot during a party.",
+        "It was said in jest over drinks, but the detail of the plan was plausible to say the least.",
+        "Her life, after all, had not worked out the way anyone would have hoped.",
+        "And life, he knew, had a tendency of pushing people to do things they never thought they could."
+      ],
+      "secrets": [
+        "\"Giselle was saving up for her future, you know,\" Imogen began, after the pleasantries were over.",
+        "Imogen was upfront about her financial issues, about how she had asked Giselle for help, despite being her godmother."
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          36,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45
+        ],
+        "secrets": [
+          35,
+          38
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Giselle, who had been practicing late in the night, was found in this one spot, a syringe sticking out. The studio was eerily quiet.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Fred",
+      "description": "Recently, a syringe was reported misplaced and entered into the lost and found - the very syringe that, as per the Coroner's report, had been used in Giselle's murder.",
+      "implicates": "Fred",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Fred",
+      "description": "Winston shuffled the crime scene photos into a neat stack and replaced them in their folder.",
+      "implicates": "Fred",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Fred",
+      "description": "The image of the dance studio – clear aside from the single syringe lying in the centre – was fresh in his mind.",
+      "implicates": "Fred",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    }
+  ],
+  "case_notes": [
+    "In the tranquil world of pirouettes and pliés, prima ballerina Giselle is found dead with a syringe at a dance studio and it’s up to the steely-eyed Detective Winston to interrogate two unlikely suspects - Fred and Imogen."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the tranquil world of pirouettes and pliés, prima ballerina Giselle is found dead with a syringe at a dance studio and it’s up to the steely-eyed Detective Winston to interrogate two unlikely suspects - Fred and Imogen.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Giselle, who had been practicing late in the night, was found in this one spot, a syringe sticking out. The studio was eerily quiet.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "The security guard for the night, Fred, was now on the detective's radar.",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Guarding the studio, running its lost and found, working around the property, Fred had a significant hold on the location.",
+      "about": "Fred",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Recently, a syringe was reported misplaced and entered into the lost and found - the very syringe that, as per the Coroner's report, had been used in Giselle's murder.",
+      "about": "Fred",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Fred seemed more nervous than an employee should be given the circumstances.",
+      "about": "Fred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Scheduled to check properties during the time Giselle was practicing, he would have had the opportunity to interact with her.",
+      "about": "Fred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "\"Giselle...she was a hell of a dancer,\" Fred said, stepping away to look the dance floor.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"Here late most nights, always the last to leave.\"",
+      "about": "Fred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "He hesitated before continuing, \"She...she threatened to go to the authorities, about...about some things.\"",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Giselle had found out about a few security lapses in the studio, and Fred was aware she had the evidence.",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "She had threatened to report him, to show up his glaring disregard for the job he was responsible for.",
+      "about": "Fred",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "He was a night guard, in charge of property management.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "He had access to the studio, the found syringe, knowledge of Giselle's plans.",
+      "about": "Fred",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "He was more connected to the case than he probably would have liked.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Glancing back at the dance floor, Fred stared long and hard at the place where Giselle's body had been found.",
+      "about": "Fred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "Winston gave him a nod, made his notes before stepping out of the dance studio, leaving Fred alone with the haunting echo of Giselle's dance.",
+      "about": "Fred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 23,
+      "text": "Winston shuffled the crime scene photos into a neat stack and replaced them in their folder.",
+      "about": "Fred",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "The image of the dance studio – clear aside from the single syringe lying in the centre – was fresh in his mind.",
+      "about": "Fred",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "The victim's godmother was waiting for him at her current workplace - the local hospital where she works as a nurse in her effort to pay off her debts, despite having lost her nursing job at a different hospital recently.",
+      "about": "Fred",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Imogen's life hadn't exactly gone according to plan.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "She used to be a respected nurse at another hospital, with a stable income, but now, despite her job at a new hospital, she was still struggling with severe debt, worsened by medical expenses she could hardly afford.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "One day, someone noticed Imogen with a set of keys that had been laying around the hospital.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "They were of a decidedly peculiar design, matching those from her former hospital.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "According to some people’s reports, they were similar to the ones used in prisons.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "She was a middle-aged woman with worry lines that were etched deep into her face, a contrast from her professional demeanor at the hospital.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Despite her situation, her eyes held a fierce spark of determination and resilience.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "\"Giselle was saving up for her future, you know,\" Imogen began, after the pleasantries were over.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "\"She was a tenacious dancer, no children to her name, but wealthy nonetheless.\"",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Imogen was upfront about her financial issues, about how she had asked Giselle for help, despite being her godmother.",
+      "about": "Imogen",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "She didn’t hide the fact that she had recently lost her job at the other hospital.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Imogen shared a story about an escape plan she cooked up once.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "It was detailed and quite intricate, considering it was made up on the spot during a party.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "It was said in jest over drinks, but the detail of the plan was plausible to say the least.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Her life, after all, had not worked out the way anyone would have hoped.",
+      "about": "Imogen",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "And life, he knew, had a tendency of pushing people to do things they never thought they could.",
+      "about": "Imogen",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

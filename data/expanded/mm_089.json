@@ -1,0 +1,423 @@
+{
+  "case_id": "mm_089",
+  "suspects_order": [
+    "Frederick",
+    "Jerome"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Gary",
+  "weapon": "sai",
+  "crime_scene": "unknown",
+  "police_report": "On a night when the roar of go-karts was silenced by a nefarious deed, Detective Winston finds himself investigating the peculiar murder of Gary, slain by a rarely-seen sai with two unlikely suspects: Frederick and Jerome.",
+  "suspects": [
+    {
+      "name": "Frederick",
+      "role": "Frederick",
+      "public_statement": "I was at the warehouse the night Gary was found, but I was just doing my usual duties. I was managing inventory and checking safety, which I do every night during the off hours.",
+      "alibi_claim": "I can confirm I was at the warehouse from 10 PM to 12 AM, and the security guard can verify it.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "And the off hours, serving less crowds, made it an ideal time for Frederick to get some of his responsibilities done, like inventory management and safety checks.",
+        "Walls adorned with race schedules and a surprising void on the ledge beside the window where a computer likely sat.",
+        "As a dock worker, Frederick was naturally involved in inventory management and health and safety checks.",
+        "Turning, the detective found himself face to face with a night security guard."
+      ],
+      "secrets": [
+        "It was much later for Frederick, the dock worker, who not only could be spotted at the track frequently, even into the late hours of the previous night, but had been spotted there exceptionally late on the murder day.",
+        "Frederick, it turned out, had been confronting others about their unsolicited interactions with his beloved go-kart.",
+        "He couldn't shake off the echoes of a recent dispute Frederick had here, not when his racing schedule strangely aligned perfectly with the murder time.",
+        "Frederick's racing gear - a jacket, helmet, gloves - all graciously set aside on the coat rack, having a faint hint of diesel fuel.",
+        "The circumstances seemed too cut and dried, further intensified by Frederick's off-hour routine at the track and a suspicious run-in with Gary.",
+        "You wouldn't have noticed anyone acting strange around Frederick's usual racing time earlier today, would you?\"",
+        "His statement was an indirect validation of the conspicuous activities during the usual times Frederick would race."
+      ],
+      "refs": {
+        "knowledge": [
+          38,
+          42,
+          43,
+          49
+        ],
+        "secrets": [
+          33,
+          35,
+          37,
+          41,
+          46,
+          51,
+          53
+        ]
+      }
+    },
+    {
+      "name": "Jerome",
+      "role": "Suspect",
+      "public_statement": "I was just doing my job at the driving school. I was the last one to leave Gary's office that day, but it was his word against mine.",
+      "alibi_claim": "I was at the go-kart track all evening, teaching lessons and competing in a tournament. I can't be the one who took Gary's keys; I was too busy with the go-karting.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The reports had indicated that a driving instructor by the name of Jerome was the last person to leave Gary's office the day his keys went missing.",
+        "Besides driving instruction, Jerome also seemed to indulge in a martial art form.",
+        "Jerome's passion for go-karting was immense, and as the track's driving instructor, he was deeply involved in all activities.",
+        "He appeared to be a hands-on instructor.",
+        "\"He was a tough competitor, but we knew each other on the track,\" said Jerome.",
+        "But yes, it added more tension to our already strained relationship.”"
+      ],
+      "secrets": [
+        "Gary, undefeated and the current champion, had been a massive hurdle for those competing, especially for his rival Jerome, who always seemed to take the second place.",
+        "Winston had also found it strange that Jerome controlled the go-kart track's schedule.",
+        "Winston heard rumors of sustained tension between Gary and Jerome.",
+        "Apparently, they had a history of contentious races, with Gary's supremacy hindering Jerome's chances at first place.",
+        "Gary had recently accused Jerome of cheating in the last race, leading to a major dispute.",
+        "Unusually, a week before the murder, Jerome was seen purchasing multiple sai—a weapon Winston was familiar with from martial arts movies.",
+        "Additionally, he was spotted practicing with the sai at a local gym, following his regular fight moves workout, fueling the mystery.",
+        "This involvement granted him unrestricted access to most track areas, including Gary's office.",
+        "At the track itself, Winston decided to question Jerome.",
+        "He found Jerome instructing a group of novice drivers.",
+        "His gloves showed signs of frequent use.",
+        "\"You were close with Gary, I take it?\"",
+        "\"His dominance in every race must have been troublesome for you, especially after he accused you of cheating in the last one.",
+        "The fact that his keys are missing and you were the last person to leave his office must be another troubling circumstance for you.\""
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          7,
+          15,
+          22,
+          24,
+          28
+        ],
+        "secrets": [
+          3,
+          6,
+          9,
+          10,
+          11,
+          12,
+          14,
+          16,
+          17,
+          18,
+          21,
+          23,
+          25,
+          26
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "An eyebrow-raising detail caught Winston's attention, Gary's keys to his office had been reported missing and unaccounted for.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Jerome",
+      "description": "An impressive certificate of martial arts mastery hung on the walls of his office.",
+      "implicates": "Jerome",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Jerome",
+      "description": "Some top-drawer receipts from Jerome's office confirmed these purchases.",
+      "implicates": "Jerome",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Frederick",
+      "description": "The sight of his kart, now still and silent unlike its usual roar, coupled with the deafening quietness of the night ran chill down Winston's spine.",
+      "implicates": "Frederick",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Frederick",
+      "description": "Before the silence followed by the sirens, someone had reported seeing Gary fiddling suspiciously with Frederick's kart.",
+      "implicates": "Frederick",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Frederick",
+      "description": "The night, however quiet, was thick with implications, marred by the footprint of a crime at a go-kart track.",
+      "implicates": "Frederick",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "Jeremiah, the previous go-kart champion, was found dead at the very track he'd dominated for years.",
+    "Despite the glaze of the late night, the sight oozed with an unexpected eeriness: the phantom-like go-karts parked neatly, the silent squeal of the rubber tires on the cement track, and the absence of the usual laughter, all seemed abnormal given the facts.",
+    "Opening the door, the room was not much larger than a closet with a couple of cabinets, a coat rack, and a table; provisions neatly stacked.",
+    "\"I don see clearly from the gate, but yeah, there's always something smack peculiar during that hour, \" the guard answered, wiping his brow with a used handkerchief."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Jeremiah, the previous go-kart champion, was found dead at the very track he'd dominated for years.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Gary, undefeated and the current champion, had been a massive hurdle for those competing, especially for his rival Jerome, who always seemed to take the second place.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "An eyebrow-raising detail caught Winston's attention, Gary's keys to his office had been reported missing and unaccounted for.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "The reports had indicated that a driving instructor by the name of Jerome was the last person to leave Gary's office the day his keys went missing.",
+      "about": "Jerome",
+      "kind": "alibi"
+    },
+    {
+      "id": 6,
+      "text": "Winston had also found it strange that Jerome controlled the go-kart track's schedule.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Besides driving instruction, Jerome also seemed to indulge in a martial art form.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "An impressive certificate of martial arts mastery hung on the walls of his office.",
+      "about": "Jerome",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Winston heard rumors of sustained tension between Gary and Jerome.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "Apparently, they had a history of contentious races, with Gary's supremacy hindering Jerome's chances at first place.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Gary had recently accused Jerome of cheating in the last race, leading to a major dispute.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Unusually, a week before the murder, Jerome was seen purchasing multiple sai—a weapon Winston was familiar with from martial arts movies.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Some top-drawer receipts from Jerome's office confirmed these purchases.",
+      "about": "Jerome",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "Additionally, he was spotted practicing with the sai at a local gym, following his regular fight moves workout, fueling the mystery.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Jerome's passion for go-karting was immense, and as the track's driving instructor, he was deeply involved in all activities.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "This involvement granted him unrestricted access to most track areas, including Gary's office.",
+      "about": "Jerome",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "At the track itself, Winston decided to question Jerome.",
+      "about": "Jerome",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "He found Jerome instructing a group of novice drivers.",
+      "about": "Jerome",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "His gloves showed signs of frequent use.",
+      "about": "Jerome",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "He appeared to be a hands-on instructor.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"You were close with Gary, I take it?\"",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "\"He was a tough competitor, but we knew each other on the track,\" said Jerome.",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "\"His dominance in every race must have been troublesome for you, especially after he accused you of cheating in the last one.",
+      "about": "Jerome",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "The fact that his keys are missing and you were the last person to leave his office must be another troubling circumstance for you.\"",
+      "about": "Jerome",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "But yes, it added more tension to our already strained relationship.”",
+      "about": "Jerome",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Despite the glaze of the late night, the sight oozed with an unexpected eeriness: the phantom-like go-karts parked neatly, the silent squeal of the rubber tires on the cement track, and the absence of the usual laughter, all seemed abnormal given the facts.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "It was much later for Frederick, the dock worker, who not only could be spotted at the track frequently, even into the late hours of the previous night, but had been spotted there exceptionally late on the murder day.",
+      "about": "Frederick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "Frederick, it turned out, had been confronting others about their unsolicited interactions with his beloved go-kart.",
+      "about": "Frederick",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "The sight of his kart, now still and silent unlike its usual roar, coupled with the deafening quietness of the night ran chill down Winston's spine.",
+      "about": "Frederick",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "He couldn't shake off the echoes of a recent dispute Frederick had here, not when his racing schedule strangely aligned perfectly with the murder time.",
+      "about": "Frederick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "And the off hours, serving less crowds, made it an ideal time for Frederick to get some of his responsibilities done, like inventory management and safety checks.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Opening the door, the room was not much larger than a closet with a couple of cabinets, a coat rack, and a table; provisions neatly stacked.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Frederick's racing gear - a jacket, helmet, gloves - all graciously set aside on the coat rack, having a faint hint of diesel fuel.",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Walls adorned with race schedules and a surprising void on the ledge beside the window where a computer likely sat.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "As a dock worker, Frederick was naturally involved in inventory management and health and safety checks.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Before the silence followed by the sirens, someone had reported seeing Gary fiddling suspiciously with Frederick's kart.",
+      "about": "Frederick",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "The circumstances seemed too cut and dried, further intensified by Frederick's off-hour routine at the track and a suspicious run-in with Gary.",
+      "about": "Frederick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "Turning, the detective found himself face to face with a night security guard.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "You wouldn't have noticed anyone acting strange around Frederick's usual racing time earlier today, would you?\"",
+      "about": "Frederick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 52,
+      "text": "\"I don see clearly from the gate, but yeah, there's always something smack peculiar during that hour, \" the guard answered, wiping his brow with a used handkerchief.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "His statement was an indirect validation of the conspicuous activities during the usual times Frederick would race.",
+      "about": "Frederick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "The night, however quiet, was thick with implications, marred by the footprint of a crime at a go-kart track.",
+      "about": "Frederick",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

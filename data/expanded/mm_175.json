@@ -1,0 +1,452 @@
+{
+  "case_id": "mm_175",
+  "suspects_order": [
+    "Ruben",
+    "Michael"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "acid",
+  "crime_scene": "Napa Valley",
+  "police_report": "In the sprawling vineyards of Napa Valley, where grapes for the finest wines are nurtured, the bitter taste of murder lingers as Detective Winston investigates the acid-killed corpse of wealthy vineyard owner Henry, with only the enigmatic Ruben and Michael as his prime suspects.",
+  "suspects": [
+    {
+      "name": "Ruben",
+      "role": "Ruben",
+      "public_statement": "You need a sense for it in my line of work - keep the flowers fresh and so on. A bird feather, eh? Quite interesting. That’s my niece.",
+      "alibi_claim": "I was at my flower shop all day, tending to the flowers and helping customers. I was last seen around 3 PM leaving the shop to pick up my niece from school.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Ruben’s passion for learning was no new news.",
+        "When he wasn't caught up in his flower shop, he was often seen engrossed in text about animal physiology, relating it to his plant biology knowledge.",
+        "\"Acetic acid, my boy, along with citric and ascorbic acids - they all work wonders for a bouquet.\"",
+        "\"You studied Chemistry, I've heard,\" Winston remarked casually.",
+        "Ruben smiled at this. \"You need a sense for it in my line of work - keep the flowers fresh and so on.",
+        "He peered at the detective over vintage spectacles, \"We're a lot like the plants you know, animals.",
+        "From the way we grow to the way we die.",
+        "There's beauty in knowing the biology of it all.\"",
+        "Ruben's eyes lit up. \"A bird feather, eh? Quite interesting.”",
+        "That, he knew, was Ruben's niece."
+      ],
+      "secrets": [
+        "Looking around, he saw Ruben, the owner of the florist's shop, immersed in his work—grinding powder in a mortar, measuring volatile liquids with a dropper, and then mixing it all.",
+        "\"Just preparing the floral preservative mix for tomorrow,\" Ruben said, pointing towards the array of acids lined in front of him.",
+        "Word had reached him about the threats she'd received from a certain Henry, along with reports of Henry's inappropriate behavior toward her.",
+        "It appeared to have escalated lately, visibly taking a toll on the poor girl.",
+        "Threats from Henry, not to mention his behavior toward her...\"",
+        "That man had been threatening her, you know.",
+        "His words, his actions... all wrong.",
+        "Someone had to stand up for her...\"",
+        "As he turned around for one last look, he could see Ruben cleaning some glassware.",
+        "A variety of corrosive chemicals, all meticulously labeled and aligned, surrounded him."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          20
+        ],
+        "secrets": [
+          3,
+          9,
+          21,
+          22,
+          26,
+          29,
+          30,
+          31,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "name": "Michael",
+      "role": "Michael",
+      "public_statement": "I've had my struggles with heroin, but I swear I was at home all night. I had a rough day at work, but I didn't do anything to hurt anyone.",
+      "alibi_claim": "I was at my apartment the whole time, watching some old movies and trying to stay clean.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Michael was no stranger to trouble at work as well.",
+        "Michael, almost seeming to read Winston’s thought, confessed, \"Yes, heroin is my problem.",
+        "Been caught for it more times than I can count.\"",
+        "For the first time, Michael's often intoxicated demeanor receded, replaced by a sobering silence."
+      ],
+      "secrets": [
+        "Under the dismal light sat Michael, an archaeologist infamous for his carefree treatment of dangerous substances at the workspace.",
+        "Michael was known for his reckless use of acid, a skill trained meticulously during his years at the archaeology institute studying the safe handling and disposing of dangerous substances.",
+        "But he took this to a detrimental level, often taking home acid from work for his own personal use, much to people’s horror.",
+        "He had been caught multiple times not only irresponsibly handling acid, but also indulging in drug use - specifically heroin.",
+        "His frequent use often rendered him in states of significant intoxication.",
+        "\"The vineyard incident, you were there Michael?",
+        "Specifically in the secluded part where you had invited Henry to meet?\" Winston asked.",
+        "\"Yes, I had invited Henry for a stroll around the secluded part of the vineyard.",
+        "We crossed paths there quite regularly.\"",
+        "\"Henry...\" Winston whispered. Unfortunately, Henry wasn't just any other man for Michael.",
+        "\"And you've used acid at work for artifact cleaning, right?",
+        "Even took liberties to use it inappropriately?\" Winston pried further.",
+        "“You’ve been caught using heroin, haven’t you, Michael?”",
+        "\"But it wasn't only your problem, was it, Michael?",
+        "Henry... he knew and threatened to expose you,” Winston stated matter-of-factly.",
+        "He was going to tell everyone.”",
+        "\"On records, you have intense training in handling acid and other substances,” Winston pointed out, “At the vineyard too, nobody saw you leave from the secluded part.\""
+      ],
+      "refs": {
+        "knowledge": [
+          39,
+          54,
+          55,
+          64
+        ],
+        "secrets": [
+          36,
+          37,
+          38,
+          40,
+          41,
+          42,
+          43,
+          45,
+          46,
+          47,
+          49,
+          50,
+          53,
+          56,
+          57,
+          59,
+          60
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Ruben",
+      "description": "Winston caught sight of the cover, reading 'Veterinary Medicine: An Essential Guide.'",
+      "implicates": "Ruben",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Ruben",
+      "description": "He noticed a customer coming out of the shop, a red rose in one hand with a distinct feather stuck to its stem - a feather lifelike, seemingly belonging to a bird species widely used in taxidermy.",
+      "implicates": "Ruben",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Michael",
+      "description": "Henry's lifeless body was discovered soon after their encounter at the vineyard, right in the secluded area where Michael had invited him and where they were known to frequent.",
+      "implicates": "Michael",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Winston grunted, his gaze shifting to the visible injection marks on the man's arms.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 52
+    }
+  ],
+  "case_notes": [
+    "He immediately took notice of the intense atmosphere, the air heavy, the shop's occupants quiet."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "He immediately took notice of the intense atmosphere, the air heavy, the shop's occupants quiet.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Looking around, he saw Ruben, the owner of the florist's shop, immersed in his work—grinding powder in a mortar, measuring volatile liquids with a dropper, and then mixing it all.",
+      "about": "Ruben",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Winston caught sight of the cover, reading 'Veterinary Medicine: An Essential Guide.'",
+      "about": "Ruben",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Ruben’s passion for learning was no new news.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "When he wasn't caught up in his flower shop, he was often seen engrossed in text about animal physiology, relating it to his plant biology knowledge.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "\"Just preparing the floral preservative mix for tomorrow,\" Ruben said, pointing towards the array of acids lined in front of him.",
+      "about": "Ruben",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "\"Acetic acid, my boy, along with citric and ascorbic acids - they all work wonders for a bouquet.\"",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "\"You studied Chemistry, I've heard,\" Winston remarked casually.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Ruben smiled at this. \"You need a sense for it in my line of work - keep the flowers fresh and so on.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "He peered at the detective over vintage spectacles, \"We're a lot like the plants you know, animals.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "From the way we grow to the way we die.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "There's beauty in knowing the biology of it all.\"",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "He noticed a customer coming out of the shop, a red rose in one hand with a distinct feather stuck to its stem - a feather lifelike, seemingly belonging to a bird species widely used in taxidermy.",
+      "about": "Ruben",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Ruben's eyes lit up. \"A bird feather, eh? Quite interesting.”",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "That, he knew, was Ruben's niece.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Word had reached him about the threats she'd received from a certain Henry, along with reports of Henry's inappropriate behavior toward her.",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "It appeared to have escalated lately, visibly taking a toll on the poor girl.",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Threats from Henry, not to mention his behavior toward her...\"",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "That man had been threatening her, you know.",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "His words, his actions... all wrong.",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Someone had to stand up for her...\"",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "As he turned around for one last look, he could see Ruben cleaning some glassware.",
+      "about": "Ruben",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "A variety of corrosive chemicals, all meticulously labeled and aligned, surrounded him.",
+      "about": "Ruben",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "Under the dismal light sat Michael, an archaeologist infamous for his carefree treatment of dangerous substances at the workspace.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Michael was known for his reckless use of acid, a skill trained meticulously during his years at the archaeology institute studying the safe handling and disposing of dangerous substances.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "But he took this to a detrimental level, often taking home acid from work for his own personal use, much to people’s horror.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Michael was no stranger to trouble at work as well.",
+      "about": "Michael",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "He had been caught multiple times not only irresponsibly handling acid, but also indulging in drug use - specifically heroin.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "His frequent use often rendered him in states of significant intoxication.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"The vineyard incident, you were there Michael?",
+      "about": "Michael",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "Specifically in the secluded part where you had invited Henry to meet?\" Winston asked.",
+      "about": "Michael",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "\"Yes, I had invited Henry for a stroll around the secluded part of the vineyard.",
+      "about": "Michael",
+      "kind": "opportunity"
+    },
+    {
+      "id": 46,
+      "text": "We crossed paths there quite regularly.\"",
+      "about": "Michael",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "\"Henry...\" Winston whispered. Unfortunately, Henry wasn't just any other man for Michael.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Henry's lifeless body was discovered soon after their encounter at the vineyard, right in the secluded area where Michael had invited him and where they were known to frequent.",
+      "about": "Michael",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "\"And you've used acid at work for artifact cleaning, right?",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "Even took liberties to use it inappropriately?\" Winston pried further.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Winston grunted, his gaze shifting to the visible injection marks on the man's arms.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "“You’ve been caught using heroin, haven’t you, Michael?”",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Michael, almost seeming to read Winston’s thought, confessed, \"Yes, heroin is my problem.",
+      "about": "Michael",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Been caught for it more times than I can count.\"",
+      "about": "Michael",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"But it wasn't only your problem, was it, Michael?",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "Henry... he knew and threatened to expose you,” Winston stated matter-of-factly.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "He was going to tell everyone.”",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "\"On records, you have intense training in handling acid and other substances,” Winston pointed out, “At the vineyard too, nobody saw you leave from the secluded part.\"",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 64,
+      "text": "For the first time, Michael's often intoxicated demeanor receded, replaced by a sobering silence.",
+      "about": "Michael",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

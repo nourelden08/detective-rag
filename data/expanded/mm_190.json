@@ -1,0 +1,391 @@
+{
+  "case_id": "mm_190",
+  "suspects_order": [
+    "Helen",
+    "Danielle"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Mack",
+  "weapon": "unknown",
+  "crime_scene": "unknown",
+  "police_report": "When Mack's life got fatally bleached out on a soccer field, it was up to Detective Winston to sift through the dark clues left by his suspects: Helen and Danielle.",
+  "suspects": [
+    {
+      "name": "Helen",
+      "role": "Helen",
+      "public_statement": "I've been with Mr. Mack for years, always ensuring his home is spotless. He trusted me to take care of everything, especially after everyone else had left. I was there the night he passed, helping clean up after the soccer game as usual.",
+      "alibi_claim": "I was at the house, helping clean up after the soccer game Mr. Mack attended. I stayed behind to ensure everything was perfect, as he always requested.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His next step was Helen, Mack's sole testamentary beneficiary it seemed, and his housekeeper - a critical point of interest.",
+        "She was an efficient worker, with knowledge on various cleaning products and supplies, which her job demanded.",
+        "Winston introduced himself to Helen who was already there.",
+        "“Yes, and Mr. Mack, bless his soul, stayed behind with me after everyone else had left,” Helen replied, burrowing her frown even further, eyes welling up with unseen tears.",
+        "Mack, she recalled, even included Helen's role in his will, stating that she should run the house in the event of his untimely demise.",
+        "As Winston returned to his car, he remembered Mack, a man with no family, found dead right after one such soccer game Helen was apparently cleaning up for.",
+        "He also remembered an incident involving Helen from the past – an unfortunate mishap where a staff member had accidentally ingested a cleaning supply."
+      ],
+      "secrets": [
+        "Arriving at the soccer field, he spotted Helen from afar, scrubbing away at the stubborn grass stains with a generous amount of bleach - a daily routine in her housekeeping duties.",
+        "His eyes became glued to a large quantity of bleach that Helen had with her.",
+        "Judging by her demeanor, he got an underlying sense of humiliation boiling within her, perhaps a result of being objectified at her job as a housekeeper.",
+        "\"Do you clean up after the games every time?\"",
+        "\"So, you were here, even when the game was on?\"",
+        "She continued talking away, inadvertently revealing how she's often at the rough end of some nasty backbiting, making Winston wonder if that might've fuelled her self-diminution.",
+        "\"Are you Mack's housekeeper?\" Winston asked, out of the blue, seemingly testing Helen's patience."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          5,
+          8,
+          15,
+          19,
+          21,
+          22
+        ],
+        "secrets": [
+          4,
+          6,
+          9,
+          10,
+          13,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "name": "Danielle",
+      "role": "Danielle",
+      "public_statement": "It's a form of meditation for me, I find serenity in cleanliness.",
+      "alibi_claim": "Ah I see, Detective. I was at my usual spot, cleaning and meditating at the community center until the police arrived.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Turning his attention to the crime scene, it wasn't long before Detective Winston found himself on the doorstep of Danielle, the local spiritual guru, alternatively known as Maria and Chloe in her past.",
+        "Danielle's reputation preceded her not just for her aliases but also for her meticulous cleaning which she considered a spiritual activity.",
+        "\"It's a form of meditation for me, I find serenity in cleanliness,\" Danielle replied to Winston's gentle ribbing, with a slight smile.",
+        "I have lived in many places under many names, including Sophie in France.\""
+      ],
+      "secrets": [
+        "\"Is that why you’re against Mack's wedding?\" Winston asked. She blinked at him.",
+        "\"Rumor has it, you've taken quite the interest in Mack's so called love-life.\"",
+        "Danielle, in her belief of spiritual purity, confessed, \"Harmful karmic consequences often ensue when one person pledges themselves to someone they do not love.",
+        "Mack was about to please his parents by making such a mistake, marrying a woman he didn't care for.",
+        "I wanted Mack to remain single, as I believe it would have maintained his spiritual purity.\"",
+        "Still, it's not the one I use currently...",
+        "Mack was about to wed a woman he didn’t love just to please his parents... and there he lay on the soccer field, with the smell of bleach fresh in his throat."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          30,
+          43
+        ],
+        "secrets": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          41,
+          47
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The murder scene was an unsavory juxtaposition of innocence - usually bustling with kids, laughter, and vibrant life, now tainted with the solemnity of demise and the faint smell of bleach lingering in the air.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Helen",
+      "description": "Winston idly flicked through the passport he had received from a fellow officer, who found it thrown aside at the soccer field, where teenagers often conjugated.",
+      "implicates": "Helen",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Helen",
+      "description": "\"Maria,\" he read aloud from the passport photo.",
+      "implicates": "Helen",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Helen",
+      "description": "He flipped it over to find another stamp from Denmark and a passport photo stapled to the back – \"Chloe, Denmark.\" Holy hell, what a lead.",
+      "implicates": "Helen",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Danielle",
+      "description": "\"By the way, Detective, I think you’ve dropped something,\" she said, pointing at the passport Winston had forgotten in his jacket pocket.",
+      "implicates": "Danielle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Danielle",
+      "description": "\"Oh, that?\" he asked nonchalantly, \"It's your passport, isn’t it?",
+      "implicates": "Danielle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Danielle",
+      "description": "Maria, Chloe, all your aliases, found at the crime scene.\"",
+      "implicates": "Danielle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Danielle",
+      "description": "Back at the station, he poured over the evidence once more which also had multiples items linking Danielle to the alias Sophie in France.",
+      "implicates": "Danielle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Danielle",
+      "description": "The same bleach that Mack’s spiritual guru, Maria, Chloe, Sophie, Danielle would stock in volumes almost crazy enough to put a cleaning supply store out of business.",
+      "implicates": "Danielle",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The murder scene was an unsavory juxtaposition of innocence - usually bustling with kids, laughter, and vibrant life, now tainted with the solemnity of demise and the faint smell of bleach lingering in the air.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "His next step was Helen, Mack's sole testamentary beneficiary it seemed, and his housekeeper - a critical point of interest.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Arriving at the soccer field, he spotted Helen from afar, scrubbing away at the stubborn grass stains with a generous amount of bleach - a daily routine in her housekeeping duties.",
+      "about": "Helen",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "She was an efficient worker, with knowledge on various cleaning products and supplies, which her job demanded.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "His eyes became glued to a large quantity of bleach that Helen had with her.",
+      "about": "Helen",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "Winston introduced himself to Helen who was already there.",
+      "about": "Helen",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "Judging by her demeanor, he got an underlying sense of humiliation boiling within her, perhaps a result of being objectified at her job as a housekeeper.",
+      "about": "Helen",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "\"Do you clean up after the games every time?\"",
+      "about": "Helen",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"So, you were here, even when the game was on?\"",
+      "about": "Helen",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "“Yes, and Mr. Mack, bless his soul, stayed behind with me after everyone else had left,” Helen replied, burrowing her frown even further, eyes welling up with unseen tears.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "She continued talking away, inadvertently revealing how she's often at the rough end of some nasty backbiting, making Winston wonder if that might've fuelled her self-diminution.",
+      "about": "Helen",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "\"Are you Mack's housekeeper?\" Winston asked, out of the blue, seemingly testing Helen's patience.",
+      "about": "Helen",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "Mack, she recalled, even included Helen's role in his will, stating that she should run the house in the event of his untimely demise.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "As Winston returned to his car, he remembered Mack, a man with no family, found dead right after one such soccer game Helen was apparently cleaning up for.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "He also remembered an incident involving Helen from the past – an unfortunate mishap where a staff member had accidentally ingested a cleaning supply.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Winston idly flicked through the passport he had received from a fellow officer, who found it thrown aside at the soccer field, where teenagers often conjugated.",
+      "about": "Helen",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "\"Maria,\" he read aloud from the passport photo.",
+      "about": "Helen",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "He flipped it over to find another stamp from Denmark and a passport photo stapled to the back – \"Chloe, Denmark.\" Holy hell, what a lead.",
+      "about": "Helen",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Turning his attention to the crime scene, it wasn't long before Detective Winston found himself on the doorstep of Danielle, the local spiritual guru, alternatively known as Maria and Chloe in her past.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Danielle's reputation preceded her not just for her aliases but also for her meticulous cleaning which she considered a spiritual activity.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "\"It's a form of meditation for me, I find serenity in cleanliness,\" Danielle replied to Winston's gentle ribbing, with a slight smile.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "\"Is that why you’re against Mack's wedding?\" Winston asked. She blinked at him.",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "\"Rumor has it, you've taken quite the interest in Mack's so called love-life.\"",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Danielle, in her belief of spiritual purity, confessed, \"Harmful karmic consequences often ensue when one person pledges themselves to someone they do not love.",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Mack was about to please his parents by making such a mistake, marrying a woman he didn't care for.",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "I wanted Mack to remain single, as I believe it would have maintained his spiritual purity.\"",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "\"By the way, Detective, I think you’ve dropped something,\" she said, pointing at the passport Winston had forgotten in his jacket pocket.",
+      "about": "Danielle",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "\"Oh, that?\" he asked nonchalantly, \"It's your passport, isn’t it?",
+      "about": "Danielle",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Maria, Chloe, all your aliases, found at the crime scene.\"",
+      "about": "Danielle",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "Still, it's not the one I use currently...",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "I have lived in many places under many names, including Sophie in France.\"",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Back at the station, he poured over the evidence once more which also had multiples items linking Danielle to the alias Sophie in France.",
+      "about": "Danielle",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "Mack was about to wed a woman he didn’t love just to please his parents... and there he lay on the soccer field, with the smell of bleach fresh in his throat.",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "The same bleach that Mack’s spiritual guru, Maria, Chloe, Sophie, Danielle would stock in volumes almost crazy enough to put a cleaning supply store out of business.",
+      "about": "Danielle",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

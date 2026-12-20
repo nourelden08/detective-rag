@@ -1,0 +1,395 @@
+{
+  "case_id": "mm_163",
+  "suspects_order": [
+    "Glenn",
+    "Tessa"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ricky",
+  "weapon": "bottle of bleach",
+  "crime_scene": "swamp",
+  "police_report": "In the chilling depths of the swamp, Ricky was found silenced forever by a bottle of bleach, leaving Detective Winston the daunting task of deciphering the lethal motives of the prime suspects, Glenn and Tessa. Ricky was found dead at the swamp; the weapon was bottle of bleach.",
+  "suspects": [
+    {
+      "name": "Glenn",
+      "role": "Glenn",
+      "public_statement": "Morning Doctor, how can I help you today?",
+      "alibi_claim": "I was out birdwatching at the swamp. But I heard you live in that isolated homestead, you don't usually invite anyone over?",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His letters of introduction remarked that he would be received by Glenn, a local dentist.",
+        "\"Morning Doctor,\" Winston said as he walked into the clinic.",
+        "\"Good Morning, How can I help you?\" replied Glenn.",
+        "\"My name is Winston. I am investigating the death of one Ricky,\" he explained.",
+        "He noticed a desktop computer nearby where a dental science forum was open.",
+        "Topics on toxicology and possible risk factors danced on the screen.",
+        "It's my area of specialty,\" Glenn explained, sounding unusually enthusiastic about the subject.",
+        "Tickets to Ricky's funeral were spread out on Glenn's desk, indicating that he'd likely be offering his last respects to the deceased individually.",
+        "The dentist, a loner by appearance, never invites anyone to his remote house where he lives all by himself.",
+        "Winston inquired about Glenn's whereabouts for most of the day Ricky was murdered, to which Glenn quickly responded, \"I was out birdwatching at the swamp.\"",
+        "\"But I heard you live in that isolated homestead,\" Winston said, diverting the conversation towards Glenn's personal life, \"You don't usually invite anyone over?\"",
+        "Beyond them, he could see a swamp, the murky water shimmering with heat."
+      ],
+      "secrets": [
+        "Glenn visibly shuttered at the mention of Ricky's name, \"I had seen him recently for a root canal.\"",
+        "This he didn't strike Winston as the kind to mingle at a social gathering."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          6,
+          7,
+          8,
+          13,
+          14,
+          17,
+          18,
+          19,
+          21,
+          22,
+          29
+        ],
+        "secrets": [
+          9,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Tessa",
+      "role": "Tessa",
+      "public_statement": "That was years ago. Nothing but some harmless experiments.",
+      "alibi_claim": "I was working the night shift at the farm near the swamp. I can't have been the one who did this. I was just there, cleaning and making sure everything was in order. I had an alibi—other workers can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Tessa,\" Winston began, \"You work here on farms, correct?\"",
+        "We've got a swamp nearby too.\"",
+        "\"And before prison... you were a high school chemistry teacher, weren't you?\"",
+        "\"So, your current job here... cleaning, right?\" to which Tessa confirmed.",
+        "Everything a good custodian ought to need.\"",
+        "Her face turned expressionless. \"That was years ago. Nothing but some harmless experiments.\" Tessa asserted.",
+        "Underneath the fluorescent lights, Winston could see her distress - unable to keep up with Ricky's demands despite her financial limitations.",
+        "He thanked her for talking and left, leaving Tessa alone in the visiting room.",
+        "As he walked back through the dense crowd of prisoners, past the pungent smell of bleach cleaning the hallways, Winston realized, this was going to be a difficult case to crack.",
+        "A life lost over a debt, and the swamp held many secrets yet to reveal."
+      ],
+      "secrets": [
+        "Ruffling in his seat, Winston asked about the dwindling debt between Tessa and Ricky.",
+        "Tessa confessed, clenching her fist, \"He even threatened me over it.\"",
+        "Remembering his autopsy briefing, Winston knew Ricky was found in the very swamp near the prison's farm. Perhaps, Tessa knew something..."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          34,
+          36,
+          38,
+          41,
+          43,
+          49,
+          55,
+          56,
+          57
+        ],
+        "secrets": [
+          45,
+          48,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "He detested the musky smell of the swamps where Ricky's body was found that same day.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Glenn",
+      "description": "As Winston rounded upon the dental clinic, he couldn't fail to notice the tell-tale smell of sterilizing bleach that hung heavily in the air.",
+      "implicates": "Glenn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Tessa",
+      "description": "\"Yep,” she mused, “A mop, bucket, soap, gloves... bleach.",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Tessa",
+      "description": "Winston scooted himself forward a bit, \"You were disciplined once for using bleach incorrectly, right?\"",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Tessa",
+      "description": "\"Ricky's body was found near the swamp, past the farm.\" Winston stated.",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Tessa",
+      "description": "\"Near the farm, within the walking distance he murmured...\"",
+      "implicates": "Tessa",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "For Detective Winston, a seasoned investigator who had seen every shade of human nature, the affair of Ricky's murder seemed unusual.",
+    "\"I was catching up on some forensic odontology discussions."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the chilling depths of the swamp, Ricky was found silenced forever by a bottle of bleach, leaving Detective Winston the daunting task of deciphering the lethal motives of the prime suspects, Glenn and Tessa.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 1,
+      "text": "For Detective Winston, a seasoned investigator who had seen every shade of human nature, the affair of Ricky's murder seemed unusual.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "He detested the musky smell of the swamps where Ricky's body was found that same day.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "His letters of introduction remarked that he would be received by Glenn, a local dentist.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "As Winston rounded upon the dental clinic, he couldn't fail to notice the tell-tale smell of sterilizing bleach that hung heavily in the air.",
+      "about": "Glenn",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "\"Morning Doctor,\" Winston said as he walked into the clinic.",
+      "about": "Glenn",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "\"Good Morning, How can I help you?\" replied Glenn.",
+      "about": "Glenn",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "\"My name is Winston. I am investigating the death of one Ricky,\" he explained.",
+      "about": "Glenn",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "Glenn visibly shuttered at the mention of Ricky's name, \"I had seen him recently for a root canal.\"",
+      "about": "Glenn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "He noticed a desktop computer nearby where a dental science forum was open.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Topics on toxicology and possible risk factors danced on the screen.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"I was catching up on some forensic odontology discussions.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "It's my area of specialty,\" Glenn explained, sounding unusually enthusiastic about the subject.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Tickets to Ricky's funeral were spread out on Glenn's desk, indicating that he'd likely be offering his last respects to the deceased individually.",
+      "about": "Glenn",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "The dentist, a loner by appearance, never invites anyone to his remote house where he lives all by himself.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "This he didn't strike Winston as the kind to mingle at a social gathering.",
+      "about": "Glenn",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Winston inquired about Glenn's whereabouts for most of the day Ricky was murdered, to which Glenn quickly responded, \"I was out birdwatching at the swamp.\"",
+      "about": "Glenn",
+      "kind": "alibi"
+    },
+    {
+      "id": 22,
+      "text": "\"But I heard you live in that isolated homestead,\" Winston said, diverting the conversation towards Glenn's personal life, \"You don't usually invite anyone over?\"",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Beyond them, he could see a swamp, the murky water shimmering with heat.",
+      "about": "Glenn",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"Tessa,\" Winston began, \"You work here on farms, correct?\"",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "We've got a swamp nearby too.\"",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "\"And before prison... you were a high school chemistry teacher, weren't you?\"",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"So, your current job here... cleaning, right?\" to which Tessa confirmed.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Yep,” she mused, “A mop, bucket, soap, gloves... bleach.",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "Everything a good custodian ought to need.\"",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Winston scooted himself forward a bit, \"You were disciplined once for using bleach incorrectly, right?\"",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Her face turned expressionless. \"That was years ago. Nothing but some harmless experiments.\" Tessa asserted.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Ruffling in his seat, Winston asked about the dwindling debt between Tessa and Ricky.",
+      "about": "Tessa",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"He couldn't just wait, huh? Always pestering about the damn debt.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "I tried to repay him, but it just never seemed enough.\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Tessa confessed, clenching her fist, \"He even threatened me over it.\"",
+      "about": "Tessa",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "Underneath the fluorescent lights, Winston could see her distress - unable to keep up with Ricky's demands despite her financial limitations.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Remembering his autopsy briefing, Winston knew Ricky was found in the very swamp near the prison's farm. Perhaps, Tessa knew something...",
+      "about": "Tessa",
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "\"Ricky's body was found near the swamp, past the farm.\" Winston stated.",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "\"Near the farm, within the walking distance he murmured...\"",
+      "about": "Tessa",
+      "kind": "evidence"
+    },
+    {
+      "id": 55,
+      "text": "He thanked her for talking and left, leaving Tessa alone in the visiting room.",
+      "about": "Tessa",
+      "kind": "alibi"
+    },
+    {
+      "id": 56,
+      "text": "As he walked back through the dense crowd of prisoners, past the pungent smell of bleach cleaning the hallways, Winston realized, this was going to be a difficult case to crack.",
+      "about": "Tessa",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "A life lost over a debt, and the swamp held many secrets yet to reveal.",
+      "about": "Tessa",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

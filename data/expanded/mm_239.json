@@ -1,0 +1,383 @@
+{
+  "case_id": "mm_239",
+  "suspects_order": [
+    "Shawn",
+    "Octavia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Stuart",
+  "weapon": "lead pipe",
+  "crime_scene": "wrestling ring",
+  "police_report": "In the eerie silence of a wrestling ring, Stuart's life was brutally ended with a lead pipe, leaving Detective Winston with a chilling case and two prime suspects: Shawn and Octavia. Stuart was found dead at the wrestling ring; the weapon was lead pipe.",
+  "suspects": [
+    {
+      "name": "Shawn",
+      "role": "Shawn",
+      "public_statement": "Please have a seat. My home and library are indeed impressive, but they are just a reflection of my dedication to my faith and my sermons. Yes, my sermons take a lot out of me, and preparation requires time. I often seclude myself in my study, but I was there alone that night, studying and preparing for my next sermon.",
+      "alibi_claim": "I was in my study, preparing for my sermons, and I was alone. I can confirm this with my notes and the state of the room.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Shawn's home was an impressive sight, and the library even more so.",
+        "Shawn nodded, gesturing around the room, \"Yes, my sermons take a lot out of me, and preparation requires time.",
+        "I often seclude myself in my study, preparing for my sermons.",
+        "My faith is the core of my being, detective.”",
+        "He did not interrupt when Shawn spoke of his religious rituals involving lead pipes that he had been taught by elders of his faith.",
+        "Shawn rubbed his eyes and sighed, \"Studying and my religious work often tire me.",
+        "It's a lot of late nights, yes...\""
+      ],
+      "secrets": [
+        "Shawn leaned back in his armchair, wiping a bead of sweat from his forehead, \"In fact, detective, on the night of the incident, I was conducting a sermon for our group, right here in my home study, followed by our ritual at the wrestling field."
+      ],
+      "refs": {
+        "knowledge": [
+          23,
+          30,
+          31,
+          32,
+          34,
+          39,
+          40
+        ],
+        "secrets": [
+          35
+        ]
+      }
+    },
+    {
+      "name": "Octavia",
+      "role": "Octavia",
+      "public_statement": "I've always been a disciplined person, Winston. I trained hard, both in and out of the ring. But I never did anything to Stuart. We were just friends, wrestling buddies. I was at the library studying that night, not involved in anything like that.",
+      "alibi_claim": "I was at the city library from 8 PM to 10 PM, working on my thesis. There were several librarians who could verify my presence.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston sat on the bench outside the state penitentiary, going over the leviathan-sized stack of Octavia's prison records, flicking out the pages one by one.",
+        "They depicted the daily life of a woman maintaining an intense physical regimen.",
+        "She was fit, she was disciplined. A disciplined, successful wrestler.",
+        "In Winston's years of experience, it was a rare thing for a prisoner to be given such a privilege, but to wrestle? That was unheard of.",
+        "Octavia, however, was an exception. She reportedly kept up her wrestling training in prison, rigorously keeping in shape.",
+        "This explained her winning streak in the prison's wrestling records. But it didn't explain everything.",
+        "This was a woman fighting, desperate even, against the grips of drug addiction.",
+        "Withdrawal symptoms were known to be brutal, but rarely did prisoners resort to such extreme measures.",
+        "A rehabilitation, or an escape, who could tell?",
+        "Whether his love for wrestling drew him into proximity with Octavia, or his previous life of drug-running played a part, was unclear.",
+        "But while drug addiction had inflamed Octavia’s desire for the substances Stuart had dealt in his past, she too shared a passion for the wrestling spectacles for which he was known.",
+        "As Winston compiled his notes, having immersed himself in the life histories of both Stuart and Octavia, he felt a strange connection between them. The pieces were there.",
+        "Now, he just had to fit them together into a telling tale of how this wrestling ring turned into a crime scene, and transformed a fit, strong woman into a suspect."
+      ],
+      "secrets": [
+        "Several infractions, including her use of illegal foreign objects in wrestling matches, her attacks on other inmates – even using a tray as a weapon once – were duly noted.",
+        "It was a known fact he later became a regular at wrestling events, noticing Octavia there more than once.",
+        "Their paths certainly crossed more than once on wrestling's squared circle."
+      ],
+      "refs": {
+        "knowledge": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          12,
+          13,
+          17,
+          18,
+          19,
+          21,
+          22
+        ],
+        "secrets": [
+          10,
+          16,
+          20
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the eerie silence of a wrestling ring, Stuart's life was brutally ended with a lead pipe, leaving Detective Winston with a chilling case and two prime suspects: Shawn and Octavia.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Octavia",
+      "description": "The sun faded into the horizon as he stared at the record of the wrestling event Octavia had been part of and for which she had been granted a day-release pass.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Octavia",
+      "description": "The sign-off from the warden stood out even in the dimming twilight.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Octavia",
+      "description": "A chill wind swept through the yard and Winston flipped a page, his eyes catching on a note about Octavia's disciplinary actions.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Octavia",
+      "description": "It was the mention of her being caught as she attempted to steal from the prison’s medical ward though, that drew Winston's attention back.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Shawn",
+      "description": "Winston noticed it immediately upon walking in, walls nearly toppling over with books.",
+      "implicates": "Shawn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Shawn",
+      "description": "A slight air of dust hung in the quiet, still air of the room.",
+      "implicates": "Shawn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Shawn",
+      "description": "Some of the book spines jumped out at him - collections of works on serial killers - but he reminded himself to stay focused on his task at hand.",
+      "implicates": "Shawn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    }
+  ],
+  "case_notes": [
+    "Moving next to Stuart's file, it was clear his troubles began long before his death.",
+    "Notorious from his time smuggling drugs, he later succumbed to the law's pressure and put a stop to his operations."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the eerie silence of a wrestling ring, Stuart's life was brutally ended with a lead pipe, leaving Detective Winston with a chilling case and two prime suspects: Shawn and Octavia.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "Winston sat on the bench outside the state penitentiary, going over the leviathan-sized stack of Octavia's prison records, flicking out the pages one by one.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "They depicted the daily life of a woman maintaining an intense physical regimen.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "She was fit, she was disciplined. A disciplined, successful wrestler.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The sun faded into the horizon as he stared at the record of the wrestling event Octavia had been part of and for which she had been granted a day-release pass.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "The sign-off from the warden stood out even in the dimming twilight.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "In Winston's years of experience, it was a rare thing for a prisoner to be given such a privilege, but to wrestle? That was unheard of.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Octavia, however, was an exception. She reportedly kept up her wrestling training in prison, rigorously keeping in shape.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "This explained her winning streak in the prison's wrestling records. But it didn't explain everything.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "A chill wind swept through the yard and Winston flipped a page, his eyes catching on a note about Octavia's disciplinary actions.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "Several infractions, including her use of illegal foreign objects in wrestling matches, her attacks on other inmates – even using a tray as a weapon once – were duly noted.",
+      "about": "Octavia",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "It was the mention of her being caught as she attempted to steal from the prison’s medical ward though, that drew Winston's attention back.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "This was a woman fighting, desperate even, against the grips of drug addiction.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Withdrawal symptoms were known to be brutal, but rarely did prisoners resort to such extreme measures.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Moving next to Stuart's file, it was clear his troubles began long before his death.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Notorious from his time smuggling drugs, he later succumbed to the law's pressure and put a stop to his operations.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "It was a known fact he later became a regular at wrestling events, noticing Octavia there more than once.",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "A rehabilitation, or an escape, who could tell?",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Whether his love for wrestling drew him into proximity with Octavia, or his previous life of drug-running played a part, was unclear.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "But while drug addiction had inflamed Octavia’s desire for the substances Stuart had dealt in his past, she too shared a passion for the wrestling spectacles for which he was known.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Their paths certainly crossed more than once on wrestling's squared circle.",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "As Winston compiled his notes, having immersed himself in the life histories of both Stuart and Octavia, he felt a strange connection between them. The pieces were there.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Now, he just had to fit them together into a telling tale of how this wrestling ring turned into a crime scene, and transformed a fit, strong woman into a suspect.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Shawn's home was an impressive sight, and the library even more so.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Winston noticed it immediately upon walking in, walls nearly toppling over with books.",
+      "about": "Shawn",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "A slight air of dust hung in the quiet, still air of the room.",
+      "about": "Shawn",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Some of the book spines jumped out at him - collections of works on serial killers - but he reminded himself to stay focused on his task at hand.",
+      "about": "Shawn",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "Shawn nodded, gesturing around the room, \"Yes, my sermons take a lot out of me, and preparation requires time.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "I often seclude myself in my study, preparing for my sermons.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "My faith is the core of my being, detective.”",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He did not interrupt when Shawn spoke of his religious rituals involving lead pipes that he had been taught by elders of his faith.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Shawn leaned back in his armchair, wiping a bead of sweat from his forehead, \"In fact, detective, on the night of the incident, I was conducting a sermon for our group, right here in my home study, followed by our ritual at the wrestling field.",
+      "about": "Shawn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Shawn rubbed his eyes and sighed, \"Studying and my religious work often tire me.",
+      "about": "Shawn",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "It's a lot of late nights, yes...\"",
+      "about": "Shawn",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

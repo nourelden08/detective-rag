@@ -1,0 +1,385 @@
+{
+  "case_id": "mm_174",
+  "suspects_order": [
+    "Ruben",
+    "Michael"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "unknown",
+  "weapon": "acid",
+  "crime_scene": "Napa Valley",
+  "police_report": "In the sprawling vineyards of Napa Valley, where grapes for the finest wines are nurtured, the bitter taste of murder lingers as Detective Winston investigates the acid-killed corpse of wealthy vineyard owner Henry, with only the enigmatic Ruben and Michael as his prime suspects.",
+  "suspects": [
+    {
+      "name": "Ruben",
+      "role": "Ruben",
+      "public_statement": "I have no idea what you're talking about. I was at the vineyard all afternoon, enjoying the peaceful setting and the beautiful sunlight. I was there to meet with my niece, who had been upset lately, and I tried to help her. I can't believe anyone would think I would do something like this.",
+      "alibi_claim": "I was at the vineyard with my niece, trying to comfort her. We were there from early afternoon until the sun started to set. I can confirm this with anyone who was there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Moreover, when asked about these, Ruben mentioned he studied Chemistry in University.",
+        "Later in the day, Winston met with Ruben's niece.",
+        "She had been visibly upset lately.",
+        "He remembered hearing a report about Henry engaging in inappropriate behavior with her.",
+        "The vineyard where they'd found Henry was usually a place of peace and tranquility, gilded in gold rays of afternoon sun and playing host to the chirps of the birds and the hum of the insects.",
+        "But something horrible had happened here, and the scene’s cheer was forever stained."
+      ],
+      "secrets": [
+        "It was widely known that Ruben was the only florist Henry trusted for his vineyard.",
+        "On interacting with Ruben, Winston learned that Ruben supplied flowers to the vineyard and that Henry had indeed placed an order on the day of his murder.",
+        "Ruben had an array of corrosive chemicals at his shop, which he claimed to use in his florist work, including various acids.",
+        "\"In fact,\" Ruben added, \"I even use acetic acid regularly for the flower arrangement.\"",
+        "Soon after, the vineyard's manager confirmed Ruben's presence at vineyard in the afternoon on the day of the murder.",
+        "He noted she hesitated a bit, but then revealed how Henry sent her threatening messages.",
+        "When Winston mentioned Henry's improper actions towards his niece, Ruben's demeanor changed.",
+        "He reluctantly revealed he'd confronted Henry about it before."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          14,
+          15,
+          16,
+          25,
+          26
+        ],
+        "secrets": [
+          6,
+          7,
+          8,
+          10,
+          12,
+          17,
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Michael",
+      "role": "Michael",
+      "public_statement": "I see you appreciate the decor, Detective. I take pride in my collection, but I assure you, I had nothing to do with the victim.",
+      "alibi_claim": "On the night in question, I was at the local library researching for a new exhibit. I can provide a librarian as a witness.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "First on his list was an archaeologist by the name of Michael.",
+        "Michael took pride in his collection.",
+        "Engaging in conversation, Winston unearthed more about Michael's profession.",
+        "Not pets, not symbols of studied fauna, but trophy displays of a man who kept too many secrets.",
+        "The detective's job was to unravel them and bring the truth to light."
+      ],
+      "secrets": [
+        "The man had a history with the victim and was known around circles for his reckless behavior. Notably, illegal drug use.",
+        "He was clutching a book to his chest as he stepped into the room.",
+        "Thumbed pages marked which animals in his collection were endangered.",
+        "Specifically, he learned about Michael's specialized training in handling and disposing of dangerous substances, particularly acid, which was used for cleaning artifacts.",
+        "It wasn't surprising then, when Michael admitted that he had misused the acid at his workplace a few times and even taken some home for personal use.",
+        "However, when it came to intoxicating substances, acid was not the only one Michael dabbled in.",
+        "The archaeologist had been caught using heroin numerous times, appearing to be in a constant state of high intoxication.",
+        "Winston pitied the man when he admitted it himself, though present sobriety and the bragging tone suggested no remorse.",
+        "He was aware that Henry knew about his drug problem and even offered to expose it. The news didn't faze Winston.",
+        "Michael followed his gaze and nodded in confirmation once more: they were all part of his personal collection."
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          32,
+          37,
+          47,
+          48
+        ],
+        "secrets": [
+          28,
+          34,
+          36,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          46
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston had recently discovered that Henry was murdered in a vineyard using a vial of acid. Intriguing, he thought to himself.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Winston's first stop was a the local flower shop, which surprisingly had a distinct smell of chemicals mingled with the floral aroma.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Ruben",
+      "description": "Detective Winston ran a hand over his stubbled chin as he studied the photos before him.",
+      "implicates": "Ruben",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Michael",
+      "description": "Recalling the empty vials found at the crime scene and remembering the rumors of Michael often seen under the influence of some substance at work or home, Winston eyed the crime scene images one more time before tucking them away and heading for his cruiser.",
+      "implicates": "Michael",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Michael",
+      "description": "Winston promptly identified the book as the same endangered species directory he'd seen in the crime scene photos.",
+      "implicates": "Michael",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    }
+  ],
+  "case_notes": [
+    "Currently, he was on a murder case - the victim being a gentleman named Henry.",
+    "Entering the archaeologist's house was akin to stepping into the pages of an endangered species book.",
+    "A taxidermied animal posed in the corner of every room, the savage beauty of nature juxtaposed against mundane household decor. Winston frowned at the animals. One thing was clear."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Currently, he was on a murder case - the victim being a gentleman named Henry.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Winston had recently discovered that Henry was murdered in a vineyard using a vial of acid. Intriguing, he thought to himself.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "Winston's first stop was a the local flower shop, which surprisingly had a distinct smell of chemicals mingled with the floral aroma.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "It was widely known that Ruben was the only florist Henry trusted for his vineyard.",
+      "about": "Ruben",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "On interacting with Ruben, Winston learned that Ruben supplied flowers to the vineyard and that Henry had indeed placed an order on the day of his murder.",
+      "about": "Ruben",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Ruben had an array of corrosive chemicals at his shop, which he claimed to use in his florist work, including various acids.",
+      "about": "Ruben",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Moreover, when asked about these, Ruben mentioned he studied Chemistry in University.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"In fact,\" Ruben added, \"I even use acetic acid regularly for the flower arrangement.\"",
+      "about": "Ruben",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Soon after, the vineyard's manager confirmed Ruben's presence at vineyard in the afternoon on the day of the murder.",
+      "about": "Ruben",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "Later in the day, Winston met with Ruben's niece.",
+      "about": "Ruben",
+      "kind": "alibi"
+    },
+    {
+      "id": 15,
+      "text": "She had been visibly upset lately.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "He remembered hearing a report about Henry engaging in inappropriate behavior with her.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "He noted she hesitated a bit, but then revealed how Henry sent her threatening messages.",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "When Winston mentioned Henry's improper actions towards his niece, Ruben's demeanor changed.",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "He reluctantly revealed he'd confronted Henry about it before.",
+      "about": "Ruben",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "Detective Winston ran a hand over his stubbled chin as he studied the photos before him.",
+      "about": "Ruben",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "The vineyard where they'd found Henry was usually a place of peace and tranquility, gilded in gold rays of afternoon sun and playing host to the chirps of the birds and the hum of the insects.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "But something horrible had happened here, and the scene’s cheer was forever stained.",
+      "about": "Ruben",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "First on his list was an archaeologist by the name of Michael.",
+      "about": "Michael",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "The man had a history with the victim and was known around circles for his reckless behavior. Notably, illegal drug use.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Recalling the empty vials found at the crime scene and remembering the rumors of Michael often seen under the influence of some substance at work or home, Winston eyed the crime scene images one more time before tucking them away and heading for his cruiser.",
+      "about": "Michael",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "Entering the archaeologist's house was akin to stepping into the pages of an endangered species book.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "A taxidermied animal posed in the corner of every room, the savage beauty of nature juxtaposed against mundane household decor. Winston frowned at the animals. One thing was clear.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Michael took pride in his collection.",
+      "about": "Michael",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He was clutching a book to his chest as he stepped into the room.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "Winston promptly identified the book as the same endangered species directory he'd seen in the crime scene photos.",
+      "about": "Michael",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Thumbed pages marked which animals in his collection were endangered.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Engaging in conversation, Winston unearthed more about Michael's profession.",
+      "about": "Michael",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Specifically, he learned about Michael's specialized training in handling and disposing of dangerous substances, particularly acid, which was used for cleaning artifacts.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "It wasn't surprising then, when Michael admitted that he had misused the acid at his workplace a few times and even taken some home for personal use.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "However, when it came to intoxicating substances, acid was not the only one Michael dabbled in.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "The archaeologist had been caught using heroin numerous times, appearing to be in a constant state of high intoxication.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Winston pitied the man when he admitted it himself, though present sobriety and the bragging tone suggested no remorse.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "He was aware that Henry knew about his drug problem and even offered to expose it. The news didn't faze Winston.",
+      "about": "Michael",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Michael followed his gaze and nodded in confirmation once more: they were all part of his personal collection.",
+      "about": "Michael",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "Not pets, not symbols of studied fauna, but trophy displays of a man who kept too many secrets.",
+      "about": "Michael",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "The detective's job was to unravel them and bring the truth to light.",
+      "about": "Michael",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

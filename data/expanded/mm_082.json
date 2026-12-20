@@ -1,0 +1,369 @@
+{
+  "case_id": "mm_082",
+  "suspects_order": [
+    "Stacey",
+    "Hector"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Roxanne",
+  "weapon": "poison from a rare frog",
+  "crime_scene": "local skate park",
+  "police_report": "When Roxanne drops dead at the local skate park, the unlikely cause of death being poison from a rare frog, Detective Winston finds himself mired in questioning two intriguing suspects, Stacey and Hector. Roxanne was found dead at the local skate park; the weapon was poison from a rare frog.",
+  "suspects": [
+    {
+      "name": "Stacey",
+      "role": "Stacey",
+      "public_statement": "I can't believe this is happening. Roxanne and I used to hang out a lot. She always talked about her hikes and her love for nature. I was at the park that day, just like she used to be. We would often meet there to discuss her designs and share our ideas. I was there the whole time, you can ask anyone who saw me skating around the park. It just doesn't make sense that I would do something like that to her.",
+      "alibi_claim": "I was at the park the entire day, skating and meeting with Roxanne. I can provide witnesses who can confirm my presence.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"I did see her there that day...she always came to the same spot, worked on her designs...\" the teenage skater he was interviewing stomped his skate on a piece of wood.",
+        "\"Used to be pro, you know, forefront of the game...",
+        "Winston recalled his previous conversation with Stacey.",
+        "She had openly talked about her trips to rainforests, being an avid hiker, often running into wildlife.",
+        "She had even mentioned her interest in studying about poison dart frogs.",
+        "Having talked to a number of witnesses who confirmed Stacey’s presence during the same time Roxanne would be...too coincidental he mused."
+      ],
+      "secrets": [
+        "Now his attention was on Stacey, having been seen at the skate park the same day of the murder.",
+        "Then when Roxanne got big, doing all the flashy moves...people started calling her out...\"",
+        "It was true, Winston reflected as he thanked the skater for his time, Stacey was known in combative sports as an expert.",
+        "But her athleticism isn't the reason why she fell into his radar.",
+        "The day had grown long. Winston returned to the skate park, standing where Stacey would habitually be.",
+        "\"Roxanne liked this spot too...it became her spot after she started ripping off Stacey's designs.",
+        "With Roxanne's sudden rise to stardom, a career that fed off Stacey's unique designs, he had a sense he was close... if only he could outpaint the whole picture.",
+        "\"Roxanne didn't care,\" a girl clad in ripped jeans and a baggy sweatshirt frowned, the anger seeping through her defiant tone, \"Even when Stacey begged her to stop, she didn't care...said she'd made them better.\""
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          28,
+          35,
+          36,
+          37,
+          39
+        ],
+        "secrets": [
+          26,
+          29,
+          30,
+          31,
+          38,
+          40,
+          42,
+          43
+        ]
+      }
+    },
+    {
+      "name": "Hector",
+      "role": "Hector",
+      "public_statement": "I was at home all night, going through my paintings. Winston, the gallery was impressive, and I was showing him my latest works. We talked about biology and my time as a flight attendant. The house was a bit messy, but I was just working on some new pieces. I had no idea what happened here, and I haven't seen Roxanne in days.",
+      "alibi_claim": "I was at home, working on my paintings from around 7 PM until midnight. I can't explain what happened, but I was alone the entire time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Upon arrival at Hector's home, Winston was greeted with an impressive gallery of artwork.",
+        "Though it seemed grim and somewhat macabre, a theme Hector had expressed enthusiasm for in conversation, Winston had to admit, Hector had talent.",
+        "Each painting was meticulously detailed and chillingly realistic, with gruesome scenes of death and despair.",
+        "Hector escorted him through, speaking of his passion and backgrounds; studying biology, specializing in amphibians, particular those native to South America, before taking a recent turn into the fast-paced life as a flight attendant.",
+        "Winston moved through the house, noting the unusual abundance of crimson.",
+        "Public records indicated both Hector and Roxanne, the victim, frequent activity in this park, perhaps an emblem of their youth, or simply an outlet to unwind.",
+        "With no convincing alibi during the time, this only intensified the the suspicion on Hector.",
+        "He had a long night of sifting through evidence and connecting the dots ahead of him."
+      ],
+      "secrets": [
+        "In the dim light of his office, detective Winston thumbed through the flight records of one Hector Barbosa, a flight attendant for an international airline.",
+        "His recent travel logs had him shuttling multiple times to and from South America, the only place where the frog that produces a toxic poison can be found.",
+        "In just a few weeks of travels, he managed to visit the region several times.",
+        "“A passion piece...” Hector responded, pointing out to a fresh canvas that sat in the corner, a pot of fresh crimson red paint on an easel next to it that Winston instantly recognized.",
+        "Even here, halfway across the world, Hector was diligent about signing in, a habit that placed him in the vicinity of the crime scene during the murder.",
+        "It was time to head back to the office."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          14,
+          18,
+          22
+        ],
+        "secrets": [
+          1,
+          2,
+          3,
+          11,
+          15,
+          20
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Hector",
+      "description": "\"Hector Barbosa\" was clearly listed on the sign-in sheet on the day of the murder.",
+      "implicates": "Hector",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Hector",
+      "description": "The times matched the timeframe of Roxanne's murder as recorded by the coroner.",
+      "implicates": "Hector",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "The cause of death had been unusual...poison from a frog.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Stacey",
+      "description": "The local pet store owner had a strange tale.",
+      "implicates": "Stacey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "\"Yup, she came in the other day and bought a peculiar pet, one of those exotic poison dart frogs... expensive, bright colors...\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    }
+  ],
+  "case_notes": [
+    "It had started with Roxanne, found dead in a skate park one hectic morning."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "When Roxanne drops dead at the local skate park, the unlikely cause of death being poison from a rare frog, Detective Winston finds himself mired in questioning two intriguing suspects, Stacey and Hector.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 1,
+      "text": "In the dim light of his office, detective Winston thumbed through the flight records of one Hector Barbosa, a flight attendant for an international airline.",
+      "about": "Hector",
+      "kind": "means"
+    },
+    {
+      "id": 2,
+      "text": "His recent travel logs had him shuttling multiple times to and from South America, the only place where the frog that produces a toxic poison can be found.",
+      "about": "Hector",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "In just a few weeks of travels, he managed to visit the region several times.",
+      "about": "Hector",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Upon arrival at Hector's home, Winston was greeted with an impressive gallery of artwork.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Though it seemed grim and somewhat macabre, a theme Hector had expressed enthusiasm for in conversation, Winston had to admit, Hector had talent.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Each painting was meticulously detailed and chillingly realistic, with gruesome scenes of death and despair.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Hector escorted him through, speaking of his passion and backgrounds; studying biology, specializing in amphibians, particular those native to South America, before taking a recent turn into the fast-paced life as a flight attendant.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Winston moved through the house, noting the unusual abundance of crimson.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "“A passion piece...” Hector responded, pointing out to a fresh canvas that sat in the corner, a pot of fresh crimson red paint on an easel next to it that Winston instantly recognized.",
+      "about": "Hector",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Public records indicated both Hector and Roxanne, the victim, frequent activity in this park, perhaps an emblem of their youth, or simply an outlet to unwind.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Even here, halfway across the world, Hector was diligent about signing in, a habit that placed him in the vicinity of the crime scene during the murder.",
+      "about": "Hector",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "\"Hector Barbosa\" was clearly listed on the sign-in sheet on the day of the murder.",
+      "about": "Hector",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "The times matched the timeframe of Roxanne's murder as recorded by the coroner.",
+      "about": "Hector",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "With no convincing alibi during the time, this only intensified the the suspicion on Hector.",
+      "about": "Hector",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "It was time to head back to the office.",
+      "about": "Hector",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "He had a long night of sifting through evidence and connecting the dots ahead of him.",
+      "about": "Hector",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "It had started with Roxanne, found dead in a skate park one hectic morning.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "The cause of death had been unusual...poison from a frog.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Now his attention was on Stacey, having been seen at the skate park the same day of the murder.",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "\"I did see her there that day...she always came to the same spot, worked on her designs...\" the teenage skater he was interviewing stomped his skate on a piece of wood.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "\"Used to be pro, you know, forefront of the game...",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Then when Roxanne got big, doing all the flashy moves...people started calling her out...\"",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "It was true, Winston reflected as he thanked the skater for his time, Stacey was known in combative sports as an expert.",
+      "about": "Stacey",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "But her athleticism isn't the reason why she fell into his radar.",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "The local pet store owner had a strange tale.",
+      "about": "Stacey",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "\"Yup, she came in the other day and bought a peculiar pet, one of those exotic poison dart frogs... expensive, bright colors...\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "Winston recalled his previous conversation with Stacey.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "She had openly talked about her trips to rainforests, being an avid hiker, often running into wildlife.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "She had even mentioned her interest in studying about poison dart frogs.",
+      "about": "Stacey",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "The day had grown long. Winston returned to the skate park, standing where Stacey would habitually be.",
+      "about": "Stacey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Having talked to a number of witnesses who confirmed Stacey’s presence during the same time Roxanne would be...too coincidental he mused.",
+      "about": "Stacey",
+      "kind": "alibi"
+    },
+    {
+      "id": 40,
+      "text": "\"Roxanne liked this spot too...it became her spot after she started ripping off Stacey's designs.",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "With Roxanne's sudden rise to stardom, a career that fed off Stacey's unique designs, he had a sense he was close... if only he could outpaint the whole picture.",
+      "about": "Stacey",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "\"Roxanne didn't care,\" a girl clad in ripped jeans and a baggy sweatshirt frowned, the anger seeping through her defiant tone, \"Even when Stacey begged her to stop, she didn't care...said she'd made them better.\"",
+      "about": "Stacey",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

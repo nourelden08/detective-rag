@@ -1,0 +1,393 @@
+{
+  "case_id": "mm_013",
+  "suspects_order": [
+    "Milton",
+    "Emma"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Stella",
+  "weapon": "nunchaku",
+  "crime_scene": "Mapleton",
+  "police_report": "In the sleepy town of Mapleton, the unusual murder of Stella by a nunchaku in her own kitchen has set the stage for Detective Winston's most perplexing case yet. Stella was found dead at the Mapleton; the weapon was nunchaku. Two people with ties to the victim are being questioned: Milton and Emma.",
+  "suspects": [
+    {
+      "name": "Milton",
+      "role": "Milton",
+      "public_statement": "I had no idea about this. I was just at the bar for a quick drink, and I didn't know anything about Tommy or his gang. I was there for a meeting, but it was completely unrelated to anything suspicious.",
+      "alibi_claim": "I was at the local bar for a brief meeting, and I can confirm that I was there, but it was just a casual catch-up with someone, nothing to do with Tommy or his gang.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He was captured in various locations, which we later discovered were areas of Tommy's gang activity.\"",
+        "\"Winston, we also got a picture of Milton with Tommy at the local bar,\" the voice continued, \"judging from the photo, Tommy's living up to his reputation as a troublemaker - even in the bar, his henchmen are always around him.\"",
+        "\"Milton, how'd you account for your presence at these 'areas of interest'?\"",
+        "I did meet Tommy once at the bar, but...\""
+      ],
+      "secrets": [
+        "There was a mere few facts he had that could be of any substance for the detective, one of which was that nunchaku was held responsible for the cause of death, synonymous with martial arts, that made Winston think of Milton, a martial arts enthusiast appearing rather benign.",
+        "Another fact he'd picked up on was that Milton had been invited by Stella for dinner that fatal night.",
+        "Winston stomped out his cigar, inaudibly muttered 'no holds barred,' and prepared to interview his suspect of interest - Milton.",
+        "Arriving at the local dojo, after a short spar, a sweat-drenched Milton, sporting his martial arts certification belt, made his way over to Winston.",
+        "Adjusting his martial arts belt, Milton nodded, \"It's a passion, yes sir, good way to keep fit.\"",
+        "\"You were invited to Stella's last night for dinner, ain't that right?\" inquired Winston, his eyes never leaving Milton's face.",
+        "Taken aback by Winston's sudden mention of Stella, Milton blurted, \"Y-yes.",
+        "I was invited...we were good friends and I was often at her place for dinner.",
+        "I found out this morning...that she was murdered in her own kitchen after dinner.\"",
+        "One eyebrow arched skeptically, Winston questioned further, \"and you left her house when, after dessert?\""
+      ],
+      "refs": {
+        "knowledge": [
+          41,
+          42,
+          43,
+          46
+        ],
+        "secrets": [
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      }
+    },
+    {
+      "name": "Emma",
+      "role": "Emma",
+      "public_statement": "I went to my usual class as usual. I never caused any trouble, and I always try to blend in. I had a fitting at Stella's, but that was it for the day. I left around 6 PM and went straight home.",
+      "alibi_claim": "I was at the community center from 5 PM to 6 PM, then I went to Stella's for the fitting. Afterwards, I returned home and haven't left since.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Emma usually attended these classes regularly, blending easily within her group, never causing a fuss.",
+        "Emma's next stop was Stella's. Winston examined Emma's calendar and noted that she and Stella had an appointment back at Stella's home for a fitting.",
+        "Stella liked having her fittings at home, right there in the kitchen.",
+        "Their appointment was routine; the kitchen was the best spot for Stella to have a fitting given its large, airy space."
+      ],
+      "secrets": [
+        "Emma, the renowned fashion designer, was having quite the morning with her martial arts training. Nothing out of the ordinary.",
+        "Her classmates know her to be systematic, picking up the pace at which she had been twirling the nunchaku around; she had been at this for a while.",
+        "Today's training session ended with each student placing their nunchaku back in its storage area.",
+        "Emma, being one of the last attendees to leave, noticed that the instructor was already preoccupied with another task and wasn't paying attention.",
+        "This allowed Emma to slyly pocket her training Nunchaku, unnoticed by everyone.",
+        "Moreover, Stella had always been known to spend her mornings truly alone, right there in the kitchen.",
+        "And as she scrutinized them, a glassy look came over Stella's eyes.",
+        "These designs resembled her own unlaunched collection, she realized.",
+        "Stella looked up at Emma, her features hardening as she accused her of plagiarism and threatened to expose her.",
+        "Despite Emma's flair for art and design, this niche of Stella's discovery in her studio led Winston back to the martial arts class and how Emma had learned to expertly handle the nunchaku.",
+        "More peculiar and somewhat perplexing was how Emma would have found an opportunity to carry a pair of the increasingly rare weapon, nunchaku to the crime scene without anyone noticing."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "secrets": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          19,
+          20,
+          22,
+          23,
+          25
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Emma",
+      "description": "She found a hidden stack of papers from Emma's sketchbook.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Emma",
+      "description": "Intrigued, Stella began looking more closely at the sketches.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Emma",
+      "description": "They were designs of a new collection, never before seen.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Emma",
+      "description": "Emma had arrived back at the studio to find Stella stiff with anger and an odd collection of sketch pages in her hand.",
+      "implicates": "Emma",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Milton",
+      "description": "\"Got a call from trace analysis,\" Winston's phone intercepted abruptly, \"looks like the local journalist sent over some more pictures of Milton.",
+      "implicates": "Milton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Milton",
+      "description": "Winston asked, showing him the freshly received photos over the phone.",
+      "implicates": "Milton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Milton",
+      "description": "As Winston drove off, he glanced at another picture sent over from forensics featuring Milton and Tommy, both laughing over drinks at a local bar with Tommy's henchmen lurking in the background, serving as a chilling background to his already twisted thoughts of the case.",
+      "implicates": "Milton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Emma, the renowned fashion designer, was having quite the morning with her martial arts training. Nothing out of the ordinary.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 2,
+      "text": "Her classmates know her to be systematic, picking up the pace at which she had been twirling the nunchaku around; she had been at this for a while.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 3,
+      "text": "Today's training session ended with each student placing their nunchaku back in its storage area.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "Emma, being one of the last attendees to leave, noticed that the instructor was already preoccupied with another task and wasn't paying attention.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "This allowed Emma to slyly pocket her training Nunchaku, unnoticed by everyone.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Emma usually attended these classes regularly, blending easily within her group, never causing a fuss.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Emma's next stop was Stella's. Winston examined Emma's calendar and noted that she and Stella had an appointment back at Stella's home for a fitting.",
+      "about": "Emma",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "Stella liked having her fittings at home, right there in the kitchen.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Their appointment was routine; the kitchen was the best spot for Stella to have a fitting given its large, airy space.",
+      "about": "Emma",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Moreover, Stella had always been known to spend her mornings truly alone, right there in the kitchen.",
+      "about": "Emma",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "She found a hidden stack of papers from Emma's sketchbook.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "Intrigued, Stella began looking more closely at the sketches.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "They were designs of a new collection, never before seen.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "And as she scrutinized them, a glassy look came over Stella's eyes.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "These designs resembled her own unlaunched collection, she realized.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Emma had arrived back at the studio to find Stella stiff with anger and an odd collection of sketch pages in her hand.",
+      "about": "Emma",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "Stella looked up at Emma, her features hardening as she accused her of plagiarism and threatened to expose her.",
+      "about": "Emma",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Despite Emma's flair for art and design, this niche of Stella's discovery in her studio led Winston back to the martial arts class and how Emma had learned to expertly handle the nunchaku.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "More peculiar and somewhat perplexing was how Emma would have found an opportunity to carry a pair of the increasingly rare weapon, nunchaku to the crime scene without anyone noticing.",
+      "about": "Emma",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "There was a mere few facts he had that could be of any substance for the detective, one of which was that nunchaku was held responsible for the cause of death, synonymous with martial arts, that made Winston think of Milton, a martial arts enthusiast appearing rather benign.",
+      "about": "Milton",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Another fact he'd picked up on was that Milton had been invited by Stella for dinner that fatal night.",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Winston stomped out his cigar, inaudibly muttered 'no holds barred,' and prepared to interview his suspect of interest - Milton.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "Arriving at the local dojo, after a short spar, a sweat-drenched Milton, sporting his martial arts certification belt, made his way over to Winston.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "Adjusting his martial arts belt, Milton nodded, \"It's a passion, yes sir, good way to keep fit.\"",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "\"You were invited to Stella's last night for dinner, ain't that right?\" inquired Winston, his eyes never leaving Milton's face.",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "Taken aback by Winston's sudden mention of Stella, Milton blurted, \"Y-yes.",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "I was invited...we were good friends and I was often at her place for dinner.",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "I found out this morning...that she was murdered in her own kitchen after dinner.\"",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "One eyebrow arched skeptically, Winston questioned further, \"and you left her house when, after dessert?\"",
+      "about": "Milton",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "\"Got a call from trace analysis,\" Winston's phone intercepted abruptly, \"looks like the local journalist sent over some more pictures of Milton.",
+      "about": "Milton",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "He was captured in various locations, which we later discovered were areas of Tommy's gang activity.\"",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"Winston, we also got a picture of Milton with Tommy at the local bar,\" the voice continued, \"judging from the photo, Tommy's living up to his reputation as a troublemaker - even in the bar, his henchmen are always around him.\"",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"Milton, how'd you account for your presence at these 'areas of interest'?\"",
+      "about": "Milton",
+      "kind": "alibi"
+    },
+    {
+      "id": 44,
+      "text": "Winston asked, showing him the freshly received photos over the phone.",
+      "about": "Milton",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "I did meet Tommy once at the bar, but...\"",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "As Winston drove off, he glanced at another picture sent over from forensics featuring Milton and Tommy, both laughing over drinks at a local bar with Tommy's henchmen lurking in the background, serving as a chilling background to his already twisted thoughts of the case.",
+      "about": "Milton",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

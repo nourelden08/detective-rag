@@ -1,0 +1,405 @@
+{
+  "case_id": "mm_134",
+  "suspects_order": [
+    "Albert",
+    "Mya"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Skylar",
+  "weapon": "lead pipe",
+  "crime_scene": "dense",
+  "police_report": "In the dense, dank heart of the rainforest, Skylar's life was brutally silenced with a lead pipe, leaving Detective Winston to navigate a labyrinth of lies, offered up by the two prime suspects - Albert and Mya. Skylar was found dead at the dense; the weapon was lead pipe.",
+  "suspects": [
+    {
+      "name": "Albert",
+      "role": "person of interest",
+      "public_statement": "Winston began, pulling out his badge to cut off any question of his identity. Just like every other night in this forsaken city, Crazy what happened.",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "story_quotes",
+      "private_knowledge": [
+        "He knocked twice against the window before it hesitantly slid down, revealing the rough and worn face of Albert, a cab driver who had been working these city streets for longer than most would care to remember.",
+        "\"Albert,\" Winston began, pulling out his badge to cut off any question of his identity.",
+        "\"I heard about your baseball career back in college.",
+        "The city loved her, I've even seen people switch cabs to ride with her.\"",
+        "\"Didn't ask,\" Albert responded briskly. \"She requested me as her driver and asked to go to the rainforest."
+      ],
+      "secrets": [
+        "Albert hesitated for a moment, before answering, \"It's for safety. Different times…\"",
+        "I was just driving her, Skylar...that is, to the rainforest.",
+        "\"Must have been a challenge,\" Winston said, subtly hinting at the power dynamics at play.",
+        "\"It was more than just a challenge,\" Albert growled.",
+        "\"That woman was taking away everything I had.\"",
+        "\"Do you know if anyone else was with her there?\"",
+        "\"Just her,\" Albert answered. \"As far as I knew, it was just going to be her in the rainforest.",
+        "That was the last I saw.\"",
+        "As Winston walked away, leaving Albert with his rumbling taxi and burdensome thoughts, he pondered how volatile resentment could become if not managed properly — a flame which could engulf the careers and lives of even those most loved."
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          28,
+          31,
+          38,
+          44
+        ],
+        "secrets": [
+          34,
+          37,
+          39,
+          40,
+          41,
+          46,
+          47,
+          48,
+          49
+        ]
+      }
+    },
+    {
+      "name": "Mya",
+      "role": "Mya",
+      "public_statement": "Yes. We both shared a love for the wilderness.",
+      "alibi_claim": "I was in the rainforest last week, on a camping trip with Skylar. We had planned it for months.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "That would be Mya, the adventurous cousin of the unfortunate victim, Skylar.",
+        "He noticed the polished locket adorning her neck, catching the light beautifully, but a sombre contrast to its owner's lively charm.",
+        "\"I understand you and Skylar used to explore your adventurous side together,\" Winston mentioned casually, trying not to stir any emotional discomfort.",
+        "Mya's face softened, \"Yes. We both shared a love for the wilderness.",
+        "Just last week, she invited me on a camping trip to the rainforest.",
+        "Winston noticed the emphasis on her well-toned physique - a strong and agile body, built on a rigorous exercise routine and several hiking and mountain climbing expeditions successfully completed over the years."
+      ],
+      "secrets": [
+        "It was harmonious escapades until…” she trailed off.",
+        "It sure was well stocked - ropes, food supplies, a lead pipe, tents, boots… A lead pipe.",
+        "In a cruiser parked down the street, Winston watched Mya jog up to the deadly rainforest, maybe a run to process her grief, or maybe it was part of her regular exercise routine."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          7,
+          8,
+          9,
+          12
+        ],
+        "secrets": [
+          10,
+          16,
+          20
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Later on, Winston got an opportunity to evaluate the surveillance video of the day Skylar went missing.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mya",
+      "description": "A quiet scene it was, with only a single instance of incoming and no outgoing traffic - a four-wheel-drive carrying two adventurous souls - Skylar and Mya - into the depths of the rainforest.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mya",
+      "description": "Winston’s keen eyes caught the glimpse of Mya’s camping gear.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Mya",
+      "description": "The very same, that had turned brutal enough to end a life in the tranquil rainforest.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Mya",
+      "description": "At Mya’s, while she was away, Winston could only find her camping gear partially scattered in disarray.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Mya",
+      "description": "The lead pipe was blatantly missing.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Mya",
+      "description": "Winston watched Mya stoop suddenly and pick something up. A glint of gold.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Mya",
+      "description": "Later, at the reunion, the piece was identified as Skylar’s locket around Mya’s neck.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Mya",
+      "description": "A locket that mysteriously went missing after Skylar's demise and never returned to the rightful inheritors.",
+      "implicates": "Mya",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Albert",
+      "description": "Must have been exciting times,\" Winston remarked, casually glancing at a lead pipe secured beneath the driver's seat.",
+      "implicates": "Albert",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    }
+  ],
+  "case_notes": [
+    "In the dense, dank heart of the rainforest, Skylar's life was brutally silenced with a lead pipe, leaving Detective Winston to navigate a labyrinth of lies, offered up by the two prime suspects - Albert and Mya.",
+    "His gaze shifted to a tall woman energetically engaging with her relatives, her vibrant energy palpable amongst the crowd."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the dense, dank heart of the rainforest, Skylar's life was brutally silenced with a lead pipe, leaving Detective Winston to navigate a labyrinth of lies, offered up by the two prime suspects - Albert and Mya.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "His gaze shifted to a tall woman energetically engaging with her relatives, her vibrant energy palpable amongst the crowd.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "That would be Mya, the adventurous cousin of the unfortunate victim, Skylar.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He noticed the polished locket adorning her neck, catching the light beautifully, but a sombre contrast to its owner's lively charm.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "\"I understand you and Skylar used to explore your adventurous side together,\" Winston mentioned casually, trying not to stir any emotional discomfort.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Mya's face softened, \"Yes. We both shared a love for the wilderness.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Just last week, she invited me on a camping trip to the rainforest.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "It was harmonious escapades until…” she trailed off.",
+      "about": "Mya",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Winston noticed the emphasis on her well-toned physique - a strong and agile body, built on a rigorous exercise routine and several hiking and mountain climbing expeditions successfully completed over the years.",
+      "about": "Mya",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Later on, Winston got an opportunity to evaluate the surveillance video of the day Skylar went missing.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "A quiet scene it was, with only a single instance of incoming and no outgoing traffic - a four-wheel-drive carrying two adventurous souls - Skylar and Mya - into the depths of the rainforest.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Winston’s keen eyes caught the glimpse of Mya’s camping gear.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "It sure was well stocked - ropes, food supplies, a lead pipe, tents, boots… A lead pipe.",
+      "about": "Mya",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "The very same, that had turned brutal enough to end a life in the tranquil rainforest.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "At Mya’s, while she was away, Winston could only find her camping gear partially scattered in disarray.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "The lead pipe was blatantly missing.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "In a cruiser parked down the street, Winston watched Mya jog up to the deadly rainforest, maybe a run to process her grief, or maybe it was part of her regular exercise routine.",
+      "about": "Mya",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "Winston watched Mya stoop suddenly and pick something up. A glint of gold.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "Later, at the reunion, the piece was identified as Skylar’s locket around Mya’s neck.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "A locket that mysteriously went missing after Skylar's demise and never returned to the rightful inheritors.",
+      "about": "Mya",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "He knocked twice against the window before it hesitantly slid down, revealing the rough and worn face of Albert, a cab driver who had been working these city streets for longer than most would care to remember.",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "\"Albert,\" Winston began, pulling out his badge to cut off any question of his identity.",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "\"I heard about your baseball career back in college.",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Must have been exciting times,\" Winston remarked, casually glancing at a lead pipe secured beneath the driver's seat.",
+      "about": "Albert",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Albert hesitated for a moment, before answering, \"It's for safety. Different times…\"",
+      "about": "Albert",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "I was just driving her, Skylar...that is, to the rainforest.",
+      "about": "Albert",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "The city loved her, I've even seen people switch cabs to ride with her.\"",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"Must have been a challenge,\" Winston said, subtly hinting at the power dynamics at play.",
+      "about": "Albert",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "\"It was more than just a challenge,\" Albert growled.",
+      "about": "Albert",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "\"That woman was taking away everything I had.\"",
+      "about": "Albert",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"Didn't ask,\" Albert responded briskly. \"She requested me as her driver and asked to go to the rainforest.",
+      "about": "Albert",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"Do you know if anyone else was with her there?\"",
+      "about": "Albert",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "\"Just her,\" Albert answered. \"As far as I knew, it was just going to be her in the rainforest.",
+      "about": "Albert",
+      "kind": "opportunity"
+    },
+    {
+      "id": 48,
+      "text": "That was the last I saw.\"",
+      "about": "Albert",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "As Winston walked away, leaving Albert with his rumbling taxi and burdensome thoughts, he pondered how volatile resentment could become if not managed properly — a flame which could engulf the careers and lives of even those most loved.",
+      "about": "Albert",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

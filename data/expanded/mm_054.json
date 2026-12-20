@@ -1,0 +1,406 @@
+{
+  "case_id": "mm_054",
+  "suspects_order": [
+    "Letti",
+    "Deborah"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Charlotte",
+  "weapon": "stun gun",
+  "crime_scene": "kitchen",
+  "police_report": "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah. Charlotte was found dead at the kitchen; the weapon was stun gun.",
+  "suspects": [
+    {
+      "name": "Letti",
+      "role": "Letti",
+      "public_statement": "I can't believe this is happening. I was at home all day, just like everyone else. Winston knows I was in the study working on some documents. He said it was because of Charlotte's need for privacy.",
+      "alibi_claim": "I was in the study from early afternoon until I left around 6 PM to grab some groceries.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It was a space secluded from the rest of the house.",
+        "Winston chocked it up to Charlotte's need for privacy."
+      ],
+      "secrets": [
+        "A weary Detective Winston sat in the backseat of the unmarked patrol car, watching the home where Letti was currently residing.",
+        "He remembered speaking with Charlotte's housekeeper who confirmed that earlier that day, Charlotte had invited Letti over for dinner.",
+        "Witnesses reported seeing Letti enter the victim's house.",
+        "The housekeeper swore the two of them were alone in the kitchen.",
+        "The truth that Letti had possibly wanted to keep in the dark.",
+        "Winston wondered whether Charlotte knew something about Letti, something dangerous... something worth killing for.",
+        "Letti had been taking self-defense classes.",
+        "After seeing footage from her at a concert, Winston knew Letti could use a stun gun effectively.",
+        "She wasn't just a groupie; she was more than what she appeared to be, a fact that was becoming painfully clear."
+      ],
+      "refs": {
+        "knowledge": [
+          41,
+          42
+        ],
+        "secrets": [
+          36,
+          38,
+          39,
+          40,
+          45,
+          47,
+          54,
+          55,
+          56
+        ]
+      }
+    },
+    {
+      "name": "Deborah",
+      "role": "Deborah, the local chauffeur",
+      "public_statement": "I was the last person to see Charlotte alive. We had a brief conversation, and then I went home.",
+      "alibi_claim": "I was at my house the entire evening. I can check my phone records, and my neighbors can confirm I was there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Deborah, the local chauffeur, the singular and exclusive mode of transportation for Charlotte...the woman he had planned to interview next.",
+        "As he extended a sympathetic greeting to Deborah, he observed her clutching her mobile phone tightly.",
+        "\"Deborah, we need to discuss your last interaction with Charlotte,\" he began softly.",
+        "Peering up briefly from the ground she had diverted her attention to, she confirmed in a whisper, \"Yes detective, I was the last person to see her alive.\"",
+        "Winston, carefully noting Deborah's often downward gaze when discussing anything personal, led her gently into her house, promising to keep any discussion of abuse and threats brief.",
+        "Any query about her encounters with Charlotte was met with a quick detour to safer topics.",
+        "Friends, as Winston noted, often shared her focus with the frequent check of her phone.",
+        "Deborah's reticence made sense - her life was challenging enough without raking over painful memories.",
+        "But it was clear more than ever - Deborah was cornered."
+      ],
+      "secrets": [
+        "A chunk of the file was dedicated to dozens of threatening messages Charlotte had sent to Deborah, each one more chilling than the last.",
+        "It also documented instances where Charlotte had been physically and verbally abusive towards Deborah; hitting her in fits of rage and screaming profanities in her face.",
+        "She was scheduled to pick Charlotte up on the very day the incident had occurred.",
+        "She always carried her phone with her, a silent reminder of the threatening messages she received.",
+        "As he brought up Charlotte's name, he saw Deborah flinch discernibly.",
+        "There were scars of fear that were still fresh, some of them physical, it seemed, a weathered map of Charlotte's atrocities towards Deborah etched into her psyche and on her body.",
+        "Winston sympathized; it was rare to come across a victim of abuse unwillfully enmeshed in the circumstances of their abuser.",
+        "From overheard insults to the occasional audible thud coming from the house when Charlotte would physically lash out, the neighbor painted a grim picture of Deborah's life with Charlotte.",
+        "Stranded in a world where she was the victim of Charlotte’s aggression.",
+        "Her dependence on her mobile phone and career as Charlotte's sole driver showed a desperate attempt to anchor herself to something stable.",
+        "In the heart of it was just a simple driver- trapped, abused, and scared."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          9,
+          13,
+          16,
+          17,
+          19,
+          22,
+          28,
+          29
+        ],
+        "secrets": [
+          3,
+          4,
+          7,
+          10,
+          14,
+          15,
+          20,
+          25,
+          30,
+          31,
+          33
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Deborah",
+      "description": "There wasn't much to her save for the noticeable fear in her eyes and the bruises discreetly hidden under her clothes.",
+      "implicates": "Deborah",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Letti",
+      "description": "\"Charlotte told Letti, 'I know what you did',\" the housekeeper revealed during the interview.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "It was from a pawn shop, a shady establishment known to sell stun guns.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Letti",
+      "description": "The grainy footage dated back to earlier that day showed a woman matching Letti's description.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 52
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Letti",
+      "description": "The Pawn Shop's owner confirmed that she'd bought a stun gun.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    }
+  ],
+  "case_notes": [
+    "Winston recognized the signs instantly, the clear dread of confrontation, the unwillingness to discuss personal matters.",
+    "\"It's obvious- she's trapped in an abusive relationship,\" he thought to himself."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "It wasn't a pleasant read - Charlotte was hardly a pleasant individual.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "A chunk of the file was dedicated to dozens of threatening messages Charlotte had sent to Deborah, each one more chilling than the last.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "It also documented instances where Charlotte had been physically and verbally abusive towards Deborah; hitting her in fits of rage and screaming profanities in her face.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Deborah, the local chauffeur, the singular and exclusive mode of transportation for Charlotte...the woman he had planned to interview next.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "She was scheduled to pick Charlotte up on the very day the incident had occurred.",
+      "about": "Deborah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "There wasn't much to her save for the noticeable fear in her eyes and the bruises discreetly hidden under her clothes.",
+      "about": "Deborah",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "As he extended a sympathetic greeting to Deborah, he observed her clutching her mobile phone tightly.",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "She always carried her phone with her, a silent reminder of the threatening messages she received.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"Deborah, we need to discuss your last interaction with Charlotte,\" he began softly.",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 14,
+      "text": "As he brought up Charlotte's name, he saw Deborah flinch discernibly.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "There were scars of fear that were still fresh, some of them physical, it seemed, a weathered map of Charlotte's atrocities towards Deborah etched into her psyche and on her body.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Peering up briefly from the ground she had diverted her attention to, she confirmed in a whisper, \"Yes detective, I was the last person to see her alive.\"",
+      "about": "Deborah",
+      "kind": "alibi"
+    },
+    {
+      "id": 17,
+      "text": "Winston, carefully noting Deborah's often downward gaze when discussing anything personal, led her gently into her house, promising to keep any discussion of abuse and threats brief.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Any query about her encounters with Charlotte was met with a quick detour to safer topics.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Winston sympathized; it was rare to come across a victim of abuse unwillfully enmeshed in the circumstances of their abuser.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Friends, as Winston noted, often shared her focus with the frequent check of her phone.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "From overheard insults to the occasional audible thud coming from the house when Charlotte would physically lash out, the neighbor painted a grim picture of Deborah's life with Charlotte.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Winston recognized the signs instantly, the clear dread of confrontation, the unwillingness to discuss personal matters.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "\"It's obvious- she's trapped in an abusive relationship,\" he thought to himself.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Deborah's reticence made sense - her life was challenging enough without raking over painful memories.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "But it was clear more than ever - Deborah was cornered.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Stranded in a world where she was the victim of Charlotte’s aggression.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Her dependence on her mobile phone and career as Charlotte's sole driver showed a desperate attempt to anchor herself to something stable.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "In the heart of it was just a simple driver- trapped, abused, and scared.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "A weary Detective Winston sat in the backseat of the unmarked patrol car, watching the home where Letti was currently residing.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "He remembered speaking with Charlotte's housekeeper who confirmed that earlier that day, Charlotte had invited Letti over for dinner.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Witnesses reported seeing Letti enter the victim's house.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "The housekeeper swore the two of them were alone in the kitchen.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 41,
+      "text": "It was a space secluded from the rest of the house.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Winston chocked it up to Charlotte's need for privacy.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "The truth that Letti had possibly wanted to keep in the dark.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"Charlotte told Letti, 'I know what you did',\" the housekeeper revealed during the interview.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "Winston wondered whether Charlotte knew something about Letti, something dangerous... something worth killing for.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "It was from a pawn shop, a shady establishment known to sell stun guns.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 52,
+      "text": "The grainy footage dated back to earlier that day showed a woman matching Letti's description.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "The Pawn Shop's owner confirmed that she'd bought a stun gun.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "Letti had been taking self-defense classes.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 55,
+      "text": "After seeing footage from her at a concert, Winston knew Letti could use a stun gun effectively.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 56,
+      "text": "She wasn't just a groupie; she was more than what she appeared to be, a fact that was becoming painfully clear.",
+      "about": "Letti",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

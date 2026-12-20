@@ -1,0 +1,427 @@
+{
+  "case_id": "mm_209",
+  "suspects_order": [
+    "Mark",
+    "Gerald"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jamal",
+  "weapon": "unknown",
+  "crime_scene": "once tranquil mosque",
+  "police_report": "In the once tranquil mosque, tragedy struck as Jamal was brutally shot dead, and now it's up to Detective Winston to weave through the tangled web of secrets Mark and Gerald are entwined in.",
+  "suspects": [
+    {
+      "name": "Mark",
+      "role": "Mark",
+      "public_statement": "I have worked with a lot of your kind, Detective Winston. Today, I was at the law firm for a standard meeting with my colleagues. That's part of my job, after all.",
+      "alibi_claim": "I was at the law firm all day. You can ask my colleagues, they were there too.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Mark, a local lawyer, reputed for representing law enforcement personnel was due to be interviewed.",
+        "His résumé was diverse and impressive, having in several cases represented law enforcement personnel from whom he obtained extensive knowledge about firearms.",
+        "As a lawyer, Mark was often called upon to play a vital role in ensuring the safety and well-being of his community while protecting the law enforcement personnel who kept it safe.",
+        "Mark's office was filled with a faint scent of cologne and smoke.",
+        "\"I have worked with a lot of your kind,\" responded Mark when asked about the artifacts.",
+        "Winston then asked Mark if he had any known meetings today.",
+        "Mark responded, \"Yes, it was a standard law firm meeting with my colleagues.\"",
+        "The conversation drifted to hobbies. Mark mentioned that he enjoyed watching true crime documentaries late into the night.",
+        "He mentioned that the complex structures of these crimes and the chase to find answers gave him a thrill.",
+        "\"My neighbour probably knows about this too.",
+        "One interesting fact Winston discovered was that Mark had successfully handled cases involving firearm charges. He asked Mark about this.",
+        "\"That's part of my job, after all,\" Mark replied.",
+        "\"Dealing with such cases is a part of ensuring the safety of this community.\"",
+        "Seeing no point in beating around the bush, Winston then asked Mark about Jamal.",
+        "Mark confessed he had interacted with Jamal on a few occasions where community members expressed concerns about Jamal's extremist ideas to him. These ideas had scared him.",
+        "He had confessed to a friend about his fears and it looked like a nightmare coming true.",
+        "\"There's a thin line between ideas and action, detective,\" Mark's voice was barely above a whisper, \"Unfortunately, some people don't realize it until it's too late\"."
+      ],
+      "secrets": [
+        "\"Makes me relive my cases without actually being involved.",
+        "I did buy a couple of boxes of shotgun shells from the local store.",
+        "The clerk even confirmed my purchase,\" he shrugged.",
+        "There was momentarily a flicker of fear that flashed across Mark's face before he turned stoic again."
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          28,
+          29,
+          31,
+          33,
+          34,
+          35,
+          38,
+          39,
+          42,
+          44,
+          45,
+          46,
+          52,
+          54,
+          55,
+          56
+        ],
+        "secrets": [
+          40,
+          49,
+          51,
+          53
+        ]
+      }
+    },
+    {
+      "name": "Gerald",
+      "role": "Gerald",
+      "public_statement": "I was at the community meeting the week before Jamal was reported missing. I ran into an old friend, Arnold, and we caught up for a bit. I swear I had nothing to do with anything that happened to Jamal.",
+      "alibi_claim": "I was at the community center the entire time, talking with Arnold. Anyone who was there can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A commotion caught his attention as a man named Gerald was directed towards him; a towering figure, with shaky hands that contradicted his hard-set eyes.",
+        "\"Are you Winston?\" Gerald's voice was soft as he extended his hand to the detective.",
+        "\"Indeed,\" Winston replied, examining the intricate movement of Gerald's fingers as he played with his jacket. \"Play an instrument?\"",
+        "\"Aw, already caught me out, did you?\" Gerald laughed. \"I play the violin.",
+        "Lot of class and vitality in a violin.\"",
+        "\"Must have steady hands for something like that\" Winston noted.",
+        "A local community meeting was in action, and he discovered an old friend of Gerald's named Arnold.",
+        "Gerald's deep involvement within the mosque's day-to-day activities seemed unquestioned, even though he was openly scared of Jamal's charismatic hold on the people.",
+        "Meeting Gerald again for a one-on-one, Arnold was present, making the interaction more personal.",
+        "\"Gerald,\" Winston asked, \"A week before Jamal was murdered, where were you?\""
+      ],
+      "secrets": [
+        "The thought of handling a violin, and a shotgun, involved a high level of similar dexterity.",
+        "On Gerald's way out, Winston caught the surveillance monitor playing a video taken earlier that day.",
+        "It was Gerald, entering the mosque just as the midday prayers were set to commence.",
+        "This was a ritualistic routine for Gerald, arriving before the midday prayers began and always praying fervently during that time; the same time the murder happened, Detective Winston had learned during the investigation.",
+        "Arnold mentioned that Gerald had openly discussed his fear of Jamal's charisma in front of the entire community during a meeting, and how he, Gerald, feels inferior to such captivating influence.",
+        "Listening further, Winston discovered that Gerald was well-respected amongst the community, and was legally allowed to purchase firearms due to having a clean record.",
+        "Gerald admitted to them both about his feelings of inferiority to Jamal's vast influence.",
+        "Gerald swallowed, \"Well, I was out purchasing a new shotgun. Why?\"",
+        "An undercurrent of fear seemed to wash over Gerald whenever Jamal's name was mentioned. But that was all facts. Nothing more."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          14,
+          16,
+          18,
+          20
+        ],
+        "secrets": [
+          9,
+          10,
+          11,
+          12,
+          15,
+          17,
+          19,
+          21,
+          25
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Mark",
+      "description": "A number of law enforcement badges and hats met Winston's sight.",
+      "implicates": "Mark",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Mark",
+      "description": "He once told me he noticed my TV on late into the night.\"",
+      "implicates": "Mark",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mark",
+      "description": "The subject of firearms led Winston to ask if Mark had purchased any ammunition recently.",
+      "implicates": "Mark",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "A commotion caught his attention as a man named Gerald was directed towards him; a towering figure, with shaky hands that contradicted his hard-set eyes.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "\"Are you Winston?\" Gerald's voice was soft as he extended his hand to the detective.",
+      "about": "Gerald",
+      "kind": "alibi"
+    },
+    {
+      "id": 5,
+      "text": "\"Indeed,\" Winston replied, examining the intricate movement of Gerald's fingers as he played with his jacket. \"Play an instrument?\"",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"Aw, already caught me out, did you?\" Gerald laughed. \"I play the violin.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Lot of class and vitality in a violin.\"",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "\"Must have steady hands for something like that\" Winston noted.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "The thought of handling a violin, and a shotgun, involved a high level of similar dexterity.",
+      "about": "Gerald",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "On Gerald's way out, Winston caught the surveillance monitor playing a video taken earlier that day.",
+      "about": "Gerald",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "It was Gerald, entering the mosque just as the midday prayers were set to commence.",
+      "about": "Gerald",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "This was a ritualistic routine for Gerald, arriving before the midday prayers began and always praying fervently during that time; the same time the murder happened, Detective Winston had learned during the investigation.",
+      "about": "Gerald",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "A local community meeting was in action, and he discovered an old friend of Gerald's named Arnold.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Arnold mentioned that Gerald had openly discussed his fear of Jamal's charisma in front of the entire community during a meeting, and how he, Gerald, feels inferior to such captivating influence.",
+      "about": "Gerald",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Gerald's deep involvement within the mosque's day-to-day activities seemed unquestioned, even though he was openly scared of Jamal's charismatic hold on the people.",
+      "about": "Gerald",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Listening further, Winston discovered that Gerald was well-respected amongst the community, and was legally allowed to purchase firearms due to having a clean record.",
+      "about": "Gerald",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "Meeting Gerald again for a one-on-one, Arnold was present, making the interaction more personal.",
+      "about": "Gerald",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "Gerald admitted to them both about his feelings of inferiority to Jamal's vast influence.",
+      "about": "Gerald",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"Gerald,\" Winston asked, \"A week before Jamal was murdered, where were you?\"",
+      "about": "Gerald",
+      "kind": "alibi"
+    },
+    {
+      "id": 21,
+      "text": "Gerald swallowed, \"Well, I was out purchasing a new shotgun. Why?\"",
+      "about": "Gerald",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "An undercurrent of fear seemed to wash over Gerald whenever Jamal's name was mentioned. But that was all facts. Nothing more.",
+      "about": "Gerald",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Winston was at the crime scene, a deserted mosque, when he received news that a suspect had been identified.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "Mark, a local lawyer, reputed for representing law enforcement personnel was due to be interviewed.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "His résumé was diverse and impressive, having in several cases represented law enforcement personnel from whom he obtained extensive knowledge about firearms.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "As a lawyer, Mark was often called upon to play a vital role in ensuring the safety and well-being of his community while protecting the law enforcement personnel who kept it safe.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Mark's office was filled with a faint scent of cologne and smoke.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "A number of law enforcement badges and hats met Winston's sight.",
+      "about": "Mark",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "\"I have worked with a lot of your kind,\" responded Mark when asked about the artifacts.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Winston then asked Mark if he had any known meetings today.",
+      "about": "Mark",
+      "kind": "alibi"
+    },
+    {
+      "id": 35,
+      "text": "Mark responded, \"Yes, it was a standard law firm meeting with my colleagues.\"",
+      "about": "Mark",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "The conversation drifted to hobbies. Mark mentioned that he enjoyed watching true crime documentaries late into the night.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "He mentioned that the complex structures of these crimes and the chase to find answers gave him a thrill.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Makes me relive my cases without actually being involved.",
+      "about": "Mark",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"My neighbour probably knows about this too.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "He once told me he noticed my TV on late into the night.\"",
+      "about": "Mark",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "One interesting fact Winston discovered was that Mark had successfully handled cases involving firearm charges. He asked Mark about this.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "\"That's part of my job, after all,\" Mark replied.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"Dealing with such cases is a part of ensuring the safety of this community.\"",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "The subject of firearms led Winston to ask if Mark had purchased any ammunition recently.",
+      "about": "Mark",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "I did buy a couple of boxes of shotgun shells from the local store.",
+      "about": "Mark",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "The clerk even confirmed my purchase,\" he shrugged.",
+      "about": "Mark",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "Seeing no point in beating around the bush, Winston then asked Mark about Jamal.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "There was momentarily a flicker of fear that flashed across Mark's face before he turned stoic again.",
+      "about": "Mark",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Mark confessed he had interacted with Jamal on a few occasions where community members expressed concerns about Jamal's extremist ideas to him. These ideas had scared him.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "He had confessed to a friend about his fears and it looked like a nightmare coming true.",
+      "about": "Mark",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "\"There's a thin line between ideas and action, detective,\" Mark's voice was barely above a whisper, \"Unfortunately, some people don't realize it until it's too late\".",
+      "about": "Mark",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

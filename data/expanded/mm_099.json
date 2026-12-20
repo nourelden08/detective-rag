@@ -1,0 +1,453 @@
+{
+  "case_id": "mm_099",
+  "suspects_order": [
+    "Addison",
+    "Octavia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ernest",
+  "weapon": "crowbar",
+  "crime_scene": "serene campground",
+  "police_report": "In the chilling silence of a serene campground, Ernest meets his untimely end by a crowbar; now, it's up to the keen instincts of Detective Winston to unravel the mystery with only two suspects: Addison and Octavia. Ernest was found dead at the serene campground; the weapon was crowbar.",
+  "suspects": [
+    {
+      "name": "Addison",
+      "role": "Addison",
+      "public_statement": "Work, school, camping... always busy. That's right. It's my field of work. Handling tools like crowbars is just part of the job.",
+      "alibi_claim": "I was at the camping site that night, but I had no idea what happened to Ernest. I was just there for a routine check-up on one of the camp's equipment.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Every time he paused to point out something in the room, like the faded motivational posters on the wall or the cozy layout of the waiting area, Winston chuckled.",
+        "Addison always had an eye for room decor.",
+        "\"Hard at work I see.\" Winston said, breaking the silence.",
+        "\"I hear you were at the same camping site as Ernest. He was found murdered there.\" Winston shared.",
+        "\"Work, school, camping... always busy.\" Addison replied, his gaze wandering again.",
+        "He'd developed a habit - one even his fellow students noticed during lunch breaks and in every class - of constantly looking around at different parts of the room.",
+        "Winston noticed that tendency walked hand in hand with his need to stay busy, like a curious mind reaching for unknown boundaries.",
+        "'Just like him to always have his nose in a book even during lunch breaks', he thought.",
+        "\"But it's not always just work and school, right?\" Winston asked.",
+        "\"You also attend those parties out in the campground, yeah?\"",
+        "There had been a big one on the night of the murder.",
+        "Doesn't mean I know anything about what happened to Ernest.",
+        "He'd seen Addison regularly with his work tools, it was part of being an apprentice.",
+        "\"So, you're a mechanic apprentice, right?\" Winston asked.",
+        "\"You work with these kinds of tools every day?\"",
+        "Addison looked at him for a moment before nodding. \"That's right. It's my field of work.",
+        "Handling tools like crowbars is just part of the job.\"",
+        "The only thing certain was that everyone he met added a new piece to the puzzle.",
+        "That was the nature of his job, chasing the truth and sifting through the fragments of life his line of work offered him.",
+        "Little by little, every witness, every suspect, and every victim told their own part of the story."
+      ],
+      "secrets": [
+        "Addison, the mechanic apprentice, was working under the car hood.",
+        "Addison shut the book and turned to face him.",
+        "\"The work never ends,\" he replied, looking Winston up and down.",
+        "Addison picked the book off the table and flipped through the pages, shrugging nonchalantly. \"Yeah, I was there. So was half the town.",
+        "That party was big, a lot could've happened.\"",
+        "Next to Addison, Winston noticed an array of tools lined up on the workbench.",
+        "Screwdrivers, hammers, and a crowbar among others, which was casually left on the side of the workbench."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          22,
+          23,
+          24,
+          25,
+          26,
+          30,
+          31,
+          32
+        ],
+        "secrets": [
+          2,
+          7,
+          8,
+          17,
+          19,
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "name": "Octavia",
+      "role": "Octavia",
+      "public_statement": "I've been patrolling the area for years, and I have no idea what happened to Ernest. I was at the station the entire evening, just like everyone else can verify.",
+      "alibi_claim": "I was at the police station during the time of the incident, working on some reports and filling out paperwork.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "She was a sturdy woman, her experience in construction before joining the police force wasn't common knowledge, but it gave her that burly silhouette.",
+        "\"I've patrolled there for years now.\"",
+        "\"Ernest was always digging around for information, but I can't say I do.\"",
+        "Oddly reminiscent of your own construction and police career, Octavia.",
+        "For the first time during their conversation, Octavia looked unsure.",
+        "She shook her head, \"I couldn't tell you, Winston.\""
+      ],
+      "secrets": [
+        "He also knew that she had picked up a knack for handling construction tools, crowbars included, from her watch in the building business.",
+        "\"Officer Octavia,\" started Winston, trying to appear casual, \"Officer 'tavia,\" he corrected himself, as per the way locals referred to her, \"you were on patrol the night Ernest was murdered, correct?\"",
+        "\"Were the campgrounds along your route?\" asked Winston, knowing that he was treading on thin ice.",
+        "Winston pressed on, “Ernest, a known revealer of secrets, was threatening to leak his current findings.",
+        "He'd uncovered an officer’s shady past and he claimed it was yours. Know anything about that?”",
+        "Fearful of any skeletons in the closet that might be found?”",
+        "Winston chose his next words carefully, conscious of her legal knowledge, “Do you have access to a crowbar, officer Octavia?”",
+        "Are you implying because we have crowbars, we might be swinging them at the locals?”",
+        "He gently changed the direction of his questions, “During your patrol last night, did you happen to see anything out of ordinary at the camp?”",
+        "As the conversation winded up, Winston decided to leave Octavia with one last piece of thought, “Ernest had hinted at uncovering a cop's illegal past, may be yours.",
+        "It does seem like there’s something you’d want to keep from the force.”"
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          41,
+          45,
+          47,
+          58,
+          59
+        ],
+        "secrets": [
+          35,
+          36,
+          38,
+          42,
+          43,
+          48,
+          50,
+          52,
+          54,
+          56,
+          57
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Octavia",
+      "description": "The campgrounds which were part of her regular beat were also where poor Ernest was found dead.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Octavia",
+      "description": "She let out a short laugh, a sarcastic retort forming on her lips, “Well, every police department has its set of tools, Winston.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "Staying strategic, he continued, \"Ernest indicated that this officer with supposed shady practices was involved in illegal activities before joining the force.",
+    "As an investigative officer himself, Winston knew the camaraderie among the police ranks. Tonight he’d heard enough."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Addison, the mechanic apprentice, was working under the car hood.",
+      "about": "Addison",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "Every time he paused to point out something in the room, like the faded motivational posters on the wall or the cozy layout of the waiting area, Winston chuckled.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Addison always had an eye for room decor.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"Hard at work I see.\" Winston said, breaking the silence.",
+      "about": "Addison",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "Addison shut the book and turned to face him.",
+      "about": "Addison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "\"The work never ends,\" he replied, looking Winston up and down.",
+      "about": "Addison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "\"I hear you were at the same camping site as Ernest. He was found murdered there.\" Winston shared.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"Work, school, camping... always busy.\" Addison replied, his gaze wandering again.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "He'd developed a habit - one even his fellow students noticed during lunch breaks and in every class - of constantly looking around at different parts of the room.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston noticed that tendency walked hand in hand with his need to stay busy, like a curious mind reaching for unknown boundaries.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "'Just like him to always have his nose in a book even during lunch breaks', he thought.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"But it's not always just work and school, right?\" Winston asked.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"You also attend those parties out in the campground, yeah?\"",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "There had been a big one on the night of the murder.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Addison picked the book off the table and flipped through the pages, shrugging nonchalantly. \"Yeah, I was there. So was half the town.",
+      "about": "Addison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "Doesn't mean I know anything about what happened to Ernest.",
+      "about": "Addison",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "That party was big, a lot could've happened.\"",
+      "about": "Addison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "Next to Addison, Winston noticed an array of tools lined up on the workbench.",
+      "about": "Addison",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Screwdrivers, hammers, and a crowbar among others, which was casually left on the side of the workbench.",
+      "about": "Addison",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "He'd seen Addison regularly with his work tools, it was part of being an apprentice.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"So, you're a mechanic apprentice, right?\" Winston asked.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "\"You work with these kinds of tools every day?\"",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Addison looked at him for a moment before nodding. \"That's right. It's my field of work.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Handling tools like crowbars is just part of the job.\"",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "The only thing certain was that everyone he met added a new piece to the puzzle.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "That was the nature of his job, chasing the truth and sifting through the fragments of life his line of work offered him.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Little by little, every witness, every suspect, and every victim told their own part of the story.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "She was a sturdy woman, her experience in construction before joining the police force wasn't common knowledge, but it gave her that burly silhouette.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "He also knew that she had picked up a knack for handling construction tools, crowbars included, from her watch in the building business.",
+      "about": "Octavia",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "\"Officer Octavia,\" started Winston, trying to appear casual, \"Officer 'tavia,\" he corrected himself, as per the way locals referred to her, \"you were on patrol the night Ernest was murdered, correct?\"",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "\"Were the campgrounds along your route?\" asked Winston, knowing that he was treading on thin ice.",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "The campgrounds which were part of her regular beat were also where poor Ernest was found dead.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "\"I've patrolled there for years now.\"",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Winston pressed on, “Ernest, a known revealer of secrets, was threatening to leak his current findings.",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "He'd uncovered an officer’s shady past and he claimed it was yours. Know anything about that?”",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "\"Ernest was always digging around for information, but I can't say I do.\"",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Staying strategic, he continued, \"Ernest indicated that this officer with supposed shady practices was involved in illegal activities before joining the force.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Oddly reminiscent of your own construction and police career, Octavia.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Fearful of any skeletons in the closet that might be found?”",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "Winston chose his next words carefully, conscious of her legal knowledge, “Do you have access to a crowbar, officer Octavia?”",
+      "about": "Octavia",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "She let out a short laugh, a sarcastic retort forming on her lips, “Well, every police department has its set of tools, Winston.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 52,
+      "text": "Are you implying because we have crowbars, we might be swinging them at the locals?”",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "He gently changed the direction of his questions, “During your patrol last night, did you happen to see anything out of ordinary at the camp?”",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 56,
+      "text": "As the conversation winded up, Winston decided to leave Octavia with one last piece of thought, “Ernest had hinted at uncovering a cop's illegal past, may be yours.",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "It does seem like there’s something you’d want to keep from the force.”",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 58,
+      "text": "For the first time during their conversation, Octavia looked unsure.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 59,
+      "text": "She shook her head, \"I couldn't tell you, Winston.\"",
+      "about": "Octavia",
+      "kind": "alibi"
+    },
+    {
+      "id": 60,
+      "text": "As an investigative officer himself, Winston knew the camaraderie among the police ranks. Tonight he’d heard enough.",
+      "about": null,
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,366 @@
+{
+  "case_id": "mm_142",
+  "suspects_order": [
+    "Bella",
+    "Jose"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Terry",
+  "weapon": "shiv",
+  "crime_scene": "tranquil vineyards",
+  "police_report": "In the tranquil vineyards, Terry's life was brutally snuffed out by a makeshift shiv, and now it's up to seasoned Detective Winston to unravel the truth from suspects Bella and Jose. Terry was found dead at the tranquil vineyards; the weapon was shiv.",
+  "suspects": [
+    {
+      "name": "Bella",
+      "role": "Bella",
+      "public_statement": "I've always been here, tending to my work. I can't believe this is happening.",
+      "alibi_claim": "I was at the vineyard all day, working on my metal sculptures. Everyone can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Bella, whose name had been brought up more and more frequently in recent times due to her increasing thieving activities.",
+        "\"You were here all day?\"",
+        "She nodded. \"Everyone around here can tell you that,\" she murmured.",
+        "Winston nodded, casting his gaze to one of the metal figurines intricately sculpted by Bella herself.",
+        "She seemed to relish the precision, the skill required, and the metalwork.",
+        "It was whispered around the vineyard that Bella had a keen taste for the wine here.",
+        "Especially the rare and pricey varieties, which had been disappearing more frequently than before.",
+        "Winston had found himself unusually bothered by what was open knowledge.",
+        "Somewhat of a sixth sense, he attributed it to his years on the force."
+      ],
+      "secrets": [
+        "Reports had come in of a heated exchange between Terry and Bella.",
+        "A scenario that happened right after Terry caught Bella red-handed with a bottle of rare, expensive wine she hadn't paid for. An intern.",
+        "Bella, who was spotted near the shed just minutes before Terry's body was found there.",
+        "He knew Bella had the privilege of going in and out without supervision.",
+        "A luxury that troubled him, especially given her recent knack for stealing.",
+        "\"Always. I keep these tools as clean and sharp as possible,\" she replied, holding up a newly sharpened pruner.",
+        "Her delicate hands belied the hardened steel of the instruments.",
+        "It was clear she was good at this.",
+        "Terry wasn't a fan though, especially after catching her in the act.",
+        "Particularly, Terry's threat to report Bella to management if it continued.",
+        "On his way back to his cruiser, Winston remembered a particularly vivid memory from his briefing; Terry shouting at Bella right in front of the shed."
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          38,
+          39,
+          46,
+          49,
+          53,
+          54,
+          56,
+          62
+        ],
+        "secrets": [
+          28,
+          29,
+          32,
+          41,
+          42,
+          44,
+          45,
+          50,
+          55,
+          57,
+          58
+        ]
+      }
+    },
+    {
+      "name": "Jose",
+      "role": "Jose",
+      "public_statement": "I was working on the construction site with Winston. We were trying to get the new wine store ready. Terry is my boss, but we were just finishing up for the day when the bulldozer stopped working. I didn't see Terry after that; I just went to grab lunch in the shade near the structure.",
+      "alibi_claim": "I was at the construction site working on the wine store until lunchtime. After the bulldozer malfunctioned, I went to grab lunch in the shade near the work area.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Leading towards the shade of the makeshift structure, Jose — a construction worker at the scene, caught Winston's eye.",
+        "His friendly banter with his co-workers cut short due to a bulldozer malfunctioning, \"It's an early lunch... not like I was doing much today.",
+        "\"We've been going at it round the clock to get that wine store ready.",
+        "\"Yes, of course,\" Winston agreed, casually adding, \"Isn't Terry your boss?\"",
+        "\"Technically, yes,\" sighed Jose, rubbing his neck nervously.",
+        "\"He owns this whole place,\" gesturing around the vineyard.",
+        "This is the main work I've got right now..."
+      ],
+      "secrets": [
+        "Laments about his diminishing performance at work were ripe among his co-workers.",
+        "Approaching the blue-collar worker, Winston kicked-off casually, \"Got a minute, Jose?\"",
+        "My boss caught me chattin' instead of workin'.\"",
+        "Work's been tough lately, my performance has taken a hit, we gotta vent, right?\"",
+        "\"We had a... disagreement this morning.",
+        "He accused me of stealing from the building site, falsifying work hours. Even threatened to fire me.\"",
+        "\"Yes, sir,\" Jose replied quietly. \"The man even suspects me for the murder that happened here last week, during my shift.",
+        "If Terry fires me... everything comes crashing down.",
+        "I can't afford to lose it.\"",
+        "Winston nodded understandingly and asked him if Terry, who was also present during the murder event, was around the vineyard at this time, to which Jose confirmed."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          9,
+          12,
+          14,
+          15,
+          16,
+          22
+        ],
+        "secrets": [
+          5,
+          7,
+          10,
+          13,
+          17,
+          18,
+          20,
+          21,
+          23,
+          24
+        ]
+      }
+    }
+  ],
+  "evidence": [],
+  "case_notes": [
+    "In the tranquil vineyards, Terry's life was brutally snuffed out by a makeshift shiv, and now it's up to seasoned Detective Winston to unravel the truth from suspects Bella and Jose.",
+    "Her penchant for stealing wasn't just limited to the tools or anything she could lay her hands on."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the tranquil vineyards, Terry's life was brutally snuffed out by a makeshift shiv, and now it's up to seasoned Detective Winston to unravel the truth from suspects Bella and Jose.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Leading towards the shade of the makeshift structure, Jose — a construction worker at the scene, caught Winston's eye.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Laments about his diminishing performance at work were ripe among his co-workers.",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Approaching the blue-collar worker, Winston kicked-off casually, \"Got a minute, Jose?\"",
+      "about": "Jose",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "His friendly banter with his co-workers cut short due to a bulldozer malfunctioning, \"It's an early lunch... not like I was doing much today.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "My boss caught me chattin' instead of workin'.\"",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "\"We've been going at it round the clock to get that wine store ready.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Work's been tough lately, my performance has taken a hit, we gotta vent, right?\"",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "\"Yes, of course,\" Winston agreed, casually adding, \"Isn't Terry your boss?\"",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"Technically, yes,\" sighed Jose, rubbing his neck nervously.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"He owns this whole place,\" gesturing around the vineyard.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"We had a... disagreement this morning.",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "He accused me of stealing from the building site, falsifying work hours. Even threatened to fire me.\"",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"Yes, sir,\" Jose replied quietly. \"The man even suspects me for the murder that happened here last week, during my shift.",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "If Terry fires me... everything comes crashing down.",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "This is the main work I've got right now...",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "I can't afford to lose it.\"",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "Winston nodded understandingly and asked him if Terry, who was also present during the murder event, was around the vineyard at this time, to which Jose confirmed.",
+      "about": "Jose",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "Reports had come in of a heated exchange between Terry and Bella.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "A scenario that happened right after Terry caught Bella red-handed with a bottle of rare, expensive wine she hadn't paid for. An intern.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "Bella, whose name had been brought up more and more frequently in recent times due to her increasing thieving activities.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Bella, who was spotted near the shed just minutes before Terry's body was found there.",
+      "about": "Bella",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "\"You were here all day?\"",
+      "about": "Bella",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "She nodded. \"Everyone around here can tell you that,\" she murmured.",
+      "about": "Bella",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "He knew Bella had the privilege of going in and out without supervision.",
+      "about": "Bella",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "A luxury that troubled him, especially given her recent knack for stealing.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"Always. I keep these tools as clean and sharp as possible,\" she replied, holding up a newly sharpened pruner.",
+      "about": "Bella",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "Her delicate hands belied the hardened steel of the instruments.",
+      "about": "Bella",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "Winston nodded, casting his gaze to one of the metal figurines intricately sculpted by Bella herself.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "She seemed to relish the precision, the skill required, and the metalwork.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "It was clear she was good at this.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Her penchant for stealing wasn't just limited to the tools or anything she could lay her hands on.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "It was whispered around the vineyard that Bella had a keen taste for the wine here.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Especially the rare and pricey varieties, which had been disappearing more frequently than before.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Terry wasn't a fan though, especially after catching her in the act.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "Winston had found himself unusually bothered by what was open knowledge.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "Particularly, Terry's threat to report Bella to management if it continued.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 58,
+      "text": "On his way back to his cruiser, Winston remembered a particularly vivid memory from his briefing; Terry shouting at Bella right in front of the shed.",
+      "about": "Bella",
+      "kind": "opportunity"
+    },
+    {
+      "id": 62,
+      "text": "Somewhat of a sixth sense, he attributed it to his years on the force.",
+      "about": "Bella",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

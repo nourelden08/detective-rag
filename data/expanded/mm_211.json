@@ -1,0 +1,380 @@
+{
+  "case_id": "mm_211",
+  "suspects_order": [
+    "Marjorie",
+    "Cecilia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ana",
+  "weapon": "hunting knife",
+  "crime_scene": "vibrant",
+  "police_report": "In the vibrant, pulsing heart of Times Square, Ana's life was brutally cut short by a hunting knife, leaving Detective Winston with two enigmatic suspects, Marjorie and Cecilia, and a mystery to unravel. Ana was found dead at the vibrant; the weapon was hunting knife.",
+  "suspects": [
+    {
+      "name": "Marjorie",
+      "role": "Marjorie",
+      "public_statement": "I've always been very meticulous about keeping the Johnson home clean. I understand why they might think I was there longer than I was, but I was at the library studying for my exams from 2 PM until 5 PM on the day of Miss Ana's disappearance.",
+      "alibi_claim": "I spent the afternoon at the New York Public Library in the children's section, reviewing materials for my upcoming tests.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A notable red flag kept popping up amongst his notes: Marjorie, an experienced live-in nanny for the Johnson family, who were known to frequent Times Square — owing primarily to Marjorie's routine of taking the children to the bustling location.",
+        "Thumbing a few pages back, Winston retraced the parents' description of Marjorie as obsessively clean, always tidying in the Johnson home.",
+        "According to the parents, the house was always spotless and the nanny never seemed to part with her usual duster.",
+        "Even when the room looked clean, Marjorie would spend seemingly excessive time maintaining the pristine condition."
+      ],
+      "secrets": [
+        "Her odd choice of a hunting knife for a fruit cutter - something she'd often use to cut fruit for the Johnson kids, was unique, but not particularly unsettling until matched with its recent absence from the Johnson household.",
+        "As he reached the last few lines, he recollected an interesting observation – an eyewitness placed Marjorie in the vicinity of Times Square at the approximate hour Ana had been murdered.",
+        "With his quick note-taking, he jotted down another unexpected detail shared by a separate witness – the Johnson boys had been seen at that same hour in Times Square without their usual, vigilant nanny.",
+        "Finally closing the worn leather notebook, Winston glanced at his wristwatch, updating himself with the fact that Marjorie was recorded leaving the Johnson estate around the very time that Ana had met her grim fate."
+      ],
+      "refs": {
+        "knowledge": [
+          22,
+          26,
+          27,
+          37
+        ],
+        "secrets": [
+          23,
+          28,
+          29,
+          38
+        ]
+      }
+    },
+    {
+      "name": "Cecilia",
+      "role": "Cecilia",
+      "public_statement": "Ah, yes, poor Ana. She gave me an odd feeling, always around here... snapping pictures of my stand, asking about legal implications for vendors and all.",
+      "alibi_claim": "I'm set up here all day, every day. Evenings are just more customers, people coming off work. I was here all day, just another day in the city.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Cecilia, the vendor, looking comfortably settled amidst her deadly contraband.",
+        "\"Yes, it's surprising that a murder could have even been committed here amidst all these people, especially during the bustle of the evening hours.\" Winston replied nonchalantly.",
+        "\"Ah, yes, poor Ana,\" Cecilia responded, keeping her eyes busy on the sturdy hunting knife she uses daily at her stand, continuing to work.",
+        "\"She gave me an odd feeling, always around here... snapping pictures of my stand, asking about legal implications for vendors and all.\"",
+        "\"Oh?\" Winston raised an eyebrow. \"Did you two interact much?\"",
+        "\"I'm set up here all day, every day,\" Cecilia explained, seeing Winston's gaze darting over her stand.",
+        "\"Evening tends to attract more customers, people coming off work, I suppose.\"",
+        "Just another day in the city, Winston thought as he finished up his tour of the vendor’s stand, a tiny permanent colony amidst the swirling chaos of Time Square.",
+        "Detective Winston pulled out his notebook, sitting alone in his sedan.",
+        "He scanned his notes about the deceased woman, Ana, a case of rampant aggression in the heart of Times Square that simply astounded him."
+      ],
+      "secrets": [
+        "Seemed keen on the legality of such sales, she was. 'course, everything's above board here,\" Cecilia stated, raising a knife to the evening sky, inspecting it for any unseen flaws before putting it down with her other blades for sale.",
+        "With the swiftness of someone who had used knives for years, Cecilia felt at ease with these tools of destruction.",
+        "The hunting knife she held now was her personal favorite; it was what she used daily.",
+        "She had even taken classes to master it.",
+        "\"Ana seemed a bit too interested in my stall,\" Cecilia added after a pause and glanced at Winston."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          15,
+          16,
+          19,
+          20,
+          21
+        ],
+        "secrets": [
+          11,
+          12,
+          13,
+          14,
+          17
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The merchandise varied from small purpose knives to larger hunting blades - the very kind the murderer had used on Ana under a dimly lit Times Square in the cool of the evening.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Cecilia",
+      "description": "\"Found an anonymous tip against me on her phone. Not very sporting, I'd say.\"",
+      "implicates": "Cecilia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Marjorie",
+      "description": "Additionally, there was a piece of evidence that traced Marjorie to a local store which sold the same type of hunting knife, on the day of the murder, thus adding to Winston's growing interest in her.",
+      "implicates": "Marjorie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Marjorie",
+      "description": "The Huntsman knife, a tool she'd deftly used for slicing fruit for the children and now missing from its usual spot in the kitchen of the Johnson home, placed Marjorie high on his list of persons of interest.",
+      "implicates": "Marjorie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Marjorie",
+      "description": "Additional evidence he mused over was a recollection from Marjorie's employer, who mentioned seeing her sharpen the knife's edge the very morning of the murder.",
+      "implicates": "Marjorie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Marjorie",
+      "description": "This image was not incriminating on its own, but when coupled with the fact Marjorie always seemed armed with cleaning supplies, questions arose.",
+      "implicates": "Marjorie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Marjorie",
+      "description": "Parents praised Marjorie for the impeccable cleanliness of the living room, which, Winston recalled, was spotless to the point of suspicion.",
+      "implicates": "Marjorie",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    }
+  ],
+  "case_notes": [
+    "In the vibrant, pulsing heart of Times Square, Ana's life was brutally cut short by a hunting knife, leaving Detective Winston with two enigmatic suspects, Marjorie and Cecilia, and a mystery to unravel.",
+    "In the heart of the city, Time Square flashed and hummed with its characteristic madness.",
+    "Winston stood by a knife vendor, studying the surroundings and the tiny details on the numerous steel blades that the stall offered, a permanent fixture amidst the bustling metropolis.",
+    "\"Crowded, ain't it?\" The voice from behind the stand cut through the noise."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the vibrant, pulsing heart of Times Square, Ana's life was brutally cut short by a hunting knife, leaving Detective Winston with two enigmatic suspects, Marjorie and Cecilia, and a mystery to unravel.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "In the heart of the city, Time Square flashed and hummed with its characteristic madness.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Winston stood by a knife vendor, studying the surroundings and the tiny details on the numerous steel blades that the stall offered, a permanent fixture amidst the bustling metropolis.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The merchandise varied from small purpose knives to larger hunting blades - the very kind the murderer had used on Ana under a dimly lit Times Square in the cool of the evening.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "\"Crowded, ain't it?\" The voice from behind the stand cut through the noise.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Cecilia, the vendor, looking comfortably settled amidst her deadly contraband.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"Yes, it's surprising that a murder could have even been committed here amidst all these people, especially during the bustle of the evening hours.\" Winston replied nonchalantly.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "\"Ah, yes, poor Ana,\" Cecilia responded, keeping her eyes busy on the sturdy hunting knife she uses daily at her stand, continuing to work.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "\"She gave me an odd feeling, always around here... snapping pictures of my stand, asking about legal implications for vendors and all.\"",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "\"Oh?\" Winston raised an eyebrow. \"Did you two interact much?\"",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "\"Can't say we did... She did ask questions about the legality of such sales and other specific vendor-related requirements.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Seemed keen on the legality of such sales, she was. 'course, everything's above board here,\" Cecilia stated, raising a knife to the evening sky, inspecting it for any unseen flaws before putting it down with her other blades for sale.",
+      "about": "Cecilia",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "With the swiftness of someone who had used knives for years, Cecilia felt at ease with these tools of destruction.",
+      "about": "Cecilia",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "The hunting knife she held now was her personal favorite; it was what she used daily.",
+      "about": "Cecilia",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "She had even taken classes to master it.",
+      "about": "Cecilia",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "\"I'm set up here all day, every day,\" Cecilia explained, seeing Winston's gaze darting over her stand.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "\"Evening tends to attract more customers, people coming off work, I suppose.\"",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"Ana seemed a bit too interested in my stall,\" Cecilia added after a pause and glanced at Winston.",
+      "about": "Cecilia",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "\"Found an anonymous tip against me on her phone. Not very sporting, I'd say.\"",
+      "about": "Cecilia",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Just another day in the city, Winston thought as he finished up his tour of the vendor’s stand, a tiny permanent colony amidst the swirling chaos of Time Square.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Detective Winston pulled out his notebook, sitting alone in his sedan.",
+      "about": "Cecilia",
+      "kind": "alibi"
+    },
+    {
+      "id": 21,
+      "text": "He scanned his notes about the deceased woman, Ana, a case of rampant aggression in the heart of Times Square that simply astounded him.",
+      "about": "Cecilia",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "A notable red flag kept popping up amongst his notes: Marjorie, an experienced live-in nanny for the Johnson family, who were known to frequent Times Square — owing primarily to Marjorie's routine of taking the children to the bustling location.",
+      "about": "Marjorie",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Her odd choice of a hunting knife for a fruit cutter - something she'd often use to cut fruit for the Johnson kids, was unique, but not particularly unsettling until matched with its recent absence from the Johnson household.",
+      "about": "Marjorie",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Additionally, there was a piece of evidence that traced Marjorie to a local store which sold the same type of hunting knife, on the day of the murder, thus adding to Winston's growing interest in her.",
+      "about": "Marjorie",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Thumbing a few pages back, Winston retraced the parents' description of Marjorie as obsessively clean, always tidying in the Johnson home.",
+      "about": "Marjorie",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "According to the parents, the house was always spotless and the nanny never seemed to part with her usual duster.",
+      "about": "Marjorie",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "As he reached the last few lines, he recollected an interesting observation – an eyewitness placed Marjorie in the vicinity of Times Square at the approximate hour Ana had been murdered.",
+      "about": "Marjorie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "With his quick note-taking, he jotted down another unexpected detail shared by a separate witness – the Johnson boys had been seen at that same hour in Times Square without their usual, vigilant nanny.",
+      "about": "Marjorie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "The Huntsman knife, a tool she'd deftly used for slicing fruit for the children and now missing from its usual spot in the kitchen of the Johnson home, placed Marjorie high on his list of persons of interest.",
+      "about": "Marjorie",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "Additional evidence he mused over was a recollection from Marjorie's employer, who mentioned seeing her sharpen the knife's edge the very morning of the murder.",
+      "about": "Marjorie",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "This image was not incriminating on its own, but when coupled with the fact Marjorie always seemed armed with cleaning supplies, questions arose.",
+      "about": "Marjorie",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Parents praised Marjorie for the impeccable cleanliness of the living room, which, Winston recalled, was spotless to the point of suspicion.",
+      "about": "Marjorie",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "Even when the room looked clean, Marjorie would spend seemingly excessive time maintaining the pristine condition.",
+      "about": "Marjorie",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Finally closing the worn leather notebook, Winston glanced at his wristwatch, updating himself with the fact that Marjorie was recorded leaving the Johnson estate around the very time that Ana had met her grim fate.",
+      "about": "Marjorie",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

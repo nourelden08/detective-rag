@@ -1,0 +1,497 @@
+{
+  "case_id": "mm_149",
+  "suspects_order": [
+    "Sophia",
+    "Virgil"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Mackenzie",
+  "weapon": "flamethrower",
+  "crime_scene": "home office",
+  "police_report": "In the quiet of a home office, Mackenzie met a fiery end via a flamethrower, leaving Detective Winston tasked with questioning the two unlikely suspects, Sophia and Virgil. Mackenzie was found dead at the home office; the weapon was flamethrower.",
+  "suspects": [
+    {
+      "name": "Sophia",
+      "role": "Suspect",
+      "public_statement": "I was at my studio all night working on my latest piece. The fire... it must have been an accident. I didn't mean for anything to go wrong.",
+      "alibi_claim": "I was in my studio from late evening until early morning, focusing on my artwork. I can confirm this with the materials I was using and the state of my workspace.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston found Sophia in her studio, surrounded by antiques that greatly resemble family heirlooms.",
+        "But he knew this couldn't be the case as both Sophia's mother and sibling had confirmed to him that they did not have possession of any family heirlooms.",
+        "\"They're all pretty expensive, but worth the uniqueness they bring to my art.\"",
+        "Sophia looked away, a flame dancing in her eyes, mirroring the charred elements in her artwork.",
+        "In those eyes, Winston found a desperate artist drowning in her own addiction and, the financial torment that was coming along with it."
+      ],
+      "secrets": [
+        "A local artist, Sophia, was on Winston's list for interviews.",
+        "The name Sophia resonated in the art world, known for her bizarre fire-based creations.",
+        "Moreover, he knew that she was often seen transporting flamethrowers to her studio, intriguing the townsfolk.",
+        "It was said that she used these flamethrowers in her creative process.",
+        "\"Mackenzie,\" he said, and Sophia's expression shifted.",
+        "\"She found your stash, didn't she?\"",
+        "\"I understand she had been funding your art and supporting your addiction habit...your addiction, Sophia,\" Winston added the words slipping past his lips.",
+        "He revealed how Mackenzie had threatened to cut Sophia off from her art funds unless she got clean and to tell the world about Sophia's addiction if she didn't get help.",
+        "A need for money, for drugs.",
+        "\"Sophia, her threats...you did hear them, didn't you?\" Winston's voice was low.",
+        "Sophia, barely audible, whispered, \"I heard her.\"",
+        "The evidence was there: the futile search for family heirlooms, the expensive antiques, the thinly-veiled threats from Mackenzie, all leading towards an artist struggling with her addiction.",
+        "An artist desperate for money and lost in her need for drugs.",
+        "\"Thank you, Sophia,\" Winston stood from his chair, but before he left, his eyes trained on a flamethrower stored in the corner of the studio."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          10,
+          20,
+          27,
+          28
+        ],
+        "secrets": [
+          4,
+          5,
+          7,
+          8,
+          22,
+          23,
+          25,
+          26,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "name": "Virgil",
+      "role": "Virgil",
+      "public_statement": "I was at Mackenzie's house that day, but I swear I didn't kill her. I was just there to discuss some business matters.",
+      "alibi_claim": "I was at Mackenzie's house going over some contracts and documents. I can't believe anyone would think I did something like this. I was just there for a meeting.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As Detective Winston entered Virgil's home gym, the smell of iron and sweat filled his nostrils.",
+        "Walls lined with mirrors reflected the image of a man who spent a great deal of time building his formidable strength and size through lifting heavy weights.",
+        "\"Detective,\" Virgil called out in a deep, gravelly voice, his muscular arms moving a stacked barbell with almost mechanical precision.",
+        "\"Couldn't help but notice Mackenzie in your stack of files.\"",
+        "Winston questioned, observing Virgil's intense workout regime.",
+        "I was at her house that day, but I swear I didn't kill her.\" He admitted.",
+        "Winston noticed a glaring void on the trophy shelf, amidst the other varied bodybuilding accolites Virgil had accrued. Virgil followed his gaze."
+      ],
+      "secrets": [
+        "\"Helped her plenty, Detective. Many times, she'd call needing my strength.\"",
+        "Virgil seemed to be someone who appreciated the unusual; the flamethrower that sat amidst the collection was proof of that.",
+        "\"A flamethrower,\" He pointed out. \"Not something you see every day.\"",
+        "\"I do have a penchant for the extraordinary.\"",
+        "Virgil's voice betrayed a hint of vulnerability.",
+        "\"A piece of metal making you this emotional?\"",
+        "\"Means a lot more to me than just that, Detective,\" Virgil was quick to retort, his eyes brimming with a mix of anger and sadness, \"Especially after you work hard, and the fruits of that labor are just taken away...stolen and sold off like some trinket.\"",
+        "\"Mackenzie did that?\" Winston inquired, recalling from the witnesses' statements about her selling Virgil's trophy."
+      ],
+      "refs": {
+        "knowledge": [
+          36,
+          37,
+          38,
+          39,
+          41,
+          46,
+          53
+        ],
+        "secrets": [
+          42,
+          48,
+          50,
+          52,
+          56,
+          57,
+          59,
+          60
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "A home office painted with scorch marks and scars from flames, not the ordinary scene he would walk into.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Sophia",
+      "description": "Winston remembered; the art reviews had used words like \"charred\" to describe her artwork.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Sophia",
+      "description": "Therefore, Sophia must have been purchasing these artifacts, and his suspicions were confirmed when he noticed the receipt from a local antique dealer.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Sophia",
+      "description": "It was the same dealer who had mentioned that Sophia paid a high price for each item.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Sophia",
+      "description": "\"You purchase a lot of antiques, Sophia?\"",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Sophia",
+      "description": "Winston had noticed the receipt and the dealer's confirmation of the high prices.",
+      "implicates": "Sophia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Virgil",
+      "description": "\"According to witnesses, your last visit to Mackenzie's wasn't so friendly,\" Winston remarked, his gaze intense, \"You were spotted over at Mackenzie's house on the day she was murdered.\"",
+      "implicates": "Virgil",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Scene finding",
+      "description": "Detective Winston noticed a glass cabinet filled with an assortment of exotic weaponry.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Scene finding",
+      "description": "Winning it took an awful lot out of me...quite literally.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    }
+  ],
+  "case_notes": [
+    "In the quiet of a home office, Mackenzie met a fiery end via a flamethrower, leaving Detective Winston tasked with questioning the two unlikely suspects, Sophia and Virgil.",
+    "Mackenzie's death was indeed beyond ordinary.",
+    "\"That's where my prized trophy used to sit."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the quiet of a home office, Mackenzie met a fiery end via a flamethrower, leaving Detective Winston tasked with questioning the two unlikely suspects, Sophia and Virgil.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "A home office painted with scorch marks and scars from flames, not the ordinary scene he would walk into.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Mackenzie's death was indeed beyond ordinary.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "A local artist, Sophia, was on Winston's list for interviews.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "The name Sophia resonated in the art world, known for her bizarre fire-based creations.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Winston remembered; the art reviews had used words like \"charred\" to describe her artwork.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "Moreover, he knew that she was often seen transporting flamethrowers to her studio, intriguing the townsfolk.",
+      "about": "Sophia",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "It was said that she used these flamethrowers in her creative process.",
+      "about": "Sophia",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston found Sophia in her studio, surrounded by antiques that greatly resemble family heirlooms.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "But he knew this couldn't be the case as both Sophia's mother and sibling had confirmed to him that they did not have possession of any family heirlooms.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Therefore, Sophia must have been purchasing these artifacts, and his suspicions were confirmed when he noticed the receipt from a local antique dealer.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "It was the same dealer who had mentioned that Sophia paid a high price for each item.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "\"You purchase a lot of antiques, Sophia?\"",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Winston had noticed the receipt and the dealer's confirmation of the high prices.",
+      "about": "Sophia",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "\"They're all pretty expensive, but worth the uniqueness they bring to my art.\"",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Mackenzie,\" he said, and Sophia's expression shifted.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "\"She found your stash, didn't she?\"",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "\"I understand she had been funding your art and supporting your addiction habit...your addiction, Sophia,\" Winston added the words slipping past his lips.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "He revealed how Mackenzie had threatened to cut Sophia off from her art funds unless she got clean and to tell the world about Sophia's addiction if she didn't get help.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Sophia looked away, a flame dancing in her eyes, mirroring the charred elements in her artwork.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "In those eyes, Winston found a desperate artist drowning in her own addiction and, the financial torment that was coming along with it.",
+      "about": "Sophia",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "A need for money, for drugs.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "\"Sophia, her threats...you did hear them, didn't you?\" Winston's voice was low.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Sophia, barely audible, whispered, \"I heard her.\"",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "The evidence was there: the futile search for family heirlooms, the expensive antiques, the thinly-veiled threats from Mackenzie, all leading towards an artist struggling with her addiction.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "An artist desperate for money and lost in her need for drugs.",
+      "about": "Sophia",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "\"Thank you, Sophia,\" Winston stood from his chair, but before he left, his eyes trained on a flamethrower stored in the corner of the studio.",
+      "about": "Sophia",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "As Detective Winston entered Virgil's home gym, the smell of iron and sweat filled his nostrils.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Walls lined with mirrors reflected the image of a man who spent a great deal of time building his formidable strength and size through lifting heavy weights.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"Detective,\" Virgil called out in a deep, gravelly voice, his muscular arms moving a stacked barbell with almost mechanical precision.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"Couldn't help but notice Mackenzie in your stack of files.\"",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Winston questioned, observing Virgil's intense workout regime.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"Helped her plenty, Detective. Many times, she'd call needing my strength.\"",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"According to witnesses, your last visit to Mackenzie's wasn't so friendly,\" Winston remarked, his gaze intense, \"You were spotted over at Mackenzie's house on the day she was murdered.\"",
+      "about": "Virgil",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "I was at her house that day, but I swear I didn't kill her.\" He admitted.",
+      "about": "Virgil",
+      "kind": "alibi"
+    },
+    {
+      "id": 47,
+      "text": "Detective Winston noticed a glass cabinet filled with an assortment of exotic weaponry.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "Virgil seemed to be someone who appreciated the unusual; the flamethrower that sat amidst the collection was proof of that.",
+      "about": "Virgil",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "\"A flamethrower,\" He pointed out. \"Not something you see every day.\"",
+      "about": "Virgil",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "\"I do have a penchant for the extraordinary.\"",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "Winston noticed a glaring void on the trophy shelf, amidst the other varied bodybuilding accolites Virgil had accrued. Virgil followed his gaze.",
+      "about": "Virgil",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "\"That's where my prized trophy used to sit.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "Winning it took an awful lot out of me...quite literally.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "Virgil's voice betrayed a hint of vulnerability.",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "\"A piece of metal making you this emotional?\"",
+      "about": "Virgil",
+      "kind": "means"
+    },
+    {
+      "id": 59,
+      "text": "\"Means a lot more to me than just that, Detective,\" Virgil was quick to retort, his eyes brimming with a mix of anger and sadness, \"Especially after you work hard, and the fruits of that labor are just taken away...stolen and sold off like some trinket.\"",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "\"Mackenzie did that?\" Winston inquired, recalling from the witnesses' statements about her selling Virgil's trophy.",
+      "about": "Virgil",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "\"Sure did, Detective. Laughed in my face about it too.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 62,
+      "text": "Mocked me for placing such value on it.\"",
+      "about": null,
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

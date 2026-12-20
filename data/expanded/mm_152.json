@@ -1,0 +1,295 @@
+{
+  "case_id": "mm_152",
+  "suspects_order": [
+    "Ivy",
+    "Clarence"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Vanessa",
+  "weapon": "unknown",
+  "crime_scene": "bustling synagogue",
+  "police_report": "In the hushed sanctity of a bustling synagogue, Vanessa's life was abruptly ended with a common tool, and now Detective Winston must unravel the tangled threads of suspicion around Ivy and Clarence.",
+  "suspects": [
+    {
+      "name": "Ivy",
+      "role": "Ivy",
+      "public_statement": "I deny any involvement in the tragedy. I was just doing my job and helping customers as usual.",
+      "alibi_claim": "I was in the store, helping the next customer with a different set of tools when the incident occurred. I was focused on completing the sale and ensuring everything was in order.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Overalls clad, she seemed like an everyday, hard-working woman.",
+        "She completed the sale and moved on to help the next customer, carrying another set of similar tools to the customer who was looking for a specific size.",
+        "It was clear that she moved deftly and knew her products well.",
+        "\"We belong to the same community,\" Winston said nonchalantly.",
+        "\"How about those services at the synagogue? You usually attend weekly, right?",
+        "Vanessa was such a wonderful woman.\"",
+        "It was a bit troubling news for a woman who seemed to be losing her livelihood amidst the desperation and fear that she was immersed in.",
+        "Ivy stood there, amidst rows and shelves of tools and hardware equipment she sold daily, in a store that had been affected by the blackmail."
+      ],
+      "secrets": [
+        "Dropping her head down, the terror and desperation in Ivy’s eyes were evident.",
+        "Caught in a blackmail situation over deep secrets that Vanessa had threatened to reveal, secrets that could ruin her reputation, it was serving harsh punishments on her livelihood in the form of lost customers.",
+        "She feared her secrets would come out any day now.",
+        "It was this fear that had greeted Winston when Ivy arrived at the synagogue that morning, noticeably before Vanessa's life was tragically ended there.",
+        "Speaking of, I couldn't help but notice you were the first to arrive on the fateful morning Vanessa was killed.\"",
+        "“Ye-yes,” Ivy stuttered, caught off guard.",
+        "It was something he knew Vanessa had threatened to reveal, which now loom over her existence."
+      ],
+      "refs": {
+        "knowledge": [
+          25,
+          26,
+          27,
+          37,
+          38,
+          42,
+          47,
+          52
+        ],
+        "secrets": [
+          32,
+          33,
+          34,
+          35,
+          39,
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Clarence",
+      "role": "Clarence",
+      "public_statement": "I'm just a simple truck driver, trying to make ends meet. I don't know what all this fuss is about.",
+      "alibi_claim": "I was at the diner, over by the window, having a quiet breakfast with my friend, Mike, around the time Vanessa was reported missing.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Often, community members would speak in hushed tones of Clarence’s nightly tears shed over obituaries, forming an image of emotional investment over people he had no known connection with.",
+        "Despite their gossiping, none of them had ever heard of Clarence befriending or nurturing a relationship with anyone mentioned in the obituaries.",
+        "In fact, during their investigation, the police found no documented ties of Clara with the deceased individuals, either.",
+        "Over black coffee and stale bread in a nearby diner, Detective Winston conversed with Clarence. \"So you’re a truck driver?"
+      ],
+      "secrets": [
+        "His first lead came in the form of an irregular character by the name Clarence.",
+        "A truck driver who works long hours, regularly present near the synagogue amongst other stops, and oddly enough, an ardent collector of obituaries.",
+        "Hence, the toolbox you see me lugging around,\" Clarence responded.",
+        "Detective Winston veered the discussion towards Vanessa, \"And what brings you around the synagogue frequently?\"",
+        "Despite how things ended with us, my old habits never really changed,\" Clarence replied with a forlorn sigh."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "secrets": [
+          5,
+          6,
+          15,
+          16,
+          19
+        ]
+      }
+    }
+  ],
+  "evidence": [],
+  "case_notes": [
+    "In the hushed sanctity of a bustling synagogue, Vanessa's life was abruptly ended with a common tool, and now Detective Winston must unravel the tangled threads of suspicion around Ivy and Clarence.",
+    "The murder that occurred in a local synagogue, and the victim's name, Vanessa, stirred up an old memory.",
+    "\"You bet. I've been doing this job for a while now, driving all sorts of routes.",
+    "Comes with its own set of challenges, like finding a decent mechanic on the go.",
+    "I had to learn repairing my truck on my own."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the hushed sanctity of a bustling synagogue, Vanessa's life was abruptly ended with a common tool, and now Detective Winston must unravel the tangled threads of suspicion around Ivy and Clarence.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The murder that occurred in a local synagogue, and the victim's name, Vanessa, stirred up an old memory.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "His first lead came in the form of an irregular character by the name Clarence.",
+      "about": "Clarence",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "A truck driver who works long hours, regularly present near the synagogue amongst other stops, and oddly enough, an ardent collector of obituaries.",
+      "about": "Clarence",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Often, community members would speak in hushed tones of Clarence’s nightly tears shed over obituaries, forming an image of emotional investment over people he had no known connection with.",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Despite their gossiping, none of them had ever heard of Clarence befriending or nurturing a relationship with anyone mentioned in the obituaries.",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "In fact, during their investigation, the police found no documented ties of Clara with the deceased individuals, either.",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Over black coffee and stale bread in a nearby diner, Detective Winston conversed with Clarence. \"So you’re a truck driver?",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "\"You bet. I've been doing this job for a while now, driving all sorts of routes.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Comes with its own set of challenges, like finding a decent mechanic on the go.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "I had to learn repairing my truck on my own.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Hence, the toolbox you see me lugging around,\" Clarence responded.",
+      "about": "Clarence",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "Detective Winston veered the discussion towards Vanessa, \"And what brings you around the synagogue frequently?\"",
+      "about": "Clarence",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "\"Well, work mostly. But it’s no secret - Vanessa, she and me... We used to be together.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "She'd often be at the synagogue.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Despite how things ended with us, my old habits never really changed,\" Clarence replied with a forlorn sigh.",
+      "about": "Clarence",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Overalls clad, she seemed like an everyday, hard-working woman.",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "She completed the sale and moved on to help the next customer, carrying another set of similar tools to the customer who was looking for a specific size.",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "It was clear that she moved deftly and knew her products well.",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Dropping her head down, the terror and desperation in Ivy’s eyes were evident.",
+      "about": "Ivy",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Caught in a blackmail situation over deep secrets that Vanessa had threatened to reveal, secrets that could ruin her reputation, it was serving harsh punishments on her livelihood in the form of lost customers.",
+      "about": "Ivy",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "She feared her secrets would come out any day now.",
+      "about": "Ivy",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "It was this fear that had greeted Winston when Ivy arrived at the synagogue that morning, noticeably before Vanessa's life was tragically ended there.",
+      "about": "Ivy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "\"We belong to the same community,\" Winston said nonchalantly.",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"How about those services at the synagogue? You usually attend weekly, right?",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Speaking of, I couldn't help but notice you were the first to arrive on the fateful morning Vanessa was killed.\"",
+      "about": "Ivy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "“Ye-yes,” Ivy stuttered, caught off guard.",
+      "about": "Ivy",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Vanessa was such a wonderful woman.\"",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "It was a bit troubling news for a woman who seemed to be losing her livelihood amidst the desperation and fear that she was immersed in.",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "It was something he knew Vanessa had threatened to reveal, which now loom over her existence.",
+      "about": "Ivy",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Ivy stood there, amidst rows and shelves of tools and hardware equipment she sold daily, in a store that had been affected by the blackmail.",
+      "about": "Ivy",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

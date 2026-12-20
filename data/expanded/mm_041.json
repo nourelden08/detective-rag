@@ -1,0 +1,409 @@
+{
+  "case_id": "mm_041",
+  "suspects_order": [
+    "Timothy",
+    "Ricky"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ivan",
+  "weapon": "snake venom",
+  "crime_scene": "city's most popular recording studio",
+  "police_report": "Inside the buzzing hubbub of the city's most popular recording studio, Ivan's death by snake venom sends shockwaves through the music realm, forcing the indomitable Detective Winston to pierce the veil of sound and silence, suspects, Timothy and Ricky, echoing in his ears. Ivan was found dead at the city's most popular recording studio; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Timothy",
+      "role": "Timothy",
+      "public_statement": "Yeah, we were working on a music project together, that was our thing, you know. That's all I can say.",
+      "alibi_claim": "I was at the beach, checking wave conditions for our music project, around the time of the incident.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "When Winston had asked him about it, Timothy fondly explained that every board had its unique purpose, for each wave and beach condition.",
+        "His job demanded him to know places, waves, and beaches in intimate detail.",
+        "“Yeah, we were working on a music project together,” Timothy finished Winston's half-spoken question.",
+        "His face turned a shade darker as he added, “That was our thing, you know.",
+        "He did the music, I brought the vibe.",
+        "There was a certain restlessness in Timothy's manner.",
+        "He didn't want to expose sharper edges of their relationship; the complex, fraught friendship woven with threads of rivalry and jealousy."
+      ],
+      "secrets": [
+        "Highlighted information spelled out a sad tale of love, jealousy, and secrets; especially the ones contained in Timothy's silent confession of an argument where Ivan confronted him about the affair with his girlfriend.",
+        "There was only one name that matched the time of death, Timothy.",
+        "Timothy's van was a shrine to waxed boards of all sizes, shapes, and colors, almost like weapons of battle against the waves.",
+        "One could even notice the envy tinged bitterness in Timothy's voice when he shared his love for discovering new surfing spots and how Ivan’s musical success overshadowed his own aspirations.",
+        "“Well, you were last seen here with Ivan. You guys…\"",
+        "But everyone always loved Ivan more, even my own girlfriend.”",
+        "His eyes kept darting towards the door, his van in sight.",
+        "It was always packed and ready; 'to chase the waves,' Timothy had shared during the friendly chit-chat.",
+        "His resentment towards Ivan had resurfaced, amplified by the fact that Ivan's girlfriend was now in love with him.",
+        "When Winston mentioned Ivan's girlfriend, Timothy's smile tightened.",
+        "Most of all, there was a looming fear of Ivan revealing their secret affair to the world.",
+        "He thanked him for his time and walked away, leaving an unsettling silence behind him as Timothy sat, staring at the spot where Ivan used to create music.",
+        "His secret was a festering wound he had no idea how to treat, and the fear of exposure was a haunting melody he couldn't escape.",
+        "He couldn't help but think of Timothy, his passions, his secrets, his fear, his jealousy, and his time at the studio which eerily aligned with the irrevocable end of Ivan's life."
+      ],
+      "refs": {
+        "knowledge": [
+          10,
+          11,
+          15,
+          16,
+          17,
+          19,
+          25
+        ],
+        "secrets": [
+          3,
+          7,
+          9,
+          12,
+          14,
+          18,
+          20,
+          21,
+          22,
+          23,
+          26,
+          28,
+          29,
+          32
+        ]
+      }
+    },
+    {
+      "name": "Ricky",
+      "role": "Ricky",
+      "public_statement": "Winston asked with a raised eyebrow, 'You do legally own this place, don't you?' I nodded, 'Yes. I also know a bit about venom extraction, which makes this business unique,' I added with an attempt at lightheartedness. 'You know, the police got a tip-off about some illegal activity regarding this pet shop, but it was all cleared up. I had a private meeting with Ivan in an empty recording studio, but that was just a business matter.' I stayed calm, maintaining a vague account of where I was, hoping to avoid any suspicion.",
+      "alibi_claim": "I was at the recording studio for a business meeting with Ivan, but it was just a routine check-up on the illegal activities we were involved in. Nothing out of the ordinary happened.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"You seem to have quite a variety of pets here, and appropriate paperwork on display.",
+        "You do legally own this place, don't you?\"",
+        "Ricky, still unsettled, nodded, \"Yes. I also know a bit about venom extraction, which makes this business unique,\" he added with an attempt at lightheartedness.",
+        "\"Your financial situation hasn't been the best we've heard,\" Winston said, \"and someone named Ivan has been feeding us some rather interesting information regarding your debts.\"",
+        "\"It seems you had a private meeting with Ivan in an empty recording studio,\" Winston revealed, seeing Ricky's surprise at this information.",
+        "He nodded somberly, \"Yes, Ivan was the only one who knew about the illegal activities...",
+        "One thing was certain - the recording studio where Ricky made his confession was going to be his next stop."
+      ],
+      "secrets": [
+        "\"Might we have a word regarding your business?\"",
+        "Ricky, swallowing hard, nodded and gestured to the back room of the pet shop.",
+        "It was filled with a variety of animals, among them a large, intimidating venomous snake settled in a glass tank, aptly showcased as the shop's specialty.",
+        "\"Why, I've no idea what you're insinuating detective,\" Ricky stuttered, looking like a man who feared impending financial and legal repercussions.",
+        "\"Ivan.\" Ricky whispered under his breath."
+      ],
+      "refs": {
+        "knowledge": [
+          43,
+          44,
+          46,
+          49,
+          51,
+          54,
+          57
+        ],
+        "secrets": [
+          40,
+          41,
+          42,
+          48,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The flashing lights and the police tape painted a macabre picture outside the recording studio where Ivan was pronounced dead.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Ricky",
+      "description": "Winston asked, pointing at the legal documents hanging on the wall.",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Ricky",
+      "description": "\"You know, the police got a tip-off about some illegal activity regarding this pet shop,\" Winston continued. Ricky's eyes widened.",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Ricky",
+      "description": "\"That's where he recorded your conversation, and you confessed to some illegal activities, didn't you?\"",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 52
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Ricky",
+      "description": "He recorded me talking about the illegal sales and has been blackmailing me with the recording.\"",
+      "implicates": "Ricky",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    }
+  ],
+  "case_notes": [
+    "Inside the buzzing hubbub of the city's most popular recording studio, Ivan's death by snake venom sends shockwaves through the music realm, forcing the indomitable Detective Winston to pierce the veil of sound and silence, suspects, Timothy and Ricky, echoing in his ears."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "Inside the buzzing hubbub of the city's most popular recording studio, Ivan's death by snake venom sends shockwaves through the music realm, forcing the indomitable Detective Winston to pierce the veil of sound and silence, suspects, Timothy and Ricky, echoing in his ears.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "The flashing lights and the police tape painted a macabre picture outside the recording studio where Ivan was pronounced dead.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Highlighted information spelled out a sad tale of love, jealousy, and secrets; especially the ones contained in Timothy's silent confession of an argument where Ivan confronted him about the affair with his girlfriend.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "As he entered the studio, a peculiar detail stood out – it was empty when the victim was found.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "There was only one name that matched the time of death, Timothy.",
+      "about": "Timothy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Timothy's van was a shrine to waxed boards of all sizes, shapes, and colors, almost like weapons of battle against the waves.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "When Winston had asked him about it, Timothy fondly explained that every board had its unique purpose, for each wave and beach condition.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "His job demanded him to know places, waves, and beaches in intimate detail.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "One could even notice the envy tinged bitterness in Timothy's voice when he shared his love for discovering new surfing spots and how Ivan’s musical success overshadowed his own aspirations.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "“Well, you were last seen here with Ivan. You guys…\"",
+      "about": "Timothy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "“Yeah, we were working on a music project together,” Timothy finished Winston's half-spoken question.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "His face turned a shade darker as he added, “That was our thing, you know.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "He did the music, I brought the vibe.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "But everyone always loved Ivan more, even my own girlfriend.”",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "There was a certain restlessness in Timothy's manner.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "His eyes kept darting towards the door, his van in sight.",
+      "about": "Timothy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "It was always packed and ready; 'to chase the waves,' Timothy had shared during the friendly chit-chat.",
+      "about": "Timothy",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "His resentment towards Ivan had resurfaced, amplified by the fact that Ivan's girlfriend was now in love with him.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "When Winston mentioned Ivan's girlfriend, Timothy's smile tightened.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "He didn't want to expose sharper edges of their relationship; the complex, fraught friendship woven with threads of rivalry and jealousy.",
+      "about": "Timothy",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Most of all, there was a looming fear of Ivan revealing their secret affair to the world.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "He thanked him for his time and walked away, leaving an unsettling silence behind him as Timothy sat, staring at the spot where Ivan used to create music.",
+      "about": "Timothy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "His secret was a festering wound he had no idea how to treat, and the fear of exposure was a haunting melody he couldn't escape.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "He couldn't help but think of Timothy, his passions, his secrets, his fear, his jealousy, and his time at the studio which eerily aligned with the irrevocable end of Ivan's life.",
+      "about": "Timothy",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "\"Might we have a word regarding your business?\"",
+      "about": "Ricky",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Ricky, swallowing hard, nodded and gestured to the back room of the pet shop.",
+      "about": "Ricky",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "It was filled with a variety of animals, among them a large, intimidating venomous snake settled in a glass tank, aptly showcased as the shop's specialty.",
+      "about": "Ricky",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "\"You seem to have quite a variety of pets here, and appropriate paperwork on display.",
+      "about": "Ricky",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "You do legally own this place, don't you?\"",
+      "about": "Ricky",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Winston asked, pointing at the legal documents hanging on the wall.",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Ricky, still unsettled, nodded, \"Yes. I also know a bit about venom extraction, which makes this business unique,\" he added with an attempt at lightheartedness.",
+      "about": "Ricky",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "\"You know, the police got a tip-off about some illegal activity regarding this pet shop,\" Winston continued. Ricky's eyes widened.",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "\"Why, I've no idea what you're insinuating detective,\" Ricky stuttered, looking like a man who feared impending financial and legal repercussions.",
+      "about": "Ricky",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"Your financial situation hasn't been the best we've heard,\" Winston said, \"and someone named Ivan has been feeding us some rather interesting information regarding your debts.\"",
+      "about": "Ricky",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "\"Ivan.\" Ricky whispered under his breath.",
+      "about": "Ricky",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "\"It seems you had a private meeting with Ivan in an empty recording studio,\" Winston revealed, seeing Ricky's surprise at this information.",
+      "about": "Ricky",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "\"That's where he recorded your conversation, and you confessed to some illegal activities, didn't you?\"",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "He nodded somberly, \"Yes, Ivan was the only one who knew about the illegal activities...",
+      "about": "Ricky",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "He recorded me talking about the illegal sales and has been blackmailing me with the recording.\"",
+      "about": "Ricky",
+      "kind": "evidence"
+    },
+    {
+      "id": 57,
+      "text": "One thing was certain - the recording studio where Ricky made his confession was going to be his next stop.",
+      "about": "Ricky",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

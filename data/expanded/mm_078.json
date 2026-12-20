@@ -1,0 +1,411 @@
+{
+  "case_id": "mm_078",
+  "suspects_order": [
+    "Naomi",
+    "Lloyd"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Russell",
+  "weapon": "shovel",
+  "crime_scene": "mountain cabin",
+  "police_report": "In the isolated serenity of a mountain cabin, tragedy strikes when Russell is discovered lifelessly slain, a shovel being the weapon of choice, prompting the seasoned Detective Winston to investigate the surrounding suspects, Naomi and Lloyd. Russell was found dead at the mountain cabin; the weapon was shovel.",
+  "suspects": [
+    {
+      "name": "Naomi",
+      "role": "person of interest",
+      "public_statement": "I'm still shocked about what happened to Russell. Ask me what you need to know.",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "neutral_template",
+      "private_knowledge": [
+        "The cabin had belonged to Naomi's parents, Winston had learned, and he could see why they'd chosen this spot.",
+        "An idyllic view of alpine tranquillity, now marred by a heinous act.",
+        "He'd met with Naomi earlier that day - a small-framed woman with a practiced smile that didn't quite reach her wary eyes.",
+        "When he asked her about the murder of Russell, her lips had become thin. \"'Course I saw him,\" she admitted.",
+        "There was something somber about her tone.",
+        "Something layered with sorrow and maybe regret.",
+        "Later, Winston visited the site of the garden patch Naomi had mentioned. It was new indeed. Thorough, too. Naomi knew her stuff.",
+        "When he asked the neighbors, they confirmed that Naomi had been at the cabin alone that weekend, until Russell visited her on the exact day of the murder.",
+        "A garden, a cabin, and a son who potentially knew too much."
+      ],
+      "secrets": [
+        "She had been seen digging in her garden on the very day before the murder, commencing a new gardening project at her home.",
+        "He contemplated this as he eyed the various tools casually strewn about her property - a shovel, now identified as the murder weapon, amongst them.",
+        "\"I invited him up here for the weekend, we spent the very day of the murder together.",
+        "Couldn't very well ignore my own son, could I?\"",
+        "Russell had known about her criminal activity, he remembered."
+      ],
+      "refs": {
+        "knowledge": [
+          36,
+          37,
+          38,
+          42,
+          45,
+          46,
+          49,
+          50,
+          56
+        ],
+        "secrets": [
+          39,
+          41,
+          43,
+          44,
+          52
+        ]
+      }
+    },
+    {
+      "name": "Lloyd",
+      "role": "Lloyd",
+      "public_statement": "Russ invited me. Yeah...he did.",
+      "alibi_claim": "We were supposed to spend the weekend here, just chilling. What brings you up here, Winston?",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Lloyd was known to read such books often, his bandmates even joking that it contributed to their lyrical themes.",
+        "Lloyd and Russell... Band members for the past few years, and their music wasn’t what you’d call the uplifting kind.",
+        "His band was popular in the death metal genre, filled with Lloyd's often mentioned themes of death and beyond.",
+        "It sits quite well with Lloyd who, per his bandmates, always had a knack for such dark subject matters and the occult.",
+        "“What brings you up here Lloyd?”",
+        "“Russ invited me,” Lloyd cleared his throat.",
+        "“We were supposed to spend the weekend here, just chillin’, you know?”",
+        "Lloyd had confided in Winston once before, worried Russell would spill everything to the band.",
+        "Winston asked, without directly hinting at the letters.",
+        "I was right here,” Lloyd admitted, his face pale in the stark cabin light.",
+        "Its excellent acoustics, a common rumor among locals, made it an odd, yet curious spot to echo death metal tracks, much like the ones made by Lloyd and Russell.",
+        "\"Did you know, this place has amazing acoustics,” he called out to Winston, “people often say it's just perfect for music.”"
+      ],
+      "secrets": [
+        "Lloyd was sitting on the dusty sofa, a faraway look in his eyes and a heavy book about the occult in his lap.",
+        "As Winston looked at him, the air surrounding Lloyd stirred with tension, a kind one would expect from a man who had just tragically lost his bandmate.",
+        "The realization crept up on Winston that Lloyd had been the only guest of the cabin.",
+        "No one else was present at the time of the murder.",
+        "“Russell had…had something to discuss,” Lloyd continued, his voice wavering.",
+        "Winston recalled that Russell was apparently threatening to disclose some letters containing information of Lloyd’s past drug addiction.",
+        "Furthermore, the letters were companioned with an ultimatum.",
+        "If Lloyd didn't step down from the band, Russell would reveal his secret.",
+        "\"Russell knew about your past... about your struggles?”",
+        "Perhaps sensing a pinch of confrontation, Lloyd was quick to confirm his acceptance of the invitation and his purpose of being in the cabin."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          19,
+          21,
+          25,
+          30,
+          32
+        ],
+        "secrets": [
+          3,
+          5,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          23
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "As Winston walked away from the cabin, he came across the morgue.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Naomi",
+      "description": "Winston pressed on. \"I heard Russell had found something in your possession. Something... illegal?\"",
+      "implicates": "Naomi",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Naomi",
+      "description": "And Russell didn't just suspect her, he had documented evidence that could've incriminated his mother. Something he couldn't ignore.",
+      "implicates": "Naomi",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    }
+  ],
+  "case_notes": [
+    "It was a modest mountain retreat, now stained with the unfortunate memory of Russell’s demise.",
+    "The snowy mountains encased the building.",
+    "Like the cabin, it was isolated, yet unique in its way."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "It was a modest mountain retreat, now stained with the unfortunate memory of Russell’s demise.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Lloyd was sitting on the dusty sofa, a faraway look in his eyes and a heavy book about the occult in his lap.",
+      "about": "Lloyd",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Lloyd was known to read such books often, his bandmates even joking that it contributed to their lyrical themes.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "As Winston looked at him, the air surrounding Lloyd stirred with tension, a kind one would expect from a man who had just tragically lost his bandmate.",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Lloyd and Russell... Band members for the past few years, and their music wasn’t what you’d call the uplifting kind.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "His band was popular in the death metal genre, filled with Lloyd's often mentioned themes of death and beyond.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "It sits quite well with Lloyd who, per his bandmates, always had a knack for such dark subject matters and the occult.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "“What brings you up here Lloyd?”",
+      "about": "Lloyd",
+      "kind": "alibi"
+    },
+    {
+      "id": 11,
+      "text": "“Russ invited me,” Lloyd cleared his throat.",
+      "about": "Lloyd",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "“We were supposed to spend the weekend here, just chillin’, you know?”",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "The realization crept up on Winston that Lloyd had been the only guest of the cabin.",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "No one else was present at the time of the murder.",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "“Russell had…had something to discuss,” Lloyd continued, his voice wavering.",
+      "about": "Lloyd",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Winston recalled that Russell was apparently threatening to disclose some letters containing information of Lloyd’s past drug addiction.",
+      "about": "Lloyd",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Furthermore, the letters were companioned with an ultimatum.",
+      "about": "Lloyd",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "If Lloyd didn't step down from the band, Russell would reveal his secret.",
+      "about": "Lloyd",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Lloyd had confided in Winston once before, worried Russell would spill everything to the band.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"Russell knew about your past... about your struggles?”",
+      "about": "Lloyd",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Winston asked, without directly hinting at the letters.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Perhaps sensing a pinch of confrontation, Lloyd was quick to confirm his acceptance of the invitation and his purpose of being in the cabin.",
+      "about": "Lloyd",
+      "kind": "opportunity"
+    },
+    {
+      "id": 25,
+      "text": "I was right here,” Lloyd admitted, his face pale in the stark cabin light.",
+      "about": "Lloyd",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "As Winston walked away from the cabin, he came across the morgue.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "The snowy mountains encased the building.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Like the cabin, it was isolated, yet unique in its way.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Its excellent acoustics, a common rumor among locals, made it an odd, yet curious spot to echo death metal tracks, much like the ones made by Lloyd and Russell.",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"Did you know, this place has amazing acoustics,” he called out to Winston, “people often say it's just perfect for music.”",
+      "about": "Lloyd",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "The cabin had belonged to Naomi's parents, Winston had learned, and he could see why they'd chosen this spot.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "An idyllic view of alpine tranquillity, now marred by a heinous act.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "He'd met with Naomi earlier that day - a small-framed woman with a practiced smile that didn't quite reach her wary eyes.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "She had been seen digging in her garden on the very day before the murder, commencing a new gardening project at her home.",
+      "about": "Naomi",
+      "kind": "opportunity"
+    },
+    {
+      "id": 41,
+      "text": "He contemplated this as he eyed the various tools casually strewn about her property - a shovel, now identified as the murder weapon, amongst them.",
+      "about": "Naomi",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "When he asked her about the murder of Russell, her lips had become thin. \"'Course I saw him,\" she admitted.",
+      "about": "Naomi",
+      "kind": "alibi"
+    },
+    {
+      "id": 43,
+      "text": "\"I invited him up here for the weekend, we spent the very day of the murder together.",
+      "about": "Naomi",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "Couldn't very well ignore my own son, could I?\"",
+      "about": "Naomi",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "There was something somber about her tone.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Something layered with sorrow and maybe regret.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Winston pressed on. \"I heard Russell had found something in your possession. Something... illegal?\"",
+      "about": "Naomi",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Later, Winston visited the site of the garden patch Naomi had mentioned. It was new indeed. Thorough, too. Naomi knew her stuff.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "When he asked the neighbors, they confirmed that Naomi had been at the cabin alone that weekend, until Russell visited her on the exact day of the murder.",
+      "about": "Naomi",
+      "kind": "alibi"
+    },
+    {
+      "id": 52,
+      "text": "Russell had known about her criminal activity, he remembered.",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "And Russell didn't just suspect her, he had documented evidence that could've incriminated his mother. Something he couldn't ignore.",
+      "about": "Naomi",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "A garden, a cabin, and a son who potentially knew too much.",
+      "about": "Naomi",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

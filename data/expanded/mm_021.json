@@ -1,0 +1,470 @@
+{
+  "case_id": "mm_021",
+  "suspects_order": [
+    "Ervin",
+    "Andrew"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Otis",
+  "weapon": "grenade",
+  "crime_scene": "deserted hockey rink",
+  "police_report": "In the cold echo of a deserted hockey rink, Otis was found dead from a grenade explosion, and now Detective Winston must decipher the clues, suspecting Ervin and Andrew are somehow involved. Otis was found dead at the deserted hockey rink; the weapon was grenade.",
+  "suspects": [
+    {
+      "name": "Ervin",
+      "role": "Ervin",
+      "public_statement": "Thank you for your cooperation, Detective. I've heard Otis saw something alarming involving me and the synagogue's funds. That's not true. I was at Winston's barbershop when it happened. Careful with those, Detective, they are from my time in the service.",
+      "alibi_claim": "I was at Winston's barbershop the entire time. I can vouch for that.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The same customer Walter Harrison was who Ervin had consulted with before he stormed off into the synagogue, had recounted it to him with fear in his voice.",
+        "Ervin Thornberg, the Rabbi, met Winston's inquiring gaze coolly.",
+        "Ervin had a hardened look - the clear evidence of his military past.",
+        "He was known in town as former military officer with specialized training in demolitions.",
+        "Nothing could erase that part of his life."
+      ],
+      "secrets": [
+        "The town had been buzzing since Ervin's angry outburst in the synagogue last Sunday.",
+        "Bystanders had recounted to Winston how Ervin had been shouting at a particular customer he had been consulting with, before the outburst escalated and he stormed off into the synagogue.",
+        "Winston asked after the customer finished recounting Ervin's worrying reaction.",
+        "\"N-not just a confrontation,\" the distressed customer stammered, \"Ervin, our Rabbi, he lost it – punching the walls, shouting at everyone.",
+        "There’s still a visible dent where he hit.\"",
+        "Winston was further intrigued by the hint of gossip he received from one of Ervin's neighbors, \"You know, Otis had been vocal lately.",
+        "He saw something he shouldn't about Ervin and the synagogue funds.",
+        "\"Otis talks too much,\" he muttered, a subtle hint of annoyance in his tone.",
+        "Feeling the sharp gaze of Ervin boring into his back, he needed no further confirmation.",
+        "The pieces were neatly aligning, like pieces of a puzzle, Winston could see it - But it wasn't his place to tell the story, rather gather it.",
+        "The knot in his gut tightened as he pulled away from the synagogue - he knew his work here was far from done.",
+        "Alone in the rink, he squinted under the heat of the artificial light to read the deserted stands and make out the chalk lines: \"Just a man and his routine...Otis was always here at this time, when no one else was present...So why Otis? Why here?\""
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          11,
+          12,
+          13,
+          14
+        ],
+        "secrets": [
+          3,
+          4,
+          7,
+          8,
+          9,
+          19,
+          20,
+          25,
+          29,
+          30,
+          32,
+          34
+        ]
+      }
+    },
+    {
+      "name": "Andrew",
+      "role": "Andrew",
+      "public_statement": "I have always maintained a strict schedule and have never strayed from my routines. I was at the nature reserve conducting a safety check for the hikers, just as I always do. Right this way, detective.",
+      "alibi_claim": "I was at the nature reserve ensuring the safety of hikers during my routine check. Winston, I always knew when Otis was at the rink or off somewhere else, but that doesn't mean I had anything to do with what happened to him.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Andrew's hiking business had been losing traction for quite some time.",
+        "His soldier-like formality was still intact, standing tall despite the fall of his flailing business, which was evident through alarming financial reports showing consistent and increasing negative balance in his accounts.",
+        "\"Right this way, detective.\" Andrew offered, leading him through the dense woods with the authority and precision that only a man with his specialized training would possess.",
+        "Andrew diligently used his army skills to ensure the safety of hikers from any potential environmental dangers on their guided tours.",
+        "\"Andrew-\" Winston began, striding to keep up with the trained speedwalker, \"I was told you two were close.",
+        "Otis had been open about his routine.",
+        "I always knew when he was at the rink or off somewhere else.",
+        "\"Do you mind if we take this conversation downtown, Andrew?\" Winston turned around.",
+        "Andrew stood tall, showing no signs of discomfort.",
+        "He simply nodded and followed Winston, all the while maintaining his usual formal demeanor."
+      ],
+      "secrets": [
+        "He was there to meet Andrew, the local hiking guide, a formally trained Bomb Disposal Technician in the military, and a close friend of Otis.",
+        "And you had asked Otis about his insurance policy recently.",
+        "Andrew's intense secrecy hinted at something more - these were not just regular hiking supplies.",
+        "\"Quite a collection here, Andrew. Comes in handy during your hikes I presume?\" Winston asked casually.",
+        "Andrew replied with a nod, \"It's an efficient system. Every item serves a purpose.\"",
+        "Andrew shuffled uncomfortably nearby, sparked a further conversation about Otis' recent insurance update."
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          45,
+          46,
+          56,
+          57,
+          58
+        ],
+        "secrets": [
+          36,
+          42,
+          49,
+          50,
+          51,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the cold echo of a deserted hockey rink, Otis was found dead from a grenade explosion, and now Detective Winston must decipher the clues, suspecting Ervin and Andrew are somehow involved.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Winston let out a pensive sigh as the medical examiner rattled off the factors that spelled foul play, namely the shrapnel directly linked to a grenade.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Ervin",
+      "description": "\"Quite an impressive array of memorabilia here, Rabbi,\" Winston remarked, scanning the room filled with various wartime relics like grenades and medals from Ervin's service days.",
+      "implicates": "Ervin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Ervin",
+      "description": "With that information, Winston pitched it to Ervin, \"I hear Otis saw something alarming involving you and the synagogue's funds.",
+      "implicates": "Ervin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Ervin",
+      "description": "Heard he was seriously considering going to the authorities.\"",
+      "implicates": "Ervin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Ervin",
+      "description": "Otis had seen Ervin embezzling funds from the Synagogue and Ervin knew that.",
+      "implicates": "Ervin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Andrew",
+      "description": "As for his insurance, he had approached me for advice and later updated it, naming me the beneficiary.\"",
+      "implicates": "Andrew",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Andrew",
+      "description": "As they neared Andrew's hiking spot, Winston noticed a military-grade tent with tools, knives, ropes, canned food supplies, and hidden among them, explosives.",
+      "implicates": "Andrew",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Andrew",
+      "description": "A forensic update from the station linked the lethal grenade to the recent military base theft!",
+      "implicates": "Andrew",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    }
+  ],
+  "case_notes": [
+    "When you see something new, you remember it, he mused.",
+    "\"And you say you were trembling after the confrontation, Mr. Harrison?\""
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the cold echo of a deserted hockey rink, Otis was found dead from a grenade explosion, and now Detective Winston must decipher the clues, suspecting Ervin and Andrew are somehow involved.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "Winston let out a pensive sigh as the medical examiner rattled off the factors that spelled foul play, namely the shrapnel directly linked to a grenade.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "When you see something new, you remember it, he mused.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The town had been buzzing since Ervin's angry outburst in the synagogue last Sunday.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Bystanders had recounted to Winston how Ervin had been shouting at a particular customer he had been consulting with, before the outburst escalated and he stormed off into the synagogue.",
+      "about": "Ervin",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "The same customer Walter Harrison was who Ervin had consulted with before he stormed off into the synagogue, had recounted it to him with fear in his voice.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"And you say you were trembling after the confrontation, Mr. Harrison?\"",
+      "about": null,
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "Winston asked after the customer finished recounting Ervin's worrying reaction.",
+      "about": "Ervin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "\"N-not just a confrontation,\" the distressed customer stammered, \"Ervin, our Rabbi, he lost it – punching the walls, shouting at everyone.",
+      "about": "Ervin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "There’s still a visible dent where he hit.\"",
+      "about": "Ervin",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Ervin Thornberg, the Rabbi, met Winston's inquiring gaze coolly.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Ervin had a hardened look - the clear evidence of his military past.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "He was known in town as former military officer with specialized training in demolitions.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Nothing could erase that part of his life.",
+      "about": "Ervin",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"Quite an impressive array of memorabilia here, Rabbi,\" Winston remarked, scanning the room filled with various wartime relics like grenades and medals from Ervin's service days.",
+      "about": "Ervin",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Winston was further intrigued by the hint of gossip he received from one of Ervin's neighbors, \"You know, Otis had been vocal lately.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "He saw something he shouldn't about Ervin and the synagogue funds.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "With that information, Winston pitched it to Ervin, \"I hear Otis saw something alarming involving you and the synagogue's funds.",
+      "about": "Ervin",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "Heard he was seriously considering going to the authorities.\"",
+      "about": "Ervin",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "\"Otis talks too much,\" he muttered, a subtle hint of annoyance in his tone.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Otis had seen Ervin embezzling funds from the Synagogue and Ervin knew that.",
+      "about": "Ervin",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "Feeling the sharp gaze of Ervin boring into his back, he needed no further confirmation.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "The pieces were neatly aligning, like pieces of a puzzle, Winston could see it - But it wasn't his place to tell the story, rather gather it.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "The knot in his gut tightened as he pulled away from the synagogue - he knew his work here was far from done.",
+      "about": "Ervin",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Alone in the rink, he squinted under the heat of the artificial light to read the deserted stands and make out the chalk lines: \"Just a man and his routine...Otis was always here at this time, when no one else was present...So why Otis? Why here?\"",
+      "about": "Ervin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "He was there to meet Andrew, the local hiking guide, a formally trained Bomb Disposal Technician in the military, and a close friend of Otis.",
+      "about": "Andrew",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Andrew's hiking business had been losing traction for quite some time.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "His soldier-like formality was still intact, standing tall despite the fall of his flailing business, which was evident through alarming financial reports showing consistent and increasing negative balance in his accounts.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"Right this way, detective.\" Andrew offered, leading him through the dense woods with the authority and precision that only a man with his specialized training would possess.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Andrew diligently used his army skills to ensure the safety of hikers from any potential environmental dangers on their guided tours.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"Andrew-\" Winston began, striding to keep up with the trained speedwalker, \"I was told you two were close.",
+      "about": "Andrew",
+      "kind": "alibi"
+    },
+    {
+      "id": 42,
+      "text": "And you had asked Otis about his insurance policy recently.",
+      "about": "Andrew",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Otis had been open about his routine.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "I always knew when he was at the rink or off somewhere else.",
+      "about": "Andrew",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "As for his insurance, he had approached me for advice and later updated it, naming me the beneficiary.\"",
+      "about": "Andrew",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "As they neared Andrew's hiking spot, Winston noticed a military-grade tent with tools, knives, ropes, canned food supplies, and hidden among them, explosives.",
+      "about": "Andrew",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Andrew's intense secrecy hinted at something more - these were not just regular hiking supplies.",
+      "about": "Andrew",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "\"Quite a collection here, Andrew. Comes in handy during your hikes I presume?\" Winston asked casually.",
+      "about": "Andrew",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "Andrew replied with a nod, \"It's an efficient system. Every item serves a purpose.\"",
+      "about": "Andrew",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "Andrew shuffled uncomfortably nearby, sparked a further conversation about Otis' recent insurance update.",
+      "about": "Andrew",
+      "kind": "opportunity"
+    },
+    {
+      "id": 55,
+      "text": "A forensic update from the station linked the lethal grenade to the recent military base theft!",
+      "about": "Andrew",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "\"Do you mind if we take this conversation downtown, Andrew?\" Winston turned around.",
+      "about": "Andrew",
+      "kind": "alibi"
+    },
+    {
+      "id": 57,
+      "text": "Andrew stood tall, showing no signs of discomfort.",
+      "about": "Andrew",
+      "kind": "alibi"
+    },
+    {
+      "id": 58,
+      "text": "He simply nodded and followed Winston, all the while maintaining his usual formal demeanor.",
+      "about": "Andrew",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

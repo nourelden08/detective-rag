@@ -1,0 +1,317 @@
+{
+  "case_id": "mm_091",
+  "suspects_order": [
+    "Lucy",
+    "Clara"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Julian",
+  "weapon": "crowbar",
+  "crime_scene": "popular scuba diving site",
+  "police_report": "In the shimmering depths of a popular scuba diving site, Julian's life was brutally extinguished with a crowbar; now, it's up to Detective Winston to dive into the murky secrets of suspects Lucy and Clara. Julian was found dead at the popular scuba diving site; the weapon was crowbar.",
+  "suspects": [
+    {
+      "name": "Lucy",
+      "role": "Lucy",
+      "public_statement": "I'm usually in bed by nine, but you're welcome to stay. I was at home, in my yard, when the incident happened. I didn't have any reason to stay awake past my bedtime, and I was just getting ready for bed when I heard about what happened. We used to dive together frequently, but Julian and I were part of a small group, and trust is a fragile thing—it takes years to build but seconds to break.",
+      "alibi_claim": "I was at home, in my yard, when the incident happened. I was getting ready for bed around nine o'clock.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Information was abundant—the murder of Julian, committed at a scuba diving site, the involvement of a certain piece of equipment, a crowbar, and a suspect, Lucy, passenger on the same boat.",
+        "Moreover, Lucy mentioned how she was privy to Julian discussing his betrayal with another person while on their diving trips.",
+        "The lights were dim, and music softly drifted out from a cracked window.",
+        "John's house stood adjacent, a zoo of life contrasting the quietly serene ambiance of Lucy's yard.",
+        "From his window, one had a clear view of Lucy's house.",
+        "Inside, Lucy cleared her throat, \"I'm usually in bed by nine, but you're welcome to stay.",
+        "Through their conversation, it became clear that Lucy didn't have any reason, such as work, to stay awake past her aforementioned bedtime.",
+        "Winston tilted his head slightly, \"You and Julian were part of a small group?\"",
+        "Lucy nodded and mumbled, \"Yes. We used to dive together frequently.",
+        "Trust is a fragile thing—it takes years to build but seconds to break."
+      ],
+      "secrets": [
+        "The friend of the deceased, they dived together often, and the current dive was only meant for a small group, to which Lucy and Julian had belonged.",
+        "It was interesting, how close they were, especially after Lucy found evidence of Julian's planned betrayal in his belongings, causing her significant harm.",
+        "He arrived outside of Lucy's house.",
+        "Julian always kept his gear in the locker room.\"",
+        "She affirmed with a nod. \"I was the only person allowed in his locker.\"",
+        "But the one making the most noise was this— Julian's past actions causing harm to Lucy, his subsequent betrayal, and Lucy being privy to it all due to her overhearing his discussions."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          5,
+          8,
+          9,
+          14,
+          16,
+          19,
+          20,
+          21,
+          29
+        ],
+        "secrets": [
+          3,
+          4,
+          7,
+          22,
+          24,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Clara",
+      "role": "Clara",
+      "public_statement": "Talented and hardworking, Julian was always so impressed by my diving skills. We shared a passion for the ocean, but that doesn't mean I had anything to do with what happened to him. I was at the metalworking company all day, working on our latest project. I have no idea what time it was when he... when he... well, you know. I was just focused on my work and leaving everything else to the professionals.",
+      "alibi_claim": "I was at the metalworking company from 9 AM to 5 PM, working on the new scuba gear project. I have colleagues who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Detective Winston strolled into the bustling office of the metalworking company where the late Julian worked alongside Clara, the latter now under investigation.",
+        "\"Talented and hardworking,\" Winston mused aloud, making his way to Clara's workspace.",
+        "Like Julian's, it too was littered with stacks of unfinished work and abandoned tools, a testament of long work hours put into recent projects which, as Winston recalled, Clara had excelled at.",
+        "Thinking through the additional information he had received that Clara was part of the ill-fated diving team, he realized that it made perfect sense.",
+        "Clara was a known scuba diving enthusiast, something she had in common with Julia.",
+        "It was an intricate tapestry woven with ambition, passion, and an undefined, potentially fatal error."
+      ],
+      "secrets": [
+        "Clara had been spotted precariously securing her distinctive metalwork, a crowbar, into her car before the tragic dive.",
+        "Spotting a few unique pieces, introspective in their design, he overheard a couple of coworkers mentioning Clara's passion and drive, specifically mentioning her enthusiasm at the prospect of obtaining an upcoming promotion.",
+        "The same promotion, Winston gathered, that both Julia and Clara were contenders for.",
+        "They’d both been scheduled to dive at the same time and location on that fateful day, with Clara volunteering to inspect the equipment."
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          35,
+          36,
+          39,
+          40,
+          47
+        ],
+        "secrets": [
+          31,
+          37,
+          38,
+          41
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the shimmering depths of a popular scuba diving site, Julian's life was brutally extinguished with a crowbar; now, it's up to Detective Winston to dive into the murky secrets of suspects Lucy and Clara.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "As he reached Julia's workstation, the evidence of her being a workaholic was quite evident.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Work was stacked high, along with diving gear stowed in the corner.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    }
+  ],
+  "case_notes": [
+    "John, a night-worker, usually checked his surroundings before heading to bed."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the shimmering depths of a popular scuba diving site, Julian's life was brutally extinguished with a crowbar; now, it's up to Detective Winston to dive into the murky secrets of suspects Lucy and Clara.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Information was abundant—the murder of Julian, committed at a scuba diving site, the involvement of a certain piece of equipment, a crowbar, and a suspect, Lucy, passenger on the same boat.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The friend of the deceased, they dived together often, and the current dive was only meant for a small group, to which Lucy and Julian had belonged.",
+      "about": "Lucy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "It was interesting, how close they were, especially after Lucy found evidence of Julian's planned betrayal in his belongings, causing her significant harm.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Moreover, Lucy mentioned how she was privy to Julian discussing his betrayal with another person while on their diving trips.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "He arrived outside of Lucy's house.",
+      "about": "Lucy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "The lights were dim, and music softly drifted out from a cracked window.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "John's house stood adjacent, a zoo of life contrasting the quietly serene ambiance of Lucy's yard.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "John, a night-worker, usually checked his surroundings before heading to bed.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "From his window, one had a clear view of Lucy's house.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Inside, Lucy cleared her throat, \"I'm usually in bed by nine, but you're welcome to stay.",
+      "about": "Lucy",
+      "kind": "alibi"
+    },
+    {
+      "id": 19,
+      "text": "Through their conversation, it became clear that Lucy didn't have any reason, such as work, to stay awake past her aforementioned bedtime.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Winston tilted his head slightly, \"You and Julian were part of a small group?\"",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Lucy nodded and mumbled, \"Yes. We used to dive together frequently.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Julian always kept his gear in the locker room.\"",
+      "about": "Lucy",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "She affirmed with a nod. \"I was the only person allowed in his locker.\"",
+      "about": "Lucy",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "But the one making the most noise was this— Julian's past actions causing harm to Lucy, his subsequent betrayal, and Lucy being privy to it all due to her overhearing his discussions.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Trust is a fragile thing—it takes years to build but seconds to break.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Detective Winston strolled into the bustling office of the metalworking company where the late Julian worked alongside Clara, the latter now under investigation.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Clara had been spotted precariously securing her distinctive metalwork, a crowbar, into her car before the tragic dive.",
+      "about": "Clara",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "As he reached Julia's workstation, the evidence of her being a workaholic was quite evident.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Work was stacked high, along with diving gear stowed in the corner.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "\"Talented and hardworking,\" Winston mused aloud, making his way to Clara's workspace.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Like Julian's, it too was littered with stacks of unfinished work and abandoned tools, a testament of long work hours put into recent projects which, as Winston recalled, Clara had excelled at.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Spotting a few unique pieces, introspective in their design, he overheard a couple of coworkers mentioning Clara's passion and drive, specifically mentioning her enthusiasm at the prospect of obtaining an upcoming promotion.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "The same promotion, Winston gathered, that both Julia and Clara were contenders for.",
+      "about": "Clara",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Thinking through the additional information he had received that Clara was part of the ill-fated diving team, he realized that it made perfect sense.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Clara was a known scuba diving enthusiast, something she had in common with Julia.",
+      "about": "Clara",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "They’d both been scheduled to dive at the same time and location on that fateful day, with Clara volunteering to inspect the equipment.",
+      "about": "Clara",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "It was an intricate tapestry woven with ambition, passion, and an undefined, potentially fatal error.",
+      "about": "Clara",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

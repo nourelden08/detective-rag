@@ -1,0 +1,433 @@
+{
+  "case_id": "mm_143",
+  "suspects_order": [
+    "Bella",
+    "Jose"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Terry",
+  "weapon": "shiv",
+  "crime_scene": "tranquil vineyards",
+  "police_report": "In the tranquil vineyards, Terry's life was brutally snuffed out by a makeshift shiv, and now it's up to seasoned Detective Winston to unravel the truth from suspects Bella and Jose. Terry was found dead at the tranquil vineyards; the weapon was shiv.",
+  "suspects": [
+    {
+      "name": "Bella",
+      "role": "Bella",
+      "public_statement": "I was at the vineyard helping with the harvest all day. I can vouch for my whereabouts; the workers saw me the entire time.",
+      "alibi_claim": "I was at the vineyard from morning till night. The harvest was crucial, and I was right there with the team.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Her thread of criminal activities had caught her in quite a controversy at the vineyard.",
+        "Winston couldn't help but contemplate the strange occurrence in Bella's personal life.",
+        "It was a peculiar pattern; the complete absence of these ex-boyfriends aroused his curiosity.",
+        "What intrigued him further was Bella's striking composure amidst the turmoil of her fluctuating relationships.",
+        "As impassive as the vineyard's stoic trellises after a heavy rainfall, she remained unfazed.",
+        "As a detective, he had seen a variety of murder weapons, but this was unusual for the calm and serene vineyard setting.",
+        "A vineyard, that was owned by the very victim, Terry."
+      ],
+      "secrets": [
+        "The intern, Bella, had been a suspect from the start.",
+        "It was impossible to miss her confrontational personality - as though she was daring someone to stop her when stealing exquisite, rare, and expensive wines for her personal collection.",
+        "Young men entered her domain and exited as quickly as they had appeared, never to be seen again.",
+        "With every month, a new face would hover around Bella and by the end of the month, he would be gone, replaced by someone new.",
+        "Each of Bella's ex-boyfriends had immediately relocated after their breakups, disappearing from the local scene completely.",
+        "She had been working in the vineyard on that fated day.",
+        "Scratched and scuffed, the details of her encounter with Terry taunted him.",
+        "They were seen arguing earlier in the day in the very vicinity where Terry's lifeless body was discovered later on.",
+        "Terry confronted Bella about her escalating thefts.",
+        "He even threatened to report her consistent wrongdoings to the management.",
+        "Winston could still hear Terry's exasperated voice echoing through his memory, \"I won't ignore your actions anymore, Bella.\"",
+        "Still, he was haunted by the fact that Bella was spotted close to the murder shed minutes before Terry's untimely death.",
+        "Winston pulled up to the vineyard."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          6,
+          10,
+          11,
+          12,
+          28,
+          29
+        ],
+        "secrets": [
+          3,
+          5,
+          7,
+          8,
+          9,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          22,
+          26
+        ]
+      }
+    },
+    {
+      "name": "Jose",
+      "role": "Jose",
+      "public_statement": "I heard Terry was saying something about someone stealing tools from the site. Winston, the construction work often involves building and crafting things from a variety of materials. It's just that, it's a hands-on job.",
+      "alibi_claim": "I was at the vineyard checking on the progress of the project. I always make sure everything is going smoothly.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Not surprising, as the police records stated that Jose was a construction worker assigned to the vineyard project.",
+        "He owned this place and had the habit of visiting regularly and checking on things.",
+        "Like a suspicious owner, which might have driven him to suspect theft and falsify work hours.",
+        "\"Winston, the construction work often involves building and crafting things from a number of materials.",
+        "It's just that, it's a hands-on job.",
+        "As he mused over the case he was dealing with, he realized it was anything but simple... just as dark and complex as the ripe grapes in Terry's vineyard."
+      ],
+      "secrets": [
+        "He could see Jose, hard at work on a new structure.",
+        "\"You were working here when Terry was murdered?\"",
+        "The fact that Terry was also on the vineyard premises when his murder occurred wasn't sheer coincidence.",
+        "\"Well, sir, I won't lie,\" Jose said, after a moment of elaborated silence, \"He did accuse me of theft and false time-sheet matters.",
+        "The accusation was serious enough that Terry had even threatened to dismiss Jose.",
+        "This was common knowledge among construction workers that their job gave them access to a variety of tools, possibly even those that potentially could be turned into a simple weapon like a shiv.",
+        "Many of the tools that could be found on a given construction site had sharp edges and could easily be fashioned into a homemade knife.",
+        "But it doesn’t mean we all are knave, sir.\""
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          36,
+          37,
+          48,
+          49,
+          52
+        ],
+        "secrets": [
+          30,
+          33,
+          35,
+          40,
+          43,
+          46,
+          47,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston's gaze riveted to the roughened edges of the shiv, incapable of focusing on anything else; it was a creepy reminder of the gruesome murder witnessed by the perfectly lined vineyards.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Bella",
+      "description": "The evidence seemed to be tediously compiling against her, even if he couldn’t make a judgment yet.",
+      "implicates": "Bella",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Bella",
+      "description": "Terry had been found stabbed there with a shiv, a simple tool turned deadly in wrong hands.",
+      "implicates": "Bella",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Jose",
+      "description": "Winston decided to indulge in those eve`s dropping senses and questioned Jose discreetly, \"I heard Terry was saying something about someone stealing tools from the site.",
+      "implicates": "Jose",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Jose",
+      "description": "Also, there was a rumor that Terry had found out about some false time-sheets. What do you say, Jose?\"",
+      "implicates": "Jose",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Jose",
+      "description": "It's true, Terry had discovered I was falsifying my work hours.",
+      "implicates": "Jose",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    }
+  ],
+  "case_notes": [
+    "In the tranquil vineyards, Terry's life was brutally snuffed out by a makeshift shiv, and now it's up to seasoned Detective Winston to unravel the truth from suspects Bella and Jose.",
+    "\"Terry didn't deserve this,\" He muttered to himself, picturing the crime scene near the shed where the body was discovered."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the tranquil vineyards, Terry's life was brutally snuffed out by a makeshift shiv, and now it's up to seasoned Detective Winston to unravel the truth from suspects Bella and Jose.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston's gaze riveted to the roughened edges of the shiv, incapable of focusing on anything else; it was a creepy reminder of the gruesome murder witnessed by the perfectly lined vineyards.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "\"Terry didn't deserve this,\" He muttered to himself, picturing the crime scene near the shed where the body was discovered.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The intern, Bella, had been a suspect from the start.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Her thread of criminal activities had caught her in quite a controversy at the vineyard.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "It was impossible to miss her confrontational personality - as though she was daring someone to stop her when stealing exquisite, rare, and expensive wines for her personal collection.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Winston couldn't help but contemplate the strange occurrence in Bella's personal life.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Young men entered her domain and exited as quickly as they had appeared, never to be seen again.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "With every month, a new face would hover around Bella and by the end of the month, he would be gone, replaced by someone new.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "Each of Bella's ex-boyfriends had immediately relocated after their breakups, disappearing from the local scene completely.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "It was a peculiar pattern; the complete absence of these ex-boyfriends aroused his curiosity.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "What intrigued him further was Bella's striking composure amidst the turmoil of her fluctuating relationships.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "As impassive as the vineyard's stoic trellises after a heavy rainfall, she remained unfazed.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "She had been working in the vineyard on that fated day.",
+      "about": "Bella",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "Scratched and scuffed, the details of her encounter with Terry taunted him.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "They were seen arguing earlier in the day in the very vicinity where Terry's lifeless body was discovered later on.",
+      "about": "Bella",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "Terry confronted Bella about her escalating thefts.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "He even threatened to report her consistent wrongdoings to the management.",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Winston could still hear Terry's exasperated voice echoing through his memory, \"I won't ignore your actions anymore, Bella.\"",
+      "about": "Bella",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Still, he was haunted by the fact that Bella was spotted close to the murder shed minutes before Terry's untimely death.",
+      "about": "Bella",
+      "kind": "opportunity"
+    },
+    {
+      "id": 23,
+      "text": "The evidence seemed to be tediously compiling against her, even if he couldn’t make a judgment yet.",
+      "about": "Bella",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Winston pulled up to the vineyard.",
+      "about": "Bella",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "Terry had been found stabbed there with a shiv, a simple tool turned deadly in wrong hands.",
+      "about": "Bella",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "As a detective, he had seen a variety of murder weapons, but this was unusual for the calm and serene vineyard setting.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "A vineyard, that was owned by the very victim, Terry.",
+      "about": "Bella",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "He could see Jose, hard at work on a new structure.",
+      "about": "Jose",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Not surprising, as the police records stated that Jose was a construction worker assigned to the vineyard project.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"You were working here when Terry was murdered?\"",
+      "about": "Jose",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "The fact that Terry was also on the vineyard premises when his murder occurred wasn't sheer coincidence.",
+      "about": "Jose",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "He owned this place and had the habit of visiting regularly and checking on things.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Like a suspicious owner, which might have driven him to suspect theft and falsify work hours.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Winston decided to indulge in those eve`s dropping senses and questioned Jose discreetly, \"I heard Terry was saying something about someone stealing tools from the site.",
+      "about": "Jose",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Also, there was a rumor that Terry had found out about some false time-sheets. What do you say, Jose?\"",
+      "about": "Jose",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "\"Well, sir, I won't lie,\" Jose said, after a moment of elaborated silence, \"He did accuse me of theft and false time-sheet matters.",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "It's true, Terry had discovered I was falsifying my work hours.",
+      "about": "Jose",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "The accusation was serious enough that Terry had even threatened to dismiss Jose.",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "This was common knowledge among construction workers that their job gave them access to a variety of tools, possibly even those that potentially could be turned into a simple weapon like a shiv.",
+      "about": "Jose",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "Many of the tools that could be found on a given construction site had sharp edges and could easily be fashioned into a homemade knife.",
+      "about": "Jose",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "\"Winston, the construction work often involves building and crafting things from a number of materials.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "It's just that, it's a hands-on job.",
+      "about": "Jose",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "But it doesn’t mean we all are knave, sir.\"",
+      "about": "Jose",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "As he mused over the case he was dealing with, he realized it was anything but simple... just as dark and complex as the ripe grapes in Terry's vineyard.",
+      "about": "Jose",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

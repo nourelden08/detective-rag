@@ -1,0 +1,331 @@
+{
+  "case_id": "mm_059",
+  "suspects_order": [
+    "Van",
+    "Wilfred"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Xenia",
+  "weapon": "nail gun",
+  "crime_scene": "city mall",
+  "police_report": "In the bustling labyrinth of a city mall, a grisly murder sends shockwaves as Xenia is killed with a nail gun, leaving Detective Winston with two perplexing suspects: Van and Wilfred. Xenia was found dead at the city mall; the weapon was nail gun.",
+  "suspects": [
+    {
+      "name": "Van",
+      "role": "Van",
+      "public_statement": "I was at the gym all day. I started early in the morning and didn't leave until the evening. I always go there after work, and it's a well-known routine among my friends.",
+      "alibi_claim": "The gym staff can verify my presence there from 5 AM until 7 PM. I was working out the entire time, and I have no idea what happened to Xenia.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Van possessed an imposing frame, earned through countless hours in the gym, evidenced not only by his physique, but by the common knowledge that when not immersed in numerical acrobatics for his clients, Van was often pumping iron.",
+        "His impressive devotion to physical fitness was a topic of conversation in many social circles, where he was frequently invited but always declined the invitations.",
+        "Those who knew him joked about how he replaces the traditional 'work hard, play hard' with 'work hard, lift harder'.",
+        "It piqued Winston's interest when the burly accountant was asked by a mutual acquaintance about his dating life, he deftly switched the topic to his recent smash of weightlifting records.",
+        "Van, it seemed, preferred to shy away from social gatherings and personal inquiries, focusing on his private world of numbers and weights.",
+        "It was quite a departure from his previous interest in furniture crafting where he had even enrolled in the course on construction safety to hone his hands-on skills.",
+        "Winston had come a long way in his career, and he realized he had barely scratched the surface with this accountant.",
+        "A man who lived in numbers, and died by them."
+      ],
+      "secrets": [
+        "This was Van, Xenia's accountant, the man whose name is repeated within the pages of her recent will and life insurance policy changes, as sole beneficiary.",
+        "And with Xenia's vast insurance payout at play and Van's trigger-happy finger on her life insurance policy alteration, Winston prodded further into Van's possible involvement.",
+        "He couldn't ignore the specter of Van's towering debts that strayed too close, too often into the spotlight, even this brief encounter."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          14,
+          15
+        ],
+        "secrets": [
+          2,
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "name": "Wilfred",
+      "role": "Wilfred",
+      "public_statement": "I am here to cooperate fully with the investigation. I can confirm that I was at the city hall discussing development plans with Winston, and I have proof of my whereabouts.",
+      "alibi_claim": "The bell on the mall entry chimed, and in I walked. I was there to meet with Winston about a development project. Yes, that there is part of my campaign portfolio. Why, yes, there was. We reported it... and I have documentation to prove my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The bell on the mall entry chimed and in he walked, Wilfred.",
+        "Winston asked, remembering Wilfred’s role in city development.",
+        "He also added, \"I remember you said you worked in the field before turning to law.",
+        "I used to be in construction, yes.",
+        "Before Wilfred could complete his sentence, Winston cut in, “Do you remember Xenia?”",
+        "Despite the clear unease on his face, Wilfred sputtered, “I… I… That's impossible. I… I can prove my whereabouts.”"
+      ],
+      "secrets": [
+        "“Detective Winston...” Wilfred replied with a light bitter edge to his voice, “I trust you have everything in hand here?”",
+        "And you mentioned you were especially adept with using nail guns in your construction work. That’s correct, isn't it?\"",
+        "And I did favor the use of nail guns over other tools.\"",
+        "Wilfred nodded in agreement and Winston continued, “I heard there was a nail gun missing from your site.",
+        "A tool you're quite familiar with, am I right?”",
+        "“She had some wild accusations,” Wilfred stuttered, trying to hide his irritation, “She threatened to throw some trash into my election campaign.”",
+        "“And I also heard,” Winston added, \"that she was actually explicit about her plans.",
+        "In fact, she told you directly that she was going to expose your scandal, didn't she?\"",
+        "Wilfred gulped. Winston continued, “Her murder coincidentally took place during your unaccounted for period.”",
+        "And let’s not forget about your high proficiency with nail guns.”"
+      ],
+      "refs": {
+        "knowledge": [
+          18,
+          23,
+          24,
+          27,
+          33,
+          40
+        ],
+        "secrets": [
+          20,
+          25,
+          28,
+          30,
+          31,
+          34,
+          35,
+          36,
+          39,
+          43
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Van",
+      "description": "All these were pieces of a puzzle Winston was trying to solve, yet there were occasional pieces that invariably stood out, like the receipt of a nail gun purchase Winston had found in Van's wallet and then confirmed by mail from the hardware store.",
+      "implicates": "Van",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Wilfred",
+      "description": "Winston grinned, \"Not just trash, Wilfred. She had physical evidence. Documents proving your indiscretion.\"",
+      "implicates": "Wilfred",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "“Well, Sir\" Winston said, shifting slightly to reveal the mall’s security camera pointing directly at them, \"you may have to explain why you, Mr.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    }
+  ],
+  "case_notes": [
+    "“Aren't I aware of a construction project you're involved with?”"
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "This was Van, Xenia's accountant, the man whose name is repeated within the pages of her recent will and life insurance policy changes, as sole beneficiary.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Van possessed an imposing frame, earned through countless hours in the gym, evidenced not only by his physique, but by the common knowledge that when not immersed in numerical acrobatics for his clients, Van was often pumping iron.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "His impressive devotion to physical fitness was a topic of conversation in many social circles, where he was frequently invited but always declined the invitations.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Those who knew him joked about how he replaces the traditional 'work hard, play hard' with 'work hard, lift harder'.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "It piqued Winston's interest when the burly accountant was asked by a mutual acquaintance about his dating life, he deftly switched the topic to his recent smash of weightlifting records.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Van, it seemed, preferred to shy away from social gatherings and personal inquiries, focusing on his private world of numbers and weights.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "It was quite a departure from his previous interest in furniture crafting where he had even enrolled in the course on construction safety to hone his hands-on skills.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "All these were pieces of a puzzle Winston was trying to solve, yet there were occasional pieces that invariably stood out, like the receipt of a nail gun purchase Winston had found in Van's wallet and then confirmed by mail from the hardware store.",
+      "about": "Van",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "And with Xenia's vast insurance payout at play and Van's trigger-happy finger on her life insurance policy alteration, Winston prodded further into Van's possible involvement.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "He couldn't ignore the specter of Van's towering debts that strayed too close, too often into the spotlight, even this brief encounter.",
+      "about": "Van",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Winston had come a long way in his career, and he realized he had barely scratched the surface with this accountant.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "A man who lived in numbers, and died by them.",
+      "about": "Van",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Winston had spent all day at the busy crime scene at the local shopping mall – a gruesome scene with the victim Xenia, killed by a nail gun.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "The bell on the mall entry chimed and in he walked, Wilfred.",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "“Detective Winston...” Wilfred replied with a light bitter edge to his voice, “I trust you have everything in hand here?”",
+      "about": "Wilfred",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "“Aren't I aware of a construction project you're involved with?”",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Winston asked, remembering Wilfred’s role in city development.",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "He also added, \"I remember you said you worked in the field before turning to law.",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "And you mentioned you were especially adept with using nail guns in your construction work. That’s correct, isn't it?\"",
+      "about": "Wilfred",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "I used to be in construction, yes.",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "And I did favor the use of nail guns over other tools.\"",
+      "about": "Wilfred",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "Wilfred nodded in agreement and Winston continued, “I heard there was a nail gun missing from your site.",
+      "about": "Wilfred",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "A tool you're quite familiar with, am I right?”",
+      "about": "Wilfred",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Before Wilfred could complete his sentence, Winston cut in, “Do you remember Xenia?”",
+      "about": "Wilfred",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "“She had some wild accusations,” Wilfred stuttered, trying to hide his irritation, “She threatened to throw some trash into my election campaign.”",
+      "about": "Wilfred",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "“And I also heard,” Winston added, \"that she was actually explicit about her plans.",
+      "about": "Wilfred",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "In fact, she told you directly that she was going to expose your scandal, didn't she?\"",
+      "about": "Wilfred",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "Winston grinned, \"Not just trash, Wilfred. She had physical evidence. Documents proving your indiscretion.\"",
+      "about": "Wilfred",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Wilfred gulped. Winston continued, “Her murder coincidentally took place during your unaccounted for period.”",
+      "about": "Wilfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "Despite the clear unease on his face, Wilfred sputtered, “I… I… That's impossible. I… I can prove my whereabouts.”",
+      "about": "Wilfred",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "“Well, Sir\" Winston said, shifting slightly to reveal the mall’s security camera pointing directly at them, \"you may have to explain why you, Mr.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "And let’s not forget about your high proficiency with nail guns.”",
+      "about": "Wilfred",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

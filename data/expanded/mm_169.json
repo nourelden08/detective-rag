@@ -1,0 +1,395 @@
+{
+  "case_id": "mm_169",
+  "suspects_order": [
+    "Troy",
+    "Bethany"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ana",
+  "weapon": "grenade",
+  "crime_scene": "unknown",
+  "police_report": "When a friendly game of paintball turns fatal with the shocking grenade murder of Ana, seasoned Detective Winston sets out to uncover the hidden truths that lie behind the friendly faces of Troy and Bethany.",
+  "suspects": [
+    {
+      "name": "Troy",
+      "role": "Troy",
+      "public_statement": "We meet again, Winston. My journey is driven by divine visions... dreams... prophetic even.",
+      "alibi_claim": "I was in Cambodia for the last few weeks, assisting with a relief mission. I can provide references from the local church there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Troy had a distinctive air about him, a missionary who traveled the globe.",
+        "He seemed always ready to pack his bags and head off to the next mission.",
+        "His relationships, both professional and personal, were as temporary as his mission assignments.",
+        "As you know, the mission assignments don't last for very long.",
+        "Winston nodded, \"Ana did hold quite a position in this community, didn't she?\"",
+        "\"And you have been in war-torn areas as part of your mission work, haven't you?\" continued Winston.",
+        "\"Quite a history you have, Troy.",
+        "From relationships to missions, everything has a short lifespan it seems.\"",
+        "My journey is driven by divine visions... dreams... prophetic even,\" Troy countered."
+      ],
+      "secrets": [
+        "Surveying the area, Winston noticed a familiar figure in the distance, the outline of Troy, busy in conversation with a group of locals.",
+        "He quickly wound up his conversation, ending another flitting relationship, and moved to greet him.",
+        "I come and go as the need arises. Just like tonight...",
+        "I am eager to depart to my new destination.\"",
+        "Troy squirmed a bit, \"Yes, she did hold the ultimate authority around here... and sometimes... it's rather... blocking,\" he disclosed rather uncomfortably.",
+        "\"Yes. Yes, I have,\" Troy confessed, a shadow of uneasiness crossing over his face, \"I was asked to help deal with some... things,\" Troy paused and then added, \"like explosives.\"",
+        "Still, he remembered the black market weapons site Troy was spotted browsing.",
+        "\"It's these visions...they've shown me that I’m destined to ascend in the rank, to a position like Ana's.\"",
+        "Winston blinked, taken aback. \"You think you deserve Ana's position?\"",
+        "Troy nodded confessing, \"Maybe it's audacious of me, but yes, I believe I do.\""
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          7,
+          13,
+          16,
+          18,
+          22,
+          23,
+          25
+        ],
+        "secrets": [
+          4,
+          9,
+          14,
+          15,
+          17,
+          19,
+          21,
+          26,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Bethany",
+      "role": "person of interest",
+      "public_statement": "I'm still shocked about what happened to Ana. Ask me what you need to know.",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "neutral_template",
+      "private_knowledge": [
+        "Detective Winston stood at the edge of the blood-stained playfield, studying the dynamics of the game, where both Bethany and the ill-fated Ana had registered to play.",
+        "Her name was Bethany, Ana's best friend, and unbeknownst to many, her unrequited lover.",
+        "Winston had read all about her in the case files.",
+        "\"Howdy, Miss. I'm Detective Winston. Can I talk with you for a moment?\"",
+        "According to her friends, talking about Ana was Bethany's habitual way of coping.",
+        "You and Ana... same team I presume?\"",
+        "\"All of us were here, in the very same game, believing that it's just another fun day.",
+        "I even followed her around everywhere to learn how she played.\"",
+        "It was just another piece of the puzzle... and another step closer to finding out what really happened to Ana."
+      ],
+      "secrets": [
+        "As the game ended and the players congregated to chat and catch their breath, Winston approached Bethany.",
+        "They retreated from the laughter and the noise, heading towards a grove of trees bordering the field.",
+        "\"You're here about Ana, aren't you?\"",
+        "Bethany's story was compelling, from her military background to her serving duties at the local base, known for its hefty supply of grenades - a dangerous knowledge she was specifically trained for.",
+        "I heard you two were close.\"",
+        "Ana was... she was everything to me. I told her as much.",
+        "But she... she just saw me as a friend.\"",
+        "Though Ana was always the one who wanted to win.",
+        "Winston glanced at his watch. The time of the paintball game coincided with the exact time when Ana was found.",
+        "Some of us more than others.\""
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          37,
+          38,
+          41,
+          47,
+          57,
+          59,
+          61,
+          70
+        ],
+        "secrets": [
+          39,
+          43,
+          45,
+          48,
+          50,
+          52,
+          53,
+          60,
+          62,
+          68
+        ]
+      }
+    }
+  ],
+  "evidence": [],
+  "case_notes": [
+    "The field glistened beneath the afternoon sun as a reminder of what once was the playground of harmless games.",
+    "Now an eerie reminder of Ana's demise.",
+    "The ominous field, notorious for being not only the town's beloved paintball venue but also the crime scene where Ana had been found, buzzed with the adrenaline-infused excitement of an ongoing paintball match.",
+    "The air smelled of both fresh earth and the grim history of the location.",
+    "In her voice, Winston heard the threads of grief, but underneath it all was a tangible hint of obsession."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The field glistened beneath the afternoon sun as a reminder of what once was the playground of harmless games.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Now an eerie reminder of Ana's demise.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Surveying the area, Winston noticed a familiar figure in the distance, the outline of Troy, busy in conversation with a group of locals.",
+      "about": "Troy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "Troy had a distinctive air about him, a missionary who traveled the globe.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "He seemed always ready to pack his bags and head off to the next mission.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "His relationships, both professional and personal, were as temporary as his mission assignments.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "He quickly wound up his conversation, ending another flitting relationship, and moved to greet him.",
+      "about": "Troy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "As you know, the mission assignments don't last for very long.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "I come and go as the need arises. Just like tonight...",
+      "about": "Troy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "I am eager to depart to my new destination.\"",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "Winston nodded, \"Ana did hold quite a position in this community, didn't she?\"",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Troy squirmed a bit, \"Yes, she did hold the ultimate authority around here... and sometimes... it's rather... blocking,\" he disclosed rather uncomfortably.",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "\"And you have been in war-torn areas as part of your mission work, haven't you?\" continued Winston.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"Yes. Yes, I have,\" Troy confessed, a shadow of uneasiness crossing over his face, \"I was asked to help deal with some... things,\" Troy paused and then added, \"like explosives.\"",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Still, he remembered the black market weapons site Troy was spotted browsing.",
+      "about": "Troy",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "\"Quite a history you have, Troy.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "From relationships to missions, everything has a short lifespan it seems.\"",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "My journey is driven by divine visions... dreams... prophetic even,\" Troy countered.",
+      "about": "Troy",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "\"It's these visions...they've shown me that I’m destined to ascend in the rank, to a position like Ana's.\"",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Winston blinked, taken aback. \"You think you deserve Ana's position?\"",
+      "about": "Troy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "Troy nodded confessing, \"Maybe it's audacious of me, but yes, I believe I do.\"",
+      "about": "Troy",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "The ominous field, notorious for being not only the town's beloved paintball venue but also the crime scene where Ana had been found, buzzed with the adrenaline-infused excitement of an ongoing paintball match.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "The air smelled of both fresh earth and the grim history of the location.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Detective Winston stood at the edge of the blood-stained playfield, studying the dynamics of the game, where both Bethany and the ill-fated Ana had registered to play.",
+      "about": "Bethany",
+      "kind": "alibi"
+    },
+    {
+      "id": 37,
+      "text": "Her name was Bethany, Ana's best friend, and unbeknownst to many, her unrequited lover.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Winston had read all about her in the case files.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "As the game ended and the players congregated to chat and catch their breath, Winston approached Bethany.",
+      "about": "Bethany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 41,
+      "text": "\"Howdy, Miss. I'm Detective Winston. Can I talk with you for a moment?\"",
+      "about": "Bethany",
+      "kind": "alibi"
+    },
+    {
+      "id": 43,
+      "text": "They retreated from the laughter and the noise, heading towards a grove of trees bordering the field.",
+      "about": "Bethany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "\"You're here about Ana, aren't you?\"",
+      "about": "Bethany",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "In her voice, Winston heard the threads of grief, but underneath it all was a tangible hint of obsession.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "According to her friends, talking about Ana was Bethany's habitual way of coping.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Bethany's story was compelling, from her military background to her serving duties at the local base, known for its hefty supply of grenades - a dangerous knowledge she was specifically trained for.",
+      "about": "Bethany",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "I heard you two were close.\"",
+      "about": "Bethany",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Ana was... she was everything to me. I told her as much.",
+      "about": "Bethany",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "But she... she just saw me as a friend.\"",
+      "about": "Bethany",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "You and Ana... same team I presume?\"",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 59,
+      "text": "\"All of us were here, in the very same game, believing that it's just another fun day.",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "Though Ana was always the one who wanted to win.",
+      "about": "Bethany",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "I even followed her around everywhere to learn how she played.\"",
+      "about": "Bethany",
+      "kind": "background"
+    },
+    {
+      "id": 62,
+      "text": "Winston glanced at his watch. The time of the paintball game coincided with the exact time when Ana was found.",
+      "about": "Bethany",
+      "kind": "opportunity"
+    },
+    {
+      "id": 68,
+      "text": "Some of us more than others.\"",
+      "about": "Bethany",
+      "kind": "motive"
+    },
+    {
+      "id": 70,
+      "text": "It was just another piece of the puzzle... and another step closer to finding out what really happened to Ana.",
+      "about": "Bethany",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

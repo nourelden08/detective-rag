@@ -1,0 +1,407 @@
+{
+  "case_id": "mm_017",
+  "suspects_order": [
+    "Ruby",
+    "Roscoe"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Chloe",
+  "weapon": "explosion",
+  "crime_scene": "unknown",
+  "police_report": "When the silver screen flickered with an unexpected explosion, claiming the life of innocent Chloe, seasoned Detective Winston stepped in to unravel the deadly scandal entwining suspects Ruby and Roscoe.",
+  "suspects": [
+    {
+      "name": "Ruby",
+      "role": "Ruby",
+      "public_statement": "I last saw Chloe at the community center meeting. We stayed until the end, discussing the upcoming festival.",
+      "alibi_claim": "I was at the community center with Chloe until the meeting concluded. We both left together.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "In the past, these visions had often involved violent scenes where weapons like grenades were used, a dangerous gift she suspected was influenced by her military background.",
+        "The air was still heavy with the acrid residue of the explosion. Ruby, the psychic. Ruby, the military veteran.",
+        "He had heard about this psychic's history. Ruby's accuracy was unsettling...",
+        "Her record of predicting family tragedies had created an odd mix of fear and respect amongst her kin.",
+        "They were a superstitious lot, some even believed that her visions were causing the very catastrophes she prophesied.",
+        "Ruby had a feral look about her - her argument with her mother had clearly shaken her.",
+        "\"Ruby,\" Winston began, \"Can you tell me about the last time you saw Chloe?\"",
+        "It ran late, we both stayed until the end.\" Ruby replied."
+      ],
+      "secrets": [
+        "The victim, Chloe, had invited Ruby, a local psychic with a unique talent of foreseeing dangerous situations in her visions, to the movies.",
+        "They'd stayed until the late night showing ended, and witnesses mentioned they were the last to leave.",
+        "They also confirmed that none other individuals were seen entering or exiting the theater.",
+        "He suppressed a shudder as he thought about the fatalities she might have presaged in her past, with the shadow of a grenade always lingering in her visions, all too accurate.",
+        "Ruby was last seen with Chloe.",
+        "Ruby went to her brother’s house after the movie - The brother, who also happens to be an arms dealer.",
+        "She had decided to break off contact with her family after that blowout.",
+        "He asked, his steely gaze fixing on her.",
+        "\"And after the movie?\" Winston probed.",
+        "Ruby’s voice trailed off, an odd glint in her eyes.",
+        "Keeping his inquisitive gaze steady, Winston made his leave, leaving Ruby and her prophecies, often echoing with the sound of pin-pulled grenades, alone with the evening shadows."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          9,
+          12,
+          13,
+          14,
+          19,
+          22,
+          25
+        ],
+        "secrets": [
+          4,
+          6,
+          7,
+          10,
+          16,
+          17,
+          20,
+          23,
+          26,
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Roscoe",
+      "role": "Roscoe",
+      "public_statement": "I've always been dedicated to my work and my apartment. I can't believe this is happening. I was at the lab all night, working on my latest project. I had a meeting scheduled with Dr. Thompson at 9 PM, and I was there on time. Chloe and I were just colleagues, nothing more.",
+      "alibi_claim": "I was at the research facility until midnight, working on a critical experiment. I have no idea what happened to Chloe.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He moved onto the next file on his desk: Roscoe, an astrophysicist by day, apparent drug addict by night.",
+        "Here, he utilized his broad scientific background including physics and chemistry.",
+        "Although he normally processed information in a meticulous and scientific manner, witness testimonies painted a different picture altogether.",
+        "Apparently, Roscoe had been acting erratically lately.",
+        "Having a quick look at his employee records, Winston saw a slew of complaints piled up within the last few weeks.",
+        "Roscoe's troubles found their way outside of the workplace, into a small apartment where he was the tenant.",
+        "Chloe, the unfortunate victim, had been Roscoe's unsuspecting companion in the dark theater.",
+        "He then picked up another folder from the desk, ready to tackle the next round of information."
+      ],
+      "secrets": [
+        "His astrophysics job had Roscoe planted in a military base, which was known to have an arsenal that included grenades, for research purposes.",
+        "Surely, his military career would see its last days if word got out.",
+        "Just as the opening credits rolled, her life had been cut short by a grenade.",
+        "Witness statements gathered at the scene confirmed that Roscoe had purchased a ticket for the same movie screening just moments before it began.",
+        "Someone had seen him enter the theater, seemingly in a hurry.",
+        "It seemed that Chloe was about to report Roscoe's drug addiction to his superiors."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          35,
+          36,
+          37,
+          38,
+          39,
+          44,
+          55
+        ],
+        "secrets": [
+          34,
+          41,
+          45,
+          46,
+          47,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "It was a terrible scene involving a grenade explosion, a midnight movie, and a tragedy.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Winston made his way to the torn-up cinema, stooping to look at the grenaded remains.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Roscoe",
+      "description": "When the police were called for a noise complaint, they found drug paraphernalia scattered across the living room.",
+      "implicates": "Roscoe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "His eyes moved to another statement, this time by one of Chloe's friends.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "Stepping through the bustling crime scene of a movie theater, Winston drew deeply on his cigarette, turning over the few facts he had.",
+    "I remember when we played with toy soldiers as children...\""
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Stepping through the bustling crime scene of a movie theater, Winston drew deeply on his cigarette, turning over the few facts he had.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "It was a terrible scene involving a grenade explosion, a midnight movie, and a tragedy.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "The victim, Chloe, had invited Ruby, a local psychic with a unique talent of foreseeing dangerous situations in her visions, to the movies.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "In the past, these visions had often involved violent scenes where weapons like grenades were used, a dangerous gift she suspected was influenced by her military background.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "They'd stayed until the late night showing ended, and witnesses mentioned they were the last to leave.",
+      "about": "Ruby",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "They also confirmed that none other individuals were seen entering or exiting the theater.",
+      "about": "Ruby",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Winston made his way to the torn-up cinema, stooping to look at the grenaded remains.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "The air was still heavy with the acrid residue of the explosion. Ruby, the psychic. Ruby, the military veteran.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "He suppressed a shudder as he thought about the fatalities she might have presaged in her past, with the shadow of a grenade always lingering in her visions, all too accurate.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "In situations like these, she could have known how to handle a grenade, her service in the military would have ensured that.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "He had heard about this psychic's history. Ruby's accuracy was unsettling...",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Her record of predicting family tragedies had created an odd mix of fear and respect amongst her kin.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "They were a superstitious lot, some even believed that her visions were causing the very catastrophes she prophesied.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Ruby was last seen with Chloe.",
+      "about": "Ruby",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "Ruby went to her brother’s house after the movie - The brother, who also happens to be an arms dealer.",
+      "about": "Ruby",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "Ruby had a feral look about her - her argument with her mother had clearly shaken her.",
+      "about": "Ruby",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "She had decided to break off contact with her family after that blowout.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "\"Ruby,\" Winston began, \"Can you tell me about the last time you saw Chloe?\"",
+      "about": "Ruby",
+      "kind": "alibi"
+    },
+    {
+      "id": 23,
+      "text": "He asked, his steely gaze fixing on her.",
+      "about": "Ruby",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "It ran late, we both stayed until the end.\" Ruby replied.",
+      "about": "Ruby",
+      "kind": "alibi"
+    },
+    {
+      "id": 26,
+      "text": "\"And after the movie?\" Winston probed.",
+      "about": "Ruby",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "\"I... I went to visit my brother. He sells... various products.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "I remember when we played with toy soldiers as children...\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Ruby’s voice trailed off, an odd glint in her eyes.",
+      "about": "Ruby",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "Keeping his inquisitive gaze steady, Winston made his leave, leaving Ruby and her prophecies, often echoing with the sound of pin-pulled grenades, alone with the evening shadows.",
+      "about": "Ruby",
+      "kind": "opportunity"
+    },
+    {
+      "id": 33,
+      "text": "He moved onto the next file on his desk: Roscoe, an astrophysicist by day, apparent drug addict by night.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "His astrophysics job had Roscoe planted in a military base, which was known to have an arsenal that included grenades, for research purposes.",
+      "about": "Roscoe",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "Here, he utilized his broad scientific background including physics and chemistry.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Although he normally processed information in a meticulous and scientific manner, witness testimonies painted a different picture altogether.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Apparently, Roscoe had been acting erratically lately.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Having a quick look at his employee records, Winston saw a slew of complaints piled up within the last few weeks.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Roscoe's troubles found their way outside of the workplace, into a small apartment where he was the tenant.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "When the police were called for a noise complaint, they found drug paraphernalia scattered across the living room.",
+      "about": "Roscoe",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "Surely, his military career would see its last days if word got out.",
+      "about": "Roscoe",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "Chloe, the unfortunate victim, had been Roscoe's unsuspecting companion in the dark theater.",
+      "about": "Roscoe",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Just as the opening credits rolled, her life had been cut short by a grenade.",
+      "about": "Roscoe",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "Witness statements gathered at the scene confirmed that Roscoe had purchased a ticket for the same movie screening just moments before it began.",
+      "about": "Roscoe",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "Someone had seen him enter the theater, seemingly in a hurry.",
+      "about": "Roscoe",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "His eyes moved to another statement, this time by one of Chloe's friends.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "It seemed that Chloe was about to report Roscoe's drug addiction to his superiors.",
+      "about": "Roscoe",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "He then picked up another folder from the desk, ready to tackle the next round of information.",
+      "about": "Roscoe",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,385 @@
+{
+  "case_id": "mm_237",
+  "suspects_order": [
+    "Penelope",
+    "Francis"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Kaylee",
+  "weapon": "pickaxe",
+  "crime_scene": "abandoned factory",
+  "police_report": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis. Kaylee was found dead at the abandoned factory; the weapon was pickaxe.",
+  "suspects": [
+    {
+      "name": "Penelope",
+      "role": "Penelope",
+      "public_statement": "Thank you, Detective Winston, for stopping by, but I must see myself to bed.",
+      "alibi_claim": "I was at home, just a few blocks from the abandoned factory. It's a bit unnerving, given the recent events.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Her home, uncomfortably close to the abandoned factory, the proposed murder site - a chilling silhouette in the skyline.",
+        "This peculiar deviation from her childcare routine was more disconcerting considering Penelope had no formal training in mortuary science.",
+        "\"Thank you, Detective Winston, for stopping by,\" Penelope said, her voice shaking slightly.",
+        "\"But I must see myself to bed.\"",
+        "A cascade of secrets lurking beneath the veneer of a dedicated nanny."
+      ],
+      "secrets": [
+        "Just after the sudden daylight descended into utter darkness, Detective Winston pulled his worn Sedona Ford into Penelope's driveway.",
+        "\"Doing well, Detective. Or at least as well as could be hoped for, considering the troubling news,\" she replied, her worry lines dominating her once youthful face.",
+        "He knew Penelope had dedicated the last decade of her life to working with children, a job she loved, but one that would undoubtedly be threatened if her past felonies were exposed.",
+        "Kaylee, the young girl whose diary lay open on Winston's desk, had found out about Penelope's criminal past and had penned an entry declaring a plan to tell her parents.",
+        "Penelope paced around the room, her eyes darting every so often to the letter box then nervously to the quiet street.",
+        "Winston noticed, \"You have a heavy mining pickaxe in your yard, a bit out of place for a nanny, isn't it? Did you hold it before?\"",
+        "The grim reality hung in the air, the connection between Penelope and the despicable crime seemed to be solidifying.",
+        "Driving away, Winston contemplated the eerie connections - Penelope's close proximity to the crime scene, her possible motives, a previously wielded pickaxe, and the potential death knell from Kaylee."
+      ],
+      "refs": {
+        "knowledge": [
+          15,
+          20,
+          23,
+          24,
+          27
+        ],
+        "secrets": [
+          1,
+          4,
+          6,
+          7,
+          9,
+          10,
+          22,
+          26
+        ]
+      }
+    },
+    {
+      "name": "Francis",
+      "role": "Francis",
+      "public_statement": "I can assure you, Detective, that I had no involvement in Miss Kaylee's passing. I was at home during the weekend, attending to my usual routine. I had no reason to harm anyone, and my presence at the factory was purely coincidental. I was just there to discuss a personal matter with a friend.",
+      "alibi_claim": "I was at home, going through some old mining photos and organizing my collection. My wife can confirm that I was alone the entire weekend.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A connection that seemed too coincidental to disregard.",
+        "A girl who Winston knew to visit Francis during weekends.",
+        "She was also a regular at the town's therapy sessions, scars from the same etched in her gaze.",
+        "This wasn't a fact that Francis had ever explicitly confessed, but the girl's friends had mentioned it to Winston, gravely, on the sidelines of a school event they'd all been attending.",
+        "Francis led the detective to a casual sitting room, recounting stories of his mining days, claiming that he mentioned the factory, now a crime scene, to his friends just two days back.",
+        "With this, and his frequent visits to the factory serving as a silent ominous backdrop beyond the modest home, the connections seemed to darken.",
+        "Winston found himself recalling the parent-teacher meetings he'd seen Francis in attendance of, granted with the soiling sense of urgency that had been bustling beneath his concerned mannerism."
+      ],
+      "secrets": [
+        "The crime scene was an eerie desolate factory where Francis used to work.",
+        "Francis was no stranger, as Winston had previously seen him mingling in town that very day the murder occurred.",
+        "He'd also seen Francis buying a pickaxe in a supplies shop, a memory strikingly pungent with the horror of the murder tied with the same tool.",
+        "He had also witnessed Francis fervently striking up conversation about his time spent mining, casually showcasing his familiarity with pickaxes as he described his former job.",
+        "Francis hesitated for a moment when his daughter appeared in the doorway.",
+        "Earlier that day, Winston had seen Kaylee, her face all aggression and fury, towered over the petite figure of the young girl.",
+        "As Francis placed a gently protective arm around his daughter, Winston took note of her wary gaze."
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          39,
+          40,
+          43,
+          44,
+          45,
+          46
+        ],
+        "secrets": [
+          29,
+          32,
+          33,
+          34,
+          38,
+          41,
+          42
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Penelope",
+      "description": "Winston glanced at his notepad, the flowery script of Kaylee's last diary entry etched in his mind - a firm promise to meet Penelope, distinctly noting the abandoned factory as their rendezvous point.",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Penelope",
+      "description": "Neighbors' testimony stated that Penelope, pickaxe in hand, was seen leaving her house around the suspected time of the murder.",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Penelope",
+      "description": "Leaving, Winston secretly carried a nagging thought - an unusual rumor of Penelope cleaning and preparing bodies at the local morgue.",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "As he left, Winston cast one final glance at the pickaxe, a haunting replica of the murder weapon according to his sources.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Francis",
+      "description": "An interesting aspect that loomed heavily in Winston's mind due to the bludgeoned corpse back at the factory wielding undeniable traces of the tool's involvement.",
+      "implicates": "Francis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Francis",
+      "description": "As they approached the front door of Francis' rustic house, Winston's attention was pulled towards a curious receipt stuck out from the pocket of Francis' loose fitting jeans: it was for a pickaxe.",
+      "implicates": "Francis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    }
+  ],
+  "case_notes": [
+    "Pushing through the clutter of children's toys, books, and pictures that decorated her home, Winston made a note of the degree in childcare on her mantel."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the dim light of an abandoned factory, Kaylee's lifeless body lay with the cold steel of a pickaxe lodged within, thrusting Detective Winston into a dark game of deception with suspects Penelope and Francis.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 1,
+      "text": "Just after the sudden daylight descended into utter darkness, Detective Winston pulled his worn Sedona Ford into Penelope's driveway.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "\"Doing well, Detective. Or at least as well as could be hoped for, considering the troubling news,\" she replied, her worry lines dominating her once youthful face.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Pushing through the clutter of children's toys, books, and pictures that decorated her home, Winston made a note of the degree in childcare on her mantel.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "He knew Penelope had dedicated the last decade of her life to working with children, a job she loved, but one that would undoubtedly be threatened if her past felonies were exposed.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Kaylee, the young girl whose diary lay open on Winston's desk, had found out about Penelope's criminal past and had penned an entry declaring a plan to tell her parents.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "Winston glanced at his notepad, the flowery script of Kaylee's last diary entry etched in his mind - a firm promise to meet Penelope, distinctly noting the abandoned factory as their rendezvous point.",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Penelope paced around the room, her eyes darting every so often to the letter box then nervously to the quiet street.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Winston noticed, \"You have a heavy mining pickaxe in your yard, a bit out of place for a nanny, isn't it? Did you hold it before?\"",
+      "about": "Penelope",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Neighbors' testimony stated that Penelope, pickaxe in hand, was seen leaving her house around the suspected time of the murder.",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Her home, uncomfortably close to the abandoned factory, the proposed murder site - a chilling silhouette in the skyline.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Leaving, Winston secretly carried a nagging thought - an unusual rumor of Penelope cleaning and preparing bodies at the local morgue.",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "This peculiar deviation from her childcare routine was more disconcerting considering Penelope had no formal training in mortuary science.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "As he left, Winston cast one final glance at the pickaxe, a haunting replica of the murder weapon according to his sources.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "The grim reality hung in the air, the connection between Penelope and the despicable crime seemed to be solidifying.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "\"Thank you, Detective Winston, for stopping by,\" Penelope said, her voice shaking slightly.",
+      "about": "Penelope",
+      "kind": "alibi"
+    },
+    {
+      "id": 24,
+      "text": "\"But I must see myself to bed.\"",
+      "about": "Penelope",
+      "kind": "alibi"
+    },
+    {
+      "id": 26,
+      "text": "Driving away, Winston contemplated the eerie connections - Penelope's close proximity to the crime scene, her possible motives, a previously wielded pickaxe, and the potential death knell from Kaylee.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "A cascade of secrets lurking beneath the veneer of a dedicated nanny.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "The crime scene was an eerie desolate factory where Francis used to work.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "A connection that seemed too coincidental to disregard.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Francis was no stranger, as Winston had previously seen him mingling in town that very day the murder occurred.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 33,
+      "text": "He'd also seen Francis buying a pickaxe in a supplies shop, a memory strikingly pungent with the horror of the murder tied with the same tool.",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "He had also witnessed Francis fervently striking up conversation about his time spent mining, casually showcasing his familiarity with pickaxes as he described his former job.",
+      "about": "Francis",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "An interesting aspect that loomed heavily in Winston's mind due to the bludgeoned corpse back at the factory wielding undeniable traces of the tool's involvement.",
+      "about": "Francis",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "As they approached the front door of Francis' rustic house, Winston's attention was pulled towards a curious receipt stuck out from the pocket of Francis' loose fitting jeans: it was for a pickaxe.",
+      "about": "Francis",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "Francis hesitated for a moment when his daughter appeared in the doorway.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "A girl who Winston knew to visit Francis during weekends.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "She was also a regular at the town's therapy sessions, scars from the same etched in her gaze.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Earlier that day, Winston had seen Kaylee, her face all aggression and fury, towered over the petite figure of the young girl.",
+      "about": "Francis",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "As Francis placed a gently protective arm around his daughter, Winston took note of her wary gaze.",
+      "about": "Francis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "This wasn't a fact that Francis had ever explicitly confessed, but the girl's friends had mentioned it to Winston, gravely, on the sidelines of a school event they'd all been attending.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Francis led the detective to a casual sitting room, recounting stories of his mining days, claiming that he mentioned the factory, now a crime scene, to his friends just two days back.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "With this, and his frequent visits to the factory serving as a silent ominous backdrop beyond the modest home, the connections seemed to darken.",
+      "about": "Francis",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "Winston found himself recalling the parent-teacher meetings he'd seen Francis in attendance of, granted with the soiling sense of urgency that had been bustling beneath his concerned mannerism.",
+      "about": "Francis",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

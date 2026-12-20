@@ -1,0 +1,356 @@
+{
+  "case_id": "mm_015",
+  "suspects_order": [
+    "Lance",
+    "Harper"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isabelle",
+  "weapon": "trident",
+  "crime_scene": "trident",
+  "police_report": "In the garish glow of a wrestling ring, Isabelle found her end at the prongs of a trident; now, it's up to Detective Winston to untangle the enigmatic web spun by two prime suspects, Lance and Harper. Isabelle was found dead at the trident; the weapon was trident.",
+  "suspects": [
+    {
+      "name": "Lance",
+      "role": "Lance",
+      "public_statement": "I was at the cabin working on my film script. Information was flowing freely, and I learned a lot about the dynamics between me and Isabelle. I can confirm I was there the whole time and had no reason to harm her.",
+      "alibi_claim": "I was at the cabin outside the script location, working on my film. I had no motive to hurt Isabelle.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The van was parked outside a cabin that seemed to match the setting as described in the script of Lance's upcoming film.",
+        "Information flowed freely, like a backstage cocktail party, and Winston learned more about the dynamic between Lance and Isabelle."
+      ],
+      "secrets": [
+        "Detective Winston was poring over the pile of paperwork on his desk when a curious document caught his eye - a film production permit, freshly filed by none other than Lance, the director of the ongoing wrestling show.",
+        "As it turns out, Lance had been planning to film at a cabin, located deep within the woods.",
+        "An off-the-grid location, it was certainly a far cry from the state-of-the-art studios in downtown.",
+        "Recently, someone had reported seeing Lance practicing with a trident.",
+        "Even for a wrestling show, a trident might have been deemed... unusual.",
+        "When the rehearsals concluded, Winston took the opportunity to approach Lance.",
+        "Though not particularly forthcoming, Lance repeatedly referred to Isabelle as his wife while acknowledging his involvement in handling the props, alongside the rest of the crew, and his fondness for studying and collecting ancient weapons.",
+        "During their slight chit-chat, an unprompted Lance revealed that he had, only yesterday, overheard a troubling conversation between Isabelle and her friend.",
+        "The words that hit him like a band of drumrolls - Isabelle had decided to divorce him.",
+        "His desolate eyes echoed the heart-rending shock of the news he had not been prepared for.",
+        "As Winston was making his exit, he caught sight of Lance loading expensive looking filming equipment into a van.",
+        "Isabelle's bold proclamation still echoed in their ears: she had decided to divorce Lance. This,"
+      ],
+      "refs": {
+        "knowledge": [
+          45,
+          47
+        ],
+        "secrets": [
+          31,
+          33,
+          34,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          49
+        ]
+      }
+    },
+    {
+      "name": "Harper",
+      "role": "Harper",
+      "public_statement": "I'm here because of my connection to Isabelle, but I swear I had no involvement in her death. We were both part of the Gladiator reenactment group, but our roles were different. She was more into the wrestling, while I focused on the gladiatorial combat. I was at the wrestling tournament that day, but I assure you, I didn't do anything to harm Isabelle. My reputation in the community is one of respect and trust, and I would never let anything happen to someone I cared about.",
+      "alibi_claim": "I was at the wrestling tournament at the city park all day. I left around noon to grab some lunch and then stayed until the end of the event. I can confirm this with the organizers and some of the other participants who were there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Her name adds intrigue to the investigation exactly due to their previous relationship.",
+        "Harper, like her former spouse, was a robust woman.",
+        "She was part of a local Gladiator reenactment group that demanded rigorous physical preparation and conditioning.",
+        "Isabelle was involved too, but the wrestling was more her specialty compared to Harper's gladiatorial passion.",
+        "Harper asked, offering a polite smile.",
+        "She had a significant position in this community; her reputation was one of respect and trust.",
+        "The trident, the connection between the former lovers, Harper's affinity for gladiatorial combat, her collection of weaponry, the backstage sighting on the day of the murder, the wrestling tournament held in the city, and the looming threat of a public revelation all tangled together in a mysterious, deadly pattern."
+      ],
+      "secrets": [
+        "As he looked over the information he had gathered on Harper and her impressive collection of gladiatorial weapons, he departed his office, heading to the home of the chief suspect.",
+        "Harper wasn't a stranger to Isabelle; in fact, they once shared a life as a couple, but that was an extinguished flame now. Harper was now Isabelle's ex-wife.",
+        "Considering their former status, places familiar to Isabelle, like the backstage of the local wrestling tournament they frequented, would not be unfamiliar territory for Harper too.",
+        "His investigation directed him to the site of the wrestling tournament, held in Harper's hometown.",
+        "The trident, a weapon from an ancient time, was the weapon of choice amongst Gladiator re-enactors -- meaning, Harper had easy access to similar weapons.",
+        "Numerous eyewitness accounts confirmed they saw Harper entering the backstage area on the day of the murder.",
+        "As he approached, he watched Harper spar intensely with another reenactor, clutching a trident just like the one found near Isabelle's body.",
+        "\"Just a few questions, Harper,\" Winston promised, his gaze briefly scanning the impressive assortment of gladiatorial weaponry she owned, clearly marking Harper's interest and involvement in the historical fighting.",
+        "She seemed eager to answer his questions, her commitment to the reenactment group and her schedule also seemed open, her timetable in the city not showing signs that she was bound by any travel limitations during the timeline Winston was interested in.",
+        "It was known that Isabelle threatened to expose a secret, one that involved Harper's dubious dealings. Winston had to tread lightly.",
+        "This was sensitive information, a notion Harper obviously lived in terror of, as it could damage both her personal and professional life."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          10,
+          11,
+          12,
+          21,
+          22,
+          29
+        ],
+        "secrets": [
+          5,
+          6,
+          8,
+          9,
+          13,
+          14,
+          16,
+          23,
+          25,
+          26,
+          27
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "She was found dead in a wrestling ring in their hometown.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "A crew member mentioned overhearing a conversation between Isabelle and her friend regarding a divorce.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [
+    "In the garish glow of a wrestling ring, Isabelle found her end at the prongs of a trident; now, it's up to Detective Winston to untangle the enigmatic web spun by two prime suspects, Lance and Harper."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the garish glow of a wrestling ring, Isabelle found her end at the prongs of a trident; now, it's up to Detective Winston to untangle the enigmatic web spun by two prime suspects, Lance and Harper.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "She was found dead in a wrestling ring in their hometown.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "This case was made more challenging due to the unusual murder weapon: a trident.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "As he looked over the information he had gathered on Harper and her impressive collection of gladiatorial weapons, he departed his office, heading to the home of the chief suspect.",
+      "about": "Harper",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Harper wasn't a stranger to Isabelle; in fact, they once shared a life as a couple, but that was an extinguished flame now. Harper was now Isabelle's ex-wife.",
+      "about": "Harper",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Her name adds intrigue to the investigation exactly due to their previous relationship.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Considering their former status, places familiar to Isabelle, like the backstage of the local wrestling tournament they frequented, would not be unfamiliar territory for Harper too.",
+      "about": "Harper",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "His investigation directed him to the site of the wrestling tournament, held in Harper's hometown.",
+      "about": "Harper",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Harper, like her former spouse, was a robust woman.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "She was part of a local Gladiator reenactment group that demanded rigorous physical preparation and conditioning.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Isabelle was involved too, but the wrestling was more her specialty compared to Harper's gladiatorial passion.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "The trident, a weapon from an ancient time, was the weapon of choice amongst Gladiator re-enactors -- meaning, Harper had easy access to similar weapons.",
+      "about": "Harper",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Numerous eyewitness accounts confirmed they saw Harper entering the backstage area on the day of the murder.",
+      "about": "Harper",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "As he approached, he watched Harper spar intensely with another reenactor, clutching a trident just like the one found near Isabelle's body.",
+      "about": "Harper",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Harper asked, offering a polite smile.",
+      "about": "Harper",
+      "kind": "alibi"
+    },
+    {
+      "id": 22,
+      "text": "She had a significant position in this community; her reputation was one of respect and trust.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"Just a few questions, Harper,\" Winston promised, his gaze briefly scanning the impressive assortment of gladiatorial weaponry she owned, clearly marking Harper's interest and involvement in the historical fighting.",
+      "about": "Harper",
+      "kind": "means"
+    },
+    {
+      "id": 25,
+      "text": "She seemed eager to answer his questions, her commitment to the reenactment group and her schedule also seemed open, her timetable in the city not showing signs that she was bound by any travel limitations during the timeline Winston was interested in.",
+      "about": "Harper",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "It was known that Isabelle threatened to expose a secret, one that involved Harper's dubious dealings. Winston had to tread lightly.",
+      "about": "Harper",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "This was sensitive information, a notion Harper obviously lived in terror of, as it could damage both her personal and professional life.",
+      "about": "Harper",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "The trident, the connection between the former lovers, Harper's affinity for gladiatorial combat, her collection of weaponry, the backstage sighting on the day of the murder, the wrestling tournament held in the city, and the looming threat of a public revelation all tangled together in a mysterious, deadly pattern.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "Detective Winston was poring over the pile of paperwork on his desk when a curious document caught his eye - a film production permit, freshly filed by none other than Lance, the director of the ongoing wrestling show.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "As it turns out, Lance had been planning to film at a cabin, located deep within the woods.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "An off-the-grid location, it was certainly a far cry from the state-of-the-art studios in downtown.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Recently, someone had reported seeing Lance practicing with a trident.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "Even for a wrestling show, a trident might have been deemed... unusual.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "When the rehearsals concluded, Winston took the opportunity to approach Lance.",
+      "about": "Lance",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "Though not particularly forthcoming, Lance repeatedly referred to Isabelle as his wife while acknowledging his involvement in handling the props, alongside the rest of the crew, and his fondness for studying and collecting ancient weapons.",
+      "about": "Lance",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "During their slight chit-chat, an unprompted Lance revealed that he had, only yesterday, overheard a troubling conversation between Isabelle and her friend.",
+      "about": "Lance",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "The words that hit him like a band of drumrolls - Isabelle had decided to divorce him.",
+      "about": "Lance",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "His desolate eyes echoed the heart-rending shock of the news he had not been prepared for.",
+      "about": "Lance",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "As Winston was making his exit, he caught sight of Lance loading expensive looking filming equipment into a van.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "The van was parked outside a cabin that seemed to match the setting as described in the script of Lance's upcoming film.",
+      "about": "Lance",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Information flowed freely, like a backstage cocktail party, and Winston learned more about the dynamic between Lance and Isabelle.",
+      "about": "Lance",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "A crew member mentioned overhearing a conversation between Isabelle and her friend regarding a divorce.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Isabelle's bold proclamation still echoed in their ears: she had decided to divorce Lance. This,",
+      "about": "Lance",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

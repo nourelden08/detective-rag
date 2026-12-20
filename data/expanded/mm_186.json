@@ -1,0 +1,335 @@
+{
+  "case_id": "mm_186",
+  "suspects_order": [
+    "Dale",
+    "Letti"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Josephine",
+  "weapon": "explosion",
+  "crime_scene": "unknown",
+  "police_report": "An explosion rocking a suburban home leads Detective Winston into a web of deception and intrigue as he investigates the untimely death of Josephine, with prime suspects Dale and Letti under the microscope.",
+  "suspects": [
+    {
+      "name": "Dale",
+      "role": "Dale",
+      "public_statement": "I assure you, Detective, I had no involvement in anything that happened to Josephine. I was at my new job as an electrician all day, working on the Johnson Street building.",
+      "alibi_claim": "My supervisor can confirm I was there from 9 AM until 5 PM, and I have the time sheets to back it up.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Since Dale had an undergrad degree in Chemistry, its significance to the case began to unfold for Winston.",
+        "This alarmed Winston in tandem as he scanned Dale's records, highlighting his recent career shift to being an electrician after quitting his other jobs."
+      ],
+      "secrets": [
+        "Café Strange Brew, had been a regular haunt for Josephine and, coincidentally, also for Dale.",
+        "Winston himself had spoken to the former barista, who claimed to have seen Dale monitoring Josephine almost obsessively.",
+        "Upon contacting the mayor's office to verify a lead, Winston heard that Dale was angrily seen yelling at Josephine in town on that fateful day.",
+        "He had just discovered that she was dating someone.",
+        "Not only that, but several witnesses had also reported seeing Dale around various parts of town that day, adding more weight to the evidence.",
+        "As per the testimony from Josephine's neighbor, who happened to see Dale leaving her house, no one else was there at the time.",
+        "Though Josephine herself had invited Dale over on that day, this fact disturbed Winston.",
+        "Dale, the electrician, had expert knowledge of circuitry and chemical reactions – which, although it was a part of his job, was now a circumstance under suspicion.",
+        "His workplace, a goldmine of potential explosive materials, didn't make this any easier.",
+        "These findings alongside the shocking fact of Josephine dating someone else and the violent reaction from Dale led Winston to a turning point.",
+        "Winston prepared to confront Dale for the truth, with the hope of unearthing answers."
+      ],
+      "refs": {
+        "knowledge": [
+          10,
+          16
+        ],
+        "secrets": [
+          3,
+          4,
+          6,
+          7,
+          9,
+          12,
+          13,
+          14,
+          15,
+          17,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Letti",
+      "role": "Letti",
+      "public_statement": "I was working at the office until late afternoon. I was feeling quite emotional after a personal matter and went to the restroom to collect myself. After that, I had a quick call with a friend to check on some arrangements.",
+      "alibi_claim": "I was at the office and then went to the restroom around 4:30 PM. I left the building at 5:00 PM to make a personal call.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Amongst the suspects was Letti, a devoted employee who had been working tirelessly for Josephine's company for many years.",
+        "Not only did she work there but, as a testament to her service, she also functioned as a home help at Josephine's residence.",
+        "Letti was seen to be quite upset, crying in the restroom.",
+        "Surprisingly, right after that emotional storm, Letti was observed chatting blithely on the phone.",
+        "Coupled with the fact that Josephine had trusted her long-serving employee enough to give her a spare key, it gave rise to a few awkward questions.",
+        "It seemed that the exceptional efforts she made in sustaining her long career had taken a heavy toll on the otherwise resilient lady."
+      ],
+      "secrets": [
+        "The woman, often praised for her work ethic, was known to have flung herself into her work with an even greater intensity recently, driven by the ongoing quest for a promotion she’d been working hard towards for years.",
+        "Earlier, Letti and Josephine had an argument about their respective professional footings.",
+        "Just last week, in her pursuit of the much-desired promotion, Letti had managed to complete multiple projects ahead of schedule.",
+        "It wasn't typical for her, Winston mused, remembering the unopened letters from bill collectors and overdue notices the diligent Letti was grappling with.",
+        "Perhaps, the dire need of a salary bump had evoked these sudden bursts of energy.",
+        "Over the past week, the once punctual Letti had slipped in several project deadlines.",
+        "It was strange how someone with a voracious desire to earn a promotion could allow her work to falter. It somehow didn't add up.",
+        "Letti had been spotted in the vicinity of Josephine's home around the same time as the explosion.",
+        "Despite her struggles, Letti was not immune to the natural human envy.",
+        "Despite being a junior, Josephine's professional life was soaring, and Letti was known to openly express her envy at Josephine's success.",
+        "In her professional surroundings, especially during the ongoing week, Letti was seen to be acting oddly, her mood swings noted by many.",
+        "Her turbulent emotional state was unlike her; it had become a discussion point among fellow workers.",
+        "Despite the ladies being colleagues, Josephine had just recently joined and was being considered for the promotion that Letti had been laboring hard for years to attain.",
+        "Yet, Josephine was alone in her house that day when her life was claimed."
+      ],
+      "refs": {
+        "knowledge": [
+          23,
+          24,
+          27,
+          28,
+          37,
+          42
+        ],
+        "secrets": [
+          25,
+          26,
+          29,
+          30,
+          31,
+          33,
+          34,
+          36,
+          38,
+          39,
+          40,
+          41,
+          44,
+          45
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Dale",
+      "description": "The scene happened in the town hall, being the center of all activities, was an accurate place to get such information.",
+      "implicates": "Dale",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "Café Strange Brew, had been a regular haunt for Josephine and, coincidentally, also for Dale.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Winston himself had spoken to the former barista, who claimed to have seen Dale monitoring Josephine almost obsessively.",
+      "about": "Dale",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Upon contacting the mayor's office to verify a lead, Winston heard that Dale was angrily seen yelling at Josephine in town on that fateful day.",
+      "about": "Dale",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "He had just discovered that she was dating someone.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "The scene happened in the town hall, being the center of all activities, was an accurate place to get such information.",
+      "about": "Dale",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Not only that, but several witnesses had also reported seeing Dale around various parts of town that day, adding more weight to the evidence.",
+      "about": "Dale",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Since Dale had an undergrad degree in Chemistry, its significance to the case began to unfold for Winston.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "As per the testimony from Josephine's neighbor, who happened to see Dale leaving her house, no one else was there at the time.",
+      "about": "Dale",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Though Josephine herself had invited Dale over on that day, this fact disturbed Winston.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Dale, the electrician, had expert knowledge of circuitry and chemical reactions – which, although it was a part of his job, was now a circumstance under suspicion.",
+      "about": "Dale",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "His workplace, a goldmine of potential explosive materials, didn't make this any easier.",
+      "about": "Dale",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "This alarmed Winston in tandem as he scanned Dale's records, highlighting his recent career shift to being an electrician after quitting his other jobs.",
+      "about": "Dale",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "These findings alongside the shocking fact of Josephine dating someone else and the violent reaction from Dale led Winston to a turning point.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Winston prepared to confront Dale for the truth, with the hope of unearthing answers.",
+      "about": "Dale",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Amongst the suspects was Letti, a devoted employee who had been working tirelessly for Josephine's company for many years.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Not only did she work there but, as a testament to her service, she also functioned as a home help at Josephine's residence.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "The woman, often praised for her work ethic, was known to have flung herself into her work with an even greater intensity recently, driven by the ongoing quest for a promotion she’d been working hard towards for years.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Earlier, Letti and Josephine had an argument about their respective professional footings.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Letti was seen to be quite upset, crying in the restroom.",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 28,
+      "text": "Surprisingly, right after that emotional storm, Letti was observed chatting blithely on the phone.",
+      "about": "Letti",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "Just last week, in her pursuit of the much-desired promotion, Letti had managed to complete multiple projects ahead of schedule.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "It wasn't typical for her, Winston mused, remembering the unopened letters from bill collectors and overdue notices the diligent Letti was grappling with.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Perhaps, the dire need of a salary bump had evoked these sudden bursts of energy.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Over the past week, the once punctual Letti had slipped in several project deadlines.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "It was strange how someone with a voracious desire to earn a promotion could allow her work to falter. It somehow didn't add up.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "Letti had been spotted in the vicinity of Josephine's home around the same time as the explosion.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Coupled with the fact that Josephine had trusted her long-serving employee enough to give her a spare key, it gave rise to a few awkward questions.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Despite her struggles, Letti was not immune to the natural human envy.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Despite being a junior, Josephine's professional life was soaring, and Letti was known to openly express her envy at Josephine's success.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "In her professional surroundings, especially during the ongoing week, Letti was seen to be acting oddly, her mood swings noted by many.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Her turbulent emotional state was unlike her; it had become a discussion point among fellow workers.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "It seemed that the exceptional efforts she made in sustaining her long career had taken a heavy toll on the otherwise resilient lady.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Despite the ladies being colleagues, Josephine had just recently joined and was being considered for the promotion that Letti had been laboring hard for years to attain.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Yet, Josephine was alone in her house that day when her life was claimed.",
+      "about": "Letti",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

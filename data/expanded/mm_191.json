@@ -1,0 +1,377 @@
+{
+  "case_id": "mm_191",
+  "suspects_order": [
+    "Helen",
+    "Danielle"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Mack",
+  "weapon": "unknown",
+  "crime_scene": "unknown",
+  "police_report": "When Mack's life got fatally bleached out on a soccer field, it was up to Detective Winston to sift through the dark clues left by his suspects: Helen and Danielle.",
+  "suspects": [
+    {
+      "name": "Helen",
+      "role": "Helen",
+      "public_statement": "Yes, Detective. As I always do, I cleaned up post-game. I've been doing this for years, and it's my responsibility.",
+      "alibi_claim": "I was camping alone in the woods that day, as I often do. I enjoy the solitude, and I didn't bring anyone with me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Helen, did you clean up post-game?\"",
+        "\"Yes, Detective. As I always do,\" Helen replied, her face drawn with somberness.",
+        "Helen was the housekeeper here. Mack, having no family, had entrusted her with the keys to the house, as mentioned in his will.",
+        "Winston delved a little deeper. \"I understand that you enjoy camping, Helen...alone?\"",
+        "Besides, I enjoy the solitude that these trips offer and prefer not to have any company,\" Helen added, thereby hinting at why she refused to let anyone join her on these outings.",
+        "\"I see,\" Winston said. \"And water activities, do you engage in any during these camping trips?\"",
+        "Taken aback, Helen never expected such a question. \"Actually, no.",
+        "I don't fancy spending time near the water, camping is mostly about the solitude for me.\"",
+        "\"The people at the house, do they appreciate your work?\" Winston posed his question carefully.",
+        "Winston prided himself on his professionalism.",
+        "His job was simply to collect clues for an often unforgiving puzzle.",
+        "He couldn't shake the thought of why a housekeeper, like Helen, who strongly avoided mud and water, went camping so frequently, choosing often to go off the beaten trail.",
+        "Equally intriguing was her insistence on not allowing others to accompany her on these trips.",
+        "Detective Winston rubbed his temples, staring at the contents strewn from his bulging file. The victim's name was Mack."
+      ],
+      "secrets": [
+        "Winston flipped through his notes, recalling that not only did Helen work for Mack, but she came to the game early that day and was still there after everyone had left, right around the time Mack was found dead.",
+        "It hurt to know that the people I care for don’t return the sentiment,” Helen admitted, looking away.",
+        "The young man had been on the cusp of marriage, though rumors swirled that the engagement was nothing more than an elaborate ruse to satisfy the expectations of his parents."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          18,
+          23,
+          24,
+          25,
+          26,
+          29
+        ],
+        "secrets": [
+          10,
+          20,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Danielle",
+      "role": "Danielle",
+      "public_statement": "I'm just a simple spiritual guru, focused on my work and helping others find peace through cleanliness. I was at the soccer field today, as usual, helping with the cleanup after the game.",
+      "alibi_claim": "I can provide witnesses from the community who can verify my presence at the soccer field throughout the afternoon.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Danielle - a local spiritual guru known throughout the community for her meticulous cleaning.",
+        "Winston found it curious that someone who used cleanliness as a tool to attain spirituality would find herself mixed up in this grisly case.",
+        "In fact, she had the whole city at her fingertips, but she always chose the ever-bustling soccer field - a fact he couldn’t dismiss lightly.",
+        "That much was clear to Winston from copious notes and conversations he uncovered.",
+        "Her obsessive cleaning ticked another in a list of oddities surrounding this spiritual guru.",
+        "Bleach was her go-to choice, and she dedicated her spare time to scrubbing every surface she could reach, her way of achieving external and internal purity - or so she claimed.",
+        "Danielle’s belief system, her ubiquitous presence at the soccer field, Mack's loveless marriage, and Danielle's passion for cleaning - they all lay like jigsaw puzzle pieces yearning to be fit together. But how?"
+      ],
+      "secrets": [
+        "The murder weapon of choice, a bottle of bleach, was anything but typical, and the name Danielle, scribbled repeatedly throughout his notes, gave the detective pause.",
+        "From what the detective had gathered, Danielle had been conducting one of her renowned spiritual sessions the day Mack was killed and with a chilling thought, Winston remembered that Mack could have been one of the attendees.",
+        "After all, the soccer field where the young man's life was snuffed out was also Danielle's usual haunt for leading her sessions.",
+        "Danielle was a fervent believer in spiritual purity and she saw Mack's loveless marriage as a direct threat to that purity.",
+        "He recalled one particular conversation recorded between Danielle and a friend where, talking about Mack, she had stated fervently, \"He needs to remain single.",
+        "Marriage without love would be catastrophic to his spiritual purity\".",
+        "He was certain Danielle was aware of Mack's arrangement, and it was playing into her concept of purity."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          35,
+          38,
+          40,
+          47,
+          48,
+          51
+        ],
+        "secrets": [
+          33,
+          36,
+          37,
+          39,
+          41,
+          42,
+          44
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The soccer field's lush greenery was marred by the gruesome sight of Mack's lifeless body.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Helen",
+      "description": "The corner of his mouth upturned as he noticed a potential clue, but didn’t let it reach his eyes.",
+      "implicates": "Helen",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 6
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Helen",
+      "description": "Winston noted her impeccably clean appearance and gloves, without a trace of mud despite the weather and her outdoor responsibilities.",
+      "implicates": "Helen",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    }
+  ],
+  "case_notes": [
+    "\"Yes, it's my chance to unwind, to hike off trails and be amongst nature.",
+    "There was something unusual about this crime.",
+    "Church conversations known city-wide revealed Mack was ready to be shackled in a loveless marriage, a reality the entire city was privy to. This caught Winston's attention."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The soccer field's lush greenery was marred by the gruesome sight of Mack's lifeless body.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "\"Helen, did you clean up post-game?\"",
+      "about": "Helen",
+      "kind": "alibi"
+    },
+    {
+      "id": 6,
+      "text": "The corner of his mouth upturned as he noticed a potential clue, but didn’t let it reach his eyes.",
+      "about": "Helen",
+      "kind": "evidence"
+    },
+    {
+      "id": 7,
+      "text": "\"Yes, Detective. As I always do,\" Helen replied, her face drawn with somberness.",
+      "about": "Helen",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "Winston noted her impeccably clean appearance and gloves, without a trace of mud despite the weather and her outdoor responsibilities.",
+      "about": "Helen",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Helen was the housekeeper here. Mack, having no family, had entrusted her with the keys to the house, as mentioned in his will.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Winston flipped through his notes, recalling that not only did Helen work for Mack, but she came to the game early that day and was still there after everyone had left, right around the time Mack was found dead.",
+      "about": "Helen",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "Winston delved a little deeper. \"I understand that you enjoy camping, Helen...alone?\"",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "\"Yes, it's my chance to unwind, to hike off trails and be amongst nature.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Besides, I enjoy the solitude that these trips offer and prefer not to have any company,\" Helen added, thereby hinting at why she refused to let anyone join her on these outings.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"I see,\" Winston said. \"And water activities, do you engage in any during these camping trips?\"",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Taken aback, Helen never expected such a question. \"Actually, no.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "I don't fancy spending time near the water, camping is mostly about the solitude for me.\"",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"The people at the house, do they appreciate your work?\" Winston posed his question carefully.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"I’ve overheard malicious conversations about me and my work. It feels...almost humiliating, and objectifying.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "It hurt to know that the people I care for don’t return the sentiment,” Helen admitted, looking away.",
+      "about": "Helen",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Winston prided himself on his professionalism.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "His job was simply to collect clues for an often unforgiving puzzle.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "He couldn't shake the thought of why a housekeeper, like Helen, who strongly avoided mud and water, went camping so frequently, choosing often to go off the beaten trail.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Equally intriguing was her insistence on not allowing others to accompany her on these trips.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Detective Winston rubbed his temples, staring at the contents strewn from his bulging file. The victim's name was Mack.",
+      "about": "Helen",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "The young man had been on the cusp of marriage, though rumors swirled that the engagement was nothing more than an elaborate ruse to satisfy the expectations of his parents.",
+      "about": "Helen",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "There was something unusual about this crime.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "The murder weapon of choice, a bottle of bleach, was anything but typical, and the name Danielle, scribbled repeatedly throughout his notes, gave the detective pause.",
+      "about": "Danielle",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "Danielle - a local spiritual guru known throughout the community for her meticulous cleaning.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Winston found it curious that someone who used cleanliness as a tool to attain spirituality would find herself mixed up in this grisly case.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "From what the detective had gathered, Danielle had been conducting one of her renowned spiritual sessions the day Mack was killed and with a chilling thought, Winston remembered that Mack could have been one of the attendees.",
+      "about": "Danielle",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "After all, the soccer field where the young man's life was snuffed out was also Danielle's usual haunt for leading her sessions.",
+      "about": "Danielle",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "In fact, she had the whole city at her fingertips, but she always chose the ever-bustling soccer field - a fact he couldn’t dismiss lightly.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Danielle was a fervent believer in spiritual purity and she saw Mack's loveless marriage as a direct threat to that purity.",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "That much was clear to Winston from copious notes and conversations he uncovered.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "He recalled one particular conversation recorded between Danielle and a friend where, talking about Mack, she had stated fervently, \"He needs to remain single.",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "Marriage without love would be catastrophic to his spiritual purity\".",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Church conversations known city-wide revealed Mack was ready to be shackled in a loveless marriage, a reality the entire city was privy to. This caught Winston's attention.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "He was certain Danielle was aware of Mack's arrangement, and it was playing into her concept of purity.",
+      "about": "Danielle",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Her obsessive cleaning ticked another in a list of oddities surrounding this spiritual guru.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Bleach was her go-to choice, and she dedicated her spare time to scrubbing every surface she could reach, her way of achieving external and internal purity - or so she claimed.",
+      "about": "Danielle",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "Danielle’s belief system, her ubiquitous presence at the soccer field, Mack's loveless marriage, and Danielle's passion for cleaning - they all lay like jigsaw puzzle pieces yearning to be fit together. But how?",
+      "about": "Danielle",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

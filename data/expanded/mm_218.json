@@ -1,0 +1,458 @@
+{
+  "case_id": "mm_218",
+  "suspects_order": [
+    "Gregory",
+    "Alfred"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Adam",
+  "weapon": "flamethrower",
+  "crime_scene": "grimly lit motel room",
+  "police_report": "In a grimly lit motel room, Detective Winston finds himself face to face with Adam's charred remains and two potential suspects: Gregory and Alfred. The murder weapon? An unlikely and gruesome choice, a flamethrower. Adam was found dead at the grimly lit motel room; the weapon was flamethrower.",
+  "suspects": [
+    {
+      "name": "Gregory",
+      "role": "Gregory",
+      "public_statement": "I've always been a private person, and I've never had any reason to harm anyone. I was at home that night, just like everyone said. I have proof, and I'm willing to share it with the investigation.",
+      "alibi_claim": "I was at my place, going through some old military stuff. I have a video from my smart home system that shows me there the whole evening.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Interestingly, when he'd questioned the locals in his investigation, they'd claimed to have seen Gregory nearby the motel bar on the night Adam was killed.",
+        "Gregory was an older man, a veteran, disciplined and proud.",
+        "His home was a menagerie of functional military memorabilia, everything from gun replicas to deactivated grenades.",
+        "But it was common among veterans like Gregory to go through great lengths to preserve the physical memories of their service.",
+        "Gregory had known Adam was staying at this motel.",
+        "In fact, it was Adam himself that told him so.",
+        "Despite the severity of Gregory's secret, it was clear that there was more to the matter.",
+        "This was simply one part of a larger, more intricate tapestry.",
+        "A single lead in the looming, grey landscape of Winston's ongoing investigation into Adam's murder."
+      ],
+      "secrets": [
+        "Earlier in the day, he had confirmed with his latest suspect, Gregory, that this was indeed the motel where Adam had been staying the night of the murder.",
+        "Seeing Gregory now in the same bar seemed to affirm their claims.",
+        "Among his collection was an impressively well-maintained flamethrower, understandably a surreal sight.",
+        "Gregory himself had been trained in the use of such weapons during his time in the military.",
+        "However, the two of them weren't what you'd call good friends.",
+        "A distinct air of tension traced the edges of their relationship.",
+        "A secret that, if revealed, could sour Gregory's reputation beyond repair.",
+        "It wasn't just idle gossip either.",
+        "No, they weren't friends. Gregory had offered Adam money to keep his secret.",
+        "Instead of growing quiet out of greed, Adam was currently residing in the morgue as the latest puzzle for Winston.",
+        "He cast one last glance at the mirror behind the bar, his eyes lingering on the reflection of Gregory."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          34,
+          35,
+          37,
+          43,
+          44,
+          53,
+          54,
+          55
+        ],
+        "secrets": [
+          30,
+          33,
+          36,
+          38,
+          45,
+          46,
+          48,
+          49,
+          51,
+          52,
+          58
+        ]
+      }
+    },
+    {
+      "name": "Alfred",
+      "role": "Alfred",
+      "public_statement": "Yep, that's me. I heard the motel hosts your team's meetings, correct? Yeah, I suppose it is... he'd given me and the other team members a spare. We had the tournament here.",
+      "alibi_claim": "I was at the motel, in Adam's room, attending the team meeting under the full moon. I can't be the one who hurt Adam; I was there with the rest of the team.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Detective Winston noticed Alfred almost immediately at the motel tournament.",
+        "Winston approached Alfred after he ended yet another victorious game under the full moon. \"Alfred, right?\" Winston diplomatically asked.",
+        "The detectable pride wasn't out of place considering Alfred always seemed to score the winning point on the nights the moon was full.",
+        "\"I heard the motel hosts your team's meetings, correct?\"",
+        "Alfred nodded, \"That's right, usually in Adam’s room.",
+        "He'd let us use his room because it was more spacious.\"",
+        "Taken by surprise, Alfred replied, \"Yeah, I suppose it is... he'd given me and the other team members a spare. We had the tournament here."
+      ],
+      "secrets": [
+        "Not only because Alfred was a stellar athlete known for his flamethrower skills, but also due to his nonchalant display of his large, mysterious tool bag.",
+        "This was particularly noticeable each time Winston spotted him leaving the motel on full moon nights, ready for a game.",
+        "\"And you always play on full moon nights, right?\"",
+        "Alfred answered, chuckling a bit to himself, \"A little superstitious, I guess.",
+        "I do always seem to score the winning point when the moon's full.\"",
+        "As he spoke, Winston became aware of an oversized tool bag resting near Alfred's feet.",
+        "He couldn't ignore the temptation of questioning, \"That's a pretty big bag you got there Alfred, what do you use that for?\"",
+        "Alfred paused, \"Well.., it's for my flamethrower.",
+        "They don't just hand those out to anyone, you know.",
+        "I'm a pro at handling them.\"",
+        "Every full moon night you'd see me leaving with this bag and the key to Adam's room to hit the field.\"",
+        "As he left, he kept a watchful eye on Alfred, particularly when he was set to leave for the games on the nights of the full moon, and his unusually conspicuous tool bag."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          5,
+          7,
+          20,
+          21,
+          22,
+          24
+        ],
+        "secrets": [
+          3,
+          4,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          25,
+          28
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Later that evening, the police received a tip about the tool bag.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Alfred",
+      "description": "Acting on this, they executed a search and found the flamethrower inside Alfred's tool bag.",
+      "implicates": "Alfred",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Alfred",
+      "description": "Noticing a key on a hoop attached to Alfred's bag, Winston asked, \"And that key, would that be to Adam's room?\"",
+      "implicates": "Alfred",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Gregory",
+      "description": "Adam was privy to a secret of Gregory's.",
+      "implicates": "Gregory",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Gregory",
+      "description": "Adam had managed to procure evidence of Gregory's transgressions.",
+      "implicates": "Gregory",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    }
+  ],
+  "case_notes": [
+    "In a grimly lit motel room, Detective Winston finds himself face to face with Adam's charred remains and two potential suspects: Gregory and Alfred. The murder weapon?",
+    "An unlikely and gruesome choice, a flamethrower."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In a grimly lit motel room, Detective Winston finds himself face to face with Adam's charred remains and two potential suspects: Gregory and Alfred. The murder weapon?",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "An unlikely and gruesome choice, a flamethrower.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Detective Winston noticed Alfred almost immediately at the motel tournament.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Not only because Alfred was a stellar athlete known for his flamethrower skills, but also due to his nonchalant display of his large, mysterious tool bag.",
+      "about": "Alfred",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "This was particularly noticeable each time Winston spotted him leaving the motel on full moon nights, ready for a game.",
+      "about": "Alfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "Winston approached Alfred after he ended yet another victorious game under the full moon. \"Alfred, right?\" Winston diplomatically asked.",
+      "about": "Alfred",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "The detectable pride wasn't out of place considering Alfred always seemed to score the winning point on the nights the moon was full.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "\"And you always play on full moon nights, right?\"",
+      "about": "Alfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Alfred answered, chuckling a bit to himself, \"A little superstitious, I guess.",
+      "about": "Alfred",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "I do always seem to score the winning point when the moon's full.\"",
+      "about": "Alfred",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "As he spoke, Winston became aware of an oversized tool bag resting near Alfred's feet.",
+      "about": "Alfred",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "He couldn't ignore the temptation of questioning, \"That's a pretty big bag you got there Alfred, what do you use that for?\"",
+      "about": "Alfred",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "Alfred paused, \"Well.., it's for my flamethrower.",
+      "about": "Alfred",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "They don't just hand those out to anyone, you know.",
+      "about": "Alfred",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "I'm a pro at handling them.\"",
+      "about": "Alfred",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Later that evening, the police received a tip about the tool bag.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Acting on this, they executed a search and found the flamethrower inside Alfred's tool bag.",
+      "about": "Alfred",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "\"I heard the motel hosts your team's meetings, correct?\"",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Alfred nodded, \"That's right, usually in Adam’s room.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "He'd let us use his room because it was more spacious.\"",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Noticing a key on a hoop attached to Alfred's bag, Winston asked, \"And that key, would that be to Adam's room?\"",
+      "about": "Alfred",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "Taken by surprise, Alfred replied, \"Yeah, I suppose it is... he'd given me and the other team members a spare. We had the tournament here.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Every full moon night you'd see me leaving with this bag and the key to Adam's room to hit the field.\"",
+      "about": "Alfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "As he left, he kept a watchful eye on Alfred, particularly when he was set to leave for the games on the nights of the full moon, and his unusually conspicuous tool bag.",
+      "about": "Alfred",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Earlier in the day, he had confirmed with his latest suspect, Gregory, that this was indeed the motel where Adam had been staying the night of the murder.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Interestingly, when he'd questioned the locals in his investigation, they'd claimed to have seen Gregory nearby the motel bar on the night Adam was killed.",
+      "about": "Gregory",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "Seeing Gregory now in the same bar seemed to affirm their claims.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "Gregory was an older man, a veteran, disciplined and proud.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "His home was a menagerie of functional military memorabilia, everything from gun replicas to deactivated grenades.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Among his collection was an impressively well-maintained flamethrower, understandably a surreal sight.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "But it was common among veterans like Gregory to go through great lengths to preserve the physical memories of their service.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Gregory himself had been trained in the use of such weapons during his time in the military.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "Gregory had known Adam was staying at this motel.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "In fact, it was Adam himself that told him so.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "However, the two of them weren't what you'd call good friends.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "A distinct air of tension traced the edges of their relationship.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Adam was privy to a secret of Gregory's.",
+      "about": "Gregory",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "A secret that, if revealed, could sour Gregory's reputation beyond repair.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "It wasn't just idle gossip either.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "Adam had managed to procure evidence of Gregory's transgressions.",
+      "about": "Gregory",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "No, they weren't friends. Gregory had offered Adam money to keep his secret.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Instead of growing quiet out of greed, Adam was currently residing in the morgue as the latest puzzle for Winston.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "Despite the severity of Gregory's secret, it was clear that there was more to the matter.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "This was simply one part of a larger, more intricate tapestry.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "A single lead in the looming, grey landscape of Winston's ongoing investigation into Adam's murder.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "He cast one last glance at the mirror behind the bar, his eyes lingering on the reflection of Gregory.",
+      "about": "Gregory",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,357 @@
+{
+  "case_id": "mm_219",
+  "suspects_order": [
+    "Gregory",
+    "Alfred"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Adam",
+  "weapon": "flamethrower",
+  "crime_scene": "grimly lit motel room",
+  "police_report": "In a grimly lit motel room, Detective Winston finds himself face to face with Adam's charred remains and two potential suspects: Gregory and Alfred. The murder weapon? An unlikely and gruesome choice, a flamethrower. Adam was found dead at the grimly lit motel room; the weapon was flamethrower.",
+  "suspects": [
+    {
+      "name": "Gregory",
+      "role": "Gregory",
+      "public_statement": "I was at the Barkeeper's Den that night. I ducked my head in, and there he was, sitting alone at the counter. He told me he was having trouble sleeping, and the flickering light made it even harder. It was just a normal night for me, helping him get through it.",
+      "alibi_claim": "I was at the Barkeeper's Den the entire night, helping Adam get through his insomnia. The light was flickering, making it hard for him to sleep. We talked for a while, and then he left around 2 AM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "One of the letters was flickering intermittently, giving the place an eerie ambiance.",
+        "\"Gregory?\" He asked, ducking his head into the empty bar and spotting a lone figure sitting at the counter, the man who was spotted near this very bar on the night of the murder.",
+        "Murmuring a hello, Winston took a seat beside Gregory, a stern-looking man who held himself with a strict discipline and a military demeanor.",
+        "Winston chose not to answer, instead he moved onto the next question, \"You often stay up late, a norm from the military days?\"",
+        "Winston broke the silence again, \"Also, can't help but notice that you prefer being on your own.",
+        "Must be hard on the social life?\""
+      ],
+      "secrets": [
+        "Winston stepped out of his nondescript sedan and glanced up at the neon sign of the motel, a place whose exact location was confirmed to him by Gregory.",
+        "He took a deep breath and made his way towards the motel bar.",
+        "Winston couldn't help but notice the various pins and medals pinned to Gregory's jacket- the mark of an avid military memorabilia collector, especially flamethrowers which he had learned to use during his time in the military, just like many other veterans he had met.",
+        "\"I see you keep up with the military standards, Gregory,\" Winston observed, subtly glancing at the pins before turning his attention back to Gregory, \"Collecting memorabilia from your time, especially those flamethrowers you trained with?\"",
+        "\"Can I assume your flamethrower gets a lot of attention in your maintenance routine?",
+        "They're not easy to keep prim and proper,\" Winston asked casually.",
+        "\"Yes, it does, but it's long been decommissioned, just for display,\" Gregory affirmed.",
+        "\"Adam mentioned he was staying at this very motel,\" Winston prompted subtly.",
+        "\"Looks like you're familiar with this place,\" Winston stated, looking around the bar, \"Heard you were here last night as well.\"",
+        "Decided to take a walk,\" Gregory shrugged, his gaze briefly meeting Winston's before returning to his drink, \"What does it matter?\"",
+        "Gregory grunted in affirmation, \"You could say that.\""
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          5,
+          7,
+          19,
+          22,
+          23
+        ],
+        "secrets": [
+          2,
+          4,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          16,
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Alfred",
+      "role": "Alfred",
+      "public_statement": "During the tournament? Nope. I can talk and lift. Adam made a comment, but I wasn't there. It’s the equipment I use for my event.",
+      "alibi_claim": "I was at the gym, busy with my weight training session. I was there to prepare for the tournament, which is being held at the motel today. I can't be the one who did this.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He still had to visit the motel, the crime scene, but before that, he wanted to talk to Alfred.",
+        "He arrived at a local gym and found Alfred busy in his weight training session.",
+        "He had a muscular built and was sweating profusely.",
+        "“You two were close, right?” Winston began, Alfred nodded in confirmation. \"Adam made a comment.",
+        "He said you confided in him about a scandal that could have knocked you off your pedestal, any idea about it?”",
+        "Winston let the topic slide, “He mentioned it was held at the motel where you guys frequently have your team meetings.”",
+        "In fact, we're holding today's tournament on-site in the motel conference hall,\" Alfred said, struggling with the weights in his hand.",
+        "Winston nodded, quickly making the connection as Alfred was a professional athlete famously known for his flamethrower stunts.",
+        "The one who is close to signing a multimillion-dollar endorsement deal?” Winston overheard the agent say."
+      ],
+      "secrets": [
+        "“I need to talk about your friend Adam,” Winston said.",
+        "Adam was known for his love to spread rumors.”",
+        "It was slightly open and he could see a hint of a flamethrower poking out. Alfred's tool bag.",
+        "I see that keychain on your belt, same as mine, the key to Adam's motel room.",
+        "“Adam had the key to your motel room. May I ask why?”",
+        "Today had given him much to ponder, he had more information to unravel the secret that Alfred wanted to keep hidden and Adam couldn’t."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          30,
+          31,
+          36,
+          37,
+          41,
+          44,
+          52,
+          57
+        ],
+        "secrets": [
+          33,
+          40,
+          46,
+          50,
+          53,
+          60
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston noticed a suspiciously large tool bag near the training apparatus.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Alfred",
+      "description": "Got it when he entrusted some his valuables to me.”",
+      "implicates": "Alfred",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "In a grimly lit motel room, Detective Winston finds himself face to face with Adam's charred remains and two potential suspects: Gregory and Alfred. The murder weapon?",
+    "An unlikely and gruesome choice, a flamethrower."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In a grimly lit motel room, Detective Winston finds himself face to face with Adam's charred remains and two potential suspects: Gregory and Alfred. The murder weapon?",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "An unlikely and gruesome choice, a flamethrower.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Winston stepped out of his nondescript sedan and glanced up at the neon sign of the motel, a place whose exact location was confirmed to him by Gregory.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "One of the letters was flickering intermittently, giving the place an eerie ambiance.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He took a deep breath and made his way towards the motel bar.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "\"Gregory?\" He asked, ducking his head into the empty bar and spotting a lone figure sitting at the counter, the man who was spotted near this very bar on the night of the murder.",
+      "about": "Gregory",
+      "kind": "alibi"
+    },
+    {
+      "id": 7,
+      "text": "Murmuring a hello, Winston took a seat beside Gregory, a stern-looking man who held himself with a strict discipline and a military demeanor.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Winston couldn't help but notice the various pins and medals pinned to Gregory's jacket- the mark of an avid military memorabilia collector, especially flamethrowers which he had learned to use during his time in the military, just like many other veterans he had met.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "\"I see you keep up with the military standards, Gregory,\" Winston observed, subtly glancing at the pins before turning his attention back to Gregory, \"Collecting memorabilia from your time, especially those flamethrowers you trained with?\"",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "\"Can I assume your flamethrower gets a lot of attention in your maintenance routine?",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "They're not easy to keep prim and proper,\" Winston asked casually.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "\"Yes, it does, but it's long been decommissioned, just for display,\" Gregory affirmed.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "\"Adam mentioned he was staying at this very motel,\" Winston prompted subtly.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 16,
+      "text": "\"Looks like you're familiar with this place,\" Winston stated, looking around the bar, \"Heard you were here last night as well.\"",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "Decided to take a walk,\" Gregory shrugged, his gaze briefly meeting Winston's before returning to his drink, \"What does it matter?\"",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Winston chose not to answer, instead he moved onto the next question, \"You often stay up late, a norm from the military days?\"",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Gregory grunted in affirmation, \"You could say that.\"",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Winston broke the silence again, \"Also, can't help but notice that you prefer being on your own.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Must be hard on the social life?\"",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "He still had to visit the motel, the crime scene, but before that, he wanted to talk to Alfred.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "He arrived at a local gym and found Alfred busy in his weight training session.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "He had a muscular built and was sweating profusely.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "“I need to talk about your friend Adam,” Winston said.",
+      "about": "Alfred",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "“You two were close, right?” Winston began, Alfred nodded in confirmation. \"Adam made a comment.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "He said you confided in him about a scandal that could have knocked you off your pedestal, any idea about it?”",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Adam was known for his love to spread rumors.”",
+      "about": "Alfred",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Winston let the topic slide, “He mentioned it was held at the motel where you guys frequently have your team meetings.”",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "In fact, we're holding today's tournament on-site in the motel conference hall,\" Alfred said, struggling with the weights in his hand.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Winston noticed a suspiciously large tool bag near the training apparatus.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "It was slightly open and he could see a hint of a flamethrower poking out. Alfred's tool bag.",
+      "about": "Alfred",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "I see that keychain on your belt, same as mine, the key to Adam's motel room.",
+      "about": "Alfred",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "Got it when he entrusted some his valuables to me.”",
+      "about": "Alfred",
+      "kind": "evidence"
+    },
+    {
+      "id": 52,
+      "text": "Winston nodded, quickly making the connection as Alfred was a professional athlete famously known for his flamethrower stunts.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "“Adam had the key to your motel room. May I ask why?”",
+      "about": "Alfred",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "The one who is close to signing a multimillion-dollar endorsement deal?” Winston overheard the agent say.",
+      "about": "Alfred",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "Today had given him much to ponder, he had more information to unravel the secret that Alfred wanted to keep hidden and Adam couldn’t.",
+      "about": "Alfred",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

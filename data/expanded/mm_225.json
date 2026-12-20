@@ -1,0 +1,424 @@
+{
+  "case_id": "mm_225",
+  "suspects_order": [
+    "Lillian",
+    "Kimberly"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jamal",
+  "weapon": "frog poison",
+  "crime_scene": "glitzy",
+  "police_report": "In the glitzy, high-stakes world of casinos, Jamal meets a deadly end by frog poison, leaving Detective Winston to weave through a web of deceit with two prime suspects - Kimberly and Lillian. Jamal was found dead at the glitzy; the weapon was frog poison.",
+  "suspects": [
+    {
+      "name": "Lillian",
+      "role": "Lillian",
+      "public_statement": "I believe amphibians are hugely underestimated in their biological significance. Yes, I knew of Jamal's influence and power in the community, but that doesn't mean anything. I was at my brother's house when it happened.",
+      "alibi_claim": "I was at my brother's house, Alex's place, when the incident occurred. My brother confirmed it. He was the one who mentioned the strict curfew, but I was there for a late-night study session on amphibian toxins, which I always do. I had no reason to hurt Jamal, and I was nowhere near the facility when it happened.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He remembered the name Lillian, an up-and-coming biologist specializing in amphibians, and now the apparent successor to Jamal's influential position — a coincidence too striking to ignore.",
+        "On arriving at Lillian's residence, he knocked and was greeted by Lillian's younger brother, who he had noticed earlier mentioned a strict 9 p.m. curfew enforced by their parents — a prospect seeming unusual considering Lillian's mature age.",
+        "\"I understand from your colleagues at the research facility that you have spent years studying the toxins of various rare frog species. That's remarkable.\"",
+        "\"Yes, I believe amphibians are hugely underestimated in their biological significance,\" Lillian responded, an earnest enthusiasm glowing in her eyes.",
+        "\"No, but I knew of his influence and power in the community,\" Lillian replied, her eyes distant as she pondered over memories of her late godfather.",
+        "\"Saw Lillian over there popping out late for snacks,\" he mumbled; a detail that contradicted the household rule of strict curfew mentioned by Lillian's brother.",
+        "It was backed up by another neighbor, who mentioned seeing Lillian sneaking out after dark on numerous occasions.",
+        "It appeared there was more to this goddaughter, this aspiring biologist, than met the eye.",
+        "This next in line to Jamal's influence and authority, known herpetologist, owner of a lethal frog species– was she just an innocent bystander? Winston intended to find out."
+      ],
+      "secrets": [
+        "The corners of his mouth twitched with a hint of moroseness and intrigue, as he thought of the exotic demise of a man so influential and with no known heirs or successors - except his goddaughter Lillian.",
+        "Winston decided to pay Lillian, the goddaughter of the deceased, a visit.",
+        "A slight hitch in Lillian's demeanor suggested hesitation.",
+        "\"Did you know about the late-night visits Jamal used to pay to the casino?\"",
+        "She further added, \"Jamal didn't have any other known successors and being his goddaughter, I've always desired to be as respected and influential as he was, and to even take his position one day.\""
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          36,
+          39,
+          40,
+          47,
+          50,
+          51,
+          52,
+          53
+        ],
+        "secrets": [
+          33,
+          34,
+          43,
+          46,
+          48
+        ]
+      }
+    },
+    {
+      "name": "Kimberly",
+      "role": "Kimberly",
+      "public_statement": "Ah, those are my beauties, my new frogs. I was so excited to get them. I was at the casino that night, enjoying a bit of fun. I didn't feel like staying at home. Jamal was like another grandson to me, you know?",
+      "alibi_claim": "I was at the casino that night, enjoying a bit of fun.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Ah, those are my beauties,\" Kimberly said excitedly as she introduced the new, rare addition to her frog family.",
+        "Their mundane discussion continued, touching upon Kimberly's activities the day of the murder.",
+        "\"I was enjoying my night at the casino,\" she admitted.",
+        "\"I didn't feel like staying at home.\"",
+        "Noting her ease, Winston casually asked about her relationship with Jamal.",
+        "She smiled warmly, \"Jamal was like another grandson to me, you know?"
+      ],
+      "secrets": [
+        "One part of the testimony kept catching his attention - mentions of a determined older woman named Kimberly, who was infamous for confronting anyone speaking ill of her family name.",
+        "She was adamant about preserving the family honor.",
+        "In the ensuing conversation, Kimberly made it known that she would protect her family's reputation at any cost.",
+        "\"Look, I would do anything it takes to maintain the good name of this family.",
+        "You know, Jamal was planning on revealing a family secret?",
+        "He should never have considered going public with it.\"",
+        "\"I've done quite a bit of research on them, even studied how to extract the poison from the species.\"",
+        "I'd step in anyone's way if they tried to harm him. I’d do anything for him.",
+        "He cast another glance at the frog's enclosure and the stack of research papers on the desk.",
+        "It would take some time to unravel the mystery behind Jamal's death."
+      ],
+      "refs": {
+        "knowledge": [
+          18,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "secrets": [
+          3,
+          4,
+          12,
+          13,
+          14,
+          15,
+          19,
+          25,
+          29,
+          30
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Kimberly",
+      "description": "Winston noted an impressive collection of amphibians, including a recent addition - an exotic poisonous frog.",
+      "implicates": "Kimberly",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Kimberly",
+      "description": "As he settled into the visit, Winston noticed a stack of papers on her desk.",
+      "implicates": "Kimberly",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Kimberly",
+      "description": "They were research papers, filled with detailed analysis of the peculiar type of poisonous frog she recently added to her collection.",
+      "implicates": "Kimberly",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Kimberly",
+      "description": "Leafing through the papers, he found that they not only discussed extracting poison from the species but also elaborated on lethal doses.",
+      "implicates": "Kimberly",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Kimberly",
+      "description": "How about a gin and tonic, it was Jamal's favorite.\"",
+      "implicates": "Kimberly",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "His brow furrowed at the cause of death - a lethal frog poison.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Lillian",
+      "description": "\"Are there any of such poisonous species that you happen to own?\"",
+      "implicates": "Lillian",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Lillian",
+      "description": "\"Yes, I do own a rare species of frog known to produce lethal toxins.\"",
+      "implicates": "Lillian",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    }
+  ],
+  "case_notes": [
+    "Detective Winston was thoroughly engrossed in Jamal's case - the entire city was buzzing about the murder at the Casino, the high-profile victim, and the murder weapon - a peculiar type of poison from a frog."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Detective Winston was thoroughly engrossed in Jamal's case - the entire city was buzzing about the murder at the Casino, the high-profile victim, and the murder weapon - a peculiar type of poison from a frog.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "One part of the testimony kept catching his attention - mentions of a determined older woman named Kimberly, who was infamous for confronting anyone speaking ill of her family name.",
+      "about": "Kimberly",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "She was adamant about preserving the family honor.",
+      "about": "Kimberly",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "Winston noted an impressive collection of amphibians, including a recent addition - an exotic poisonous frog.",
+      "about": "Kimberly",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "As he settled into the visit, Winston noticed a stack of papers on her desk.",
+      "about": "Kimberly",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "They were research papers, filled with detailed analysis of the peculiar type of poisonous frog she recently added to her collection.",
+      "about": "Kimberly",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "Leafing through the papers, he found that they not only discussed extracting poison from the species but also elaborated on lethal doses.",
+      "about": "Kimberly",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "In the ensuing conversation, Kimberly made it known that she would protect her family's reputation at any cost.",
+      "about": "Kimberly",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"Look, I would do anything it takes to maintain the good name of this family.",
+      "about": "Kimberly",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "You know, Jamal was planning on revealing a family secret?",
+      "about": "Kimberly",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "He should never have considered going public with it.\"",
+      "about": "Kimberly",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "\"Ah, those are my beauties,\" Kimberly said excitedly as she introduced the new, rare addition to her frog family.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"I've done quite a bit of research on them, even studied how to extract the poison from the species.\"",
+      "about": "Kimberly",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "Their mundane discussion continued, touching upon Kimberly's activities the day of the murder.",
+      "about": "Kimberly",
+      "kind": "alibi"
+    },
+    {
+      "id": 21,
+      "text": "\"I was enjoying my night at the casino,\" she admitted.",
+      "about": "Kimberly",
+      "kind": "alibi"
+    },
+    {
+      "id": 22,
+      "text": "\"I didn't feel like staying at home.\"",
+      "about": "Kimberly",
+      "kind": "alibi"
+    },
+    {
+      "id": 23,
+      "text": "Noting her ease, Winston casually asked about her relationship with Jamal.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "She smiled warmly, \"Jamal was like another grandson to me, you know?",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "I'd step in anyone's way if they tried to harm him. I’d do anything for him.",
+      "about": "Kimberly",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "How about a gin and tonic, it was Jamal's favorite.\"",
+      "about": "Kimberly",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "He cast another glance at the frog's enclosure and the stack of research papers on the desk.",
+      "about": "Kimberly",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "It would take some time to unravel the mystery behind Jamal's death.",
+      "about": "Kimberly",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "His brow furrowed at the cause of death - a lethal frog poison.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "The corners of his mouth twitched with a hint of moroseness and intrigue, as he thought of the exotic demise of a man so influential and with no known heirs or successors - except his goddaughter Lillian.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Winston decided to pay Lillian, the goddaughter of the deceased, a visit.",
+      "about": "Lillian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "He remembered the name Lillian, an up-and-coming biologist specializing in amphibians, and now the apparent successor to Jamal's influential position — a coincidence too striking to ignore.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "On arriving at Lillian's residence, he knocked and was greeted by Lillian's younger brother, who he had noticed earlier mentioned a strict 9 p.m. curfew enforced by their parents — a prospect seeming unusual considering Lillian's mature age.",
+      "about": "Lillian",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "\"I understand from your colleagues at the research facility that you have spent years studying the toxins of various rare frog species. That's remarkable.\"",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Yes, I believe amphibians are hugely underestimated in their biological significance,\" Lillian responded, an earnest enthusiasm glowing in her eyes.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"Are there any of such poisonous species that you happen to own?\"",
+      "about": "Lillian",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "A slight hitch in Lillian's demeanor suggested hesitation.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "\"Yes, I do own a rare species of frog known to produce lethal toxins.\"",
+      "about": "Lillian",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "\"Did you know about the late-night visits Jamal used to pay to the casino?\"",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "\"No, but I knew of his influence and power in the community,\" Lillian replied, her eyes distant as she pondered over memories of her late godfather.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "She further added, \"Jamal didn't have any other known successors and being his goddaughter, I've always desired to be as respected and influential as he was, and to even take his position one day.\"",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "\"Saw Lillian over there popping out late for snacks,\" he mumbled; a detail that contradicted the household rule of strict curfew mentioned by Lillian's brother.",
+      "about": "Lillian",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "It was backed up by another neighbor, who mentioned seeing Lillian sneaking out after dark on numerous occasions.",
+      "about": "Lillian",
+      "kind": "alibi"
+    },
+    {
+      "id": 52,
+      "text": "It appeared there was more to this goddaughter, this aspiring biologist, than met the eye.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "This next in line to Jamal's influence and authority, known herpetologist, owner of a lethal frog species– was she just an innocent bystander? Winston intended to find out.",
+      "about": "Lillian",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

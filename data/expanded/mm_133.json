@@ -1,0 +1,472 @@
+{
+  "case_id": "mm_133",
+  "suspects_order": [
+    "Jesse",
+    "Brian"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isla",
+  "weapon": "lead pipe",
+  "crime_scene": "verdant rainforest",
+  "police_report": "In the heart of a verdant rainforest, Isla had tragically met her end by a lead pipe, prompting Detective Winston to start sifting through the eerie silence, with Jesse and Brian as the prime suspects. Isla was found dead at the verdant rainforest; the weapon was lead pipe.",
+  "suspects": [
+    {
+      "name": "Jesse",
+      "role": "Jesse",
+      "public_statement": "I've been expecting you, Detective Winston. Yes, I heard about poor Isla.",
+      "alibi_claim": "On the day of the incident, I was at the rainforest, seeking inspiration for my drum solos. I have notes from that day to prove it.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Jesse's name was constantly mentioned during the initial investigations.",
+        "He was no ordinary member of the club, he was the president and also a famed drummer.",
+        "Jesse was known for having a lot of free time, especially on the weekends.",
+        "\"Detective Winston,\" Jesse rose to his feet, \"I've been expecting you.\"",
+        "\"Yes, I heard about poor Isla,\" Jesse replied, a flicker of sadness crossed his face.",
+        "Jesse was a frequent visitor of the rainforest during his free weekends, a place he went seeking inspiration for his musical compositions.",
+        "\"Rainforest vibes, man, they produce the best drum solos,\" he said, crediting his most impressive works as a drummer to the time he spent in the rainforest, jotting down notes in his notepad.",
+        "He described it as a casual group that met every fortnight to discuss famous unsolved crime mysteries, watch documentaries, and talk about criminal profiling."
+      ],
+      "secrets": [
+        "Winston was compelled to uncover the truth, especially as he was cognizant of a deep, dark secret that Isla had discovered: Jesse, the president of their club, was involved in illegal activities.",
+        "His rhythmic skills had not only provided him with a lifestyle most would envy but also a sizable disposable income, leading to his immense respect and love from his community.",
+        "Guided by the rhythmic sounds of a drum that echoed in the stillness, he made his way.",
+        "As he neared, the drumming ceased and Jesse's piercing gaze met him.",
+        "Suddenly, his phone rang and he seemingly needed privacy for the call, returning after a few minutes looking flustered.",
+        "\"The irony,\" he laughed dryly, \"now we have our own club mystery.\"",
+        "Jesse was visibly worried, afraid that this could potentially shatter his career, and with it, his sizable disposable income and tarnish his reputation.",
+        "He knew that the next chapter of this twisted tale was yet to be penned, but he was one step closer now, the connection between Isla's exposure of Jesse’s illicit activities and her untimely death seemed more likely."
+      ],
+      "refs": {
+        "knowledge": [
+          46,
+          47,
+          49,
+          54,
+          56,
+          57,
+          58,
+          62
+        ],
+        "secrets": [
+          45,
+          48,
+          52,
+          53,
+          59,
+          63,
+          67,
+          71
+        ]
+      }
+    },
+    {
+      "name": "Brian",
+      "role": "Brian",
+      "public_statement": "Detective, I can assure you I had no involvement in anything that would harm Isla. I was working on a repair job downtown all day. I was focused on making sure everything was fixed properly.",
+      "alibi_claim": "I spent the entire day at the building on Elm Street, fixing a burst pipe. I left around 5 PM to head home, and I have witnesses who can vouch for my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Detective,\" Brian glanced over, he had the sort of look about him that suggested countless solitary hours, only interrupted by the hustle of cleaning.",
+        "His workspace, a vast and meticulous orchestration of order amidst chaos, was proof of that.",
+        "Despite the heaviness of the conversation, Winston resumed his careful perusal of Brian’s workspace.",
+        "They were common in Brian's line of work, not only for the miscellaneous repairs but also to manage some uncontrollable burst pipes."
+      ],
+      "secrets": [
+        "It was Brian, the janitor, seen at all hours, obsessively stalking Isla.",
+        "It was just his luck that he was wiping away the forest's mess on the same day Isla was murdered.",
+        "Winston observed Brian's hands that were well-versed in handling tools: hammers, wrenches, even lead pipes.",
+        "\"Mmm, yeah.\" Brian's face softened. A chase of a memory flickered over his face of all the times he had publicly declared his deep love for Isla.",
+        "\"Isla was one of those broken things.",
+        "I thought I could fix her.",
+        "My love her was no secret.",
+        "I couldn’t live without her,” he confessed his frequent late night contemplations.",
+        "His attention was drawn to eerily similar lead pipes, ones that resembled the murder weapon the most.",
+        "\"Managed to fix a burst pipe, haven't you Brian?\"",
+        "Winston queried, but pondered, could that skill have escalated to the darker realms?",
+        "Brian chuckled, pointing at a spot behind Winston.",
+        "\"And yet you're here, hours after word gets out about Isla…”",
+        "Brian's voice hitched a moment, \"...she was everything. I couldn't live without her.\"",
+        "To Winston's surprise, the lights of Brian's obsession with Isla emerged.",
+        "As he wound his way back, the very last thing his purposeful steps echoed in Brian's lonely world was when Isla’s public rejection had embarrassingly stung Brian.",
+        "But facts were facts. A man, admittedly obsessed with a woman, now found murdered in a place he had called home for a decade, at a time he definitely was present.",
+        "A man who liked to fix things, had access to tools, especially lead pipes. All facts, all cataloged."
+      ],
+      "refs": {
+        "knowledge": [
+          10,
+          13,
+          19,
+          21
+        ],
+        "secrets": [
+          7,
+          8,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          22,
+          23,
+          26,
+          27,
+          29,
+          31,
+          37,
+          38,
+          39
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "That one over yonder nearly ruined my workspace.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Brian",
+      "description": "A moment later, a large tree branch came crashing down exactly where Winston had stood, a product of the lush, unpredictable rainforest Brian had been maintaining for over a decade.",
+      "implicates": "Brian",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Her lifeless body, found under a fallen tree, and a near-by lead pipe marked the tragic remnants of an unsolved crime.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    }
+  ],
+  "case_notes": [
+    "In the heart of a verdant rainforest, Isla had tragically met her end by a lead pipe, prompting Detective Winston to start sifting through the eerie silence, with Jesse and Brian as the prime suspects.",
+    "He found himself standing in a vast rainforest.",
+    "The very place where Isla met her untimely demise.",
+    "“It’s been a decade, detective. A decade plus of working in this rainforest and Isla was…”",
+    "Winston was alert to the rustling sounds of the rainforest, conscious that this deceptively peaceful location hid a sinister secret.",
+    "A murder had taken place here and Isla, a devoted member of a local club for enthusiasts of unsolved crimes, was the victim."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of a verdant rainforest, Isla had tragically met her end by a lead pipe, prompting Detective Winston to start sifting through the eerie silence, with Jesse and Brian as the prime suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The unfortunate murder of Isla had occurred on his watch and it was up to him to untangle the clues left behind.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "He found himself standing in a vast rainforest.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The very place where Isla met her untimely demise.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "His experienced eyes scanned the area before landing on a familiar figure.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "It was Brian, the janitor, seen at all hours, obsessively stalking Isla.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "It was just his luck that he was wiping away the forest's mess on the same day Isla was murdered.",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "\"Detective,\" Brian glanced over, he had the sort of look about him that suggested countless solitary hours, only interrupted by the hustle of cleaning.",
+      "about": "Brian",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Winston observed Brian's hands that were well-versed in handling tools: hammers, wrenches, even lead pipes.",
+      "about": "Brian",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "His workspace, a vast and meticulous orchestration of order amidst chaos, was proof of that.",
+      "about": "Brian",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "\"Mmm, yeah.\" Brian's face softened. A chase of a memory flickered over his face of all the times he had publicly declared his deep love for Isla.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "\"Isla was one of those broken things.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "I thought I could fix her.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "My love her was no secret.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "I couldn’t live without her,” he confessed his frequent late night contemplations.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "Despite the heaviness of the conversation, Winston resumed his careful perusal of Brian’s workspace.",
+      "about": "Brian",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "His attention was drawn to eerily similar lead pipes, ones that resembled the murder weapon the most.",
+      "about": "Brian",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "They were common in Brian's line of work, not only for the miscellaneous repairs but also to manage some uncontrollable burst pipes.",
+      "about": "Brian",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Managed to fix a burst pipe, haven't you Brian?\"",
+      "about": "Brian",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "Winston queried, but pondered, could that skill have escalated to the darker realms?",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 25,
+      "text": "That one over yonder nearly ruined my workspace.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Brian chuckled, pointing at a spot behind Winston.",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "\"And yet you're here, hours after word gets out about Isla…”",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "“It’s been a decade, detective. A decade plus of working in this rainforest and Isla was…”",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Brian's voice hitched a moment, \"...she was everything. I couldn't live without her.\"",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "To Winston's surprise, the lights of Brian's obsession with Isla emerged.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "A moment later, a large tree branch came crashing down exactly where Winston had stood, a product of the lush, unpredictable rainforest Brian had been maintaining for over a decade.",
+      "about": "Brian",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "As he wound his way back, the very last thing his purposeful steps echoed in Brian's lonely world was when Isla’s public rejection had embarrassingly stung Brian.",
+      "about": "Brian",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "But facts were facts. A man, admittedly obsessed with a woman, now found murdered in a place he had called home for a decade, at a time he definitely was present.",
+      "about": "Brian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "A man who liked to fix things, had access to tools, especially lead pipes. All facts, all cataloged.",
+      "about": "Brian",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Winston was alert to the rustling sounds of the rainforest, conscious that this deceptively peaceful location hid a sinister secret.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "A murder had taken place here and Isla, a devoted member of a local club for enthusiasts of unsolved crimes, was the victim.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Her lifeless body, found under a fallen tree, and a near-by lead pipe marked the tragic remnants of an unsolved crime.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "Winston was compelled to uncover the truth, especially as he was cognizant of a deep, dark secret that Isla had discovered: Jesse, the president of their club, was involved in illegal activities.",
+      "about": "Jesse",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Jesse's name was constantly mentioned during the initial investigations.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "He was no ordinary member of the club, he was the president and also a famed drummer.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "His rhythmic skills had not only provided him with a lifestyle most would envy but also a sizable disposable income, leading to his immense respect and love from his community.",
+      "about": "Jesse",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "Jesse was known for having a lot of free time, especially on the weekends.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Guided by the rhythmic sounds of a drum that echoed in the stillness, he made his way.",
+      "about": "Jesse",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "As he neared, the drumming ceased and Jesse's piercing gaze met him.",
+      "about": "Jesse",
+      "kind": "opportunity"
+    },
+    {
+      "id": 54,
+      "text": "\"Detective Winston,\" Jesse rose to his feet, \"I've been expecting you.\"",
+      "about": "Jesse",
+      "kind": "alibi"
+    },
+    {
+      "id": 56,
+      "text": "\"Yes, I heard about poor Isla,\" Jesse replied, a flicker of sadness crossed his face.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "Jesse was a frequent visitor of the rainforest during his free weekends, a place he went seeking inspiration for his musical compositions.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "\"Rainforest vibes, man, they produce the best drum solos,\" he said, crediting his most impressive works as a drummer to the time he spent in the rainforest, jotting down notes in his notepad.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 59,
+      "text": "Suddenly, his phone rang and he seemingly needed privacy for the call, returning after a few minutes looking flustered.",
+      "about": "Jesse",
+      "kind": "opportunity"
+    },
+    {
+      "id": 62,
+      "text": "He described it as a casual group that met every fortnight to discuss famous unsolved crime mysteries, watch documentaries, and talk about criminal profiling.",
+      "about": "Jesse",
+      "kind": "background"
+    },
+    {
+      "id": 63,
+      "text": "\"The irony,\" he laughed dryly, \"now we have our own club mystery.\"",
+      "about": "Jesse",
+      "kind": "motive"
+    },
+    {
+      "id": 65,
+      "text": "He confessed, \"I overheard Isla a few days ago... she found out about my… my involvement in illegal activities.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 66,
+      "text": "She was planning to go to the police…”",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 67,
+      "text": "Jesse was visibly worried, afraid that this could potentially shatter his career, and with it, his sizable disposable income and tarnish his reputation.",
+      "about": "Jesse",
+      "kind": "motive"
+    },
+    {
+      "id": 71,
+      "text": "He knew that the next chapter of this twisted tale was yet to be penned, but he was one step closer now, the connection between Isla's exposure of Jesse’s illicit activities and her untimely death seemed more likely.",
+      "about": "Jesse",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

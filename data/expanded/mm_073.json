@@ -1,0 +1,408 @@
+{
+  "case_id": "mm_073",
+  "suspects_order": [
+    "Milton",
+    "Alice"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isaac",
+  "weapon": "shotgun",
+  "crime_scene": "unexpectedly deserted fitness center",
+  "police_report": "In the deafening silence of an unexpectedly deserted fitness center, Detective Winston finds himself staring at a chilling scene - Isaac's lifeless body riddled with shotgun pellets, leaving Milton and Alice as his primary suspects. Isaac was found dead at the unexpectedly deserted fitness center; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Milton",
+      "role": "Milton",
+      "public_statement": "I was at my office, working on my bookshelf, when the incident occurred. I was dressed in a black suit, as usual, and spent the entire day organizing my collection of books on death rituals.",
+      "alibi_claim": "Several tenants can confirm that I was in my office the entire day, working on my bookshelf and organizing my collection of books on death rituals.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As a testament to the latter, he often locked himself away to watch documentaries about funeral practices, a behavior reported by several tenants. Milton's fascination was no secret.",
+        "Oddly enough, Milton was seated behind his desk clad in a sharp, well-cut black suit.",
+        "This wasn't out of character though; this was a man known for appearing overdressed for simple occasions.",
+        "In fact, a tenant had once mentioned that Milton regularly shops for coats and ties at funeral shops.",
+        "Their conversation veered into various topics, with Milton highlighting his passion for reading.",
+        "His bookshelf was lined with an extensive collection of books on death rituals from around the world - yet another proof of his peculiar interests.",
+        "He was confident that the tax evasion evidence would be enough to send Milton to jail, but for now, only time would tell."
+      ],
+      "secrets": [
+        "He was here to interview Milton, a well-known landlord in the vicinity and interestingly enough, an aficionado of funeral practices.",
+        "Among them was a gun license, recently issued by the local authorities - a fitting addition, given that Milton had passed all mandatory firearms training courses.",
+        "It was an intriguing piece of evidence, considering Milton owns the shotgun.",
+        "Isaac, the ever-vigilant whistleblower, was preparing to expose Milton's scandalous scheme - a revelation that could land Milton in prison."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          7,
+          8,
+          9,
+          12,
+          13,
+          19
+        ],
+        "secrets": [
+          3,
+          6,
+          11,
+          16
+        ]
+      }
+    },
+    {
+      "name": "Alice",
+      "role": "Alice",
+      "public_statement": "I've never harmed Isaac. We used to workout together, but that was before my son got involved. I've been handling my fitness since my military days, and I've had some rough patches, but that's all in the past now.",
+      "alibi_claim": "I was at the gym, working out, when Isaac was... when this happened. I have a membership there, and I can confirm my presence.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston approached Alice cautiously and asked, \"You know Isaac's workout routine, correct?",
+        "The list of Isaac's routines you've given us earlier... it matches the information we gathered.",
+        "Shocked by the sudden personal query, Alice confessed, \"We workout together, Winston. At least... we used to.\"",
+        "Alice was quick to correct him, \"Not to boast, Winston, but I've been handling such arms ever since my military days.\"",
+        "He moved on to the next line of questioning, \"Your son... he interacted often with Isaac?\"",
+        "Alice appeared apprehensive before finally admitting, \"Recently, yes...",
+        "He asked a softer question to lighten the mood, \"You often workout together then?\"",
+        "We were the members of the same fitness center after all.\"",
+        "Isaac seemed to have some rough patches in the past, huh?”",
+        "Alice turned her head and acknowledged Winston's statement with a slight nod, her lips sealed shut."
+      ],
+      "secrets": [
+        "He sighed deeply and headed over to his prime suspect: Alice.",
+        "Alice was just a stone's throw away from the crime scene.",
+        "In her hand, a shotgun; paperwork indicating a fresh purchase tucked within its case, valid purchase documents all checked out at the base.",
+        "You both were here all the time.\"",
+        "Winston's eyes flickered to the shotgun slackly rested in Alice's lap.",
+        "He told me Isaac threatened him.",
+        "Isaac... he acted aggressively towards my boy often.\"",
+        "If Isaac was threatening your son, then we can't overlook any facet of the situation.\"",
+        "Seeing Alice with a newly purchased shotgun in her possession and catching onto bits of their relationship, Winston tried to figure out the puzzle, leaving no stone unturned."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          31,
+          34,
+          37,
+          38,
+          42,
+          44,
+          49,
+          50
+        ],
+        "secrets": [
+          24,
+          25,
+          27,
+          30,
+          32,
+          39,
+          40,
+          52,
+          53
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston spotted a shotgun in a corner, a disturbing sight considering it was the same type specified in the coroner's report for Isaac's death.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Milton",
+      "description": "Following reliable sources, Winston knew something crucial - Isaac had stumbled upon evidence directly implicating Milton in a tax evasion scheme.",
+      "implicates": "Milton",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Detective Winston studied the scene: shattered glass, blood splatter, and scattered workout equipment telling a silent story.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Alice",
+      "description": "\"Been a while since I've seen a lady with a new piece like this.\"",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Alice",
+      "description": "It read Isaac’s name and the note of a restraining order filed against him by a previous ex-partner.",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Alice",
+      "description": "Without keeping Alice in the dark, he disclosed the information with her, “A restraining order, and a school expulsion due to fighting incidents...",
+      "implicates": "Alice",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    }
+  ],
+  "case_notes": [
+    "In the deafening silence of an unexpectedly deserted fitness center, Detective Winston finds himself staring at a chilling scene - Isaac's lifeless body riddled with shotgun pellets, leaving Milton and Alice as his primary suspects.",
+    "Remnants of police tape lingered in corners, while somber-touches reminders of what had happened to Isaac still hung in the air.",
+    "The fitness center wasn't the usual type of crime scene he found himself in."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the deafening silence of an unexpectedly deserted fitness center, Detective Winston finds himself staring at a chilling scene - Isaac's lifeless body riddled with shotgun pellets, leaving Milton and Alice as his primary suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Remnants of police tape lingered in corners, while somber-touches reminders of what had happened to Isaac still hung in the air.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "He was here to interview Milton, a well-known landlord in the vicinity and interestingly enough, an aficionado of funeral practices.",
+      "about": "Milton",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "As a testament to the latter, he often locked himself away to watch documentaries about funeral practices, a behavior reported by several tenants. Milton's fascination was no secret.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Among them was a gun license, recently issued by the local authorities - a fitting addition, given that Milton had passed all mandatory firearms training courses.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Oddly enough, Milton was seated behind his desk clad in a sharp, well-cut black suit.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "This wasn't out of character though; this was a man known for appearing overdressed for simple occasions.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "In fact, a tenant had once mentioned that Milton regularly shops for coats and ties at funeral shops.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Winston spotted a shotgun in a corner, a disturbing sight considering it was the same type specified in the coroner's report for Isaac's death.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "It was an intriguing piece of evidence, considering Milton owns the shotgun.",
+      "about": "Milton",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Their conversation veered into various topics, with Milton highlighting his passion for reading.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "His bookshelf was lined with an extensive collection of books on death rituals from around the world - yet another proof of his peculiar interests.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Following reliable sources, Winston knew something crucial - Isaac had stumbled upon evidence directly implicating Milton in a tax evasion scheme.",
+      "about": "Milton",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "Isaac, the ever-vigilant whistleblower, was preparing to expose Milton's scandalous scheme - a revelation that could land Milton in prison.",
+      "about": "Milton",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "He was confident that the tax evasion evidence would be enough to send Milton to jail, but for now, only time would tell.",
+      "about": "Milton",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Detective Winston studied the scene: shattered glass, blood splatter, and scattered workout equipment telling a silent story.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "The fitness center wasn't the usual type of crime scene he found himself in.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "He sighed deeply and headed over to his prime suspect: Alice.",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Alice was just a stone's throw away from the crime scene.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "In her hand, a shotgun; paperwork indicating a fresh purchase tucked within its case, valid purchase documents all checked out at the base.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "Winston approached Alice cautiously and asked, \"You know Isaac's workout routine, correct?",
+      "about": "Alice",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "The list of Isaac's routines you've given us earlier... it matches the information we gathered.",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "You both were here all the time.\"",
+      "about": "Alice",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Shocked by the sudden personal query, Alice confessed, \"We workout together, Winston. At least... we used to.\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Winston's eyes flickered to the shotgun slackly rested in Alice's lap.",
+      "about": "Alice",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "\"Been a while since I've seen a lady with a new piece like this.\"",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Alice was quick to correct him, \"Not to boast, Winston, but I've been handling such arms ever since my military days.\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "He moved on to the next line of questioning, \"Your son... he interacted often with Isaac?\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Alice appeared apprehensive before finally admitting, \"Recently, yes...",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "He told me Isaac threatened him.",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Isaac... he acted aggressively towards my boy often.\"",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "He asked a softer question to lighten the mood, \"You often workout together then?\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "We were the members of the same fitness center after all.\"",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "It read Isaac’s name and the note of a restraining order filed against him by a previous ex-partner.",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "Without keeping Alice in the dark, he disclosed the information with her, “A restraining order, and a school expulsion due to fighting incidents...",
+      "about": "Alice",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Isaac seemed to have some rough patches in the past, huh?”",
+      "about": "Alice",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Alice turned her head and acknowledged Winston's statement with a slight nod, her lips sealed shut.",
+      "about": "Alice",
+      "kind": "alibi"
+    },
+    {
+      "id": 52,
+      "text": "If Isaac was threatening your son, then we can't overlook any facet of the situation.\"",
+      "about": "Alice",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "Seeing Alice with a newly purchased shotgun in her possession and catching onto bits of their relationship, Winston tried to figure out the puzzle, leaving no stone unturned.",
+      "about": "Alice",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

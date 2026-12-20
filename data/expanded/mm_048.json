@@ -1,0 +1,439 @@
+{
+  "case_id": "mm_048",
+  "suspects_order": [
+    "Harvey",
+    "Sergio"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Rufus",
+  "weapon": "hunting knife",
+  "crime_scene": "local gym",
+  "police_report": "When fitness enthusiast Rufus was found dead from a hunting knife wound at his local gym, it's up to seasoned Detective Winston to interview top suspects Harvey and Sergio in a baffling murder mystery. Rufus was found dead at the local gym; the weapon was hunting knife.",
+  "suspects": [
+    {
+      "name": "Harvey",
+      "role": "Harvey",
+      "public_statement": "I... I like keeping a routine, you know. Same time, same place. Just me and the machines.",
+      "alibi_claim": "I was at the fitness center, doing my usual routine, around the time Rufus... you know, he was there too. But we never spoke. I was just focused on my exercises.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Harvey was an astronaut, disciplined and rigorously trained, his steely determination ever evident.",
+        "His expression was of hard-angled concentration as he executed his exercises with habitual precision.",
+        "Used to workout same time as me, if I remember correctly.\"",
+        "Though he served in outer space, Harvey seemed quite grounded to the fitness center.",
+        "The astronaut in him always brought him back.",
+        "It was part of their training, everyone knew that astronauts were masters of more than just astrophysics.",
+        "Their physical training regime could put the best athletes to shame.",
+        "In the stream of fitness enthusiasts, Harvey was often an island, preferring to workout alone.",
+        "Rufus, a regular client at the center, was the unfortunate victim."
+      ],
+      "secrets": [
+        "The time of the unfortunate event was firmly during Harvey's regular workout slot.",
+        "The one man who seemed to be the focus of this swirl of confusion: Harvey.",
+        "Winston located Harvey at the same fitness center, engaged in a heavy workout regime.",
+        "Harvey stopped his workout and turned, his face momentarily losing its studied calm as he registered Rufus' name.",
+        "Harvey flinched at this mention leaving Winston confident that Jake’s words held a nugget of truth.",
+        "Winston observed his familiarity with sharp objects from afar, courtesy of his astronaut training perhaps.",
+        "\"Got a new combat routine, I see,\" Winston observed, pointing out Harvey's well-practiced form with a knife.",
+        "\"Needed to practice, Detective,\" Harvey confirmed, showing Winston the knife.",
+        "\"You never know when you might need it up there...in space.\"",
+        "Harvey's face visibly lost color at Rufus' mention, his icy-controlled demeanor cracking slightly.",
+        "\"Hunting like your old man now, Harvey?\"",
+        "Harvey hesitated before answering, \"Yeah, got my own now,\" he said, showcasing the knife again.",
+        "As Winston watched Harvey resume his solitary workout, the pieces of the puzzle slowly aligned in his mind.",
+        "Detective Winston surveyed the scene: a fitness center turned into a crime scene."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          10,
+          15,
+          21,
+          22,
+          23,
+          24,
+          25,
+          42
+        ],
+        "secrets": [
+          5,
+          7,
+          8,
+          13,
+          19,
+          26,
+          27,
+          28,
+          29,
+          31,
+          36,
+          37,
+          38,
+          41
+        ]
+      }
+    },
+    {
+      "name": "Sergio",
+      "role": "Sergio",
+      "public_statement": "I was at the spa, as usual, focusing on my routine. I didn't engage much with anyone, just sticking to my appointments.",
+      "alibi_claim": "I was in the massage room from 3 PM to 5 PM, working on my appointments. I didn't leave the room during that time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston turned his attention to the masseur, Sergio.",
+        "He kept to his routine, arriving, completing his appointments, and leaving without mingling.",
+        "Sergio's professional commitment was admirable. His clientele had mentioned his silence during the sessions, focusing intently on his work.",
+        "The private massage rooms, secluded and soundproof, added an extra degree of professionalism to his services.",
+        "Moving past the massage room, he darted his gaze towards Rufus's wife, who stood to the side, nervously fiddling with her fingers.",
+        "Winston couldn't help but observe the notable chemistry between Sergio and her.",
+        "They seemed to engage frequently, often spotted together, and spent seemingly endless hours alone despite Sergio's introvert nature.",
+        "Winston had to admire the cryptic façade Sergio managed to maintain, never revealing any personal aspect of his life.",
+        "Rufus had a standard fitness regimen, Winston mused, which Sergio was no doubt aware of.",
+        "He found it fascinating how everything tied together somehow - the isolation, the silence, the silent communication."
+      ],
+      "secrets": [
+        "Winston remembered the rumors surrounding her.",
+        "She had been allegedly lying about her whereabouts, a fact Rufus had confronted her about."
+      ],
+      "refs": {
+        "knowledge": [
+          44,
+          46,
+          47,
+          48,
+          49,
+          52,
+          53,
+          57,
+          59,
+          60
+        ],
+        "secrets": [
+          50,
+          51
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The murder weapon: a hunting knife, savage and oddly out of place in the sterile, health-centered environment.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "He tells me you told him Rufus had some dirt on you? Something about blackmail?”",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "\"Yeah, Rufus...\" He sighed, \"He had some stuff on me..",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Harvey",
+      "description": "As he collected evidence, he recalled a pertinent detail: Rufus had a scheduled massage appointment on the day of his demise.",
+      "implicates": "Harvey",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Sergio",
+      "description": "Her phone records held another quirk: Sergio's name appeared excessively.",
+      "implicates": "Sergio",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "The fitness fanatic who'd apparently taken one too many steps on the treadmill.",
+    "Murdered in his safe haven of a fitness center, of all places.",
+    "Barreling down, Winston remembered a casual tidbit he'd picked up recently."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The fitness fanatic who'd apparently taken one too many steps on the treadmill.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Murdered in his safe haven of a fitness center, of all places.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "The murder weapon: a hunting knife, savage and oddly out of place in the sterile, health-centered environment.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "The time of the unfortunate event was firmly during Harvey's regular workout slot.",
+      "about": "Harvey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "The one man who seemed to be the focus of this swirl of confusion: Harvey.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "Winston located Harvey at the same fitness center, engaged in a heavy workout regime.",
+      "about": "Harvey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Harvey was an astronaut, disciplined and rigorously trained, his steely determination ever evident.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "His expression was of hard-angled concentration as he executed his exercises with habitual precision.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Harvey stopped his workout and turned, his face momentarily losing its studied calm as he registered Rufus' name.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Used to workout same time as me, if I remember correctly.\"",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "He tells me you told him Rufus had some dirt on you? Something about blackmail?”",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Harvey flinched at this mention leaving Winston confident that Jake’s words held a nugget of truth.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Though he served in outer space, Harvey seemed quite grounded to the fitness center.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "The astronaut in him always brought him back.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "It was part of their training, everyone knew that astronauts were masters of more than just astrophysics.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "Their physical training regime could put the best athletes to shame.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "In the stream of fitness enthusiasts, Harvey was often an island, preferring to workout alone.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Winston observed his familiarity with sharp objects from afar, courtesy of his astronaut training perhaps.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "\"Got a new combat routine, I see,\" Winston observed, pointing out Harvey's well-practiced form with a knife.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "\"Needed to practice, Detective,\" Harvey confirmed, showing Winston the knife.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "\"You never know when you might need it up there...in space.\"",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "Harvey's face visibly lost color at Rufus' mention, his icy-controlled demeanor cracking slightly.",
+      "about": "Harvey",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "\"Yeah, Rufus...\" He sighed, \"He had some stuff on me..",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "I mean rumor has it, but... he wouldn't do that to me, you know?\"",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Barreling down, Winston remembered a casual tidbit he'd picked up recently.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "\"Hunting like your old man now, Harvey?\"",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Harvey hesitated before answering, \"Yeah, got my own now,\" he said, showcasing the knife again.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "As Winston watched Harvey resume his solitary workout, the pieces of the puzzle slowly aligned in his mind.",
+      "about": "Harvey",
+      "kind": "opportunity"
+    },
+    {
+      "id": 41,
+      "text": "Detective Winston surveyed the scene: a fitness center turned into a crime scene.",
+      "about": "Harvey",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Rufus, a regular client at the center, was the unfortunate victim.",
+      "about": "Harvey",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "As he collected evidence, he recalled a pertinent detail: Rufus had a scheduled massage appointment on the day of his demise.",
+      "about": "Harvey",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "Winston turned his attention to the masseur, Sergio.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "He kept to his routine, arriving, completing his appointments, and leaving without mingling.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Sergio's professional commitment was admirable. His clientele had mentioned his silence during the sessions, focusing intently on his work.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "The private massage rooms, secluded and soundproof, added an extra degree of professionalism to his services.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "Moving past the massage room, he darted his gaze towards Rufus's wife, who stood to the side, nervously fiddling with her fingers.",
+      "about": "Sergio",
+      "kind": "alibi"
+    },
+    {
+      "id": 50,
+      "text": "Winston remembered the rumors surrounding her.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "She had been allegedly lying about her whereabouts, a fact Rufus had confronted her about.",
+      "about": "Sergio",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Winston couldn't help but observe the notable chemistry between Sergio and her.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "They seemed to engage frequently, often spotted together, and spent seemingly endless hours alone despite Sergio's introvert nature.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Her phone records held another quirk: Sergio's name appeared excessively.",
+      "about": "Sergio",
+      "kind": "evidence"
+    },
+    {
+      "id": 57,
+      "text": "Winston had to admire the cryptic façade Sergio managed to maintain, never revealing any personal aspect of his life.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 59,
+      "text": "Rufus had a standard fitness regimen, Winston mused, which Sergio was no doubt aware of.",
+      "about": "Sergio",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "He found it fascinating how everything tied together somehow - the isolation, the silence, the silent communication.",
+      "about": "Sergio",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,408 @@
+{
+  "case_id": "mm_243",
+  "suspects_order": [
+    "Letti",
+    "Deborah"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Charlotte",
+  "weapon": "stun gun",
+  "crime_scene": "kitchen",
+  "police_report": "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah. Charlotte was found dead at the kitchen; the weapon was stun gun.",
+  "suspects": [
+    {
+      "name": "Letti",
+      "role": "Letti",
+      "public_statement": "I just got a new badger a few days ago and been itching to stuff it. Seems prudent, you never know what could happen.",
+      "alibi_claim": "I was at home working on my taxidermy collection when Charlotte was found. Never a dull moment with it that's for sure.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The woman was infamous around the local rock concerts as a persistent groupie, and that's how she had met Charlotte.",
+        "Charlotte had invited Letti over for dinner, a friendly gesture, or perhaps something else.",
+        "Going back to his interview with Letti, she had a discernable excitement to talk about her latest collection--taxidermy specimens.",
+        "Even from the outside of her house, one could often spot new specimens being brought in for her collection.",
+        "Within her house, she had a dedicated room just for displaying them.",
+        "Winston noted, during his conversation with her, that Letti had been seen effectively using a stun gun at a concert previously.",
+        "Overtly confident, maybe due to the self-defense classes she had taken where they taught proper use of a stun gun."
+      ],
+      "secrets": [
+        "The housekeeper had provided one striking piece of information: Charlotte and Letti had been alone in that kitchen.",
+        "An odd choice for a common murder.",
+        "The storekeeper was able to confirm that a woman fitting Letti's description had indeed been in the shop on the day of Charlotte's death and had bought a stun gun.",
+        "\"... and you have personal security, with the stun gun, huh?\" he questioned subtly."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          6,
+          11,
+          12,
+          13,
+          17,
+          18
+        ],
+        "secrets": [
+          3,
+          10,
+          16,
+          21
+        ]
+      }
+    },
+    {
+      "name": "Deborah",
+      "role": "Deborah",
+      "public_statement": "I came over to Charlotte's place to help her with a job opportunity she offered. She left the keys with me, and everything seemed normal—kitchen utensils put away, the counter clean. As a former security guard, I've got a permit, I've had it for ages. I'll be in touch, but I assure you, I was just there to assist with the job and left before anything happened.",
+      "alibi_claim": "I was at Charlotte's place helping her with a job opportunity she offered. Everything was in order—kitchen utensils put away, the counter clean. I left before anything happened.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Yet it wasn’t necessarily an uncommon purchase considering Deborah's past as a security officer.",
+        "The kitchen utensils were put away, the counter was cleaned, everything seemed to be in place.",
+        "\"Charlotte asked me over for a job, and she left the keys for me since she wouldn't be home,\" she replied, emotion slowly creeping up on her face.",
+        "\"As a former security guard, I've got a permit,\" Deborah quickly replied, \"I've had it for ages."
+      ],
+      "secrets": [
+        "He knew that there was a lot of bad blood between the victim, Charlotte, and his current person of interest, Deborah.",
+        "Charlotte had reportedly been continually harsh to Deborah in public, creating a hostile work environment and undermining Deborah's reputation both professionally and personally.",
+        "Just a short time before the murder occurred, Deborah arrived at Charlotte's house in response to a job invite from Charlotte.",
+        "As he approached the door, he glanced down to see the only items of interest in the driveway - a collection of house keys and what looked like a self-defense weapon.",
+        "Winston followed Deborah into the kitchen and instinctively glanced around.",
+        "Charlotte, the victim, had always been meticulous about her surroundings, perhaps an underlying reason for the rift between her and Deborah.",
+        "\"And the stun gun on your belt...\" he prompted, gesturing towards the weapon.",
+        "I used it when I had to maintain order or defend myself.\"",
+        "\"I understand Charlotte has been ill-treating you in public. Is this true, Deborah?\"",
+        "Deborah seemed to choke on her words before finding her voice, \"Yeah, and it wasn't just in public.",
+        "She just... she just didn't stop.\"",
+        "\"And the rumors? Did you try talking to her about them?\"",
+        "She nodded, \"Several times, but she didn't stop.\"",
+        "Images of Deborah arriving to Charlotte’s house with her stun gun, moments before Charlotte’s murder, replayed in his mind."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          39,
+          43,
+          45
+        ],
+        "secrets": [
+          28,
+          29,
+          30,
+          32,
+          38,
+          40,
+          44,
+          46,
+          48,
+          49,
+          50,
+          51,
+          52,
+          56
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston found himself standing in a secluded kitchen where a heinous crime had been committed.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Letti",
+      "description": "The surveillance footage of Letti entering Charlotte's house supported the claim of her attendance.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Letti",
+      "description": "Charlotte's body was found filled with sawdust, and posed in a lifelike position.",
+      "implicates": "Letti",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "The shop was known as a hotspot for those in need of quick personal protection items, stun guns being one of the favorites.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Deborah",
+      "description": "This was confirmed by a neighbor who saw her pull up in her car.",
+      "implicates": "Deborah",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Deborah",
+      "description": "An acquaintance of Deborah reportedly saw her purchasing a stun gun recently, and indeed saw her carrying it as she entered Charlotte's house, that was the last time she was seen with it.",
+      "implicates": "Deborah",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Deborah",
+      "description": "Charlotte's house was found locked when the body was found... locked from the outside.",
+      "implicates": "Deborah",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah.",
+    "Charlotte's kitchen was spick and span, a stark contrast to what had transpired there not too long ago."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In a shocking twist of events, Charlotte is found lifeless in her kitchen, felled by a stun gun, and it's up to seasoned Detective Winston to unravel the mystery, with prime suspects being Letti and Deborah.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston found himself standing in a secluded kitchen where a heinous crime had been committed.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Charlotte's kitchen was spick and span, a stark contrast to what had transpired there not too long ago.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The housekeeper had provided one striking piece of information: Charlotte and Letti had been alone in that kitchen.",
+      "about": "Letti",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "The woman was infamous around the local rock concerts as a persistent groupie, and that's how she had met Charlotte.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Charlotte had invited Letti over for dinner, a friendly gesture, or perhaps something else.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "The surveillance footage of Letti entering Charlotte's house supported the claim of her attendance.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Charlotte's body was found filled with sawdust, and posed in a lifelike position.",
+      "about": "Letti",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "An odd choice for a common murder.",
+      "about": "Letti",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Going back to his interview with Letti, she had a discernable excitement to talk about her latest collection--taxidermy specimens.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Even from the outside of her house, one could often spot new specimens being brought in for her collection.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Within her house, she had a dedicated room just for displaying them.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "The shop was known as a hotspot for those in need of quick personal protection items, stun guns being one of the favorites.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "The storekeeper was able to confirm that a woman fitting Letti's description had indeed been in the shop on the day of Charlotte's death and had bought a stun gun.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "Winston noted, during his conversation with her, that Letti had been seen effectively using a stun gun at a concert previously.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Overtly confident, maybe due to the self-defense classes she had taken where they taught proper use of a stun gun.",
+      "about": "Letti",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "\"... and you have personal security, with the stun gun, huh?\" he questioned subtly.",
+      "about": "Letti",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "He knew that there was a lot of bad blood between the victim, Charlotte, and his current person of interest, Deborah.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Charlotte had reportedly been continually harsh to Deborah in public, creating a hostile work environment and undermining Deborah's reputation both professionally and personally.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "Just a short time before the murder occurred, Deborah arrived at Charlotte's house in response to a job invite from Charlotte.",
+      "about": "Deborah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "This was confirmed by a neighbor who saw her pull up in her car.",
+      "about": "Deborah",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "As he approached the door, he glanced down to see the only items of interest in the driveway - a collection of house keys and what looked like a self-defense weapon.",
+      "about": "Deborah",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "An acquaintance of Deborah reportedly saw her purchasing a stun gun recently, and indeed saw her carrying it as she entered Charlotte's house, that was the last time she was seen with it.",
+      "about": "Deborah",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Yet it wasn’t necessarily an uncommon purchase considering Deborah's past as a security officer.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Winston followed Deborah into the kitchen and instinctively glanced around.",
+      "about": "Deborah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "The kitchen utensils were put away, the counter was cleaned, everything seemed to be in place.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Charlotte, the victim, had always been meticulous about her surroundings, perhaps an underlying reason for the rift between her and Deborah.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "\"Charlotte asked me over for a job, and she left the keys for me since she wouldn't be home,\" she replied, emotion slowly creeping up on her face.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"And the stun gun on your belt...\" he prompted, gesturing towards the weapon.",
+      "about": "Deborah",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "\"As a former security guard, I've got a permit,\" Deborah quickly replied, \"I've had it for ages.",
+      "about": "Deborah",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "I used it when I had to maintain order or defend myself.\"",
+      "about": "Deborah",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "\"I understand Charlotte has been ill-treating you in public. Is this true, Deborah?\"",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "Deborah seemed to choke on her words before finding her voice, \"Yeah, and it wasn't just in public.",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "She just... she just didn't stop.\"",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "\"And the rumors? Did you try talking to her about them?\"",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "She nodded, \"Several times, but she didn't stop.\"",
+      "about": "Deborah",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Charlotte's house was found locked when the body was found... locked from the outside.",
+      "about": "Deborah",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "Images of Deborah arriving to Charlotte’s house with her stun gun, moments before Charlotte’s murder, replayed in his mind.",
+      "about": "Deborah",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

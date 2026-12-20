@@ -1,0 +1,366 @@
+{
+  "case_id": "mm_008",
+  "suspects_order": [
+    "Ronald",
+    "Julia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Kent",
+  "weapon": "snake venom",
+  "crime_scene": "mosque",
+  "police_report": "In the hushed sanctity of a mosque, Kent falls victim to a deadly snake venom, leaving Detective Winston with two prime suspects: Ronald and Julia. Kent was found dead at the mosque; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Ronald",
+      "role": "Ronald",
+      "public_statement": "Detective Winston, I have nothing to do with those papers! Kent was here for prayers daily; he was very religious. He had no reason to hurt anyone.",
+      "alibi_claim": "During the time of the incident, I was at the zoo, handling the dangerous animals as part of my duties.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As he was flipping through the guard’s file, he noticed the man’s name, Ronald.",
+        "He was a unique type of security, it seems - besides patrolling the mosque during prayer hours, he also worked at the zoo, and one of his main duties involved handling the zoo's assortment of dangerous animals, including venomous snakes.",
+        "God knows there were too many types of them at that zoo.",
+        "\"Detective Winston, Kent was here for prayers daily, he was very religious,\" he said when Winston picked up.",
+        "\"I have nothing to do with those papers!\""
+      ],
+      "secrets": [
+        "Ronald worked during prayer hours which meant he could've seen Kent arriving or leaving.",
+        "There was no way for Ronald to miss seeing Kent on his death day.",
+        "\"So, you are also a snake keeper at the zoo, Ronald?\"",
+        "I have the keys to all the enclosures, from the common rattlesnakes to the deadly cobras.\"",
+        "Winston nodded, thanked Ronald for his time, then turned his back towards him, leaving Ronald alone with the darkening facade of the mosque and a bag of anxiety."
+      ],
+      "refs": {
+        "knowledge": [
+          33,
+          34,
+          35,
+          37,
+          49
+        ],
+        "secrets": [
+          39,
+          41,
+          51,
+          53,
+          55
+        ]
+      }
+    },
+    {
+      "name": "Julia",
+      "role": "Julia",
+      "public_statement": "I trained as a herpetologist, that's my background. I work with venomous snakes, detective. Research.",
+      "alibi_claim": "I was at the mosque nearby when the incident occurred. I work there as a volunteer.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Walking into the complex building, the detective stopped outside the Herpetarium where Julia currently worked.",
+        "Julia once mentioned offhandedly, \"I trained as a herpetologist, that's my background.\"",
+        "\"Julia?\" He questioned, gaining her attention.",
+        "\"Mind if we talk a moment?\"",
+        "Introduce Julia – New Software Engineer.\"",
+        "She rolled her eyes and said, \"I'm now working as a software engineer.\"",
+        "\"Did you know about the info posted on the company's Facebook page yesterday?\" He asked.",
+        "She shook her head, adding, \"I never keep up with that.",
+        "Too busy with my work, you see.",
+        "Truthfully, I don't even have a Facebook account of my own.\"",
+        "\"Do you visit the mosque nearby?\" He questioned. She nodded.",
+        "\"I work with venomous snakes, detective,\" she said, a matter of factly tone threading her voice. \"Research.\""
+      ],
+      "secrets": [
+        "He stared at the array of snakes - some small, some dangerously large, but all housed carefully in glass terrariums.",
+        "Julia was in the midst of handling one of the sizeable serpents, its scales reflecting the light in an almost hypnotic way.",
+        "\"Why, yes, I do. I was there with my cousin Kent the same day before...\" her voice wavered. \"We had a disagreement.",
+        "He continued toward the office door where a zoo security guard profile was awaiting him, the guard whose shift happened to line up with the time of the Kent's death at the mosque."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          7,
+          9,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          19,
+          24
+        ],
+        "secrets": [
+          5,
+          6,
+          20,
+          32
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Julia",
+      "description": "She escorted Winston to her home soon after, where a vial of snake venom sat on her coffee table.",
+      "implicates": "Julia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Julia",
+      "description": "\"Did you know snake venom can be lethal?\" said the officer as he stepped aside to let a group of zookeepers from the local zoo, renowned for its variety of venomous snakes, carry a large reticulated python past.",
+      "implicates": "Julia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 30
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Ronald",
+      "description": "After arriving at the mosque, Winston saw Ronald standing guard.",
+      "implicates": "Ronald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Ronald",
+      "description": "\"Ronald, we found these,\" Winston showed Ronald the documents found in Kent's possession.",
+      "implicates": "Ronald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Ronald",
+      "description": "The paperwork portrayed previous indictments, some acquittals, some convictions.",
+      "implicates": "Ronald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Ronald",
+      "description": "Ronald's entire criminal record laid bare on papers.",
+      "implicates": "Ronald",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the hushed sanctity of a mosque, Kent falls victim to a deadly snake venom, leaving Detective Winston with two prime suspects: Ronald and Julia.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 3,
+      "text": "Walking into the complex building, the detective stopped outside the Herpetarium where Julia currently worked.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Julia once mentioned offhandedly, \"I trained as a herpetologist, that's my background.\"",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "He stared at the array of snakes - some small, some dangerously large, but all housed carefully in glass terrariums.",
+      "about": "Julia",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Julia was in the midst of handling one of the sizeable serpents, its scales reflecting the light in an almost hypnotic way.",
+      "about": "Julia",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "\"Julia?\" He questioned, gaining her attention.",
+      "about": "Julia",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "\"Mind if we talk a moment?\"",
+      "about": "Julia",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "Introduce Julia – New Software Engineer.\"",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "She rolled her eyes and said, \"I'm now working as a software engineer.\"",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"Did you know about the info posted on the company's Facebook page yesterday?\" He asked.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "She shook her head, adding, \"I never keep up with that.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Too busy with my work, you see.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Truthfully, I don't even have a Facebook account of my own.\"",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"Do you visit the mosque nearby?\" He questioned. She nodded.",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"Why, yes, I do. I was there with my cousin Kent the same day before...\" her voice wavered. \"We had a disagreement.",
+      "about": "Julia",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "She escorted Winston to her home soon after, where a vial of snake venom sat on her coffee table.",
+      "about": "Julia",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "\"I work with venomous snakes, detective,\" she said, a matter of factly tone threading her voice. \"Research.\"",
+      "about": "Julia",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "\"Did you know snake venom can be lethal?\" said the officer as he stepped aside to let a group of zookeepers from the local zoo, renowned for its variety of venomous snakes, carry a large reticulated python past.",
+      "about": "Julia",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "He continued toward the office door where a zoo security guard profile was awaiting him, the guard whose shift happened to line up with the time of the Kent's death at the mosque.",
+      "about": "Julia",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "As he was flipping through the guard’s file, he noticed the man’s name, Ronald.",
+      "about": "Ronald",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "He was a unique type of security, it seems - besides patrolling the mosque during prayer hours, he also worked at the zoo, and one of his main duties involved handling the zoo's assortment of dangerous animals, including venomous snakes.",
+      "about": "Ronald",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "God knows there were too many types of them at that zoo.",
+      "about": "Ronald",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "\"Detective Winston, Kent was here for prayers daily, he was very religious,\" he said when Winston picked up.",
+      "about": "Ronald",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Ronald worked during prayer hours which meant he could've seen Kent arriving or leaving.",
+      "about": "Ronald",
+      "kind": "opportunity"
+    },
+    {
+      "id": 40,
+      "text": "Kent was there pretty much every day.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "There was no way for Ronald to miss seeing Kent on his death day.",
+      "about": "Ronald",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "After arriving at the mosque, Winston saw Ronald standing guard.",
+      "about": "Ronald",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "\"Ronald, we found these,\" Winston showed Ronald the documents found in Kent's possession.",
+      "about": "Ronald",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "The paperwork portrayed previous indictments, some acquittals, some convictions.",
+      "about": "Ronald",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Ronald's entire criminal record laid bare on papers.",
+      "about": "Ronald",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "\"I have nothing to do with those papers!\"",
+      "about": "Ronald",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "\"So, you are also a snake keeper at the zoo, Ronald?\"",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "I have the keys to all the enclosures, from the common rattlesnakes to the deadly cobras.\"",
+      "about": "Ronald",
+      "kind": "means"
+    },
+    {
+      "id": 55,
+      "text": "Winston nodded, thanked Ronald for his time, then turned his back towards him, leaving Ronald alone with the darkening facade of the mosque and a bag of anxiety.",
+      "about": "Ronald",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,498 @@
+{
+  "case_id": "mm_166",
+  "suspects_order": [
+    "Chris",
+    "Gloria"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Murray",
+  "weapon": "bottle of bleach",
+  "crime_scene": "bustling office",
+  "police_report": "In a bustling office, a mundane bottle of bleach becomes a lethal weapon, leading to the chilling murder of Murray; it's up to the sharp-minded Detective Winston to navigate through a web of deceit spun by Chris and Gloria, the enigmatic suspects. Murray was found dead at the bustling office; the weapon was bottle of bleach.",
+  "suspects": [
+    {
+      "name": "Chris",
+      "role": "Chris",
+      "public_statement": "Yes, sir. My coaching matches the office's regular hours, and I was here all day. I was focused on equipment maintenance and supply management. Everyone was... upset about the decision, but that's not unusual after a close game.",
+      "alibi_claim": "I was in the equipment room all afternoon, making sure everything was clean and safe for the next match.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston sat in the hard plastic chair outside the office of Chris, the coach of the office's intramural sports leagues.",
+        "The stakes high, the loss did not sit well with the team or Chris, as Winston observed from the stern look on the coach's face.",
+        "\"Everyone was... upset,\" Winston found the right word, \"about the decision.",
+        "“You’re here during the day, right?”",
+        "“Yes, sir. My coaching matches the office's regular hours,” Chris replied.",
+        "“Funny, Detect. I’m responsible for equipment and supply maintenance.",
+        "And trust me, yanking up fifty-pound weights and keeping the towels and bottles clean and safe - it ain’t no walk in the park.”",
+        "Have to keep it all clean and safe,\" Chris echoed.",
+        "Winston recollected an incident from the past where a young office athlete under Chris's coaching had ingested cleaning fluid, mistaken for water no less, and had an unpleasantly grim hospital visit.",
+        "There was certainly more to uncover; the echoes of past and present were too loud to ignore."
+      ],
+      "secrets": [
+        "The door cracked open, and Chris invited Winston in.",
+        "The office was small but spacious enough to hold stacks of sports equipment, training manuals and a variety of cleaning agents that he included as part of his coaching supplies - everything from towels to a close-to-empty bottle of bleach.",
+        "Winston looked at the bleach and couldn't help but recollect the unfortunate death of Murray, caused by poison.",
+        "Chris grimaced as he spoke out the name of the victim, a surprising response from an individual not typically associated with the inter-office politics.",
+        "\"When did you last see him, Chris?\"",
+        "Over a decision in the final game, you know.\" Chris's voice grew noticeably cooler.",
+        "There had been confrontations, Winston had heard, and the echo of an argument -- Murray's decision suddenly seemed to favor the rival team.",
+        "The last match was important, wasn't it?\"",
+        "Chris's evasive reply wrapped around his rising passion for the job.",
+        "The loss was more personal, Winston noted.",
+        "“Your duties - it must be more than throwing balls and yelling at players.”",
+        "\"Safe? Like using cleaning products perhaps,” Winston stated, looking right at the supplies Chris kept in his office."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          47,
+          49,
+          54,
+          56,
+          59,
+          60,
+          63,
+          64,
+          70
+        ],
+        "secrets": [
+          37,
+          38,
+          39,
+          41,
+          43,
+          45,
+          48,
+          50,
+          52,
+          53,
+          57,
+          61
+        ]
+      }
+    },
+    {
+      "name": "Gloria",
+      "role": "Gloria",
+      "public_statement": "Every second counts, Detective... My rehearsals always seem to go overtime, and no, only for late-night practices. And I believe Murray also preferred afterhours here.",
+      "alibi_claim": "I was in the practice space, rehearsing and cleaning costumes. The newspaper clippings and the late-night practices are all part of my routine.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston found himself amongst Gloria's dominion.",
+        "“Ms. Gloria, could I have a moment of your time?” Winston asked, interrupting her choreography.",
+        "“Every second counts, Detective... My rehearsals always seem to go overtime,” Gloria replied, her voice resounding in the empty practice space.",
+        "Around her, a set of costumes lined the room, each one carefully cleaned.",
+        "Gloria had a reputation for maintaining the utmost hygiene in her costumes.",
+        "Given her late-night practices, she had repurposed a portion of the room to serve as her personal living space.",
+        "Also, the sheer size of the cabinet suggested it might be Gloria’s version of a living room.",
+        "That’s quite full of newspaper clippings.\"",
+        "A peculiar morning ritual, I know...,\" Gloria replied, confirming her subscription to every local newspaper.",
+        "\"No, only for late-night practices. And I believe Murray also preferred afterhours here,\" Gloria offered."
+      ],
+      "secrets": [
+        "Gloria pushed aside her rehearsal props, which included a curious bleach bottle among her personal belongings, providing Winston a chair in her living quarters in the rehearsal building."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          15,
+          18,
+          20,
+          24,
+          30
+        ],
+        "secrets": [
+          14
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The cause of death was a strange one - bleach ingestion.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Gloria",
+      "description": "Winston remarked, \"It's unusual to see a dance studio without a security camera.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Gloria",
+      "description": "The owners not concerned about break-ins?\"",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "In her living space, an enormous filing cabinet stood imposingly, filled to the brim with newspaper clippings.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Gloria",
+      "description": "\"I see you have a large filing cabinet in your living quarters, Gloria.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Gloria",
+      "description": "\"You certainly seem to research chemicals, too,” Winston observed, his eye having been caught by the organized array of chemical notations and formulas that were punctuating her choreography notes.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Gloria",
+      "description": "“Absolutely,\" Gloria animatedly replied, quickly adding, \"For example, bleach is highly toxic when ingested.",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Gloria",
+      "description": "It's commonly used for maintaining the hygiene of the costumes.”",
+      "implicates": "Gloria",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Chris",
+      "description": "Winston left the office, running over the conversation in his mind as he remembered the empty bottle of bleach in the corner of Chris’s office.",
+      "implicates": "Chris",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 69
+    }
+  ],
+  "case_notes": [
+    "His latest case involved a peculiar victim, Murray, who was fond of working alone during the twilight hours in his office.",
+    "“Well, they leave matters of security to us... How could I help, Detective?”",
+    "Winston could tell she was fond of keeping up with recent events.",
+    "\"Ah, Detective, I like to stay informed...",
+    "I make it a point to read through every obituary in the early morning.",
+    "Winston recalled the chatter at the water-cooler about last week's defeat in the championship game."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "His latest case involved a peculiar victim, Murray, who was fond of working alone during the twilight hours in his office.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The cause of death was a strange one - bleach ingestion.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "Winston found himself amongst Gloria's dominion.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "“Ms. Gloria, could I have a moment of your time?” Winston asked, interrupting her choreography.",
+      "about": "Gloria",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "“Every second counts, Detective... My rehearsals always seem to go overtime,” Gloria replied, her voice resounding in the empty practice space.",
+      "about": "Gloria",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "Around her, a set of costumes lined the room, each one carefully cleaned.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Gloria had a reputation for maintaining the utmost hygiene in her costumes.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Winston remarked, \"It's unusual to see a dance studio without a security camera.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "The owners not concerned about break-ins?\"",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 13,
+      "text": "“Well, they leave matters of security to us... How could I help, Detective?”",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Gloria pushed aside her rehearsal props, which included a curious bleach bottle among her personal belongings, providing Winston a chair in her living quarters in the rehearsal building.",
+      "about": "Gloria",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "Given her late-night practices, she had repurposed a portion of the room to serve as her personal living space.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "In her living space, an enormous filing cabinet stood imposingly, filled to the brim with newspaper clippings.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "Winston could tell she was fond of keeping up with recent events.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Also, the sheer size of the cabinet suggested it might be Gloria’s version of a living room.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "\"I see you have a large filing cabinet in your living quarters, Gloria.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "That’s quite full of newspaper clippings.\"",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "\"Ah, Detective, I like to stay informed...",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "I make it a point to read through every obituary in the early morning.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "A peculiar morning ritual, I know...,\" Gloria replied, confirming her subscription to every local newspaper.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "\"You certainly seem to research chemicals, too,” Winston observed, his eye having been caught by the organized array of chemical notations and formulas that were punctuating her choreography notes.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "“Absolutely,\" Gloria animatedly replied, quickly adding, \"For example, bleach is highly toxic when ingested.",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "It's commonly used for maintaining the hygiene of the costumes.”",
+      "about": "Gloria",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "\"No, only for late-night practices. And I believe Murray also preferred afterhours here,\" Gloria offered.",
+      "about": "Gloria",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Winston sat in the hard plastic chair outside the office of Chris, the coach of the office's intramural sports leagues.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "The door cracked open, and Chris invited Winston in.",
+      "about": "Chris",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "The office was small but spacious enough to hold stacks of sports equipment, training manuals and a variety of cleaning agents that he included as part of his coaching supplies - everything from towels to a close-to-empty bottle of bleach.",
+      "about": "Chris",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "Winston looked at the bleach and couldn't help but recollect the unfortunate death of Murray, caused by poison.",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "Chris grimaced as he spoke out the name of the victim, a surprising response from an individual not typically associated with the inter-office politics.",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "\"When did you last see him, Chris?\"",
+      "about": "Chris",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "Over a decision in the final game, you know.\" Chris's voice grew noticeably cooler.",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "Winston recalled the chatter at the water-cooler about last week's defeat in the championship game.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "The stakes high, the loss did not sit well with the team or Chris, as Winston observed from the stern look on the coach's face.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "There had been confrontations, Winston had heard, and the echo of an argument -- Murray's decision suddenly seemed to favor the rival team.",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"Everyone was... upset,\" Winston found the right word, \"about the decision.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "The last match was important, wasn't it?\"",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Chris's evasive reply wrapped around his rising passion for the job.",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "The loss was more personal, Winston noted.",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "“You’re here during the day, right?”",
+      "about": "Chris",
+      "kind": "alibi"
+    },
+    {
+      "id": 56,
+      "text": "“Yes, sir. My coaching matches the office's regular hours,” Chris replied.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "“Your duties - it must be more than throwing balls and yelling at players.”",
+      "about": "Chris",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "“Funny, Detect. I’m responsible for equipment and supply maintenance.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 60,
+      "text": "And trust me, yanking up fifty-pound weights and keeping the towels and bottles clean and safe - it ain’t no walk in the park.”",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 61,
+      "text": "\"Safe? Like using cleaning products perhaps,” Winston stated, looking right at the supplies Chris kept in his office.",
+      "about": "Chris",
+      "kind": "means"
+    },
+    {
+      "id": 63,
+      "text": "Have to keep it all clean and safe,\" Chris echoed.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 64,
+      "text": "Winston recollected an incident from the past where a young office athlete under Chris's coaching had ingested cleaning fluid, mistaken for water no less, and had an unpleasantly grim hospital visit.",
+      "about": "Chris",
+      "kind": "background"
+    },
+    {
+      "id": 69,
+      "text": "Winston left the office, running over the conversation in his mind as he remembered the empty bottle of bleach in the corner of Chris’s office.",
+      "about": "Chris",
+      "kind": "evidence"
+    },
+    {
+      "id": 70,
+      "text": "There was certainly more to uncover; the echoes of past and present were too loud to ignore.",
+      "about": "Chris",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

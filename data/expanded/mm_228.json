@@ -1,0 +1,385 @@
+{
+  "case_id": "mm_228",
+  "suspects_order": [
+    "Lucy",
+    "Jacqueline"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Tommy",
+  "weapon": "shiv",
+  "crime_scene": "local fitness center",
+  "police_report": "In the high-intensity world of a local fitness center, Tommy's exercise regime is abruptly terminated by a lethal shiv; now it's up to the grizzled Detective Winston to break through the sweat and secrets as he hones in on two prime suspects, Lucy and Jacqueline. Tommy was found dead at the local fitness center; the weapon was shiv.",
+  "suspects": [
+    {
+      "name": "Lucy",
+      "role": "Lucy",
+      "public_statement": "I can't believe this is happening. I had no idea about Tommy's involvement with those dance performances. I was just there for a routine check-in, nothing more.",
+      "alibi_claim": "I was at the dance studio rehearsing for my performance when the incident occurred. I have witnesses who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The revelation about Lucy's professional life and her peculiar dance performances stunned him.",
+        "The receptionist said, “If her secret was ever exposed, Lucy's career would end disastrously.",
+        "As for her dance, her use of the shiv as part of her show is quite an expected sight.”",
+        "Winston's weary eyes scanned over the case files strewn about his cluttered desk.",
+        "The steady hum of the police station's fluorescent lights created a rhythm to his thoughts; a rhythm punctuated by the geopolitical chatter of recent daily news and opinions from Tommy's supporters."
+      ],
+      "secrets": [
+        "He rewound to the point where he noticed Lucy leave the fitness center.",
+        "The time stamp showed 15 minutes after the coroner's estimated time of death of Tommy, the unfortunate victim.",
+        "Tommy had been receiving payments from Lucy, presumably to keep some secret that Lucy had unwittingly divulged.",
+        "Tommy, however, had made known that it wasn't enough... that she needed to pay him a larger sum... a sum she wasn't able to produce.",
+        "It turned out, Lucy, a known dancer, had an upcoming practice at the same fitness center on the fateful day of Tommy's demise.",
+        "Lucy's dance was quite unique--she danced with a shiv, not just as a prop, but as an integral part of her performance, spinning, slashing, and twirling it around.",
+        "Winston decided to visit the fitness center and found Lucy's signature in the sign-in sheet, marked at the same exact time as Tommy's estimated time of death.",
+        "The receptionist chipped in, \"Lucy entered here with Tommy that day... this was actually the first time I'd seen them together.\"",
+        "This suggested that Lucy had no choice but to confront Tommy in an attempt to stop his blackmailing."
+      ],
+      "refs": {
+        "knowledge": [
+          13,
+          14,
+          15,
+          22,
+          23
+        ],
+        "secrets": [
+          2,
+          3,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "name": "Jacqueline",
+      "role": "Jacqueline",
+      "public_statement": "Hello, detective, I've been going to the gym every day at the same time for years. It's my routine.",
+      "alibi_claim": "I was at the fitness center, on the elliptical, during the time of the incident.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He recalled Jacqueline, a notoriously private woman, often speaking out against Tommy in townhall meetings.",
+        "Seemed old Tommy achieved a lot of local support, in stark contrast to Jacqueline's more solitary lifestyle.",
+        "She kept to herself during the day, attending the local fitness center with methodical consistency.",
+        "He found Jacqueline during her daily gym routine, towel draped over her shoulder, whirring away on an elliptical.",
+        "She wasn't much of a people person which reflected in her sparse network of people she called friends.",
+        "It wasn't lost on Winston that Tommy met his end at this very gym, during the times Jacqueline was usually here.",
+        "\"You know how it is, detective. Same routine, every day.\"",
+        "Granny or not, Jacqueline's routine, political opposition, and solitary habits seemed woven tightly into this case's fabric."
+      ],
+      "secrets": [
+        "Winston decided to visit Jacqueline, remembering her as a nocturnal creature of sorts.",
+        "A peculiar sight in their quiet suburban neighbourhood, Jacqueline walking around at midnight like it was midday.",
+        "Made him wonder if this sudden bout of public solitude was her coping mechanism to the loneliness.",
+        "Despite this, she had a knack for voicing her political opinions against Tommy's propaganda since he gained popularity.",
+        "As Winston drove away after their brief meeting, he couldn’t help but notice Jacqueline stepping out for her regular midnight stroll, bathed in the orange glow of the streetlights.",
+        "Her quiet opposition to Tommy’s politics echoed in her campaign contributions, driving anti-Tommy sentiment as much as a grandma with limited friends could."
+      ],
+      "refs": {
+        "knowledge": [
+          25,
+          26,
+          29,
+          31,
+          32,
+          35,
+          39,
+          43
+        ],
+        "secrets": [
+          27,
+          28,
+          30,
+          33,
+          40,
+          42
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Detective Winston sat in the briefing room, carefully analyzing the security camera footage from the suburban shopping complex.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "Moreover, Winston discovered a faded, grubby envelope in Tommy’s gym locker.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Lucy",
+      "description": "It was an anonymous letter, revealing Lucy's secret.",
+      "implicates": "Lucy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Lucy",
+      "description": "Surprisingly, upon comparing Lucy’s signature from the sign-in sheet with the handwriting on the envelope, Winston realized Lucy herself had written the letter.",
+      "implicates": "Lucy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Lucy",
+      "description": "Lucy, it seemed, had accidentally written the letter meant to be anonymous, revealing her secret to Tommy.",
+      "implicates": "Lucy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Jacqueline",
+      "description": "As Winston shifted gears, the digitized radio voices filled the car, talking about Tommy's rally, his sudden popularity, and his untimely death.",
+      "implicates": "Jacqueline",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    }
+  ],
+  "case_notes": [
+    "In the high-intensity world of a local fitness center, Tommy's exercise regime is abruptly terminated by a lethal shiv; now it's up to the grizzled Detective Winston to break through the sweat and secrets as he hones in on two prime suspects, Lucy and Jacqueline.",
+    "From where Winston sat, Tommy's controversial views had certainly ruffled some neighbourhood feathers."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the high-intensity world of a local fitness center, Tommy's exercise regime is abruptly terminated by a lethal shiv; now it's up to the grizzled Detective Winston to break through the sweat and secrets as he hones in on two prime suspects, Lucy and Jacqueline.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Detective Winston sat in the briefing room, carefully analyzing the security camera footage from the suburban shopping complex.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "He rewound to the point where he noticed Lucy leave the fitness center.",
+      "about": "Lucy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 3,
+      "text": "The time stamp showed 15 minutes after the coroner's estimated time of death of Tommy, the unfortunate victim.",
+      "about": "Lucy",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "Tommy had been receiving payments from Lucy, presumably to keep some secret that Lucy had unwittingly divulged.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Tommy, however, had made known that it wasn't enough... that she needed to pay him a larger sum... a sum she wasn't able to produce.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "It turned out, Lucy, a known dancer, had an upcoming practice at the same fitness center on the fateful day of Tommy's demise.",
+      "about": "Lucy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "Lucy's dance was quite unique--she danced with a shiv, not just as a prop, but as an integral part of her performance, spinning, slashing, and twirling it around.",
+      "about": "Lucy",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Winston decided to visit the fitness center and found Lucy's signature in the sign-in sheet, marked at the same exact time as Tommy's estimated time of death.",
+      "about": "Lucy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "The receptionist chipped in, \"Lucy entered here with Tommy that day... this was actually the first time I'd seen them together.\"",
+      "about": "Lucy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "This suggested that Lucy had no choice but to confront Tommy in an attempt to stop his blackmailing.",
+      "about": "Lucy",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "The revelation about Lucy's professional life and her peculiar dance performances stunned him.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "The receptionist said, “If her secret was ever exposed, Lucy's career would end disastrously.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "As for her dance, her use of the shiv as part of her show is quite an expected sight.”",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Moreover, Winston discovered a faded, grubby envelope in Tommy’s gym locker.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "It was an anonymous letter, revealing Lucy's secret.",
+      "about": "Lucy",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Surprisingly, upon comparing Lucy’s signature from the sign-in sheet with the handwriting on the envelope, Winston realized Lucy herself had written the letter.",
+      "about": "Lucy",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Lucy, it seemed, had accidentally written the letter meant to be anonymous, revealing her secret to Tommy.",
+      "about": "Lucy",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "Winston's weary eyes scanned over the case files strewn about his cluttered desk.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "The steady hum of the police station's fluorescent lights created a rhythm to his thoughts; a rhythm punctuated by the geopolitical chatter of recent daily news and opinions from Tommy's supporters.",
+      "about": "Lucy",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "From where Winston sat, Tommy's controversial views had certainly ruffled some neighbourhood feathers.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "He recalled Jacqueline, a notoriously private woman, often speaking out against Tommy in townhall meetings.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Seemed old Tommy achieved a lot of local support, in stark contrast to Jacqueline's more solitary lifestyle.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Winston decided to visit Jacqueline, remembering her as a nocturnal creature of sorts.",
+      "about": "Jacqueline",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "A peculiar sight in their quiet suburban neighbourhood, Jacqueline walking around at midnight like it was midday.",
+      "about": "Jacqueline",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "She kept to herself during the day, attending the local fitness center with methodical consistency.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Made him wonder if this sudden bout of public solitude was her coping mechanism to the loneliness.",
+      "about": "Jacqueline",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "He found Jacqueline during her daily gym routine, towel draped over her shoulder, whirring away on an elliptical.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "She wasn't much of a people person which reflected in her sparse network of people she called friends.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Despite this, she had a knack for voicing her political opinions against Tommy's propaganda since he gained popularity.",
+      "about": "Jacqueline",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "It wasn't lost on Winston that Tommy met his end at this very gym, during the times Jacqueline was usually here.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"You know how it is, detective. Same routine, every day.\"",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "As Winston drove away after their brief meeting, he couldn’t help but notice Jacqueline stepping out for her regular midnight stroll, bathed in the orange glow of the streetlights.",
+      "about": "Jacqueline",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "Her quiet opposition to Tommy’s politics echoed in her campaign contributions, driving anti-Tommy sentiment as much as a grandma with limited friends could.",
+      "about": "Jacqueline",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Granny or not, Jacqueline's routine, political opposition, and solitary habits seemed woven tightly into this case's fabric.",
+      "about": "Jacqueline",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "As Winston shifted gears, the digitized radio voices filled the car, talking about Tommy's rally, his sudden popularity, and his untimely death.",
+      "about": "Jacqueline",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

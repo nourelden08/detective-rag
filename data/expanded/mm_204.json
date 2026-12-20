@@ -1,0 +1,377 @@
+{
+  "case_id": "mm_204",
+  "suspects_order": [
+    "Patrick",
+    "Alvin"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Angela",
+  "weapon": "explosion",
+  "crime_scene": "devastating home explosion that claims the life of Angela",
+  "police_report": "In the aftermath of a devastating home explosion that claims the life of Angela, seasoned Detective Winston hones in on two prime suspects: Patrick and Alvin. Angela was found dead at the devastating home explosion that claims the life of Angela; the weapon was explosion.",
+  "suspects": [
+    {
+      "name": "Patrick",
+      "role": "Patrick",
+      "public_statement": "I can't believe this is happening. I have no idea what you're talking about. I was just passing by when Detective mentioned something about the area. I often go that way when I'm heading home.",
+      "alibi_claim": "Detective... it's not far from here, I often pass by when I go home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston had known Patrick through his work, not because he surfed but because of his other role in demolition, an occupation that naturally involved a great deal of work with explosives.",
+        "He opened his notebook to a page of carefully penned notes about Patrick's financial troubles.",
+        "I guess she had enough of my money problems and empty promises.\"",
+        "\"Detective... it's not far from here, I often pass by when I go home,\" Patrick replied, his face tense at the questioning."
+      ],
+      "secrets": [
+        "This wasn't his usual surfing job but his part-time work as a demolition worker. This was no doubt, Patrick.",
+        "Winston set off to the beach in search of Patrick, eventually spotting him as he was patiently teaching a young boy how to ride the waves.",
+        "\"I heard that you've been having some trouble... getting into a failed investment, left with a sizeable debt?”",
+        "Lost all my savings, even borrowed a huge amount from Angela, but the investment went under.\"",
+        "\"And you haven't been able to pay her back because you lost your main job?\"",
+        "\"Angela ever threaten to, oh, say, call the police on you?\"",
+        "Patrick hesitated before finally sighing and admitting, \"Yes, she did. More than once.",
+        "Glancing around the beach, he then asked, \"You were around Angela's house the evening of the explosion?\"",
+        "\"You use explosives much with your part-time work and your frequent training, Patrick?\"",
+        "Patrick seemed to straighten, “I have, yes, in controlled environments and with appropriate permits.”",
+        "Not another word was spoken between them as he walked away, leaving a nervous Patrick behind."
+      ],
+      "refs": {
+        "knowledge": [
+          6,
+          12,
+          23,
+          26
+        ],
+        "secrets": [
+          4,
+          7,
+          13,
+          15,
+          18,
+          20,
+          22,
+          25,
+          29,
+          30,
+          33
+        ]
+      }
+    },
+    {
+      "name": "Alvin",
+      "role": "Alvin",
+      "public_statement": "I've always been reliable, Winston. I was at my usual spot, delivering packages as usual. Angela always had a kind word for me, but I swear I had nothing to do with what happened.",
+      "alibi_claim": "I was at Angela's place around lunchtime, just dropping off her usual delivery. We chatted for a bit, as usual, and then I left. I was nowhere near the scene of the explosion.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston gave a slow pull from his coffee as he sat across from Alvin, the typically even-tempered delivery man whose vehicle was loaded and ready for his daily route through town.",
+        "Alvin's calm demeanor had earned him a reputation among the townsfolk as reliable, if not a tad peculiar due to his habit of having his lunch beside graves.",
+        "His daily routines had put him on a first-name basis with Angela, as she always made a point to personally welcome him into her home when he arrived with her deliveries.",
+        "This interest didn't surprise Winston. Alvin was known to frequent antique shops, specifically those that boasted a range of mortuary relics.",
+        "It was odd, sure, but Alvin being odd was one of the few things that gave him character.",
+        "It was common knowledge in their tight-knit community where personal histories were difficult to conceal.",
+        "Winston finished his coffee, his mind firmly focused on the explosion that had taken Angela's life, the package that had been delivered, and questions that were begging to be answered."
+      ],
+      "secrets": [
+        "Alvin's reliable routine encompassed the entire town including the cemetery - on today's agenda, he'd be stopping at Angela's to drop off a package.",
+        "\"I've just bought a vintage Victorian-era coffin from an auction.",
+        "Also, I am picking up some decommissioned explosives from a contact in the military.",
+        "\"Did you know Angela?\" he asked Alvin in a low tone, a hint of suspicion in his voice. Alvin nodded, \"Yes. I deliver her packages regularly.",
+        "Also,\" he said after a pause, \"I was due to deliver a package to her today.\"",
+        "Alvin’s past in the military gave him the exposure and knowledge about explosives that most people didn't have."
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          35,
+          37,
+          44,
+          45,
+          52,
+          56
+        ],
+        "secrets": [
+          36,
+          40,
+          41,
+          46,
+          47,
+          51
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Detective Winston grimly regarded the charred remains of Angela's home, considering the pieces of evidence.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Patrick",
+      "description": "\"Angela had been lending you money, huh?\"",
+      "implicates": "Patrick",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Patrick",
+      "description": "\"Well, nobody else was around her place at that time,\" Winston mentioned, \"Just an interesting fact.\"",
+      "implicates": "Patrick",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Angela was home that day to get her package, but she had not been prepared for what the delivery contained.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Alvin",
+      "description": "The investigation revealed that the fatal box delivered to Angela's house was filled with explosives, and the only man who Winston knew had any experience with such devices was Alvin.",
+      "implicates": "Alvin",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    }
+  ],
+  "case_notes": [
+    "In the aftermath of a devastating home explosion that claims the life of Angela, seasoned Detective Winston hones in on two prime suspects: Patrick and Alvin.",
+    "Home explosions were not commonly dealt with in his line of work, though he knew very well that such explosives were often used in demolitions.",
+    "With such knowledge, he was reminded of a local surfing instructor who also took part in an unconventional part-time job that would put him in frequent touch with explosives, training weekly on handling and disposal."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the aftermath of a devastating home explosion that claims the life of Angela, seasoned Detective Winston hones in on two prime suspects: Patrick and Alvin.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Detective Winston grimly regarded the charred remains of Angela's home, considering the pieces of evidence.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Home explosions were not commonly dealt with in his line of work, though he knew very well that such explosives were often used in demolitions.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "With such knowledge, he was reminded of a local surfing instructor who also took part in an unconventional part-time job that would put him in frequent touch with explosives, training weekly on handling and disposal.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "This wasn't his usual surfing job but his part-time work as a demolition worker. This was no doubt, Patrick.",
+      "about": "Patrick",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Winston had known Patrick through his work, not because he surfed but because of his other role in demolition, an occupation that naturally involved a great deal of work with explosives.",
+      "about": "Patrick",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Winston set off to the beach in search of Patrick, eventually spotting him as he was patiently teaching a young boy how to ride the waves.",
+      "about": "Patrick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "He opened his notebook to a page of carefully penned notes about Patrick's financial troubles.",
+      "about": "Patrick",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"I heard that you've been having some trouble... getting into a failed investment, left with a sizeable debt?”",
+      "about": "Patrick",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Lost all my savings, even borrowed a huge amount from Angela, but the investment went under.\"",
+      "about": "Patrick",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "\"Angela had been lending you money, huh?\"",
+      "about": "Patrick",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "\"And you haven't been able to pay her back because you lost your main job?\"",
+      "about": "Patrick",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"Angela ever threaten to, oh, say, call the police on you?\"",
+      "about": "Patrick",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "Patrick hesitated before finally sighing and admitting, \"Yes, she did. More than once.",
+      "about": "Patrick",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "I guess she had enough of my money problems and empty promises.\"",
+      "about": "Patrick",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Glancing around the beach, he then asked, \"You were around Angela's house the evening of the explosion?\"",
+      "about": "Patrick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 26,
+      "text": "\"Detective... it's not far from here, I often pass by when I go home,\" Patrick replied, his face tense at the questioning.",
+      "about": "Patrick",
+      "kind": "alibi"
+    },
+    {
+      "id": 27,
+      "text": "\"Well, nobody else was around her place at that time,\" Winston mentioned, \"Just an interesting fact.\"",
+      "about": "Patrick",
+      "kind": "evidence"
+    },
+    {
+      "id": 29,
+      "text": "\"You use explosives much with your part-time work and your frequent training, Patrick?\"",
+      "about": "Patrick",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "Patrick seemed to straighten, “I have, yes, in controlled environments and with appropriate permits.”",
+      "about": "Patrick",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "Not another word was spoken between them as he walked away, leaving a nervous Patrick behind.",
+      "about": "Patrick",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "Winston gave a slow pull from his coffee as he sat across from Alvin, the typically even-tempered delivery man whose vehicle was loaded and ready for his daily route through town.",
+      "about": "Alvin",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Alvin's calm demeanor had earned him a reputation among the townsfolk as reliable, if not a tad peculiar due to his habit of having his lunch beside graves.",
+      "about": "Alvin",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Alvin's reliable routine encompassed the entire town including the cemetery - on today's agenda, he'd be stopping at Angela's to drop off a package.",
+      "about": "Alvin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "His daily routines had put him on a first-name basis with Angela, as she always made a point to personally welcome him into her home when he arrived with her deliveries.",
+      "about": "Alvin",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"I've just bought a vintage Victorian-era coffin from an auction.",
+      "about": "Alvin",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "Also, I am picking up some decommissioned explosives from a contact in the military.",
+      "about": "Alvin",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "This interest didn't surprise Winston. Alvin was known to frequent antique shops, specifically those that boasted a range of mortuary relics.",
+      "about": "Alvin",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "It was odd, sure, but Alvin being odd was one of the few things that gave him character.",
+      "about": "Alvin",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"Did you know Angela?\" he asked Alvin in a low tone, a hint of suspicion in his voice. Alvin nodded, \"Yes. I deliver her packages regularly.",
+      "about": "Alvin",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "Also,\" he said after a pause, \"I was due to deliver a package to her today.\"",
+      "about": "Alvin",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "Angela was home that day to get her package, but she had not been prepared for what the delivery contained.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "The investigation revealed that the fatal box delivered to Angela's house was filled with explosives, and the only man who Winston knew had any experience with such devices was Alvin.",
+      "about": "Alvin",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "Alvin’s past in the military gave him the exposure and knowledge about explosives that most people didn't have.",
+      "about": "Alvin",
+      "kind": "means"
+    },
+    {
+      "id": 52,
+      "text": "It was common knowledge in their tight-knit community where personal histories were difficult to conceal.",
+      "about": "Alvin",
+      "kind": "background"
+    },
+    {
+      "id": 56,
+      "text": "Winston finished his coffee, his mind firmly focused on the explosion that had taken Angela's life, the package that had been delivered, and questions that were begging to be answered.",
+      "about": "Alvin",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

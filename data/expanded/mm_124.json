@@ -1,0 +1,371 @@
+{
+  "case_id": "mm_124",
+  "suspects_order": [
+    "Yvette",
+    "Lillian"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Justin",
+  "weapon": "rope",
+  "crime_scene": "abandoned hockey rink",
+  "police_report": "In the chilling silence of an abandoned hockey rink, Justin was found lifeless, strangled with a rope; Detective Winston now must dissect the truth from suspects, Yvette and Lillian. Justin was found dead at the abandoned hockey rink; the weapon was rope.",
+  "suspects": [
+    {
+      "name": "Yvette",
+      "role": "Suspect Yvette",
+      "public_statement": "Detective Winston began, pulling out his own chair at her inviting patio. 'Most of the day, yes,' Yvette confirmed. 'I just try to focus on my work, people have opinions, and I just try to move forward.'",
+      "alibi_claim": "I was at my studio most of the day, focusing on rehearsals and paperwork for the upcoming performance. I can't be anywhere near the rink where this happened.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"I have a few questions to ask pertaining to the events of the last night.\"",
+        "His gaze drifted around her property.",
+        "As a choreographer, she often used ropes as props in her performances.",
+        "It wasn't uncommon because they learned various forms of knot-tying for staging and safety purposes. Even a noose.",
+        "\"And were you at the rink when this all transpired?\"",
+        "\"Most of the day, yes.\" Yvette confirmed.",
+        "He knew Yvette’s reputation as a choreographer was critical to her.",
+        "It was not just her source of income; it was her status, her life.",
+        "Yvette had seen an early draft of the revealing speech herself.",
+        "\"Did the speech upset you, Yvette?\"",
+        "Stacks of paperwork about the latest crime related to a high-profile hockey player, Justin, lay across Winston’s desk.",
+        "Retirement had been just around the corner for Justin but his life was cut short and the hockey rink, ironically, had witnessed his curtain fall.",
+        "His team had been under a dark cloud of continuous defeat recently.",
+        "The local therapy center caught Winston's eye.",
+        "They had a peculiar technique using ropes."
+      ],
+      "secrets": [
+        "An odd location for sure, but it was where Justin had intended to give a speech criticizing Yvette during the show's intermission.",
+        "Winston thought and headed toward Yvette's house for a routine chat.",
+        "He asked steering back to the line of questioning.",
+        "\"I was there for the initial setup and Justin was there too.\"",
+        "The allegation that she had been plagiarizing her choreographies... it was a heavy burden.",
+        "Justin’s impending confession would have been devastating."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          10,
+          12,
+          13,
+          17,
+          19,
+          22,
+          23,
+          26,
+          27,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "secrets": [
+          4,
+          6,
+          18,
+          20,
+          24,
+          25
+        ]
+      }
+    },
+    {
+      "name": "Lillian",
+      "role": "Lillian",
+      "public_statement": "Hello... Justin, right? I was just lost in my thoughts, looking at this locket. I didn't expect anyone to come in.",
+      "alibi_claim": "I was in the library, mostly quiet, just reading and thinking about my past. I didn't leave until after everyone else had gone home.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He introduced himself to her, \"Hello...Lillian, right?\"",
+        "Lillian looked up from her reverie, \"Yes, that's correct,\" she responded, her gaze drifting back to the locket.",
+        "He dug out the files about Lillian's background.",
+        "She mostly stays quiet, lost in her locket.\"",
+        "Winston looked at Lillian, her head bowed low, avoiding any eye contact just like she did in her group sessions, according to the other patients."
+      ],
+      "secrets": [
+        "Lillian had frequently disclosed amongst her circle of friends that she passionately coveted the captain's position.",
+        "\"Does the therapy center monitor use of rope?\" Winston enquired casually.",
+        "Winston turned back to Lillian. Mutual animosity could have easily settled between Lillian and the victim in such a competitive environment, given their circumstances.",
+        "Winston weighed his next words carefully, \"Lillian... heard you've been wanting to be the team captain.\"",
+        "\"Yes, I did want that...\" her voice trailed away, \"I believe I would have done a good job.\"",
+        "Her tone dripped with contempt and displeasure towards Justin's power."
+      ],
+      "refs": {
+        "knowledge": [
+          41,
+          42,
+          44,
+          49,
+          51
+        ],
+        "secrets": [
+          45,
+          46,
+          50,
+          52,
+          53,
+          54
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Yvette",
+      "description": "Ropes were strewn and coiled up in various places.",
+      "implicates": "Yvette",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "His scan quickly landed on the oddity clenched earnestly in her hands—a small locket.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Winston’s eyes darted to the locket, noted, and quickly moved away.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    }
+  ],
+  "case_notes": [
+    "The location was the local town's hockey rink."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "The location was the local town's hockey rink.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "An odd location for sure, but it was where Justin had intended to give a speech criticizing Yvette during the show's intermission.",
+      "about": "Yvette",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Justin's attacker had used a rope to commit the brutal crime. 'A bit theatrical, perhaps?'",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Winston thought and headed toward Yvette's house for a routine chat.",
+      "about": "Yvette",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "\"I have a few questions to ask pertaining to the events of the last night.\"",
+      "about": "Yvette",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "His gaze drifted around her property.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Ropes were strewn and coiled up in various places.",
+      "about": "Yvette",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "As a choreographer, she often used ropes as props in her performances.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "It wasn't uncommon because they learned various forms of knot-tying for staging and safety purposes. Even a noose.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "\"And were you at the rink when this all transpired?\"",
+      "about": "Yvette",
+      "kind": "alibi"
+    },
+    {
+      "id": 18,
+      "text": "He asked steering back to the line of questioning.",
+      "about": "Yvette",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "\"Most of the day, yes.\" Yvette confirmed.",
+      "about": "Yvette",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "\"I was there for the initial setup and Justin was there too.\"",
+      "about": "Yvette",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "He knew Yvette’s reputation as a choreographer was critical to her.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "It was not just her source of income; it was her status, her life.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "The allegation that she had been plagiarizing her choreographies... it was a heavy burden.",
+      "about": "Yvette",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Justin’s impending confession would have been devastating.",
+      "about": "Yvette",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Yvette had seen an early draft of the revealing speech herself.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "\"Did the speech upset you, Yvette?\"",
+      "about": "Yvette",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "Stacks of paperwork about the latest crime related to a high-profile hockey player, Justin, lay across Winston’s desk.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Retirement had been just around the corner for Justin but his life was cut short and the hockey rink, ironically, had witnessed his curtain fall.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "His team had been under a dark cloud of continuous defeat recently.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "The local therapy center caught Winston's eye.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "They had a peculiar technique using ropes.",
+      "about": "Yvette",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "His scan quickly landed on the oddity clenched earnestly in her hands—a small locket.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "He introduced himself to her, \"Hello...Lillian, right?\"",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Lillian looked up from her reverie, \"Yes, that's correct,\" she responded, her gaze drifting back to the locket.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "Winston’s eyes darted to the locket, noted, and quickly moved away.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "He dug out the files about Lillian's background.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Lillian had frequently disclosed amongst her circle of friends that she passionately coveted the captain's position.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "\"Does the therapy center monitor use of rope?\" Winston enquired casually.",
+      "about": "Lillian",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "She mostly stays quiet, lost in her locket.\"",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "Winston turned back to Lillian. Mutual animosity could have easily settled between Lillian and the victim in such a competitive environment, given their circumstances.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "Winston looked at Lillian, her head bowed low, avoiding any eye contact just like she did in her group sessions, according to the other patients.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Winston weighed his next words carefully, \"Lillian... heard you've been wanting to be the team captain.\"",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "\"Yes, I did want that...\" her voice trailed away, \"I believe I would have done a good job.\"",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Her tone dripped with contempt and displeasure towards Justin's power.",
+      "about": "Lillian",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

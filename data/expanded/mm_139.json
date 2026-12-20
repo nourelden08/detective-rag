@@ -1,0 +1,317 @@
+{
+  "case_id": "mm_139",
+  "suspects_order": [
+    "Grace",
+    "Chester"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Heidi",
+  "weapon": "shotgun",
+  "crime_scene": "bustling fitness center",
+  "police_report": "In the heart of a bustling fitness center, Heidi's life was abruptly silenced by a shotgun's blast; now it's up to the astute Detective Winston to round up suspects Grace and Chester and unravel the threads of this complex murder mystery. Heidi was found dead at the bustling fitness center; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Grace",
+      "role": "Grace",
+      "public_statement": "Even when we were out here, pushing fitness, she was looking out for safety. I usually got up the earliest, not much point in sleeping when there's hunting to be done. The guys in the camp aren't morning people anyway.",
+      "alibi_claim": "I was out for a late-night workout with Heidi. We were at the fitness center, doing intense training together. I was there until the early hours of the morning.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Even when we were out here, pushing fitness, she was looking out for safety.\"",
+        "\"She started seeing someone. I thought it was best if we changed the time, to throw off this new person. But she didn't listen...\"",
+        "As she related the details about her trips with Heidi, Winston noticed her rain-soaked hiking boots, mud-streaked pants, and her tired eyes.",
+        "\"Looks like you've been out there yourself today?\" he gestured at her appearance.",
+        "\"I usually got up the earliest.",
+        "Not much point in sleeping when there's hunting to be done.",
+        "The guys in the camp aren't morning people anyway.\"",
+        "\"I see,\" Winston muttered, \"You two, you worked out together frequently, didn't you?\"",
+        "\"Heidi's the one who introduced me to working out at the fitness center.",
+        "We would even do so late at night, just us, a lot of sweat and a hell of a lot of heavy lifting.\""
+      ],
+      "secrets": [
+        "Winston studied Grace's appearance as she labored over the dismantling of her shotgun, a routine she performed with a kind of measured grace that only came with practice.",
+        "\"I take it hunting is a regular hobby of yours, Grace?\" he asked.",
+        "\"And you had a mutual workout routine both of you followed?\" Winston questioned.",
+        "\"But I convinced Heidi to change it.",
+        "I argued it was safer, better for her.",
+        "That night she was murdered, she implemented the change.\""
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          15,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "secrets": [
+          1,
+          2,
+          8,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "name": "Chester",
+      "role": "Chester",
+      "public_statement": "I've always been a law-abiding citizen. I never had any reason to harm Heidi. I was at the gym all evening, working out and making new friends. I can't believe this is happening.",
+      "alibi_claim": "I was at the fitness center from 6 PM to 10 PM. I went there to maintain my fitness routine and also to help out with the gym's charity event. I can provide names and details of people who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Chester, slight in stature, belied his physical prowess as a jockey.",
+        "His wiry exterior seemed incongruent with the voracious power emanated by his presence.",
+        "Just two weeks ago, Chester had started his new gig at the fitness center, partly to make some extra bucks and partly to maintain his fitness routine.",
+        "Just when he had started to become regular at the gym, murmurs among Chester's gang had grown louder.",
+        "Their illegal activities were an open secret in town, countered only by the fear they instilled in those who dared to oppose.",
+        "The story had to be spun."
+      ],
+      "secrets": [
+        "In the corner of the spacious gym, Chester was spotted, tending to some weights when detective Winston walked in.",
+        "It wasn't surprising to Winston that Chester would frequently show up right when Heidi, an active member of the gym, was last seen alive.",
+        "They've started questioning his loyalties, not convinced that his regular visits to the gym were purely for maintaining his fitness.",
+        "Chester, an avid hunter, often flexed his shooting skills at the range nearby after winding up work at the gym.",
+        "The conversation gradually led them to Heidi, a brave woman who had recently made criticisms about Chester's gang at a local town meeting.",
+        "Heidi was the latest in the list, her fate tying in with an unfortunate coincidence: Chester's gang members are known to carry shotguns, the same kind that ended her life."
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          32,
+          35,
+          37,
+          44,
+          48
+        ],
+        "secrets": [
+          30,
+          36,
+          38,
+          40,
+          43,
+          45
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Their subtle talk was interrupted by the loud reverberations of gunshots in the distant background.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    }
+  ],
+  "case_notes": [
+    "\"It's tradition. Heidi and I would always go out into the wilderness, me with my nine-two shotgun, her with her ridiculous tin of marshmallows.",
+    "I remember she'd always be the one who'd leave, while I'd stay at the fire, peering into the forest, not returning to the tent.\"",
+    "Sunlight filtered in through the windows of the fitness center, casting long shadows on the equipment and machines scattered around the vast room."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Winston studied Grace's appearance as she labored over the dismantling of her shotgun, a routine she performed with a kind of measured grace that only came with practice.",
+      "about": "Grace",
+      "kind": "means"
+    },
+    {
+      "id": 2,
+      "text": "\"I take it hunting is a regular hobby of yours, Grace?\" he asked.",
+      "about": "Grace",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "\"It's tradition. Heidi and I would always go out into the wilderness, me with my nine-two shotgun, her with her ridiculous tin of marshmallows.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "I remember she'd always be the one who'd leave, while I'd stay at the fire, peering into the forest, not returning to the tent.\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "\"Even when we were out here, pushing fitness, she was looking out for safety.\"",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "\"And you had a mutual workout routine both of you followed?\" Winston questioned.",
+      "about": "Grace",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "\"But I convinced Heidi to change it.",
+      "about": "Grace",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "I argued it was safer, better for her.",
+      "about": "Grace",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "That night she was murdered, she implemented the change.\"",
+      "about": "Grace",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "\"She started seeing someone. I thought it was best if we changed the time, to throw off this new person. But she didn't listen...\"",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "As she related the details about her trips with Heidi, Winston noticed her rain-soaked hiking boots, mud-streaked pants, and her tired eyes.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"Looks like you've been out there yourself today?\" he gestured at her appearance.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"I usually got up the earliest.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Not much point in sleeping when there's hunting to be done.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "The guys in the camp aren't morning people anyway.\"",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "\"I see,\" Winston muttered, \"You two, you worked out together frequently, didn't you?\"",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "\"Heidi's the one who introduced me to working out at the fitness center.",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "We would even do so late at night, just us, a lot of sweat and a hell of a lot of heavy lifting.\"",
+      "about": "Grace",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Sunlight filtered in through the windows of the fitness center, casting long shadows on the equipment and machines scattered around the vast room.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "In the corner of the spacious gym, Chester was spotted, tending to some weights when detective Winston walked in.",
+      "about": "Chester",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Chester, slight in stature, belied his physical prowess as a jockey.",
+      "about": "Chester",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "His wiry exterior seemed incongruent with the voracious power emanated by his presence.",
+      "about": "Chester",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Just two weeks ago, Chester had started his new gig at the fitness center, partly to make some extra bucks and partly to maintain his fitness routine.",
+      "about": "Chester",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "It wasn't surprising to Winston that Chester would frequently show up right when Heidi, an active member of the gym, was last seen alive.",
+      "about": "Chester",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Just when he had started to become regular at the gym, murmurs among Chester's gang had grown louder.",
+      "about": "Chester",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "They've started questioning his loyalties, not convinced that his regular visits to the gym were purely for maintaining his fitness.",
+      "about": "Chester",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Their subtle talk was interrupted by the loud reverberations of gunshots in the distant background.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "Chester, an avid hunter, often flexed his shooting skills at the range nearby after winding up work at the gym.",
+      "about": "Chester",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "The conversation gradually led them to Heidi, a brave woman who had recently made criticisms about Chester's gang at a local town meeting.",
+      "about": "Chester",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "Their illegal activities were an open secret in town, countered only by the fear they instilled in those who dared to oppose.",
+      "about": "Chester",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Heidi was the latest in the list, her fate tying in with an unfortunate coincidence: Chester's gang members are known to carry shotguns, the same kind that ended her life.",
+      "about": "Chester",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "The story had to be spun.",
+      "about": "Chester",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

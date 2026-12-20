@@ -1,0 +1,419 @@
+{
+  "case_id": "mm_107",
+  "suspects_order": [
+    "Eric",
+    "Priscilla"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Howard",
+  "weapon": "barbed wire",
+  "crime_scene": "home office",
+  "police_report": "When Howard was found dead in his home office, strangled by a coil of barbed wire, it fell to Detective Winston to sift through lies of the prime suspects: Eric and Priscilla. Howard was found dead at the home office; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Eric",
+      "role": "Eric",
+      "public_statement": "I've known Gloria for years, almost ten now. Howard and I had worked together on pet grooming a few times, but he was a private person who kept to himself. I found it quite odd that he was found dead in his home office.",
+      "alibi_claim": "I was at Gloria's place for a pet grooming appointment the entire day of Howard's death. Gloria can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A pet groomer by trade, who Howard had hired frequently to look after his pets.",
+        "Winston knocked on the door, greeted by a man with sincere eyes and the faint smell of animal shampoo.",
+        "“Of course!\" Eric exclaimed quickly. \"Known him, his fiancee Gloria, and his pets for a while now.",
+        "“Gloria?” Winston probed.",
+        "Eric's face flushed, “Yes, I've known her for years, almost ten now.",
+        "I visit her often for work, and...”",
+        "\"Anything else about Gloria?\" Winston interrupted.",
+        "Kind to everything and everyone, she often showed me signs of warmth and kindness.\"",
+        "Flipping to the appointments section, he found a number of entries for cat and dog owners, confirming Eric's busy schedule.",
+        "Howard, a man who liked his quiet and often threw himself into work, found dead in his home office."
+      ],
+      "secrets": [
+        "Getting out of his car, he approached the home of his latest suspect, Eric.",
+        "The peculiar thing about Eric was not only that he used barbed wire to fence the more adventurous pets in check, but that he always carried his work tools, barbed wire included, to his clients' homes.",
+        "\"And you groom pets, correct?\" Winston continued.",
+        "\"That's right. I love animals. Even work with barbed wire to keep the more... adventurous ones in check.",
+        "People in the neighborhood could tell you that.",
+        "My next-door neighbor always sees me taking my work tools, including the wire, to my clients' homes and he hears the water running as well.",
+        "You know, cause of bathing and grooming.\"",
+        "\"You ever work at Howard's place?\"",
+        "Have them on top of my customer list, along with a large number of other cat and dog owners.”",
+        "Eric paused for a moment before responding, “She’s special, Gloria.",
+        "One page, however, caught his attention: a diary page with 'I love Gloria' written numerous times, speaking volumes about Eric's feelings for her.",
+        "As he headed towards the door, he turned and asked, \"Howard's office, fur on the barbed wire used?\"",
+        "The blaring sirens came to a halt as Winston arrived at where the latest gruesome killing had taken place."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          9,
+          19,
+          21,
+          22,
+          23,
+          24,
+          26,
+          28,
+          39
+        ],
+        "secrets": [
+          4,
+          6,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          20,
+          25,
+          29,
+          31,
+          38
+        ]
+      }
+    },
+    {
+      "name": "Priscilla",
+      "role": "Priscilla",
+      "public_statement": "I was at my usual spot, visiting my friend Sarah at the fenced property. The neighbors saw my car there, and I was just dropping by to chat. I have no idea what happened to Howard; I was just there for a casual visit.",
+      "alibi_claim": "I was at Sarah's place during the time of the incident, and the neighbors can confirm it.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Priscilla, an ex-military personnel, stood out for her lack of an alibi during the time of murder.",
+        "Witnesses - the neighbors- reported seeing Priscilla's car on multiple occasions, and explicitly during the time of the murder, at the fenced property. A regular visitor, it seemed.",
+        "Priscilla had no alibi, and knew the layout of the house well."
+      ],
+      "secrets": [
+        "The numerous sightings of Priscilla at his house during these late work hours, and decisively at the time of murder, intrigued Winston.",
+        "She had a history, pervasions into criminal activities that increased her confidence in her ability to avoid capture.",
+        "Murmurings of previous killings involving barbed wire whirled around her, and each successful kill reportedly fed her sense of power and precision."
+      ],
+      "refs": {
+        "knowledge": [
+          45,
+          49,
+          50
+        ],
+        "secrets": [
+          52,
+          55,
+          56
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Eric",
+      "description": "A neighbor had once mentioned how often he'd seen Eric hauling his grooming tools to his van, barbed wire coils included, and he frequently overheard the sound of water running from Eric's place, leading to reports of an unusually high water bill for Eric last month.",
+      "implicates": "Eric",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Eric",
+      "description": "The bill was discussed by the locals, and how this pet groomer used a lot of water in his duties wasn't lost on them.",
+      "implicates": "Eric",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Eric",
+      "description": "He made a mental note to have Eric’s diary and customer list with a number of cat and dog owners entered into evidence.",
+      "implicates": "Eric",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Eric",
+      "description": "According to initial reports, the murder weapon seemed to be a strand of barbed wire.",
+      "implicates": "Eric",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Priscilla",
+      "description": "Tied to a string of crimes that included the use of barbed wire, she seemed more suspicious with every detail.",
+      "implicates": "Priscilla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 43
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "While going over the diagrams and photos of the scene, Winston found that Howard's property was surrounded by barbed wire fences.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Priscilla",
+      "description": "Hidden somewhere amidst these scattered pieces of evidence was the truth, waiting to be pieced together.",
+      "implicates": "Priscilla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 60
+    }
+  ],
+  "case_notes": [
+    "Howard, always a reserved man, chose to spend lengthy hours alone in his home office."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Howard, killed in his home office, and with barbed wire of all things.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "Getting out of his car, he approached the home of his latest suspect, Eric.",
+      "about": "Eric",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "A pet groomer by trade, who Howard had hired frequently to look after his pets.",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "The peculiar thing about Eric was not only that he used barbed wire to fence the more adventurous pets in check, but that he always carried his work tools, barbed wire included, to his clients' homes.",
+      "about": "Eric",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "A neighbor had once mentioned how often he'd seen Eric hauling his grooming tools to his van, barbed wire coils included, and he frequently overheard the sound of water running from Eric's place, leading to reports of an unusually high water bill for Eric last month.",
+      "about": "Eric",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "The bill was discussed by the locals, and how this pet groomer used a lot of water in his duties wasn't lost on them.",
+      "about": "Eric",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Winston knocked on the door, greeted by a man with sincere eyes and the faint smell of animal shampoo.",
+      "about": "Eric",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "\"And you groom pets, correct?\" Winston continued.",
+      "about": "Eric",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "\"That's right. I love animals. Even work with barbed wire to keep the more... adventurous ones in check.",
+      "about": "Eric",
+      "kind": "means"
+    },
+    {
+      "id": 14,
+      "text": "People in the neighborhood could tell you that.",
+      "about": "Eric",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "My next-door neighbor always sees me taking my work tools, including the wire, to my clients' homes and he hears the water running as well.",
+      "about": "Eric",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "You know, cause of bathing and grooming.\"",
+      "about": "Eric",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "\"You ever work at Howard's place?\"",
+      "about": "Eric",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "“Of course!\" Eric exclaimed quickly. \"Known him, his fiancee Gloria, and his pets for a while now.",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Have them on top of my customer list, along with a large number of other cat and dog owners.”",
+      "about": "Eric",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "“Gloria?” Winston probed.",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Eric's face flushed, “Yes, I've known her for years, almost ten now.",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "I visit her often for work, and...”",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "\"Anything else about Gloria?\" Winston interrupted.",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Eric paused for a moment before responding, “She’s special, Gloria.",
+      "about": "Eric",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Kind to everything and everyone, she often showed me signs of warmth and kindness.\"",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Flipping to the appointments section, he found a number of entries for cat and dog owners, confirming Eric's busy schedule.",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "One page, however, caught his attention: a diary page with 'I love Gloria' written numerous times, speaking volumes about Eric's feelings for her.",
+      "about": "Eric",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "As he headed towards the door, he turned and asked, \"Howard's office, fur on the barbed wire used?\"",
+      "about": "Eric",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "He made a mental note to have Eric’s diary and customer list with a number of cat and dog owners entered into evidence.",
+      "about": "Eric",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "The blaring sirens came to a halt as Winston arrived at where the latest gruesome killing had taken place.",
+      "about": "Eric",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Howard, a man who liked his quiet and often threw himself into work, found dead in his home office.",
+      "about": "Eric",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "According to initial reports, the murder weapon seemed to be a strand of barbed wire.",
+      "about": "Eric",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Tied to a string of crimes that included the use of barbed wire, she seemed more suspicious with every detail.",
+      "about": "Priscilla",
+      "kind": "evidence"
+    },
+    {
+      "id": 45,
+      "text": "Priscilla, an ex-military personnel, stood out for her lack of an alibi during the time of murder.",
+      "about": "Priscilla",
+      "kind": "alibi"
+    },
+    {
+      "id": 47,
+      "text": "While going over the diagrams and photos of the scene, Winston found that Howard's property was surrounded by barbed wire fences.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Witnesses - the neighbors- reported seeing Priscilla's car on multiple occasions, and explicitly during the time of the murder, at the fenced property. A regular visitor, it seemed.",
+      "about": "Priscilla",
+      "kind": "alibi"
+    },
+    {
+      "id": 50,
+      "text": "Priscilla had no alibi, and knew the layout of the house well.",
+      "about": "Priscilla",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "Howard, always a reserved man, chose to spend lengthy hours alone in his home office.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "The numerous sightings of Priscilla at his house during these late work hours, and decisively at the time of murder, intrigued Winston.",
+      "about": "Priscilla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 55,
+      "text": "She had a history, pervasions into criminal activities that increased her confidence in her ability to avoid capture.",
+      "about": "Priscilla",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "Murmurings of previous killings involving barbed wire whirled around her, and each successful kill reportedly fed her sense of power and precision.",
+      "about": "Priscilla",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "Winston’s revelations grew more unnerving when he discovered that Howard, knowing too much, had threatened to turn her in to the authorities. A direct threat, a motive.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 58,
+      "text": "Could she have killed Howard to protect her dark secrets?",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 60,
+      "text": "Hidden somewhere amidst these scattered pieces of evidence was the truth, waiting to be pieced together.",
+      "about": "Priscilla",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

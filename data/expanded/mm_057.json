@@ -1,0 +1,470 @@
+{
+  "case_id": "mm_057",
+  "suspects_order": [
+    "Dexter",
+    "Daisy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Rose",
+  "weapon": "vial of acid",
+  "crime_scene": "car",
+  "police_report": "In a chilling turn of events, Rose is found lifeless in a car, killed by a vial of acid, leading Detective Winston to the affluent suspects, Daisy and Dexter. Rose was found dead at the car; the weapon was vial of acid.",
+  "suspects": [
+    {
+      "name": "Dexter",
+      "role": "Dexter",
+      "public_statement": "I was at the dealership all day, helping customers and working on some car maintenance. I left just before the store closed and went home to work on some chemical experiments for my mechanic work. I didn't see anything suspicious and didn't talk to anyone I shouldn't have.",
+      "alibi_claim": "I was at the dealership until closing and then went straight home to work on my experiments. I can confirm this with the store manager and my neighbors.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He was eyeing one of the employees behind the counter, a man named Dexter.",
+        "The guy was tall, slender, and had a bright grin, almost always painted across his face.",
+        "Dexter was seen engrossing himself with trinkets that sat on the edge of his desk.",
+        "Instead of just being a mere salesman, Dexter was also the chief mechanic of the dealership, utilizing his extensive background in chemistry to invent more advanced car maintenance techniques using various chemicals.",
+        "His clear talent in this area provided him with a unique edge over other car sale businesses.",
+        "As his shift ended, Dexter led Winston to his home, speaking eagerly about his run for a local office.",
+        "It exhibited Dexter with various people, captions scribbled underneath each picture capturing pleasurable memories.",
+        "Their conversation eventually shifted to Dexter’s basement, and his workspace was introduced.",
+        "He confirmed to Winston about his background in chemistry before becoming a mechanic and eventually a car salesman.",
+        "Not only was Dexter's public image important for his election hopes but, as a renowned mechanic, any scandal could also potentially tarnish his reputation within the car dealership."
+      ],
+      "secrets": [
+        "These weren't just ordinary trinkets, many of them were uniquely car-related, including miniature replicas of cars engines and pieces that Dexter had personally worked on with his chemical expertise.",
+        "As Winston approached him, Dexter looked up, and his eyes momentarily flickered with recognition before he composed his features into a salesman’s grin.",
+        "After introducing himself, Winston mentioned Rose and watched for any reactions.",
+        "Odd for a car salesman but not for an in-house mechanic, his workspace was filled with extensive glassware and chemicals, including several bottles of acid which Dexter often used in his inventive car mechanic works.",
+        "Rose had threatened to expose him.",
+        "She had figured out that he had been dishonest about his qualifications."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          3,
+          4,
+          10,
+          11,
+          12,
+          20,
+          21,
+          23,
+          29
+        ],
+        "secrets": [
+          5,
+          7,
+          8,
+          22,
+          25,
+          26
+        ]
+      }
+    },
+    {
+      "name": "Daisy",
+      "role": "Daisy",
+      "public_statement": "I can confirm that Rose and I left the venue together after the show. She was kind enough to offer me a lift, as my own ride bailed out.",
+      "alibi_claim": "During the practice session, Winston visited me in my dressing room. I was preparing for my next performance and discussing how I often incorporate acids into my acts for dramatic effects.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Daisy was known for her meticulously neat dressing room.",
+        "She claimed it came from her aversion to the generally dirty environment the venues offered.",
+        "During the middle of the practice session, Winston visited Daisy, where she was preparing for her next performance.",
+        "Upon inquiry, Daisy shared how she often incorporated the acids into her performances for dramatic effects.",
+        "Witnesses from the concert reported seeing Daisy and Rose leaving the venue together after the show.",
+        "Daisy didn't hesitate to confirm, \"Oh, yes, Rose and I left the venue together.",
+        "She was kind enough to offer me a lift, as my own ride bailed out.\"",
+        "Each new location and piece of information held the potential to be the key to unraveling the mystery behind Rose's death."
+      ],
+      "secrets": [
+        "The type of acid was identical to those found in Daisy's performances.",
+        "The night she was killed, she was leaving a concert that was being performed by Daisy, a singer scheduled to perform at the same venue near the parking lot that day.",
+        "Rose also notably had a sizable life insurance policy, to which Daisy was added as a beneficiary just a month before the incident.",
+        "Daisy's music album sales had been falling drastically, attested by the revenue charts Winston was scrutinizing.",
+        "Furthermore, due to the cancellation of many events due to the COVID-19 pandemic, Daisy had been unable to collect performance fees.",
+        "They appeared to be the only ones in the car.",
+        "As Winston left the venue, his phone buzzed, reminding him of Daisy's recent addition to Rose's sizable life insurance policy just a month ago.",
+        "As he drove past the venue, he saw that it was right next to the parking lot where Rose frequented."
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          38,
+          41,
+          43,
+          45,
+          47,
+          48,
+          53
+        ],
+        "secrets": [
+          32,
+          35,
+          36,
+          39,
+          40,
+          46,
+          49,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Dexter",
+      "description": "As they entered Dexter’s living room, Winston noticed a big box sitting against one wall.",
+      "implicates": "Dexter",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Dexter",
+      "description": "Piled around it were numerous trinkets, ranging from keychains to pens, from figurines to pocket watches.",
+      "implicates": "Dexter",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Dexter",
+      "description": "When Winston enquired about the assortment, Dexter revealed his routine of adding to the box each time he made a new customer.",
+      "implicates": "Dexter",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Dexter",
+      "description": "To demonstrate, he showed Winston a trinket he had recently added, telling the detective about the customer he met that day.",
+      "implicates": "Dexter",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Dexter",
+      "description": "It was his way of commemorating their interactions.",
+      "implicates": "Dexter",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "One thing that caught Winston's eye was a photo album lying open on the coffee table.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 19
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Scene finding",
+      "description": "His current assignment was the murder of Rose, who was found dead in her car by means of an acid attack.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Daisy",
+      "description": "The perpetrator got away, leaving only a vial as evidence.",
+      "implicates": "Daisy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Daisy",
+      "description": "He noticed different types of acids in small containers labeled and neatly arranged on a side table.",
+      "implicates": "Daisy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Daisy",
+      "description": "With the vial of similar acid on his mind, the pieces were starting to fall into place for Winston.",
+      "implicates": "Daisy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "Rose had frequent parking spots, and her car was often seen in the lot near the locals' favorite music venue."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "He was eyeing one of the employees behind the counter, a man named Dexter.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The guy was tall, slender, and had a bright grin, almost always painted across his face.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Dexter was seen engrossing himself with trinkets that sat on the edge of his desk.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "These weren't just ordinary trinkets, many of them were uniquely car-related, including miniature replicas of cars engines and pieces that Dexter had personally worked on with his chemical expertise.",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "As Winston approached him, Dexter looked up, and his eyes momentarily flickered with recognition before he composed his features into a salesman’s grin.",
+      "about": "Dexter",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "After introducing himself, Winston mentioned Rose and watched for any reactions.",
+      "about": "Dexter",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Instead of just being a mere salesman, Dexter was also the chief mechanic of the dealership, utilizing his extensive background in chemistry to invent more advanced car maintenance techniques using various chemicals.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "His clear talent in this area provided him with a unique edge over other car sale businesses.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "As his shift ended, Dexter led Winston to his home, speaking eagerly about his run for a local office.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "As they entered Dexter’s living room, Winston noticed a big box sitting against one wall.",
+      "about": "Dexter",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "Piled around it were numerous trinkets, ranging from keychains to pens, from figurines to pocket watches.",
+      "about": "Dexter",
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "When Winston enquired about the assortment, Dexter revealed his routine of adding to the box each time he made a new customer.",
+      "about": "Dexter",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "To demonstrate, he showed Winston a trinket he had recently added, telling the detective about the customer he met that day.",
+      "about": "Dexter",
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "It was his way of commemorating their interactions.",
+      "about": "Dexter",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "One thing that caught Winston's eye was a photo album lying open on the coffee table.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 20,
+      "text": "It exhibited Dexter with various people, captions scribbled underneath each picture capturing pleasurable memories.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Their conversation eventually shifted to Dexter’s basement, and his workspace was introduced.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Odd for a car salesman but not for an in-house mechanic, his workspace was filled with extensive glassware and chemicals, including several bottles of acid which Dexter often used in his inventive car mechanic works.",
+      "about": "Dexter",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "He confirmed to Winston about his background in chemistry before becoming a mechanic and eventually a car salesman.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Rose had threatened to expose him.",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "She had figured out that he had been dishonest about his qualifications.",
+      "about": "Dexter",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Not only was Dexter's public image important for his election hopes but, as a renowned mechanic, any scandal could also potentially tarnish his reputation within the car dealership.",
+      "about": "Dexter",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "His current assignment was the murder of Rose, who was found dead in her car by means of an acid attack.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "The type of acid was identical to those found in Daisy's performances.",
+      "about": "Daisy",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "The perpetrator got away, leaving only a vial as evidence.",
+      "about": "Daisy",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Rose had frequent parking spots, and her car was often seen in the lot near the locals' favorite music venue.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "The night she was killed, she was leaving a concert that was being performed by Daisy, a singer scheduled to perform at the same venue near the parking lot that day.",
+      "about": "Daisy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "Rose also notably had a sizable life insurance policy, to which Daisy was added as a beneficiary just a month before the incident.",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "Daisy was known for her meticulously neat dressing room.",
+      "about": "Daisy",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "She claimed it came from her aversion to the generally dirty environment the venues offered.",
+      "about": "Daisy",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Daisy's music album sales had been falling drastically, attested by the revenue charts Winston was scrutinizing.",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Furthermore, due to the cancellation of many events due to the COVID-19 pandemic, Daisy had been unable to collect performance fees.",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 41,
+      "text": "During the middle of the practice session, Winston visited Daisy, where she was preparing for her next performance.",
+      "about": "Daisy",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "He noticed different types of acids in small containers labeled and neatly arranged on a side table.",
+      "about": "Daisy",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Upon inquiry, Daisy shared how she often incorporated the acids into her performances for dramatic effects.",
+      "about": "Daisy",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Witnesses from the concert reported seeing Daisy and Rose leaving the venue together after the show.",
+      "about": "Daisy",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "They appeared to be the only ones in the car.",
+      "about": "Daisy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "Daisy didn't hesitate to confirm, \"Oh, yes, Rose and I left the venue together.",
+      "about": "Daisy",
+      "kind": "alibi"
+    },
+    {
+      "id": 48,
+      "text": "She was kind enough to offer me a lift, as my own ride bailed out.\"",
+      "about": "Daisy",
+      "kind": "alibi"
+    },
+    {
+      "id": 49,
+      "text": "As Winston left the venue, his phone buzzed, reminding him of Daisy's recent addition to Rose's sizable life insurance policy just a month ago.",
+      "about": "Daisy",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "As he drove past the venue, he saw that it was right next to the parking lot where Rose frequented.",
+      "about": "Daisy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "With the vial of similar acid on his mind, the pieces were starting to fall into place for Winston.",
+      "about": "Daisy",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "Each new location and piece of information held the potential to be the key to unraveling the mystery behind Rose's death.",
+      "about": "Daisy",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

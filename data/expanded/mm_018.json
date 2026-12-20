@@ -1,0 +1,305 @@
+{
+  "case_id": "mm_018",
+  "suspects_order": [
+    "Angela",
+    "Roy"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Keira",
+  "weapon": "shotgun",
+  "crime_scene": "airplane bathroom",
+  "police_report": "\"When Keira's lifeless body was discovered in an airplane bathroom, and a shotgun was found tucked beneath a seat, Detective Winston stepped forward to interrogate the only suspects: Angela and Roy.\" Keira was found dead at the airplane bathroom; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Angela",
+      "role": "Angela",
+      "public_statement": "Yes, I was at the wedding, but I can't believe this is happening. I was just there to support Keira and Sam.",
+      "alibi_claim": "I was at the reception until around 10 PM, staying with old friends and celebrating with everyone else. I left after saying goodbye to a few people and didn't go anywhere suspicious afterward.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "On one side of the investigation was Angela, a woman who had ties everywhere – friend, confidante, protector, and presently, a suspect. Their history ran deep.",
+        "Angela was a bridesmaid at Keira's wedding, had a notable protective streak for Keira's groom – Sam, and yet, was the primary person of interest.",
+        "Angela responded, \"Yes, I was,\" her tone curt.",
+        "A wedding party that had flown together to attend what should have been a joyous occasion, now marred by tragedy and shrouded in mystery."
+      ],
+      "secrets": [
+        "Winston made his way towards her, among the small group of wedding party attendees.",
+        "At this, Angela’s face lit up as she began to talk about her fondness for the sport, the serenity of the woods, the excitement of the chase, and her marksmanship skills that had even earned her a few awards.",
+        "Cognizant of Sam’s grief, Winston crouched next to him, saying, \"I heard matters between you and Keira had turned frosty recently, is that true?\" Sam merely nodded.",
+        "Snippets of their conversation reached Winston, revealing Angela expressing her affection for Sam and resentment over Keira's plans to replace him after the trip.",
+        "Angela had backed into a corner, recalling overhearing a devastating conversation – Keira telling a friend about her plan to dump Sam after the trip.",
+        "As Winston exited the lounge that day, he was gripped by an image – Angela, fiercely arguing with Keira.",
+        "Angela, a woman in love with Sam, was openly confronting Keira over her plans to dump Sam."
+      ],
+      "refs": {
+        "knowledge": [
+          24,
+          25,
+          29,
+          42
+        ],
+        "secrets": [
+          26,
+          33,
+          36,
+          38,
+          39,
+          43,
+          44
+        ]
+      }
+    },
+    {
+      "name": "Roy",
+      "role": "person of interest",
+      "public_statement": "I'm still shocked about what happened to Keira. Ask me what you need to know.",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "neutral_template",
+      "private_knowledge": [
+        "Keira and a certain makeup-artist, Roy, had been ensconced close to each other. Roy's profession intrigued Winston.",
+        "He had been travelling with Keira for the upcoming movie shoot.",
+        "They were setting up an interesting dynamic, and Winston found himself teetering on the edge of answers just beyond his grasp.",
+        "As the evening drew closer to the end, a haunting stillness took hold over the airplane as Winston took notes, suitably filed away with an enigmatic makeup artist named Roy."
+      ],
+      "secrets": [
+        "Being a makeup artist, Roy had open access to the movie props.",
+        "In his regular line of duty, he had even been responsible for the movie props.",
+        "Apart from props, though, Roy was qualified to handle guns.",
+        "He questioned Roy's social circle, most of which agreed to having seen Roy use cocaine during parties.",
+        "Roy himself confessed to his social indulgences— admitted his use of cocaine at similar social events."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          18,
+          19,
+          20
+        ],
+        "secrets": [
+          5,
+          6,
+          9,
+          13,
+          14
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Roy",
+      "description": "The movie currently in production, as Winston learned, even had a sequence where a shotgun was fired.",
+      "implicates": "Roy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Roy",
+      "description": "Winston found cocaine in his car during what was supposed to be a regular traffic stop.",
+      "implicates": "Roy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Roy",
+      "description": "Even a casual search of his wallet at the scene had brought Winston into contact with traces of cocaine on Roy's dollar bills.",
+      "implicates": "Roy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Roy",
+      "description": "Keira, the victim, had been brutally shot on an airplane mid-flight.",
+      "implicates": "Roy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    }
+  ],
+  "case_notes": [
+    "\"When Keira's lifeless body was discovered in an airplane bathroom, and a shotgun was found tucked beneath a seat, Detective Winston stepped forward to interrogate the only suspects: Angela and Roy.\"",
+    "Keira, an acclaimed actress, met a gruesome end somewhere above the clouds within the confines of an airplane.",
+    "\"Did I also hear correctly that you're frequently found hunting?\" Winston asked her.",
+    "Sam, in deep sorrow, was to their side, reflecting on his cold interactions with Keira during their last days together."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "\"When Keira's lifeless body was discovered in an airplane bathroom, and a shotgun was found tucked beneath a seat, Detective Winston stepped forward to interrogate the only suspects: Angela and Roy.\"",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Keira, an acclaimed actress, met a gruesome end somewhere above the clouds within the confines of an airplane.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Keira and a certain makeup-artist, Roy, had been ensconced close to each other. Roy's profession intrigued Winston.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Being a makeup artist, Roy had open access to the movie props.",
+      "about": "Roy",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "In his regular line of duty, he had even been responsible for the movie props.",
+      "about": "Roy",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "The movie currently in production, as Winston learned, even had a sequence where a shotgun was fired.",
+      "about": "Roy",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "Apart from props, though, Roy was qualified to handle guns.",
+      "about": "Roy",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "He questioned Roy's social circle, most of which agreed to having seen Roy use cocaine during parties.",
+      "about": "Roy",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Roy himself confessed to his social indulgences— admitted his use of cocaine at similar social events.",
+      "about": "Roy",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "Winston found cocaine in his car during what was supposed to be a regular traffic stop.",
+      "about": "Roy",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "Even a casual search of his wallet at the scene had brought Winston into contact with traces of cocaine on Roy's dollar bills.",
+      "about": "Roy",
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "He had been travelling with Keira for the upcoming movie shoot.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "They were setting up an interesting dynamic, and Winston found himself teetering on the edge of answers just beyond his grasp.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "As the evening drew closer to the end, a haunting stillness took hold over the airplane as Winston took notes, suitably filed away with an enigmatic makeup artist named Roy.",
+      "about": "Roy",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Keira, the victim, had been brutally shot on an airplane mid-flight.",
+      "about": "Roy",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "On one side of the investigation was Angela, a woman who had ties everywhere – friend, confidante, protector, and presently, a suspect. Their history ran deep.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Angela was a bridesmaid at Keira's wedding, had a notable protective streak for Keira's groom – Sam, and yet, was the primary person of interest.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "Winston made his way towards her, among the small group of wedding party attendees.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "Angela responded, \"Yes, I was,\" her tone curt.",
+      "about": "Angela",
+      "kind": "alibi"
+    },
+    {
+      "id": 32,
+      "text": "\"Did I also hear correctly that you're frequently found hunting?\" Winston asked her.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "At this, Angela’s face lit up as she began to talk about her fondness for the sport, the serenity of the woods, the excitement of the chase, and her marksmanship skills that had even earned her a few awards.",
+      "about": "Angela",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "Sam, in deep sorrow, was to their side, reflecting on his cold interactions with Keira during their last days together.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Cognizant of Sam’s grief, Winston crouched next to him, saying, \"I heard matters between you and Keira had turned frosty recently, is that true?\" Sam merely nodded.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "Snippets of their conversation reached Winston, revealing Angela expressing her affection for Sam and resentment over Keira's plans to replace him after the trip.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Angela had backed into a corner, recalling overhearing a devastating conversation – Keira telling a friend about her plan to dump Sam after the trip.",
+      "about": "Angela",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "A wedding party that had flown together to attend what should have been a joyous occasion, now marred by tragedy and shrouded in mystery.",
+      "about": "Angela",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "As Winston exited the lounge that day, he was gripped by an image – Angela, fiercely arguing with Keira.",
+      "about": "Angela",
+      "kind": "opportunity"
+    },
+    {
+      "id": 44,
+      "text": "Angela, a woman in love with Sam, was openly confronting Keira over her plans to dump Sam.",
+      "about": "Angela",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

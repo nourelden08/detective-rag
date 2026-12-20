@@ -1,0 +1,357 @@
+{
+  "case_id": "mm_098",
+  "suspects_order": [
+    "Addison",
+    "Octavia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Ernest",
+  "weapon": "crowbar",
+  "crime_scene": "serene campground",
+  "police_report": "In the chilling silence of a serene campground, Ernest meets his untimely end by a crowbar; now, it's up to the keen instincts of Detective Winston to unravel the mystery with only two suspects: Addison and Octavia. Ernest was found dead at the serene campground; the weapon was crowbar.",
+  "suspects": [
+    {
+      "name": "Addison",
+      "role": "Addison",
+      "public_statement": "Yeah, very sad stuff. Ernie and I went way back. Even went camping together at the same site. We were like brothers, you know?",
+      "alibi_claim": "I was at the mechanic's shop all day working on some engines. I can't be anywhere near where Ernest was last seen.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "It seemed only natural for a mechanic to possess such tools.",
+        "\"Ernie and I went way back.",
+        "Even went camping together at the same site.\"",
+        "Digging further into Addison's background, Winston found that this small-town mechanic apprentice was surprisingly also a scholar.",
+        "He had been accepted, on scholarship, to a prestigious college based on his impressive grades.",
+        "As Winston confined his investigation for the day, he couldn't help but remember what Addison had said, \"Getting that scholarship, it's my ticket out of this town,\" he had said."
+      ],
+      "secrets": [
+        "Addison, a classmate of Ernest and a regular at the campsite, had been present on the day of the murder.",
+        "Winston had his eye on him, based on the information he'd received.",
+        "Next, Winston decided to pay Addison a visit at his place of work.",
+        "As an apprentice mechanic, Addison spent his days working hard in the garage, using a variety of tools.",
+        "The garage was a mess of wrenches, screwdrivers, and yes, even a few crowbars.",
+        "This was not unusual, save that Ernest knew about it and had threatened to go public, potentially jeopardizing the prestigious scholarship."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          16,
+          17,
+          18,
+          19,
+          23
+        ],
+        "secrets": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          22
+        ]
+      }
+    },
+    {
+      "name": "Octavia",
+      "role": "Octavia",
+      "public_statement": "Yeah, I was at the station today interviewing Ernest. The environment was bustling with curiosity, and I was doing my job as usual, maintaining control and professionalism. I value my privacy, as I mentioned at the party last week.",
+      "alibi_claim": "I was at the station from 3 PM to 6 PM conducting the interview.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He was at the station to interview one of the very ones who uphold the law – Octavia.",
+        "She seemed alert and in control - typical traits of a trained officer.",
+        "The site was filled with chatter and murmurs of curiosity.",
+        "Many among the crowd knew of Ernest who had somewhat of a reputation for exposing secrets.",
+        "At a party, she was heard saying, \"I value my privacy more than anything.\""
+      ],
+      "secrets": [
+        "After a brief conversation about her duties, Winston asked, \"I hear you were on patrol last night?\"",
+        "Winston queried but Octavia was already nodding, her face passive.",
+        "Later on, he found himself at the campgrounds where Ernest was killed.",
+        "Winston learned that Ernest had discovered Octavia's secret illegal activities carried out long back in her past.",
+        "A secret – now known to him and evidently, Ernest himself – which Octavia would have wanted desperately, especially to kept hidden from her colleagues, from the department itself."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          35,
+          46,
+          47,
+          51
+        ],
+        "secrets": [
+          36,
+          39,
+          45,
+          48,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The sight of the young boy stretched out lifeless in the woodland was an image too jarring to easily forget.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "As Winston walked around the now abandoned campsite, he noticed a few items left behind by the careless partygoers.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "It was here Ernest had been found, brutally murdered with a crowbar.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Addison",
+      "description": "Winston showed his badge, “ Investigating the murder of Ernest.”",
+      "implicates": "Addison",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Octavia",
+      "description": "\"I saw her deleting some of those social media apps off her phone this morning,\" the coworker whispered as Winston passed by him.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Octavia",
+      "description": "He added quickly, \"I could recognize the logos before she removed them.\"",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Octavia",
+      "description": "Moreover, he discovered a draft email on Ernest's phone, intended to be an expose of Octavia, indicating that Ernest was planning to reveal this secret.",
+      "implicates": "Octavia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "Winston scratched his head as he reviewed the case files, his gaze lingering on the photo of the victim, Ernest."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "Winston scratched his head as he reviewed the case files, his gaze lingering on the photo of the victim, Ernest.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "The sight of the young boy stretched out lifeless in the woodland was an image too jarring to easily forget.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "Dropping his files onto the table, Winston decided to visit the scene of the crime, the local campground where Ernest and many others had gathered for a large party.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "As Winston walked around the now abandoned campsite, he noticed a few items left behind by the careless partygoers.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "It was here Ernest had been found, brutally murdered with a crowbar.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "Addison, a classmate of Ernest and a regular at the campsite, had been present on the day of the murder.",
+      "about": "Addison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Winston had his eye on him, based on the information he'd received.",
+      "about": "Addison",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "Next, Winston decided to pay Addison a visit at his place of work.",
+      "about": "Addison",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "As an apprentice mechanic, Addison spent his days working hard in the garage, using a variety of tools.",
+      "about": "Addison",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "The garage was a mess of wrenches, screwdrivers, and yes, even a few crowbars.",
+      "about": "Addison",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "It seemed only natural for a mechanic to possess such tools.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Winston showed his badge, “ Investigating the murder of Ernest.”",
+      "about": "Addison",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "\"Ernie and I went way back.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Even went camping together at the same site.\"",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Digging further into Addison's background, Winston found that this small-town mechanic apprentice was surprisingly also a scholar.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "He had been accepted, on scholarship, to a prestigious college based on his impressive grades.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Impressive, unless you got wind that perhaps not all of his grades were honestly won.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "This was not unusual, save that Ernest knew about it and had threatened to go public, potentially jeopardizing the prestigious scholarship.",
+      "about": "Addison",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "As Winston confined his investigation for the day, he couldn't help but remember what Addison had said, \"Getting that scholarship, it's my ticket out of this town,\" he had said.",
+      "about": "Addison",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "He was at the station to interview one of the very ones who uphold the law – Octavia.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "\"I saw her deleting some of those social media apps off her phone this morning,\" the coworker whispered as Winston passed by him.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "He added quickly, \"I could recognize the logos before she removed them.\"",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "She seemed alert and in control - typical traits of a trained officer.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "After a brief conversation about her duties, Winston asked, \"I hear you were on patrol last night?\"",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Winston queried but Octavia was already nodding, her face passive.",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 45,
+      "text": "Later on, he found himself at the campgrounds where Ernest was killed.",
+      "about": "Octavia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 46,
+      "text": "The site was filled with chatter and murmurs of curiosity.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 47,
+      "text": "Many among the crowd knew of Ernest who had somewhat of a reputation for exposing secrets.",
+      "about": "Octavia",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "Winston learned that Ernest had discovered Octavia's secret illegal activities carried out long back in her past.",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "Moreover, he discovered a draft email on Ernest's phone, intended to be an expose of Octavia, indicating that Ernest was planning to reveal this secret.",
+      "about": "Octavia",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "A secret – now known to him and evidently, Ernest himself – which Octavia would have wanted desperately, especially to kept hidden from her colleagues, from the department itself.",
+      "about": "Octavia",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "At a party, she was heard saying, \"I value my privacy more than anything.\"",
+      "about": "Octavia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

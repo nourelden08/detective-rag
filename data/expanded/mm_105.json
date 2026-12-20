@@ -1,0 +1,317 @@
+{
+  "case_id": "mm_105",
+  "suspects_order": [
+    "Justin",
+    "Frederick"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Marvin",
+  "weapon": "machete",
+  "crime_scene": "hockey rink",
+  "police_report": "In the chilling silence of a hockey rink, Marvin's life was brutally ended with a machete, leaving Detective Winston with two elusive suspects: Justin and Frederick. Marvin was found dead at the hockey rink; the weapon was machete.",
+  "suspects": [
+    {
+      "name": "Justin",
+      "role": "Justin",
+      "public_statement": "Detective,",
+      "alibi_claim": "I was at the park with my friends until well after the incident. You know, Winston called out, making his way over, and we were just hanging out, talking and laughing. As far as anyone knows, I didn't leave until well after, and I can confirm that.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "After this incident, he was never quite the same, living with a constant air of despair and refusal to engage with happiness.",
+        "As soon as Justin heard the detective's approach and caught sight of the man in uniform, his eyes instantly lit up, always eager to gain more information about the crime.",
+        "\"Detective,\" Justin greeted, his expression somber, yet subtly eager, \"here for the game or here about the recent crime?\""
+      ],
+      "secrets": [
+        "He spotted Justin not too far away, watching the game with a fixed expression.",
+        "Justin had been noticeably depressed since a particular event - he had once proposed to Marvin's fiancé, expressing his undying love, only to be mercilessly rejected.",
+        "Winston raised a brow. Justin seemed too interested.",
+        "\"Any hockey fan would be here for the game,\" he replied, \"Marvin was going to play, wasn't he?\"",
+        "He looked dejected at the mention of Marvin, but nodded, \"Yeah, he was.",
+        "He had been with the crowd entering the hockey rink at the time of the murder, ready for the game and totally unprepared for the tragedy that eventually unfolded.",
+        "\"Through the main entrance,\" he stated simply, \"like anyone else,\" he added, reaffirming that Justin had entered the same way.",
+        "Justin cocked a brow, excitement mixed with intrigue evident in his lit eyes.",
+        "\"I was here during that time,\" he pointed out, \"Watching the game.\"",
+        "It seems that you're more interested in it than the hockey game.\"",
+        "Justin shifted, looking anywhere but at him, \"Well, it's just...Marvin and his fiancé, you know.",
+        "I just thought they...weren't right for each other.",
+        "I had a talk with her once.",
+        "I asked her not to marry him. But she didn't listen.\""
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          7,
+          8
+        ],
+        "secrets": [
+          3,
+          4,
+          9,
+          10,
+          12,
+          14,
+          17,
+          21,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "name": "Frederick",
+      "role": "Frederick",
+      "public_statement": "I can assure you, Detective Winston, I had no reason to harm Marvin. I was at the hockey rink taking a break from the museum. I always take a moment to check on my daughter after work, just to make sure she's safe and sound.",
+      "alibi_claim": "I was at the hockey rink, giving a break from the museum, and then went to the locker rooms to check on my daughter around 9 PM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Frederick, a curator of a local weapons museum, also held a job at the hockey rink, giving him a valid reason for being there.",
+        "Frederick had the responsibility of overseeing the unique collection of blades, his dedication emanating as bright as the lights above the collection.",
+        "Taking a break from the museum, Detective Winston investigated Frederick further by questioning those who knew him.",
+        "His protective behavior for his daughter was a common topic, supported further by a chilling detail given by a coworker in the hockey rink's locker rooms."
+      ],
+      "secrets": [
+        "In this particular argument, Marvin was heard threatening harm to Frederick's defenceless daughter.",
+        "Setting that evidence aside, Winston trotted towards the museum, a place Frederick frequented due to his love for antique machetes.",
+        "Such violent usage of a machete aligned with Marvin's previous harmful behavior; aggressive threats and unbidden visits to the girls' locker room only added to the growing list of his offensive conduct.",
+        "\"Marvin once threatened Frederick's girl. Frederick didn't take it lightly, and they've been arguing ever since,\" the coworker confessed.",
+        "Despite the locker rooms being an area exclusively accessed by staff with keys, Marvin had been spotted in there more times than anyone could count."
+      ],
+      "refs": {
+        "knowledge": [
+          35,
+          37,
+          41,
+          42
+        ],
+        "secrets": [
+          34,
+          36,
+          39,
+          43,
+          44
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Frederick",
+      "description": "The rink's security tapes corroborated Frederick's presence at the scene, even capturing a heated argument between him and Marvin.",
+      "implicates": "Frederick",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Frederick",
+      "description": "What piqued Winston's interest though was that one of the machetes in Frederick's collection matched the description of the weapon that ended Marvin's life.",
+      "implicates": "Frederick",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Frederick",
+      "description": "After obtaining the necessary legal papers, Winston re-examined the machetes, concluding the lethal weapon indeed came from Frederick's collection.",
+      "implicates": "Frederick",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 40
+    }
+  ],
+  "case_notes": [
+    "The harsh, industrial lighting of the hockey rink painted a grave picture as Detective Winston surveyed the crime scene."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "He spotted Justin not too far away, watching the game with a fixed expression.",
+      "about": "Justin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "Justin had been noticeably depressed since a particular event - he had once proposed to Marvin's fiancé, expressing his undying love, only to be mercilessly rejected.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "After this incident, he was never quite the same, living with a constant air of despair and refusal to engage with happiness.",
+      "about": "Justin",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "As soon as Justin heard the detective's approach and caught sight of the man in uniform, his eyes instantly lit up, always eager to gain more information about the crime.",
+      "about": "Justin",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "\"Detective,\" Justin greeted, his expression somber, yet subtly eager, \"here for the game or here about the recent crime?\"",
+      "about": "Justin",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "Winston raised a brow. Justin seemed too interested.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "\"Any hockey fan would be here for the game,\" he replied, \"Marvin was going to play, wasn't he?\"",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "He looked dejected at the mention of Marvin, but nodded, \"Yeah, he was.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "He had been with the crowd entering the hockey rink at the time of the murder, ready for the game and totally unprepared for the tragedy that eventually unfolded.",
+      "about": "Justin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "\"Through the main entrance,\" he stated simply, \"like anyone else,\" he added, reaffirming that Justin had entered the same way.",
+      "about": "Justin",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Justin cocked a brow, excitement mixed with intrigue evident in his lit eyes.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "\"I was here during that time,\" he pointed out, \"Watching the game.\"",
+      "about": "Justin",
+      "kind": "opportunity"
+    },
+    {
+      "id": 24,
+      "text": "It seems that you're more interested in it than the hockey game.\"",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Justin shifted, looking anywhere but at him, \"Well, it's just...Marvin and his fiancé, you know.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "I just thought they...weren't right for each other.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "I had a talk with her once.",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "I asked her not to marry him. But she didn't listen.\"",
+      "about": "Justin",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "The harsh, industrial lighting of the hockey rink painted a grave picture as Detective Winston surveyed the crime scene.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "The rink's security tapes corroborated Frederick's presence at the scene, even capturing a heated argument between him and Marvin.",
+      "about": "Frederick",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "In this particular argument, Marvin was heard threatening harm to Frederick's defenceless daughter.",
+      "about": "Frederick",
+      "kind": "motive"
+    },
+    {
+      "id": 35,
+      "text": "Frederick, a curator of a local weapons museum, also held a job at the hockey rink, giving him a valid reason for being there.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Setting that evidence aside, Winston trotted towards the museum, a place Frederick frequented due to his love for antique machetes.",
+      "about": "Frederick",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "Frederick had the responsibility of overseeing the unique collection of blades, his dedication emanating as bright as the lights above the collection.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "What piqued Winston's interest though was that one of the machetes in Frederick's collection matched the description of the weapon that ended Marvin's life.",
+      "about": "Frederick",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Such violent usage of a machete aligned with Marvin's previous harmful behavior; aggressive threats and unbidden visits to the girls' locker room only added to the growing list of his offensive conduct.",
+      "about": "Frederick",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "After obtaining the necessary legal papers, Winston re-examined the machetes, concluding the lethal weapon indeed came from Frederick's collection.",
+      "about": "Frederick",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "Taking a break from the museum, Detective Winston investigated Frederick further by questioning those who knew him.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "His protective behavior for his daughter was a common topic, supported further by a chilling detail given by a coworker in the hockey rink's locker rooms.",
+      "about": "Frederick",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"Marvin once threatened Frederick's girl. Frederick didn't take it lightly, and they've been arguing ever since,\" the coworker confessed.",
+      "about": "Frederick",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "Despite the locker rooms being an area exclusively accessed by staff with keys, Marvin had been spotted in there more times than anyone could count.",
+      "about": "Frederick",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

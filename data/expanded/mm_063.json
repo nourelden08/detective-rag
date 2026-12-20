@@ -1,0 +1,406 @@
+{
+  "case_id": "mm_063",
+  "suspects_order": [
+    "Penelope",
+    "Melody"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Tessa",
+  "weapon": "deadly gas",
+  "crime_scene": "impeccably polished kitchen where Tessa met her fatal end through a deadly gas",
+  "police_report": "In the impeccably polished kitchen where Tessa met her fatal end through a deadly gas, Detective Winston starts his journey of dark secrets, questioning Penelope and Melody, the two prime suspects. Tessa was found dead at the impeccably polished kitchen where Tessa met her fatal end through a deadly gas; the weapon was deadly gas.",
+  "suspects": [
+    {
+      "name": "Penelope",
+      "role": "Penelope",
+      "public_statement": "I was at the gala that night, dressed in an extravagant costume. I didn't speak to anyone, and I was alone in Tessa's kitchen during her tarot reading session.",
+      "alibi_claim": "I was in Tessa's kitchen, but I didn't leave before she was found. I didn't see or speak to anyone else during the evening.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Penelope, decked in an extravagant costume, stood out against the throng of guests at the gala.",
+        "The disguise concealed much of her face, but it was an ineffective veil for her true intent.",
+        "Winston wasn't looking for her in person; he was instead hoping to unravel the layers of her past.",
+        "No one remembered conversing with Penelope throughout the evening. Winston rubbed his stubbled chin.",
+        "\"Got a statement saying Penelope was alone in Tessa's kitchen during her tarot reading session,\" the officer informed Winston.",
+        "However, no one reported seeing Penelope leave Tessa's place before Tessa's lifeless body was found\".",
+        "As a former officer himself, he knew that standard police training involved the handling of dangerous substances."
+      ],
+      "secrets": [
+        "He put on a pair of gloves and sifted through the crime scene photos, his eyes resting on one of Penelope, Tessa's tarot card reader.",
+        "\"And she was seen arriving prior to the murder.",
+        "And just before the time of the murder, multiple witnesses claim they saw Penelope hurriedly leaving Tessa's kitchen, disappearing from the view.",
+        "And, according to Winston's informants, Tessa had indeed confronted Penelope about these crimes, engendering a strong reaction in Penelope; her fear was palpable, even to those who had reported the confrontation.",
+        "There was something about Tessa's knowledge about Penelope's past, about Tessa's confrontation, about Penelope's fearful reaction.",
+        "Everything linked together so subtly. He sighed, running his hands through his hair."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          12,
+          25
+        ],
+        "secrets": [
+          3,
+          10,
+          11,
+          15,
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Melody",
+      "role": "Melody",
+      "public_statement": "I came in as that, yes, just doing my rounds. Tessa and I had run into each other a few times before, always friendly. She was a quiet neighborhood, and I spent a lot of time here, you know, making sure everyone was safe. It wasn't unexpected to see my name on the roster that day; I was always there, going the extra mile.",
+      "alibi_claim": "I was just completing my patrol, making sure everything was secure, when I arrived at Tessa's place.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Arriving at the house, he was surprised to see Officer Melody securing the scene.",
+        "She was a friendly face, someone he'd dealt with on many occasions.",
+        "Her patrol fell largely within the residential district, and Tessa's home was one of the many stops on her beat.",
+        "During their conversation, Winston found out that Melody had been on active duty on the day of the murder, her name clearly listed on the roster. It wasn't unexpected.",
+        "Melody put in more hours than most other officers, often going above and beyond her duties.",
+        "But she had always considered herself to be a vigilant public servant. A protector."
+      ],
+      "secrets": [
+        "The police department did keep a small supply for situations that demanded it, and Melody, like all other officers, had been trained in the handling of such dangerous substances.",
+        "Tessa's bakery, which sat right in the middle of Melody's patrol zone, was the only establishment that was hindering the territorial expansion Melody had been working towards.",
+        "The bakery had been a bone of contention for Melody, who had made several offers to Tessa trying to negotiate some form of compromise.",
+        "But Tessa, it seems, had flatly refused every single one.",
+        "As Winston departed the crime scene, he noted that Melody had taken additional courses on handling hazardous materials."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          30,
+          38,
+          39,
+          47
+        ],
+        "secrets": [
+          41,
+          43,
+          44,
+          45,
+          46
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston pored over the evidence in Tessa's kitchen.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 1
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "The clues were frustratingly scarce - no fingerprints, no forced entry, and the murder weapon, poisonous gas, a lethal specter leaving no traceable footprints.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "He turned his attention to the stream of reports from the other officer.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Penelope",
+      "description": "Spread out on a desk below, a sprawl of case files surrounded an opened notebook filled with scrawls and coffee rings.",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Penelope",
+      "description": "The ring of a phone broke his contemplation and as he picked it up, the familiar voice of the dispatcher told him he was needed at the scene of a potential gas leak. The location sounded familiar.",
+      "implicates": "Penelope",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "The moment he stepped out of his car, the pungent smell of gas filled his nostrils.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Melody",
+      "description": "Melody turned to him, nodding slowly, \"Came in as that, yes,\" she replied, her voice betraying a hint of concern. \"It's Tessa's place...\"",
+      "implicates": "Melody",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Melody",
+      "description": "Melody led him to the kitchen, where the gas leak had occurred.",
+      "implicates": "Melody",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Melody",
+      "description": "The cold, lifeless body of Tessa lay sprawled on the floor.",
+      "implicates": "Melody",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E10",
+      "title": "Finding about Melody",
+      "description": "As part of her duties, Melody filled out the police report, marking down vital details.",
+      "implicates": "Melody",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    }
+  ],
+  "case_notes": [
+    "In the impeccably polished kitchen where Tessa met her fatal end through a deadly gas, Detective Winston starts his journey of dark secrets, questioning Penelope and Melody, the two prime suspects."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the impeccably polished kitchen where Tessa met her fatal end through a deadly gas, Detective Winston starts his journey of dark secrets, questioning Penelope and Melody, the two prime suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 1,
+      "text": "Winston pored over the evidence in Tessa's kitchen.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "The clues were frustratingly scarce - no fingerprints, no forced entry, and the murder weapon, poisonous gas, a lethal specter leaving no traceable footprints.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "He put on a pair of gloves and sifted through the crime scene photos, his eyes resting on one of Penelope, Tessa's tarot card reader.",
+      "about": "Penelope",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "Penelope, decked in an extravagant costume, stood out against the throng of guests at the gala.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The disguise concealed much of her face, but it was an ineffective veil for her true intent.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Winston wasn't looking for her in person; he was instead hoping to unravel the layers of her past.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "He turned his attention to the stream of reports from the other officer.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "No one remembered conversing with Penelope throughout the evening. Winston rubbed his stubbled chin.",
+      "about": "Penelope",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "\"Got a statement saying Penelope was alone in Tessa's kitchen during her tarot reading session,\" the officer informed Winston.",
+      "about": "Penelope",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "\"And she was seen arriving prior to the murder.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "And just before the time of the murder, multiple witnesses claim they saw Penelope hurriedly leaving Tessa's kitchen, disappearing from the view.",
+      "about": "Penelope",
+      "kind": "opportunity"
+    },
+    {
+      "id": 12,
+      "text": "However, no one reported seeing Penelope leave Tessa's place before Tessa's lifeless body was found\".",
+      "about": "Penelope",
+      "kind": "alibi"
+    },
+    {
+      "id": 15,
+      "text": "And, according to Winston's informants, Tessa had indeed confronted Penelope about these crimes, engendering a strong reaction in Penelope; her fear was palpable, even to those who had reported the confrontation.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "There was something about Tessa's knowledge about Penelope's past, about Tessa's confrontation, about Penelope's fearful reaction.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "Everything linked together so subtly. He sighed, running his hands through his hair.",
+      "about": "Penelope",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "Spread out on a desk below, a sprawl of case files surrounded an opened notebook filled with scrawls and coffee rings.",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "As a former officer himself, he knew that standard police training involved the handling of dangerous substances.",
+      "about": "Penelope",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "The ring of a phone broke his contemplation and as he picked it up, the familiar voice of the dispatcher told him he was needed at the scene of a potential gas leak. The location sounded familiar.",
+      "about": "Penelope",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "Arriving at the house, he was surprised to see Officer Melody securing the scene.",
+      "about": "Melody",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "She was a friendly face, someone he'd dealt with on many occasions.",
+      "about": "Melody",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Her patrol fell largely within the residential district, and Tessa's home was one of the many stops on her beat.",
+      "about": "Melody",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "The moment he stepped out of his car, the pungent smell of gas filled his nostrils.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Melody turned to him, nodding slowly, \"Came in as that, yes,\" she replied, her voice betraying a hint of concern. \"It's Tessa's place...\"",
+      "about": "Melody",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "Melody led him to the kitchen, where the gas leak had occurred.",
+      "about": "Melody",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "The cold, lifeless body of Tessa lay sprawled on the floor.",
+      "about": "Melody",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "As part of her duties, Melody filled out the police report, marking down vital details.",
+      "about": "Melody",
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "During their conversation, Winston found out that Melody had been on active duty on the day of the murder, her name clearly listed on the roster. It wasn't unexpected.",
+      "about": "Melody",
+      "kind": "alibi"
+    },
+    {
+      "id": 39,
+      "text": "Melody put in more hours than most other officers, often going above and beyond her duties.",
+      "about": "Melody",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "The police department did keep a small supply for situations that demanded it, and Melody, like all other officers, had been trained in the handling of such dangerous substances.",
+      "about": "Melody",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "Tessa's bakery, which sat right in the middle of Melody's patrol zone, was the only establishment that was hindering the territorial expansion Melody had been working towards.",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "The bakery had been a bone of contention for Melody, who had made several offers to Tessa trying to negotiate some form of compromise.",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "But Tessa, it seems, had flatly refused every single one.",
+      "about": "Melody",
+      "kind": "motive"
+    },
+    {
+      "id": 46,
+      "text": "As Winston departed the crime scene, he noted that Melody had taken additional courses on handling hazardous materials.",
+      "about": "Melody",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "But she had always considered herself to be a vigilant public servant. A protector.",
+      "about": "Melody",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

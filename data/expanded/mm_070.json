@@ -1,0 +1,377 @@
+{
+  "case_id": "mm_070",
+  "suspects_order": [
+    "Claire",
+    "Isla"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Renee",
+  "weapon": "barbed wire",
+  "crime_scene": "luxury restaurant",
+  "police_report": "In the lavish surroundings of a luxury restaurant, Renee's life was cut brutally short by barbed wire; now, Detective Winston must unravel the tangled suspects, Claire and Isla. Renee was found dead at the luxury restaurant; the weapon was barbed wire.",
+  "suspects": [
+    {
+      "name": "Claire",
+      "role": "Claire",
+      "public_statement": "I usually work at the restaurant during lunch hours, and today I was there as usual. I was just outside my car, taking a break, when I saw a lady sitting there, shaking and clearly upset. She was crying and pointed towards the construction site, saying she works there too. I tried to comfort her but didn't stay long, as I had to get back to work.",
+      "alibi_claim": "I was at the restaurant during lunch hours, helping out with the busy service. I can confirm I was there and only left briefly to check on a customer who seemed distressed.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A lady, Claire as he would come to know, was sitting outside the restaurant in her car.",
+        "She was shaking, clearly upset, her eyes teary and red.",
+        "\"Yes,\" she sniffed. \"I work here and in that place...\" she pointed feebly towards the towering construction site in the near distance.",
+        "\"Seems like you've got your hands full,\" Winston remarked, eyeing the construction site.",
+        "\"That's a lot of barbed wire over there.\"",
+        "\"Yes...\" she said, \"but I'm used to handling barbed wire."
+      ],
+      "secrets": [
+        "\"Merely a secretary during the day, and a skilled gardener during my time off, never a scratch from the barbed wire that fences my garden.\"",
+        "\"I heard you have keys to all sections of this restaurant,\" asked Winston.",
+        "\"Yes, I do,\" Claire nodded, \"the management insists we keep everything secure, and since I work here, they trust me with the keys.\"",
+        "\"Why were you at the restaurant today, Claire?\"",
+        "\"Did you know Renee was planning to file a report about some huge financial disparities at the restaurant?\"",
+        "Claire squirmed a bit at his words.",
+        "\"I heard something about it,\" she mumbled. \"But it's only whispers.",
+        "Renee believed there was a thief... that there was someone embezzling money from the restaurant.\""
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          33,
+          35,
+          37,
+          38,
+          39
+        ],
+        "secrets": [
+          36,
+          41,
+          42,
+          43,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Isla",
+      "role": "Isla",
+      "public_statement": "I've always been a bit of a private person, but I can assure you, I had no reason to harm Renee. I was at home all night, studying survival techniques online as usual.",
+      "alibi_claim": "I was alone at home from 7 PM to 7 AM, working on my online survival courses.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Questions about her past had prompted more questions than answers.",
+        "Getting into the intricacies of Isla’s life had been more complicated than catching a spider in a hurricane.",
+        "She never gave a straight answer about her activities in her free time, a fact that had earned her some scrutiny.",
+        "Isla had a knack for privacy.",
+        "On the other hand, she was known for learning survival skills from online sources."
+      ],
+      "secrets": [
+        "At the top of the suspect list was Isla, a devoted groupie of what seemed to be the rival band.",
+        "A music gala where Renee’s band had triumphed and Isla’s favorite, struggled.",
+        "Winston recalled how Isla had not taken this well.",
+        "She was vocal, very vocal about her displeasure.",
+        "The public declaration of her resentment - just another peculiar thing about the woman.",
+        "Publically, Isla was known to be biased against Renee's culture.",
+        "Subject to discrimination lawsuits filed by those she regularly chose to isolate.",
+        "She left the room whenever she received a phone call.",
+        "Never invited her friends to the band's concerts. Always arrived alone.",
+        "Owned a private collection of survival tools at her home, where the infamous barbed wire was reportedly found."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          14,
+          15,
+          17,
+          20
+        ],
+        "secrets": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13,
+          18,
+          19,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Isla",
+      "description": "The same barbed wire, as was later confirmed, used against an intruder some months back.",
+      "implicates": "Isla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Isla",
+      "description": "As he was leaving, Winston got a call from a local store clerk who claimed to have sold a roll of barbed wire to Isla the day before the horrific event.",
+      "implicates": "Isla",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Claire",
+      "description": "\"She had evidence, Claire,\" Winston continued, taking the report out of his bag.",
+      "implicates": "Claire",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Claire",
+      "description": "\"She'd traced back all the missing funds to your bank account.\"",
+      "implicates": "Claire",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 55
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Claire",
+      "description": "He waived it in the air between them.",
+      "implicates": "Claire",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 56
+    }
+  ],
+  "case_notes": [
+    "The victim, Renee, was a rising star in the music scene and her death had shocked everyone."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the lavish surroundings of a luxury restaurant, Renee's life was cut brutally short by barbed wire; now, Detective Winston must unravel the tangled suspects, Claire and Isla.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "The victim, Renee, was a rising star in the music scene and her death had shocked everyone.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "At the top of the suspect list was Isla, a devoted groupie of what seemed to be the rival band.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "A music gala where Renee’s band had triumphed and Isla’s favorite, struggled.",
+      "about": "Isla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Winston recalled how Isla had not taken this well.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "She was vocal, very vocal about her displeasure.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "The public declaration of her resentment - just another peculiar thing about the woman.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Questions about her past had prompted more questions than answers.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Publically, Isla was known to be biased against Renee's culture.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Subject to discrimination lawsuits filed by those she regularly chose to isolate.",
+      "about": "Isla",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Getting into the intricacies of Isla’s life had been more complicated than catching a spider in a hurricane.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "She never gave a straight answer about her activities in her free time, a fact that had earned her some scrutiny.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Isla had a knack for privacy.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "She left the room whenever she received a phone call.",
+      "about": "Isla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Never invited her friends to the band's concerts. Always arrived alone.",
+      "about": "Isla",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "On the other hand, she was known for learning survival skills from online sources.",
+      "about": "Isla",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Owned a private collection of survival tools at her home, where the infamous barbed wire was reportedly found.",
+      "about": "Isla",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "The same barbed wire, as was later confirmed, used against an intruder some months back.",
+      "about": "Isla",
+      "kind": "evidence"
+    },
+    {
+      "id": 23,
+      "text": "As he was leaving, Winston got a call from a local store clerk who claimed to have sold a roll of barbed wire to Isla the day before the horrific event.",
+      "about": "Isla",
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "A lady, Claire as he would come to know, was sitting outside the restaurant in her car.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "She was shaking, clearly upset, her eyes teary and red.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "\"Yes,\" she sniffed. \"I work here and in that place...\" she pointed feebly towards the towering construction site in the near distance.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "\"Merely a secretary during the day, and a skilled gardener during my time off, never a scratch from the barbed wire that fences my garden.\"",
+      "about": "Claire",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "\"Seems like you've got your hands full,\" Winston remarked, eyeing the construction site.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "\"That's a lot of barbed wire over there.\"",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"Yes...\" she said, \"but I'm used to handling barbed wire.",
+      "about": "Claire",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"I heard you have keys to all sections of this restaurant,\" asked Winston.",
+      "about": "Claire",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "\"Yes, I do,\" Claire nodded, \"the management insists we keep everything secure, and since I work here, they trust me with the keys.\"",
+      "about": "Claire",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "\"Why were you at the restaurant today, Claire?\"",
+      "about": "Claire",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "\"Did you know Renee was planning to file a report about some huge financial disparities at the restaurant?\"",
+      "about": "Claire",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "Claire squirmed a bit at his words.",
+      "about": "Claire",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"I heard something about it,\" she mumbled. \"But it's only whispers.",
+      "about": "Claire",
+      "kind": "motive"
+    },
+    {
+      "id": 50,
+      "text": "Renee believed there was a thief... that there was someone embezzling money from the restaurant.\"",
+      "about": "Claire",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "\"She had evidence, Claire,\" Winston continued, taking the report out of his bag.",
+      "about": "Claire",
+      "kind": "evidence"
+    },
+    {
+      "id": 55,
+      "text": "\"She'd traced back all the missing funds to your bank account.\"",
+      "about": "Claire",
+      "kind": "evidence"
+    },
+    {
+      "id": 56,
+      "text": "He waived it in the air between them.",
+      "about": "Claire",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

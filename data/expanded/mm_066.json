@@ -1,0 +1,308 @@
+{
+  "case_id": "mm_066",
+  "suspects_order": [
+    "Malaysia",
+    "Richard"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isabella",
+  "weapon": "nunchaku",
+  "crime_scene": "mosque",
+  "police_report": "In the mystifying quiet of a mosque, Isabella was found lifeless, a nunchaku the lone cause, casting Detective Winston into a whirlwind investigation with suspects Malaysia and Richard at the heart of the mystery. Isabella was found dead at the mosque; the weapon was nunchaku.",
+  "suspects": [
+    {
+      "name": "Malaysia",
+      "role": "Malaysia",
+      "public_statement": "I've always been passionate about martial arts, but that's just a hobby. I was at the mosque all day, helping out with the volunteering activities. I can't believe this is happening.",
+      "alibi_claim": "I was at the local mosque from morning until the time of the crime. I volunteered there and helped with various activities. I have witnesses who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "A crime was reported, suspicious activity by a local hairdresser named Malaysia, notorious for her volatile behavior.",
+        "Some customers claimed to see her practicing martial arts in the salon in her free time.",
+        "She had a fondness for martial arts revered from her high school days when she attended martial arts classes.",
+        "She was a fervent admirer of martial arts movies, and supposedly sought to bring some of those electrifying martial arts stunts to life.",
+        "On the day of the crime, Malaysia was not on her workplace's schedule.",
+        "This was a detail that leaped out of her shoddy alibi.",
+        "Noting her erratic behavior, a lady named Isabella had found it suspicious.",
+        "It turned out that martial arts was more than just a hobby for her; it was embedded in every crevice of her life.",
+        "Interestingly, she mentioned visiting a nearby mosque, which she had loved since childhood.",
+        "She had always frequented the mosque, participating in various volunteering activities and contributing to its well-being.",
+        "The same mosque was the place where Isabella, the one who had noticed and reported Malaysia’s suspicious behavior, was murdered."
+      ],
+      "secrets": [
+        "Malaysia was also often seen at home practicing her martial arts moves and had even purchased a pair of nunchaku.",
+        "A variety of martial arts equipment arranged delicately welcomed him, including the purchased pair of nunchaku, the kind usually bought by hardcore martial arts supporters and fighters."
+      ],
+      "refs": {
+        "knowledge": [
+          26,
+          27,
+          29,
+          30,
+          31,
+          32,
+          33,
+          38,
+          39,
+          40,
+          43
+        ],
+        "secrets": [
+          28,
+          36
+        ]
+      }
+    },
+    {
+      "name": "Richard",
+      "role": "Richard",
+      "public_statement": "I was at my desk writing down interesting details when Winston called out, cutting through the gloomy silence. I was focused on my work and had no reason to be anywhere near Isabella.",
+      "alibi_claim": "I was at my office all day, working on my writing. I can provide my work as proof.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As the day drew to a close, Winston had to acknowledge one thing - Richard was an enigma, much like the case he found himself entangled in."
+      ],
+      "secrets": [
+        "Richard’s face was absorbed in the glow of the paused true crime documentary, his eyes reflecting morbid fascination and intense concentration.",
+        "The detective's brows furrowed curiously at the patterned sweat marks on Richard's shirt, as well as abrasions on his hand.",
+        "\"Ah, yes, detective,\" Richard confessed, catching on to his implication. \"Those marks?",
+        "I was practicing my nunchaku techniques in the martial arts class before you arrived.",
+        "Quite challenging to get the swings right.",
+        "Purchased these nunchaku from a sports equipment store last month.",
+        "It's part of my martial arts training.\"",
+        "Isabella, tragically enough, was also a part of the same class, and I just like keeping myself engaged.\" Richard shrugged.",
+        "\"I rarely interact with anyone outside my working hours, detective,\" Richard asserted with a hint of defensiveness, immediately finishing off his sentence.",
+        "\"The day the tragedy happened, I was at the martial arts class first, then I went to the mosque...but I was alone.\""
+      ],
+      "refs": {
+        "knowledge": [
+          24
+        ],
+        "secrets": [
+          2,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          14,
+          20,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "In the mystifying quiet of a mosque, Isabella was found lifeless, a nunchaku the lone cause, casting Detective Winston into a whirlwind investigation with suspects Malaysia and Richard at the heart of the mystery.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Malaysia",
+      "description": "In the middle of their conversation, a couple of police officers joining them, interrogating Malaysia about a theft.",
+      "implicates": "Malaysia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Malaysia",
+      "description": "The stolen items were eventually found in her possession, which made Winston arch an eyebrow, but he said nothing.",
+      "implicates": "Malaysia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    }
+  ],
+  "case_notes": [
+    "\"The mosque I work at, it's next to this martial arts institution.",
+    "We do nunchaku training as part of our drills."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the mystifying quiet of a mosque, Isabella was found lifeless, a nunchaku the lone cause, casting Detective Winston into a whirlwind investigation with suspects Malaysia and Richard at the heart of the mystery.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "Richard’s face was absorbed in the glow of the paused true crime documentary, his eyes reflecting morbid fascination and intense concentration.",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "The detective's brows furrowed curiously at the patterned sweat marks on Richard's shirt, as well as abrasions on his hand.",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "\"Ah, yes, detective,\" Richard confessed, catching on to his implication. \"Those marks?",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "I was practicing my nunchaku techniques in the martial arts class before you arrived.",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "Quite challenging to get the swings right.",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Purchased these nunchaku from a sports equipment store last month.",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "It's part of my martial arts training.\"",
+      "about": "Richard",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "\"The mosque I work at, it's next to this martial arts institution.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "We do nunchaku training as part of our drills.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Isabella, tragically enough, was also a part of the same class, and I just like keeping myself engaged.\" Richard shrugged.",
+      "about": "Richard",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"I rarely interact with anyone outside my working hours, detective,\" Richard asserted with a hint of defensiveness, immediately finishing off his sentence.",
+      "about": "Richard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "\"The day the tragedy happened, I was at the martial arts class first, then I went to the mosque...but I was alone.\"",
+      "about": "Richard",
+      "kind": "opportunity"
+    },
+    {
+      "id": 24,
+      "text": "As the day drew to a close, Winston had to acknowledge one thing - Richard was an enigma, much like the case he found himself entangled in.",
+      "about": "Richard",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "A crime was reported, suspicious activity by a local hairdresser named Malaysia, notorious for her volatile behavior.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Some customers claimed to see her practicing martial arts in the salon in her free time.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "Malaysia was also often seen at home practicing her martial arts moves and had even purchased a pair of nunchaku.",
+      "about": "Malaysia",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "She had a fondness for martial arts revered from her high school days when she attended martial arts classes.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "She was a fervent admirer of martial arts movies, and supposedly sought to bring some of those electrifying martial arts stunts to life.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "On the day of the crime, Malaysia was not on her workplace's schedule.",
+      "about": "Malaysia",
+      "kind": "alibi"
+    },
+    {
+      "id": 32,
+      "text": "This was a detail that leaped out of her shoddy alibi.",
+      "about": "Malaysia",
+      "kind": "alibi"
+    },
+    {
+      "id": 33,
+      "text": "Noting her erratic behavior, a lady named Isabella had found it suspicious.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "A variety of martial arts equipment arranged delicately welcomed him, including the purchased pair of nunchaku, the kind usually bought by hardcore martial arts supporters and fighters.",
+      "about": "Malaysia",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "It turned out that martial arts was more than just a hobby for her; it was embedded in every crevice of her life.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "Interestingly, she mentioned visiting a nearby mosque, which she had loved since childhood.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "She had always frequented the mosque, participating in various volunteering activities and contributing to its well-being.",
+      "about": "Malaysia",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "In the middle of their conversation, a couple of police officers joining them, interrogating Malaysia about a theft.",
+      "about": "Malaysia",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "The stolen items were eventually found in her possession, which made Winston arch an eyebrow, but he said nothing.",
+      "about": "Malaysia",
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "The same mosque was the place where Isabella, the one who had noticed and reported Malaysia’s suspicious behavior, was murdered.",
+      "about": "Malaysia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

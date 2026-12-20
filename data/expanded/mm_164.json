@@ -1,0 +1,466 @@
+{
+  "case_id": "mm_164",
+  "suspects_order": [
+    "Delilah",
+    "Eddie"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Letti",
+  "weapon": "machete",
+  "crime_scene": "secluded mountain cabin",
+  "police_report": "When Letti's lifeless body is found horrifically mutilated by a machete at a secluded mountain cabin, gritty Detective Winston faces a chilling whodunit featuring suspects Delilah and Eddie. Letti was found dead at the secluded mountain cabin; the weapon was machete.",
+  "suspects": [
+    {
+      "name": "Delilah",
+      "role": "Delilah",
+      "public_statement": "I can't believe this is happening. Letti was my goddaughter, and I was with her at her cabin just yesterday. We were talking about her upcoming trip to the city.",
+      "alibi_claim": "I was at Letti's cabin all day, and my friends can confirm that I was there. We were just planning her trip and enjoying the peace of the woods.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston, in the following silence, surveyed the lush woodland around the cabin — offering privacy and seclusion.",
+        "They marked a stark dichotomy between peace and potential criminal activity within an authoritarian mind like him.",
+        "\"Your goddaughter,\" Winston started, \"She was worried about you.",
+        "Her cabin – Letti's statements to her friends made it clear."
+      ],
+      "secrets": [
+        "The victim, Letti, had shared with friends about finding documents that implicated her godmother, Delilah, in illicit activities.",
+        "She had even voiced her intent to go public, starting with confronting Delilah directly.",
+        "Witnesses reported the last time anyone saw her, it was when Letti walked right into Delilah's cabin with an unflinching resolve.",
+        "That forced his hand, leading him straight to Delilah's secluded dwelling.",
+        "As he approached, he saw Delilah outside.",
+        "Delilah, who was the sole occupant of the cabin known to neighbours, was regularly seen practising with a machete for security purposes.",
+        "Even a novice could tell she was someone who knew her way around a blade.",
+        "Delilah responded, her accent echoing with local tones, \"I've been using a machete since I was a teenager.\"",
+        "She continued, reliving her past, \"Father taught me.",
+        "I've won a few of the local competitions, too.",
+        "Helps living alone out here, one needs to keep sharp.\"",
+        "Winston noted down her history with the weapon and the regular practise for security.",
+        "She confirmed, \"Letti did come often, yes.",
+        "The last time she came was yesterday.\"",
+        "Her face revealed a shift in emotion, recognising the motive behind Winston's questioning.",
+        "With a nod, Delilah confirmed the solitary lifestyle as she retrieved her machete from the tree.",
+        "Trying to read any hint of reaction, he brought up Letti's concern.",
+        "She found some documents and directly confronted you about some suspicious activities.",
+        "She even threatened to make it public.\"",
+        "Delilah went rigid, her gaze darting toward the cabin.",
+        "They also confirmed that apart from Letti and Delilah, there was no one else reported at the cabin that night."
+      ],
+      "refs": {
+        "knowledge": [
+          56,
+          57,
+          59,
+          63
+        ],
+        "secrets": [
+          31,
+          32,
+          33,
+          34,
+          36,
+          37,
+          39,
+          42,
+          43,
+          44,
+          45,
+          46,
+          49,
+          50,
+          51,
+          55,
+          58,
+          60,
+          61,
+          62,
+          67
+        ]
+      }
+    },
+    {
+      "name": "Eddie",
+      "role": "Eddie",
+      "public_statement": "I've got no other pressing engagements at the moment, and yes, it was a wonderful opportunity to collaborate with Letti. I've got a whole room full of specimens at my place, even from endangered species.",
+      "alibi_claim": "I was at Letti's isolated mountain cabin for the duration of the recording session. The cabin is beautifully isolated, which makes it an inspiring place, especially when you're used to the solitude of camping.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The dusky light spilling over worn floorboards greeted him, along with the riotous cacophony of live music.",
+        "I like to keep my life separate.",
+        "And when I'm not here, I'm out in the wilderness, camping.\"",
+        "Winston moved on. \" I heard from Letti, she’d invited you for a song recording at her isolated mountain cabin, which you're staying at for the duration of the recording.\"",
+        "Her mountain cabin is beautifully isolated, which makes it an inspiring place especially when you're used to the solitude of camping.”",
+        "Eddie’s face lit up, “Yes, I’ve got a whole room full of specimens at my place, even from endangered species."
+      ],
+      "secrets": [
+        "\"Eddie's Oasis,\" it read, casting a dancing reflection in the rain-slicked pavement.",
+        "Eddie’s talent was known, not just as a musician but also for the dazzling machete tricks he had honed and perfected during numerous camping trips.",
+        "Eddie had mentioned to Winston in their prior encounters how he relied on the machete for safety during these trips, and in the quiet evenings that followed, he would practice for his performances with it.",
+        "His gaze fell upon the figure of Eddie strumming his guitar on the small stage.",
+        "As Eddie bowed, his eyes locked with Winston's.",
+        "Recognizing the weathered detective, Eddie excused himself from the eager gathering of fans and beckoned him over.",
+        "\"This studio is away from my home.",
+        "With no other roles or tasks, I spend my nights here working on my music and machete art.",
+        "Eddie nodded to Winston, picked up his machete, and slipped away.",
+        "The very same machete he used during his camping trips for safety, now became a prop in his spectacle.",
+        "He left for the isolation of the night, knowing that his work here wasn't nearly done."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          15,
+          17,
+          18,
+          20,
+          22
+        ],
+        "secrets": [
+          2,
+          5,
+          6,
+          7,
+          9,
+          10,
+          14,
+          16,
+          25,
+          26,
+          29
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "When Letti's lifeless body is found horrifically mutilated by a machete at a secluded mountain cabin, gritty Detective Winston faces a chilling whodunit featuring suspects Delilah and Eddie.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 0
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Delilah",
+      "description": "True to the reports, there she was, swinging the machete with a practiced flair, the sun igniting its path before it landed in the trunk of a tree, vibrating under the force of her strike.",
+      "implicates": "Delilah",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Delilah",
+      "description": "His main inquiries were done, and the cloak of night began to envelop the landscape. However, he didn't leave empty-handed.",
+      "implicates": "Delilah",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 65
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Delilah",
+      "description": "The information gleaned from Delilah filled in gaps of Letti's allegations, driving him closer to the incident's truth on the fateful night.",
+      "implicates": "Delilah",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 66
+    }
+  ],
+  "case_notes": [
+    "Perched in a rural area with few other houses for company, the cabin was nestled within a copse of trees."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "When Letti's lifeless body is found horrifically mutilated by a machete at a secluded mountain cabin, gritty Detective Winston faces a chilling whodunit featuring suspects Delilah and Eddie.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 2,
+      "text": "\"Eddie's Oasis,\" it read, casting a dancing reflection in the rain-slicked pavement.",
+      "about": "Eddie",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "The dusky light spilling over worn floorboards greeted him, along with the riotous cacophony of live music.",
+      "about": "Eddie",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Eddie’s talent was known, not just as a musician but also for the dazzling machete tricks he had honed and perfected during numerous camping trips.",
+      "about": "Eddie",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Eddie had mentioned to Winston in their prior encounters how he relied on the machete for safety during these trips, and in the quiet evenings that followed, he would practice for his performances with it.",
+      "about": "Eddie",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "His gaze fell upon the figure of Eddie strumming his guitar on the small stage.",
+      "about": "Eddie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "As Eddie bowed, his eyes locked with Winston's.",
+      "about": "Eddie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "Recognizing the weathered detective, Eddie excused himself from the eager gathering of fans and beckoned him over.",
+      "about": "Eddie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 14,
+      "text": "\"This studio is away from my home.",
+      "about": "Eddie",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "I like to keep my life separate.",
+      "about": "Eddie",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "With no other roles or tasks, I spend my nights here working on my music and machete art.",
+      "about": "Eddie",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "And when I'm not here, I'm out in the wilderness, camping.\"",
+      "about": "Eddie",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Winston moved on. \" I heard from Letti, she’d invited you for a song recording at her isolated mountain cabin, which you're staying at for the duration of the recording.\"",
+      "about": "Eddie",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "Her mountain cabin is beautifully isolated, which makes it an inspiring place especially when you're used to the solitude of camping.”",
+      "about": "Eddie",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Eddie’s face lit up, “Yes, I’ve got a whole room full of specimens at my place, even from endangered species.",
+      "about": "Eddie",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Eddie nodded to Winston, picked up his machete, and slipped away.",
+      "about": "Eddie",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "The very same machete he used during his camping trips for safety, now became a prop in his spectacle.",
+      "about": "Eddie",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "He left for the isolation of the night, knowing that his work here wasn't nearly done.",
+      "about": "Eddie",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "The victim, Letti, had shared with friends about finding documents that implicated her godmother, Delilah, in illicit activities.",
+      "about": "Delilah",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "She had even voiced her intent to go public, starting with confronting Delilah directly.",
+      "about": "Delilah",
+      "kind": "motive"
+    },
+    {
+      "id": 33,
+      "text": "Witnesses reported the last time anyone saw her, it was when Letti walked right into Delilah's cabin with an unflinching resolve.",
+      "about": "Delilah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "That forced his hand, leading him straight to Delilah's secluded dwelling.",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "Perched in a rural area with few other houses for company, the cabin was nestled within a copse of trees.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "As he approached, he saw Delilah outside.",
+      "about": "Delilah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 37,
+      "text": "Delilah, who was the sole occupant of the cabin known to neighbours, was regularly seen practising with a machete for security purposes.",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "True to the reports, there she was, swinging the machete with a practiced flair, the sun igniting its path before it landed in the trunk of a tree, vibrating under the force of her strike.",
+      "about": "Delilah",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Even a novice could tell she was someone who knew her way around a blade.",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "The queries were about her familiarity with the machete and how she had become so skilled.",
+      "about": null,
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Delilah responded, her accent echoing with local tones, \"I've been using a machete since I was a teenager.\"",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 43,
+      "text": "She continued, reliving her past, \"Father taught me.",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "I've won a few of the local competitions, too.",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "Helps living alone out here, one needs to keep sharp.\"",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "Winston noted down her history with the weapon and the regular practise for security.",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 49,
+      "text": "She confirmed, \"Letti did come often, yes.",
+      "about": "Delilah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "The last time she came was yesterday.\"",
+      "about": "Delilah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 51,
+      "text": "Her face revealed a shift in emotion, recognising the motive behind Winston's questioning.",
+      "about": "Delilah",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "With a nod, Delilah confirmed the solitary lifestyle as she retrieved her machete from the tree.",
+      "about": "Delilah",
+      "kind": "means"
+    },
+    {
+      "id": 56,
+      "text": "Winston, in the following silence, surveyed the lush woodland around the cabin — offering privacy and seclusion.",
+      "about": "Delilah",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "They marked a stark dichotomy between peace and potential criminal activity within an authoritarian mind like him.",
+      "about": "Delilah",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "Trying to read any hint of reaction, he brought up Letti's concern.",
+      "about": "Delilah",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "\"Your goddaughter,\" Winston started, \"She was worried about you.",
+      "about": "Delilah",
+      "kind": "alibi"
+    },
+    {
+      "id": 60,
+      "text": "She found some documents and directly confronted you about some suspicious activities.",
+      "about": "Delilah",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "She even threatened to make it public.\"",
+      "about": "Delilah",
+      "kind": "motive"
+    },
+    {
+      "id": 62,
+      "text": "Delilah went rigid, her gaze darting toward the cabin.",
+      "about": "Delilah",
+      "kind": "opportunity"
+    },
+    {
+      "id": 63,
+      "text": "Her cabin – Letti's statements to her friends made it clear.",
+      "about": "Delilah",
+      "kind": "background"
+    },
+    {
+      "id": 65,
+      "text": "His main inquiries were done, and the cloak of night began to envelop the landscape. However, he didn't leave empty-handed.",
+      "about": "Delilah",
+      "kind": "evidence"
+    },
+    {
+      "id": 66,
+      "text": "The information gleaned from Delilah filled in gaps of Letti's allegations, driving him closer to the incident's truth on the fateful night.",
+      "about": "Delilah",
+      "kind": "evidence"
+    },
+    {
+      "id": 67,
+      "text": "They also confirmed that apart from Letti and Delilah, there was no one else reported at the cabin that night.",
+      "about": "Delilah",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

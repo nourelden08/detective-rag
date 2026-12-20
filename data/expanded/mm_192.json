@@ -1,0 +1,397 @@
+{
+  "case_id": "mm_192",
+  "suspects_order": [
+    "Warren",
+    "Mia"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Emma",
+  "weapon": "pistol",
+  "crime_scene": "luxury restaurant",
+  "police_report": "In the opulent backdrop of a luxury restaurant, Emma's life ends abruptly with a shot from a pistol; The task to untangle this tangled web falls onto the diligent shoulders of Detective Winston, with Warren and Mia topping his list of suspects. Emma was found dead at the luxury restaurant; the weapon was pistol.",
+  "suspects": [
+    {
+      "name": "Warren",
+      "role": "Warren",
+      "public_statement": "I can assure you, Detective, I have no idea what you're talking about. I was at home, working on my taxes, when Emma was... taken. I can provide witnesses from the neighborhood who can confirm I was here the entire evening.",
+      "alibi_claim": "I was at home, working on my taxes. I have receipts and a neighbor who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "They began talking and, with a bit of prodding, Warren gradually opened up about his military past.",
+        "It was a vague form of discharge. Specialist's training, active wartime combat.",
+        "Instead, he learned a little more about how Warren found himself falling into a chasm of debt.",
+        "\"You know, Winston,\" Warren sighed, \"Sometimes, one can find themselves down a hole they're not sure they can get out of.",
+        "Even when they see the rope, they're not sure they should take it...\"",
+        "As Winston sat at his desk, he reviewed the file of rising political superstar, Emma.",
+        "He noted her impressive public approval rating, largely due to her stance on several popular issues."
+      ],
+      "secrets": [
+        "He was to meet with the victim's grandad, Warren, at the same restaurant.",
+        "It wasn't his kind of place, but it was where Warren had been when Emma was killed, where Emma herself had been.",
+        "Warren was sitting at the same table he had occupied that tragic evening, his eyes drooping.",
+        "Feeling a sudden need to shift the topic, Winston started to discuss Emma's vast financial circumstances.",
+        "He wondered aloud about Emma's recent inheritance, a significant amount of money.",
+        "He mentioned he was present at the restaurant the night Emma was murdered, he had hoped to discuss this crisis with her.",
+        "He left Warren at the restaurant, still staring at the empty chair where Emma used to be."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          10,
+          19,
+          22,
+          23,
+          27,
+          28
+        ],
+        "secrets": [
+          4,
+          7,
+          8,
+          14,
+          15,
+          20,
+          26
+        ]
+      }
+    },
+    {
+      "name": "Mia",
+      "role": "Mia",
+      "public_statement": "I'm just a person who enjoys collecting obituaries for my scrapbook. I was at home all day yesterday, just like usual. I didn't see or hear anything suspicious.",
+      "alibi_claim": "I was at home cutting out obituaries for my scrapbook. I can show you where my slippers were under the bed.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Mia?\" Winston mused, recalling the well-known politician. \"Any connection with Emma?\"",
+        "From their conversation, he learned that Mia had a peculiar hobby; she's been continually spotted cutting out the obituaries from the daily newspaper.",
+        "\"Mia has also kept a scrapbook. I've seen it.\"",
+        "\"Oh, the scrapbook?\" The husband's eyes grew distant as he recalled his wife's strange hobby.",
+        "\"I did once find it under the bed, while I was looking for my slippers.",
+        "I usually keep my slippers there, you see.\"",
+        "Despite the distracting political turmoil, Winston knew he had to stay focused on the task at hand; a young political starlet was dead, and he had a duty to discover the truth."
+      ],
+      "secrets": [
+        "According to the manager, it was only Mia who had booked the private dining area that night.",
+        "Not only was Mia the only one who had booked, but Mia was also the only who had keys to the private dining area.",
+        "\"Emma was planning to expose some of Mia's scandals, wasn't she?\" He queried.",
+        "\"Yeah,\" Mia's husband said, looking away, \"She was.\""
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          37,
+          40,
+          43,
+          44,
+          45,
+          53
+        ],
+        "secrets": [
+          30,
+          31,
+          48,
+          49
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "It was gruesome, a murder at a luxury restaurant no less. A pistol.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Warren",
+      "description": "It was a souvenir pistol in a glass case.",
+      "implicates": "Warren",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 12
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "\"My granddaughter... she did have a financial stroke of luck recently, didn't she?",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 16
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Lucky girl... such a lucky girl...\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "\"Yes,\" the manager said, nodding. \"They were seen dining together that night.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Mia",
+      "description": "Multiple eyewitness accounts corroborate Mia's presence at the restaurant.\"",
+      "implicates": "Mia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Mia",
+      "description": "His mind swirled with fresh leads and the incriminating, but circumstantial, evidence around Mia.",
+      "implicates": "Mia",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 51
+    }
+  ],
+  "case_notes": [
+    "In the opulent backdrop of a luxury restaurant, Emma's life ends abruptly with a shot from a pistol; The task to untangle this tangled web falls onto the diligent shoulders of Detective Winston, with Warren and Mia topping his list of suspects.",
+    "The restaurant was a fancy place, filled with shadowy corners and secluded alcoves.",
+    "Winston marveled at how such a classy joint could become the stage for such a dastardly act.",
+    "So much to mull over- the debt, the money, the presence at the same place, at the same time...",
+    "His next stop was at the luxury restaurant where Emma had met her untimely end."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the opulent backdrop of a luxury restaurant, Emma's life ends abruptly with a shot from a pistol; The task to untangle this tangled web falls onto the diligent shoulders of Detective Winston, with Warren and Mia topping his list of suspects.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "It was gruesome, a murder at a luxury restaurant no less. A pistol.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "He was to meet with the victim's grandad, Warren, at the same restaurant.",
+      "about": "Warren",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "The restaurant was a fancy place, filled with shadowy corners and secluded alcoves.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Winston marveled at how such a classy joint could become the stage for such a dastardly act.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "It wasn't his kind of place, but it was where Warren had been when Emma was killed, where Emma herself had been.",
+      "about": "Warren",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "Warren was sitting at the same table he had occupied that tragic evening, his eyes drooping.",
+      "about": "Warren",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "They began talking and, with a bit of prodding, Warren gradually opened up about his military past.",
+      "about": "Warren",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "It was a vague form of discharge. Specialist's training, active wartime combat.",
+      "about": "Warren",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "It was a souvenir pistol in a glass case.",
+      "about": "Warren",
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "Feeling a sudden need to shift the topic, Winston started to discuss Emma's vast financial circumstances.",
+      "about": "Warren",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "He wondered aloud about Emma's recent inheritance, a significant amount of money.",
+      "about": "Warren",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "\"My granddaughter... she did have a financial stroke of luck recently, didn't she?",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 17,
+      "text": "Lucky girl... such a lucky girl...\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "Instead, he learned a little more about how Warren found himself falling into a chasm of debt.",
+      "about": "Warren",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "He mentioned he was present at the restaurant the night Emma was murdered, he had hoped to discuss this crisis with her.",
+      "about": "Warren",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "\"You know, Winston,\" Warren sighed, \"Sometimes, one can find themselves down a hole they're not sure they can get out of.",
+      "about": "Warren",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Even when they see the rope, they're not sure they should take it...\"",
+      "about": "Warren",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "So much to mull over- the debt, the money, the presence at the same place, at the same time...",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "He left Warren at the restaurant, still staring at the empty chair where Emma used to be.",
+      "about": "Warren",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "As Winston sat at his desk, he reviewed the file of rising political superstar, Emma.",
+      "about": "Warren",
+      "kind": "background"
+    },
+    {
+      "id": 28,
+      "text": "He noted her impressive public approval rating, largely due to her stance on several popular issues.",
+      "about": "Warren",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "His next stop was at the luxury restaurant where Emma had met her untimely end.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "According to the manager, it was only Mia who had booked the private dining area that night.",
+      "about": "Mia",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "Not only was Mia the only one who had booked, but Mia was also the only who had keys to the private dining area.",
+      "about": "Mia",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "\"Mia?\" Winston mused, recalling the well-known politician. \"Any connection with Emma?\"",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"Yes,\" the manager said, nodding. \"They were seen dining together that night.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Multiple eyewitness accounts corroborate Mia's presence at the restaurant.\"",
+      "about": "Mia",
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "From their conversation, he learned that Mia had a peculiar hobby; she's been continually spotted cutting out the obituaries from the daily newspaper.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Mia has also kept a scrapbook. I've seen it.\"",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "\"Oh, the scrapbook?\" The husband's eyes grew distant as he recalled his wife's strange hobby.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"I did once find it under the bed, while I was looking for my slippers.",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "I usually keep my slippers there, you see.\"",
+      "about": "Mia",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "\"Emma was planning to expose some of Mia's scandals, wasn't she?\" He queried.",
+      "about": "Mia",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"Yeah,\" Mia's husband said, looking away, \"She was.\"",
+      "about": "Mia",
+      "kind": "motive"
+    },
+    {
+      "id": 51,
+      "text": "His mind swirled with fresh leads and the incriminating, but circumstantial, evidence around Mia.",
+      "about": "Mia",
+      "kind": "evidence"
+    },
+    {
+      "id": 53,
+      "text": "Despite the distracting political turmoil, Winston knew he had to stay focused on the task at hand; a young political starlet was dead, and he had a duty to discover the truth.",
+      "about": "Mia",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

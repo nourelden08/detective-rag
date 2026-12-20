@@ -1,0 +1,395 @@
+{
+  "case_id": "mm_037",
+  "suspects_order": [
+    "Jay",
+    "Karl"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Johnny",
+  "weapon": "trident",
+  "crime_scene": "bustling Times Square",
+  "police_report": "In the heart of bustling Times Square, Johnny's life was abruptly ended with an unlikely weapon—a trident—and now, Detective Winston must unravel the murky truths hidden behind suspects Jay and Karl. Johnny was found dead at the bustling Times Square; the weapon was trident.",
+  "suspects": [
+    {
+      "name": "Jay",
+      "role": "Jay",
+      "public_statement": "I was at Times Square for my hotel reservation on the night of the murder. I overheard Johnny confess something to someone, but I didn't stay to hear more. I was just passing through and didn't have anything to do with what happened.",
+      "alibi_claim": "I can provide my hotel reservation as proof of my whereabouts on the night in question.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His presence was quite striking given they were accustomed to seeing the irregular delivery trucks from far-flung places, implying Jay's suspected illegal fishery.",
+        "Reaching Jay's estate, Winston was greeted with a spectacle bizarre yet beautiful.",
+        "The place breathed less like an extermination spot and more like an entomologists’ gallery.",
+        "In their conversation, Jay fervently talked of insects' idiosyncrasies reminiscing often about his entomology degree he pursued in college.",
+        "It was a knowledge accumulated over the years, he claimed.",
+        "Jay confidently produced the confirmation for his hotel reservation, confirming his presence at Times Square, booked for the very night of the murder taking place.",
+        "Johnny had confessed to him, and unbelievably, Jay happened to overhear their private conversation revealing Johnny's turn of trust.",
+        "The conversation took a turn towards Jay's unusual hobbies, including the exotic delivery trucks that catered to his needs, and the display cases filled with nicely arranged insects.",
+        "As Winston exited Jay's house, silence echoed the unspoken truths left to be discovered."
+      ],
+      "secrets": [
+        "This used to be where Johnny, a legally adopted son of Jay, and Jay himself celebrated New Year's.",
+        "Jay was meant to accompany his son tonight, as he always did in previous years.",
+        "Yet, today, the gaiety was marred by the spilt blood of young Johnny.",
+        "Jay's demeanor exhibited an aura of a grieving father who had just lost his child.",
+        "Every word, every gesture towards Johnny was drenched in fatherly affection.",
+        "This he observed as he subtly probed into Jay's Times Square hotel booking from that very night shared over their New Year's plans discussion.",
+        "He seemed unbothered, almost casual like discussing an ordinary routine, even when Johnny's intention to report his illegal fishery was disclosed. Winston found this revelation stirring.",
+        "Winston scrutinized the surroundings of Times Square.",
+        "It was almost surreal that amidst the clamor and hustle, a murder had taken place here, Johnny's murder.",
+        "The murder weapon was peculiar, a trident."
+      ],
+      "refs": {
+        "knowledge": [
+          9,
+          10,
+          12,
+          13,
+          14,
+          19,
+          21,
+          22,
+          27
+        ],
+        "secrets": [
+          3,
+          5,
+          6,
+          16,
+          17,
+          18,
+          20,
+          28,
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Karl",
+      "role": "Karl",
+      "public_statement": "I've always had a fascination with history, detective. I was here at the library researching for a project. I have no idea what happened to Johnny.",
+      "alibi_claim": "I was at the library working on some financial analyses for my company. I was there the whole time, and I have no connection to Johnny or any reason to harm him.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The reply came quick, \"Yeah, I was here, detective. I come here often.\"",
+        "\"You have a soft spot for history, don't you?\" Winston ventured.",
+        "\"Financial misdemeanors,\" Winston probed.",
+        "Karl, now successful in stock manipulation, hoped to remain unseen by the police."
+      ],
+      "secrets": [
+        "\"You and Johnny had an argument?\"",
+        "\"He threatened to go to the police about some documents he'd found.",
+        "I tried to reason with him,” said Karl, his voice trembling slightly. “But we argued. We argued often.",
+        "He had a hot temper, and I suspect, mad as hell he was.\"",
+        "People swarmed around like an ongoing carnival, but Winston kept his gaze unwavered on Karl.",
+        "\"Yeah, I love historical weaponry. I've got a nice collection at home,\" Karl stated somewhat proudly.",
+        "\"Tridents... I took some trident fighting lessons last summer,\" Karl admitted with an awkward laugh.",
+        "Besides, the trident and Times Square; there was also that heated argument over some documents about his financial misdemeanors.",
+        "The look in Karl's eyes revealed something, but he simply shrugged, \"Stock market’s a tricky business, detective. Johnny didn't fully understand it.\""
+      ],
+      "refs": {
+        "knowledge": [
+          34,
+          41,
+          49,
+          52
+        ],
+        "secrets": [
+          35,
+          37,
+          38,
+          39,
+          40,
+          42,
+          46,
+          48,
+          50
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Jay",
+      "description": "Carefully arranged insects, like war trophies, were displayed for all.",
+      "implicates": "Jay",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Karl",
+      "description": "Despite the city's innumerable faces, battalions of CCTV cameras, incessantly flashing screens surrounding the quadrant, a witness had spotted Karl here.",
+      "implicates": "Karl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Karl",
+      "description": "\"You've been spotted here today Karl, can you explain that?\"",
+      "implicates": "Karl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Karl",
+      "description": "The house search had revealed a Trident among Karl's collection of ancient weapons, now confiscated.",
+      "implicates": "Karl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Karl",
+      "description": "But Johnny knew, and had discovered evidence of Karl’s illegal activities.",
+      "implicates": "Karl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    }
+  ],
+  "case_notes": [
+    "In the heart of bustling Times Square, Johnny's life was abruptly ended with an unlikely weapon—a trident—and now, Detective Winston must unravel the murky truths hidden behind suspects Jay and Karl."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of bustling Times Square, Johnny's life was abruptly ended with an unlikely weapon—a trident—and now, Detective Winston must unravel the murky truths hidden behind suspects Jay and Karl.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "This used to be where Johnny, a legally adopted son of Jay, and Jay himself celebrated New Year's.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "Jay was meant to accompany his son tonight, as he always did in previous years.",
+      "about": "Jay",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Yet, today, the gaiety was marred by the spilt blood of young Johnny.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "His presence was quite striking given they were accustomed to seeing the irregular delivery trucks from far-flung places, implying Jay's suspected illegal fishery.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "Reaching Jay's estate, Winston was greeted with a spectacle bizarre yet beautiful.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Carefully arranged insects, like war trophies, were displayed for all.",
+      "about": "Jay",
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "The place breathed less like an extermination spot and more like an entomologists’ gallery.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "In their conversation, Jay fervently talked of insects' idiosyncrasies reminiscing often about his entomology degree he pursued in college.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "It was a knowledge accumulated over the years, he claimed.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Jay's demeanor exhibited an aura of a grieving father who had just lost his child.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "Every word, every gesture towards Johnny was drenched in fatherly affection.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "This he observed as he subtly probed into Jay's Times Square hotel booking from that very night shared over their New Year's plans discussion.",
+      "about": "Jay",
+      "kind": "opportunity"
+    },
+    {
+      "id": 19,
+      "text": "Jay confidently produced the confirmation for his hotel reservation, confirming his presence at Times Square, booked for the very night of the murder taking place.",
+      "about": "Jay",
+      "kind": "alibi"
+    },
+    {
+      "id": 20,
+      "text": "He seemed unbothered, almost casual like discussing an ordinary routine, even when Johnny's intention to report his illegal fishery was disclosed. Winston found this revelation stirring.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Johnny had confessed to him, and unbelievably, Jay happened to overhear their private conversation revealing Johnny's turn of trust.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "The conversation took a turn towards Jay's unusual hobbies, including the exotic delivery trucks that catered to his needs, and the display cases filled with nicely arranged insects.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "As Winston exited Jay's house, silence echoed the unspoken truths left to be discovered.",
+      "about": "Jay",
+      "kind": "alibi"
+    },
+    {
+      "id": 28,
+      "text": "Winston scrutinized the surroundings of Times Square.",
+      "about": "Jay",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "It was almost surreal that amidst the clamor and hustle, a murder had taken place here, Johnny's murder.",
+      "about": "Jay",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "The murder weapon was peculiar, a trident.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "Despite the city's innumerable faces, battalions of CCTV cameras, incessantly flashing screens surrounding the quadrant, a witness had spotted Karl here.",
+      "about": "Karl",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "\"You've been spotted here today Karl, can you explain that?\"",
+      "about": "Karl",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "The reply came quick, \"Yeah, I was here, detective. I come here often.\"",
+      "about": "Karl",
+      "kind": "alibi"
+    },
+    {
+      "id": 35,
+      "text": "\"You and Johnny had an argument?\"",
+      "about": "Karl",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "\"He threatened to go to the police about some documents he'd found.",
+      "about": "Karl",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "I tried to reason with him,” said Karl, his voice trembling slightly. “But we argued. We argued often.",
+      "about": "Karl",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "He had a hot temper, and I suspect, mad as hell he was.\"",
+      "about": "Karl",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "People swarmed around like an ongoing carnival, but Winston kept his gaze unwavered on Karl.",
+      "about": "Karl",
+      "kind": "opportunity"
+    },
+    {
+      "id": 41,
+      "text": "\"You have a soft spot for history, don't you?\" Winston ventured.",
+      "about": "Karl",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"Yeah, I love historical weaponry. I've got a nice collection at home,\" Karl stated somewhat proudly.",
+      "about": "Karl",
+      "kind": "means"
+    },
+    {
+      "id": 44,
+      "text": "The house search had revealed a Trident among Karl's collection of ancient weapons, now confiscated.",
+      "about": "Karl",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "\"Tridents... I took some trident fighting lessons last summer,\" Karl admitted with an awkward laugh.",
+      "about": "Karl",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Besides, the trident and Times Square; there was also that heated argument over some documents about his financial misdemeanors.",
+      "about": "Karl",
+      "kind": "motive"
+    },
+    {
+      "id": 49,
+      "text": "\"Financial misdemeanors,\" Winston probed.",
+      "about": "Karl",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "The look in Karl's eyes revealed something, but he simply shrugged, \"Stock market’s a tricky business, detective. Johnny didn't fully understand it.\"",
+      "about": "Karl",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "Karl, now successful in stock manipulation, hoped to remain unseen by the police.",
+      "about": "Karl",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "But Johnny knew, and had discovered evidence of Karl’s illegal activities.",
+      "about": "Karl",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

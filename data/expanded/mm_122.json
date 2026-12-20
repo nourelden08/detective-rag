@@ -1,0 +1,412 @@
+{
+  "case_id": "mm_122",
+  "suspects_order": [
+    "Clyde",
+    "Paul"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Faith",
+  "weapon": "lawnmower",
+  "crime_scene": "kitchen and now",
+  "police_report": "In a shocking twist of events, Faith has been gruesomely murdered by a lawnmower in her own kitchen and now, Detective Winston must unravel the tangled web of suspicion entangling Clyde and Paul. Faith was found dead at the kitchen and now; the weapon was lawnmower.",
+  "suspects": [
+    {
+      "name": "Clyde",
+      "role": "Clyde",
+      "public_statement": "I can't believe this is happening. I was just out working on my lawn when I heard about Faith. It takes a while, you see. Large lawn and all.",
+      "alibi_claim": "I was mowing my lawn and trimming the bushes around 3 PM. I was just finishing up when I heard the news.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Given his military background, the sight of him comfortably handling the heavy gardening equipment was no surprise.",
+        "Clad in an army green tank top and dirt smeared jeans, he resembled a typical middle-aged soldier.",
+        "\"It was an open secret. Faith loved to bake, known to everyone in the neighborhood,\" Clyde said, his tone devoid of any resentment.",
+        "Driving back downtown, Winston pondered over the circumstances surrounding Faith's unexpected demise and the uncanny presence of a lawnmower."
+      ],
+      "secrets": [
+        "A neighborhood visitor claimed they spotted Clyde, a man whose name popped up frequently during interviews, in Faith's kitchen at the time of the murder.",
+        "His visit raised suspicions as Faith's husband, Greg, was out of town.",
+        "Clyde had just been recently subjected to a publicly organized demotion in his military profession, an event planned by Faith herself.",
+        "This was a peculiar twist instead of an expected promotion.",
+        "The profound humiliation Clyde underwent was palpable.",
+        "Faith didn't just demote him; she ridiculed his past failures in front of friends and colleagues.",
+        "Then Winston found Clyde in his backyard, tirelessly mowing his large lawn.",
+        "As they spoke of his military background, Clyde shared that he had extensive training in handling various types of weapons and machinery.",
+        "As the subject shifted towards the night of the murder, Clyde confessed knowing Greg would be away.",
+        "There was an eerie ease in which he knew about Faith's daily routine, which would have left her alone in the kitchen.",
+        "A grimace appeared on Clyde's face at the mention of Faith's sly ploy during his promotion.",
+        "\"That was... regrettable,\" he muttered, \"Faith had her fun ridiculing me.",
+        "I swore I would get even for such humiliation.\"",
+        "As Winston reached for the gate, Clyde, playing with the freshly mowed grass, added, \"Detective, she didn't just embarrass me, she made it personal.",
+        "That day will forever be etched in my memory.\""
+      ],
+      "refs": {
+        "knowledge": [
+          41,
+          42,
+          50,
+          57
+        ],
+        "secrets": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          46,
+          48,
+          49,
+          52,
+          53,
+          54,
+          55,
+          56
+        ]
+      }
+    },
+    {
+      "name": "Paul",
+      "role": "Paul",
+      "public_statement": "I had nothing to do with Faith’s death, Detective Winston.",
+      "alibi_claim": "I was busy with a customer, chatting about rare bird species next to the register. Yard work helps to make ends meet, and I was being meticulous with my tasks.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Paul was busy with a customer, chatting away about the rare bird species in the case next to the register.",
+        "\"Yard work helps to make ends meet.",
+        "Paul was meticulous, that was clear.",
+        "Paul looked back at him, pale, but with a composed poker face as he uttered his last denial of the day, \"I had nothing to do with Faith’s death, Detective Winston.”"
+      ],
+      "secrets": [
+        "Winston leaned by the counter and asked Paul, nonchalantly, \"Do you do the occasional yard work in between haircuts?\"",
+        "\"All the time,\" Paul responded, finishing up with the disgruntled customer and turning to Winston, not pausing his monologue about another piece of taxidermy.",
+        "I was actually at Faith's place just before...well, you know.",
+        "I even had access to her kitchen whenever I needed a glass of water.\"",
+        "\"It's none of my business, Paul, but I heard your barbershop's been on the rocks lately. Times are tough, huh?",
+        "Even heard you had to borrow from some loan sharks.\", he tried to sound casual.",
+        "\"Yeah, it's been rough. Lost a few customers, owe some money here and there,\" Paul’s gaze wandered to the floor, swallowed by the fear of the loan shark's due date.",
+        "\"Maybe all this taxidermy is scaring them off?\"",
+        "His placid face turned dark, \"And nowadays people don’t understand art.\"",
+        "Looking straight into Paul's eyes he finally said, \"You know, Paul, sometimes it pays to be the policy holder’s primary beneficiary.\"",
+        "He took backward steps, tripping and almost falling on an oddly placed lawnmower at the end of the room.",
+        "The heavy machine was terribly out of place and hinted at a violent use he found hard to reconcile with the peaceful intent for which it was designed; surely, only someone accustomed to wielding weapons could have wielded it so.",
+        "\"Since when has gardening become an indoor activity?\"",
+        "He muttered under his breath, the strange possibility of the lawnmower having been used as a murder weapon intriguing him."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          7,
+          21,
+          28
+        ],
+        "secrets": [
+          5,
+          6,
+          8,
+          9,
+          11,
+          12,
+          13,
+          15,
+          17,
+          27,
+          30,
+          31,
+          32,
+          33
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Paul",
+      "description": "As he left, he asked if he could see the papers for Faith's insurance policy.",
+      "implicates": "Paul",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 22
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Paul",
+      "description": "Winston skimmed through them, taking a mental note of the surprisingly high coverage and finding that Paul was indeed listed as the sole beneficiary.",
+      "implicates": "Paul",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 26
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Paul",
+      "description": "Winston found himself examining a scene in Faith's kitchen, evidence strewn everywhere he looked.",
+      "implicates": "Paul",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Clyde",
+      "description": "The mention of this made Winston think of the misplaced lawnmower at Faith's house.",
+      "implicates": "Clyde",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "Paul was busy with a customer, chatting away about the rare bird species in the case next to the register.",
+      "about": "Paul",
+      "kind": "alibi"
+    },
+    {
+      "id": 5,
+      "text": "Winston leaned by the counter and asked Paul, nonchalantly, \"Do you do the occasional yard work in between haircuts?\"",
+      "about": "Paul",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "\"All the time,\" Paul responded, finishing up with the disgruntled customer and turning to Winston, not pausing his monologue about another piece of taxidermy.",
+      "about": "Paul",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "\"Yard work helps to make ends meet.",
+      "about": "Paul",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "I was actually at Faith's place just before...well, you know.",
+      "about": "Paul",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "I even had access to her kitchen whenever I needed a glass of water.\"",
+      "about": "Paul",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "\"It's none of my business, Paul, but I heard your barbershop's been on the rocks lately. Times are tough, huh?",
+      "about": "Paul",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Even heard you had to borrow from some loan sharks.\", he tried to sound casual.",
+      "about": "Paul",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "\"Yeah, it's been rough. Lost a few customers, owe some money here and there,\" Paul’s gaze wandered to the floor, swallowed by the fear of the loan shark's due date.",
+      "about": "Paul",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "\"Maybe all this taxidermy is scaring them off?\"",
+      "about": "Paul",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "His placid face turned dark, \"And nowadays people don’t understand art.\"",
+      "about": "Paul",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "Paul was meticulous, that was clear.",
+      "about": "Paul",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "As he left, he asked if he could see the papers for Faith's insurance policy.",
+      "about": "Paul",
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Winston skimmed through them, taking a mental note of the surprisingly high coverage and finding that Paul was indeed listed as the sole beneficiary.",
+      "about": "Paul",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "Looking straight into Paul's eyes he finally said, \"You know, Paul, sometimes it pays to be the policy holder’s primary beneficiary.\"",
+      "about": "Paul",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Paul looked back at him, pale, but with a composed poker face as he uttered his last denial of the day, \"I had nothing to do with Faith’s death, Detective Winston.”",
+      "about": "Paul",
+      "kind": "alibi"
+    },
+    {
+      "id": 29,
+      "text": "Winston found himself examining a scene in Faith's kitchen, evidence strewn everywhere he looked.",
+      "about": "Paul",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "He took backward steps, tripping and almost falling on an oddly placed lawnmower at the end of the room.",
+      "about": "Paul",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "The heavy machine was terribly out of place and hinted at a violent use he found hard to reconcile with the peaceful intent for which it was designed; surely, only someone accustomed to wielding weapons could have wielded it so.",
+      "about": "Paul",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "\"Since when has gardening become an indoor activity?\"",
+      "about": "Paul",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "He muttered under his breath, the strange possibility of the lawnmower having been used as a murder weapon intriguing him.",
+      "about": "Paul",
+      "kind": "means"
+    },
+    {
+      "id": 34,
+      "text": "A neighborhood visitor claimed they spotted Clyde, a man whose name popped up frequently during interviews, in Faith's kitchen at the time of the murder.",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "His visit raised suspicions as Faith's husband, Greg, was out of town.",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "Clyde had just been recently subjected to a publicly organized demotion in his military profession, an event planned by Faith herself.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "This was a peculiar twist instead of an expected promotion.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "The profound humiliation Clyde underwent was palpable.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 39,
+      "text": "Faith didn't just demote him; she ridiculed his past failures in front of friends and colleagues.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Then Winston found Clyde in his backyard, tirelessly mowing his large lawn.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "Given his military background, the sight of him comfortably handling the heavy gardening equipment was no surprise.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Clad in an army green tank top and dirt smeared jeans, he resembled a typical middle-aged soldier.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "As they spoke of his military background, Clyde shared that he had extensive training in handling various types of weapons and machinery.",
+      "about": "Clyde",
+      "kind": "means"
+    },
+    {
+      "id": 47,
+      "text": "The mention of this made Winston think of the misplaced lawnmower at Faith's house.",
+      "about": "Clyde",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "As the subject shifted towards the night of the murder, Clyde confessed knowing Greg would be away.",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "There was an eerie ease in which he knew about Faith's daily routine, which would have left her alone in the kitchen.",
+      "about": "Clyde",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "\"It was an open secret. Faith loved to bake, known to everyone in the neighborhood,\" Clyde said, his tone devoid of any resentment.",
+      "about": "Clyde",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "A grimace appeared on Clyde's face at the mention of Faith's sly ploy during his promotion.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "\"That was... regrettable,\" he muttered, \"Faith had her fun ridiculing me.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "I swore I would get even for such humiliation.\"",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "As Winston reached for the gate, Clyde, playing with the freshly mowed grass, added, \"Detective, she didn't just embarrass me, she made it personal.",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "That day will forever be etched in my memory.\"",
+      "about": "Clyde",
+      "kind": "motive"
+    },
+    {
+      "id": 57,
+      "text": "Driving back downtown, Winston pondered over the circumstances surrounding Faith's unexpected demise and the uncanny presence of a lawnmower.",
+      "about": "Clyde",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,431 @@
+{
+  "case_id": "mm_084",
+  "suspects_order": [
+    "Russell",
+    "Travis"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isabella",
+  "weapon": "frog poison",
+  "crime_scene": "bewildering labyrinth",
+  "police_report": "In the heart of a bewildering labyrinth, Isabella met her untimely death from a lethal frog poison; now, it's up to the sharp-witted Detective Winston to unravel a deadly mystery, with Russell and Travis at the centre of his investigation. Isabella was found dead at the bewildering labyrinth; the weapon was frog poison.",
+  "suspects": [
+    {
+      "name": "Russell",
+      "role": "Russell",
+      "public_statement": "I've always been fascinated by the labyrinth, both in poetry and in life. I've never had any issues with Isabella; we were just acquaintances. I was at the local café, reading my latest work, when the incident supposedly occurred. I have no idea what's going on.",
+      "alibi_claim": "I was at the Green Leaf Café from 7 to 9 PM, reading my poetry. I can confirm this with the café manager.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Russell. A local poet, renowned for both his artful wordplay and eccentric demeanor.",
+        "Winston recalled attending a reading Russell held at the local café.",
+        "Among the works presented was a poem about a labyrinth, a piece that unsettled all present with its vivid detailing.",
+        "Each line made it seem as if the author held intimate knowledge of this mysterious maze.",
+        "Flipping back through his memories, Winston contemplated on his earlier investigations into Russell's background.",
+        "The poet had lived a life of adventure before settling into the local town--having trekked to many exotic corners of the world.",
+        "All the pieces lined up--Russell's poems, his extensive travels, and his problematic history with Isabella."
+      ],
+      "secrets": [
+        "Russell had seemed visibly distressed during that exchange, a reaction to a heightened argument they've endured together in the labyrinth earlier that day.",
+        "According to Russell during their encounter, Isabella had threatened to expose a secret to the authorities, a secret that involved some grave mistakes from Russell's past.",
+        "Intriguingly, this performance had occurred on the very day of Isabella's unfortunate poisoning.",
+        "His fondness for the strange and unique influenced his writing, including several poems dedicated to exotic creatures, such as the poison-arrow frog.",
+        "The image depicted Russell, standing proudly next to his illustrious collection of exotic animals, including a concentration of poison-arrow frogs.",
+        "Winston was convinced that Russell knew more about both the labyrinth and Isabella’s death than he was admitting."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          4,
+          5,
+          6,
+          12,
+          13,
+          19
+        ],
+        "secrets": [
+          8,
+          9,
+          11,
+          14,
+          16,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Travis",
+      "role": "Travis",
+      "public_statement": "Detective, I'm here to clear my name. I had no involvement in anything that happened to Isabella. I was at the Inked Haven tattoo parlor from 7 PM to 10 PM last night, working on a client's tattoo. I can provide witnesses.",
+      "alibi_claim": "I was at the Inked Haven tattoo parlor all evening. I worked on a client's tattoo and can confirm my presence there with the manager and the client.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston craved for that tattooed tight-lipped Travis to spill.",
+        "Going over the facts, Winston visualized what this underground circle could be: Travis, a reputed tattoo artist, specializing in tattoos using a borrowed spectrum of exotic animal inks."
+      ],
+      "secrets": [
+        "Isabella, a seasoned investigator, was to service a search warrant on Travis's tattoo parlor.",
+        "Winston found himself talking to the desolate walls of his office, his mind was more focused on the black and white papers binding Travis to Isabella's death.",
+        "Taking a firm grip on his coat, Winston carried himself to Travis's tattoo shop.",
+        "As soon as he entered, he noticed the deserted nature of it.",
+        "\"Prior to this... investigation, your tattoo shop seemed to be doing pretty well, Travis,\" Winston clicked his tongue.",
+        "All thanks to your beloved deceased.",
+        "She had it out for me, ya know.\"",
+        "His gaze fixed on a collection of inks, each vial more exotic than the next, glistening under the workshop's fluorescent tube lights.",
+        "\"Her motive was to strip me bare till there was nothing left,\" he continued.",
+        "\"My reputation... my livelihood… my specialty in exotic animal inks for tattoos, everything was at stake.\"",
+        "Winston suddenly remembered their frustrating attempts to trace the unanswered calls listed in the notebook they had found in Travis' possession.",
+        "He eyed the poisonous dart frog ink once more.",
+        "Upon Travis confirming the ownership of the notebook, Winston moved on, \"It's no lie that Isabella wanted to expose your illegal activity, but why?",
+        "Was she afraid you might harm someone with this?\" pointing to the collection of inks, \"Or there’s something else she had on you?\"",
+        "He managed to let out after a beat, \"Things I didn't want out.\""
+      ],
+      "refs": {
+        "knowledge": [
+          27,
+          49
+        ],
+        "secrets": [
+          26,
+          30,
+          31,
+          32,
+          34,
+          36,
+          37,
+          38,
+          39,
+          40,
+          43,
+          50,
+          53,
+          54,
+          56
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Russell",
+      "description": "Pulling out his notebook, Winston skimmed the pages until he stumbled upon a note from a conversation he’d had with Russell shortly after Isabella's death.",
+      "implicates": "Russell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "A printout of a photograph from an online source rested among the case files on Winston's desk.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "Winston looked at the facts spread across his desk.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Travis",
+      "description": "He was hoping for a lead, a spark, something to light up this utter darkness of evidence.",
+      "implicates": "Travis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 28
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Travis",
+      "description": "Empty chairs, vacant stalls, the evidence of Travis's lost clientele due to Isabella's investigation was blatantly evident.",
+      "implicates": "Travis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "The label read 'poison dart frog ink'.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Travis",
+      "description": "A notebook full of numbers that went unanswered or unreturned.",
+      "implicates": "Travis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 44
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Travis",
+      "description": "Detective Winston asked, holding up the notebook, reminding of the police's exhaustive investigations to trace them.",
+      "implicates": "Travis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E9",
+      "title": "Finding about Travis",
+      "description": "He couldn't help but feel a shiver run down his spine, the web of evidence was slowly getting spun around him - his reputation, his cliental loss, the notebook filed with numbers the police had failed to trace, and his special palette of exotic inks; all pieces of a puzzle, waiting to fall in their place.",
+      "implicates": "Travis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 58
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 3,
+      "text": "Russell. A local poet, renowned for both his artful wordplay and eccentric demeanor.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "Winston recalled attending a reading Russell held at the local café.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Among the works presented was a poem about a labyrinth, a piece that unsettled all present with its vivid detailing.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "Each line made it seem as if the author held intimate knowledge of this mysterious maze.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Pulling out his notebook, Winston skimmed the pages until he stumbled upon a note from a conversation he’d had with Russell shortly after Isabella's death.",
+      "about": "Russell",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "Russell had seemed visibly distressed during that exchange, a reaction to a heightened argument they've endured together in the labyrinth earlier that day.",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 9,
+      "text": "According to Russell during their encounter, Isabella had threatened to expose a secret to the authorities, a secret that involved some grave mistakes from Russell's past.",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Intriguingly, this performance had occurred on the very day of Isabella's unfortunate poisoning.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "Flipping back through his memories, Winston contemplated on his earlier investigations into Russell's background.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "The poet had lived a life of adventure before settling into the local town--having trekked to many exotic corners of the world.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "His fondness for the strange and unique influenced his writing, including several poems dedicated to exotic creatures, such as the poison-arrow frog.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 15,
+      "text": "A printout of a photograph from an online source rested among the case files on Winston's desk.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "The image depicted Russell, standing proudly next to his illustrious collection of exotic animals, including a concentration of poison-arrow frogs.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "All the pieces lined up--Russell's poems, his extensive travels, and his problematic history with Isabella.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "Winston was convinced that Russell knew more about both the labyrinth and Isabella’s death than he was admitting.",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 25,
+      "text": "Winston looked at the facts spread across his desk.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 26,
+      "text": "Isabella, a seasoned investigator, was to service a search warrant on Travis's tattoo parlor.",
+      "about": "Travis",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "Winston craved for that tattooed tight-lipped Travis to spill.",
+      "about": "Travis",
+      "kind": "alibi"
+    },
+    {
+      "id": 28,
+      "text": "He was hoping for a lead, a spark, something to light up this utter darkness of evidence.",
+      "about": "Travis",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "Winston found himself talking to the desolate walls of his office, his mind was more focused on the black and white papers binding Travis to Isabella's death.",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Taking a firm grip on his coat, Winston carried himself to Travis's tattoo shop.",
+      "about": "Travis",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "As soon as he entered, he noticed the deserted nature of it.",
+      "about": "Travis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 33,
+      "text": "Empty chairs, vacant stalls, the evidence of Travis's lost clientele due to Isabella's investigation was blatantly evident.",
+      "about": "Travis",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "\"Prior to this... investigation, your tattoo shop seemed to be doing pretty well, Travis,\" Winston clicked his tongue.",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 36,
+      "text": "All thanks to your beloved deceased.",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "She had it out for me, ya know.\"",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "His gaze fixed on a collection of inks, each vial more exotic than the next, glistening under the workshop's fluorescent tube lights.",
+      "about": "Travis",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "\"Her motive was to strip me bare till there was nothing left,\" he continued.",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "\"My reputation... my livelihood… my specialty in exotic animal inks for tattoos, everything was at stake.\"",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "The label read 'poison dart frog ink'.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 43,
+      "text": "Winston suddenly remembered their frustrating attempts to trace the unanswered calls listed in the notebook they had found in Travis' possession.",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 44,
+      "text": "A notebook full of numbers that went unanswered or unreturned.",
+      "about": "Travis",
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "Detective Winston asked, holding up the notebook, reminding of the police's exhaustive investigations to trace them.",
+      "about": "Travis",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Going over the facts, Winston visualized what this underground circle could be: Travis, a reputed tattoo artist, specializing in tattoos using a borrowed spectrum of exotic animal inks.",
+      "about": "Travis",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "He eyed the poisonous dart frog ink once more.",
+      "about": "Travis",
+      "kind": "means"
+    },
+    {
+      "id": 53,
+      "text": "Upon Travis confirming the ownership of the notebook, Winston moved on, \"It's no lie that Isabella wanted to expose your illegal activity, but why?",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Was she afraid you might harm someone with this?\" pointing to the collection of inks, \"Or there’s something else she had on you?\"",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 56,
+      "text": "He managed to let out after a beat, \"Things I didn't want out.\"",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 58,
+      "text": "He couldn't help but feel a shiver run down his spine, the web of evidence was slowly getting spun around him - his reputation, his cliental loss, the notebook filed with numbers the police had failed to trace, and his special palette of exotic inks; all pieces of a puzzle, waiting to fall in their place.",
+      "about": "Travis",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

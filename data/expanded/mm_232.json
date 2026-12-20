@@ -1,0 +1,318 @@
+{
+  "case_id": "mm_232",
+  "suspects_order": [
+    "Xanthe",
+    "Lowell"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Stuart",
+  "weapon": "hatchet",
+  "crime_scene": "seemingly peaceful city zoo",
+  "police_report": "In the seemingly peaceful city zoo, Stuart's life was brutally ended with a hatchet, and now it's up to Detective Winston to uncover the truth among suspects Xanthe and Lowell. Stuart was found dead at the seemingly peaceful city zoo; the weapon was hatchet.",
+  "suspects": [
+    {
+      "name": "Xanthe",
+      "role": "Xanthe",
+      "public_statement": "It's a hobby I've had for over ten years now. Could you tell me more about your interest in wood carving, Detective?",
+      "alibi_claim": "I was at the café all day, helping out with the baristas and making sure everyone got their favorite drinks. I was there until closing time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Could you tell me more about your interest in wood carving, Xanthe?\"",
+        "With a gleaming smile, Xanthe responded, \"It's a hobby I've had for over ten years now.",
+        "He'd learned that Xanthe’s work schedule included weekends, the same routine followed by the victim, Stuart.",
+        "Often seen sharing laughs with the other baristas, the friendly banter always caught Winston's eye.",
+        "After chatting with Stewart's favorite barista, Winston was informed that Xanthe often went beyond the call of service by making Stewart's favorite signature drinks, even providing them with a certain uniqueness.",
+        "These seemingly unrelated actions now carried an underlying trail to unravel, one that was wound around with routine, work, hobbies, and a simple hatchet."
+      ],
+      "secrets": [
+        "However, to Winston's keen eye, one barista stood out - a young woman named Xanthe, skillfully pulling espresso shots while polishing an object, small enough to fit into a coat pocket, but its oddly shaped curvature glinted under the café's warm lights.",
+        "You never know when a good piece of wood may come by, so I always keeps my small hatchet handy, easy to slide into a bag or coat when I am on the move.\"",
+        "Apparently, Stuart used to frequent this cafe every day after his regular visit to the zoo.",
+        "A barista friend informed Winston that Stuart had been increasingly engaging with a new barista, a certain Mary, who’d started to share Xanthe's place as his favored barista.",
+        "The sharpened hatchet, small and concealable, she so casually carried seemed more prominent in his mind now - the murder weapon in question."
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          34,
+          37,
+          39,
+          40,
+          52
+        ],
+        "secrets": [
+          30,
+          35,
+          38,
+          42,
+          49
+        ]
+      }
+    },
+    {
+      "name": "Lowell",
+      "role": "Lowell",
+      "public_statement": "I was working on my notes and the bank meeting all day. I couldn't have been anywhere near Stuart's place when it happened. I was in the bank from morning until the cleaners mentioned seeing me late at night, always typing away on my computer.",
+      "alibi_claim": "I was at the bank from 9 AM to 10 PM. I had a meeting with a client and spent the rest of the time working on my notes.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston could see Lowell’s notebook on his desk with tabs categorized for each individual person he interacts with, highlighting his meticulous note-taking approach during personal conversations with his clients.",
+        "On his computer, screens were filled with multiple conversation tabs open at once.",
+        "Always working on something, his office window shining bright blue even at night\", the cleaner mentioned casually; substantiating that employees have been noticing Lowell spending long hours on the bank's computer system.",
+        "Lowell had mentioned a bank meeting earlier that day.",
+        "It seemed that Lowell's deliberate and meticulous work in the bank was becoming clearer to Winston, but there was still much more to discover about the financial operative’s involvement in Stuart's untimely demise."
+      ],
+      "secrets": [
+        "A barista recognized Lowell's photo and mentioned that he was, indeed, around the café at the time of Stuart’s murder.",
+        "Not only did this prove Stuart's knowledge of Lowell’s covert operations, it led to Stuart starting to demand money from Lowell in exchange for his silence.",
+        "The meeting had been in one of the bank's private buildings located near the zoo, verifying Lowell’s business with a bank which was near to the zoo."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          12,
+          15,
+          25,
+          27
+        ],
+        "secrets": [
+          18,
+          22,
+          26
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Lowell",
+      "description": "Lowell's laptop, turned over by none other than the deceased Stuart, was found.",
+      "implicates": "Lowell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 20
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Lowell",
+      "description": "Stuart had found evidence of Lowell's fraudulent dealings scribbled in meticulous notes on his laptop.",
+      "implicates": "Lowell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Lowell",
+      "description": "Emails recovered from Stuart riddled of a cryptic conversation between Stuart and an anonymous source, discussing Lowell's illicit activities.",
+      "implicates": "Lowell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "A casual inquiry revealed it to be a hatchet, notably small and easily concealable, an unusual prop among the coffee mugs and espresso machines.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Xanthe",
+      "description": "The zoo’s visitation logs confirmed that Stuart had indeed visited every day, including the unfortunate weekend he had met his unfortunate end.",
+      "implicates": "Xanthe",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [
+    "In the seemingly peaceful city zoo, Stuart's life was brutally ended with a hatchet, and now it's up to Detective Winston to uncover the truth among suspects Xanthe and Lowell.",
+    "Stuart had been a wise man with a taste for danger - deadly danger as it turned out.",
+    "Now it seemed Winston would have to sink into the corrupt underbelly of banking and finance.",
+    "It was a tool so commonplace in woodcarving, so easily concealed, that it could move about almost unobtrusively."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the seemingly peaceful city zoo, Stuart's life was brutally ended with a hatchet, and now it's up to Detective Winston to uncover the truth among suspects Xanthe and Lowell.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Stuart had been a wise man with a taste for danger - deadly danger as it turned out.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "It was only late afternoon when he met his untimely end, just as banks were closing for the day.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "Now it seemed Winston would have to sink into the corrupt underbelly of banking and finance.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 11,
+      "text": "Winston could see Lowell’s notebook on his desk with tabs categorized for each individual person he interacts with, highlighting his meticulous note-taking approach during personal conversations with his clients.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "On his computer, screens were filled with multiple conversation tabs open at once.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Always working on something, his office window shining bright blue even at night\", the cleaner mentioned casually; substantiating that employees have been noticing Lowell spending long hours on the bank's computer system.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "A barista recognized Lowell's photo and mentioned that he was, indeed, around the café at the time of Stuart’s murder.",
+      "about": "Lowell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 20,
+      "text": "Lowell's laptop, turned over by none other than the deceased Stuart, was found.",
+      "about": "Lowell",
+      "kind": "evidence"
+    },
+    {
+      "id": 21,
+      "text": "Stuart had found evidence of Lowell's fraudulent dealings scribbled in meticulous notes on his laptop.",
+      "about": "Lowell",
+      "kind": "evidence"
+    },
+    {
+      "id": 22,
+      "text": "Not only did this prove Stuart's knowledge of Lowell’s covert operations, it led to Stuart starting to demand money from Lowell in exchange for his silence.",
+      "about": "Lowell",
+      "kind": "motive"
+    },
+    {
+      "id": 23,
+      "text": "Emails recovered from Stuart riddled of a cryptic conversation between Stuart and an anonymous source, discussing Lowell's illicit activities.",
+      "about": "Lowell",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "Lowell had mentioned a bank meeting earlier that day.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "The meeting had been in one of the bank's private buildings located near the zoo, verifying Lowell’s business with a bank which was near to the zoo.",
+      "about": "Lowell",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "It seemed that Lowell's deliberate and meticulous work in the bank was becoming clearer to Winston, but there was still much more to discover about the financial operative’s involvement in Stuart's untimely demise.",
+      "about": "Lowell",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "However, to Winston's keen eye, one barista stood out - a young woman named Xanthe, skillfully pulling espresso shots while polishing an object, small enough to fit into a coat pocket, but its oddly shaped curvature glinted under the café's warm lights.",
+      "about": "Xanthe",
+      "kind": "means"
+    },
+    {
+      "id": 31,
+      "text": "A casual inquiry revealed it to be a hatchet, notably small and easily concealable, an unusual prop among the coffee mugs and espresso machines.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 32,
+      "text": "\"Could you tell me more about your interest in wood carving, Xanthe?\"",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "With a gleaming smile, Xanthe responded, \"It's a hobby I've had for over ten years now.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "You never know when a good piece of wood may come by, so I always keeps my small hatchet handy, easy to slide into a bag or coat when I am on the move.\"",
+      "about": "Xanthe",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "He'd learned that Xanthe’s work schedule included weekends, the same routine followed by the victim, Stuart.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "Apparently, Stuart used to frequent this cafe every day after his regular visit to the zoo.",
+      "about": "Xanthe",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "Often seen sharing laughs with the other baristas, the friendly banter always caught Winston's eye.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "After chatting with Stewart's favorite barista, Winston was informed that Xanthe often went beyond the call of service by making Stewart's favorite signature drinks, even providing them with a certain uniqueness.",
+      "about": "Xanthe",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "A barista friend informed Winston that Stuart had been increasingly engaging with a new barista, a certain Mary, who’d started to share Xanthe's place as his favored barista.",
+      "about": "Xanthe",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "The zoo’s visitation logs confirmed that Stuart had indeed visited every day, including the unfortunate weekend he had met his unfortunate end.",
+      "about": "Xanthe",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "The sharpened hatchet, small and concealable, she so casually carried seemed more prominent in his mind now - the murder weapon in question.",
+      "about": "Xanthe",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "It was a tool so commonplace in woodcarving, so easily concealed, that it could move about almost unobtrusively.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "These seemingly unrelated actions now carried an underlying trail to unravel, one that was wound around with routine, work, hobbies, and a simple hatchet.",
+      "about": "Xanthe",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

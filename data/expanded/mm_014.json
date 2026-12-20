@@ -1,0 +1,429 @@
+{
+  "case_id": "mm_014",
+  "suspects_order": [
+    "Lance",
+    "Harper"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isabelle",
+  "weapon": "trident",
+  "crime_scene": "trident",
+  "police_report": "In the garish glow of a wrestling ring, Isabelle found her end at the prongs of a trident; now, it's up to Detective Winston to untangle the enigmatic web spun by two prime suspects, Lance and Harper. Isabelle was found dead at the trident; the weapon was trident.",
+  "suspects": [
+    {
+      "name": "Lance",
+      "role": "Lance",
+      "public_statement": "Let's talk then, detective. I had no idea Isabelle was in any danger. We were just here at the wrestling match, overseeing the production as usual. I swear, I was nowhere near where she was when it happened.",
+      "alibi_claim": "I was in the production area, meeting with Lance right after the match. We were discussing the next show's logistics.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Isabelle and this Lance fellow were often seen together with Lance referring to her as his wife.",
+        "He knew Lance had a penchant for ancient weapons, often seen studying or collecting them.",
+        "Winston scratched his chin, pondering. Lance's life revolved around his shows. He loved directing them.",
+        "This wrestling match, the scene of the crime, was one such event he was in charge of.",
+        "Soon after, he found himself in the production area of the show, meeting with Lance.",
+        "\"Lance, I presume?\" Winston asked, offering a hand.",
+        "The man nodded, taking Winston's hand into a firm grip."
+      ],
+      "secrets": [
+        "His mind kept coming back to one name: Lance.",
+        "But according to what several sources corroborated, Isabelle had mentioned to a close friend, while in earshot of Lance, that she was planning on divorcing him.",
+        "Isabelle's life had ended here, in the very wrestling ring that was part of the event Lance was directing.",
+        "Lance and his crew handled these props, and Lance himself had been seen practicing with props similar to the one near the crime scene - a trident.",
+        "It seemed these props were more than just set dressing to Lance.",
+        "\"Winston. I'm... I'm here about your wife, Isabelle.\""
+      ],
+      "refs": {
+        "knowledge": [
+          31,
+          39,
+          41,
+          42,
+          45,
+          46,
+          47
+        ],
+        "secrets": [
+          30,
+          32,
+          36,
+          38,
+          40,
+          48
+        ]
+      }
+    },
+    {
+      "name": "Harper",
+      "role": "Harper",
+      "public_statement": "Yes, I enjoy books about crime – a morbid fascination, you could say. I'm just someone who finds the complexity and psychology of crime intriguing, nothing more.",
+      "alibi_claim": "On the night of the incident, I was at home with my book club, discussing the latest crime novel. My neighbors can vouch for me; they greeted me warmly as usual.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "As Winston pulled up in front of Harper’s residence, her neighbours had only warm greetings for her. 'Ms.",
+        "Olivia is so well-mannered, a real beacon to our community,' one old man mused with a smile.",
+        "“Ms. Olivia?” Winston asked, stepping forward with an extended hand, deciding to go straight to the point, “Did you hear about Isabelle?”",
+        "Winston, changing the topic, asked, “I hear your fascination with crime stretches beyond just books?”",
+        "After a pause, Harper admitted, “Yes, I enjoy books about crime – a morbid fascination, you could say.",
+        "The bookstore clerk sees me often, buying many crime novels.",
+        "The members of my book club and I often have lively debates on forensics too.”",
+        "The pieces were beginning to fit into place, scattered fragments of a life lived under the radar."
+      ],
+      "secrets": [
+        "He drove to meet Harper, his only credible lead so far.",
+        "“Yes, a tragedy…” Harper replied, her eyes dodging his, evasively looking around, \"Isabelle... She threatened to uncover something...\"",
+        "It was clear that Harper was terrified of Isabelle's threat to expose her.",
+        "Winston glanced at Harper’s tough physique; it made sense.",
+        "He then gazed at the array of replica gladiatorial weapons displayed on the shelves behind Harper.",
+        "According to his sources, Isabelle knew Harper had been involved in some kind of illegal activities.",
+        "In fact, the twisted secret that Isabelle threatened to reveal involved Harper’s clandestine dealings.",
+        "Before leaving, he remembered Harper rolling up her sleeves to shake his hand, and a retrospective glimpse of her physique leaving no doubt about the extensive physical conditioning she must undergo for her stash of staged battles, yet another piece of potential insight into the power and strength that Harper wielded."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          8,
+          9,
+          18,
+          19,
+          20,
+          21,
+          28
+        ],
+        "secrets": [
+          6,
+          10,
+          12,
+          15,
+          16,
+          25,
+          26,
+          27
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Isabelle was dead, found cold in the wrestling ring.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "He gazed at the trident left behind.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 4
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Harper",
+      "description": "Upon consultation with the local bookstore clerk, it was confirmed that Harper was a frequenter.",
+      "implicates": "Harper",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 23
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Harper",
+      "description": "She had been spotted buying novels from the true crime section multiple times.",
+      "implicates": "Harper",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "Winston's weary eyes moved towards the photos of the crime scene.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Scene finding",
+      "description": "The wrestling ring, normally throbbing with life, seemed void in the ominous light of the flash.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 35
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Scene finding",
+      "description": "As he looked closely at a photo of the bloodied mat, his eyes drifted to a piece of prop laying just out of the boundary of the ring.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    }
+  ],
+  "case_notes": [
+    "In the garish glow of a wrestling ring, Isabelle found her end at the prongs of a trident; now, it's up to Detective Winston to untangle the enigmatic web spun by two prime suspects, Lance and Harper.",
+    "The crime scene was hauntingly silent, yet William could still faintly hear the echoes of a crowd, a crowd that once chanted their names.",
+    "It wasn't common fare in a wrestling ring, but it had historians agreeing of its gladiatorial significance, as it was a commonly used weapon in gladiatorial combat, a whisper of a different time.",
+    "“You were part of a local gladiator reenactment group, weren’t you?”",
+    "Winston probed, aware from his sources that the group required serious physical preparation and training."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the garish glow of a wrestling ring, Isabelle found her end at the prongs of a trident; now, it's up to Detective Winston to untangle the enigmatic web spun by two prime suspects, Lance and Harper.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Isabelle was dead, found cold in the wrestling ring.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "The crime scene was hauntingly silent, yet William could still faintly hear the echoes of a crowd, a crowd that once chanted their names.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "He gazed at the trident left behind.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 5,
+      "text": "It wasn't common fare in a wrestling ring, but it had historians agreeing of its gladiatorial significance, as it was a commonly used weapon in gladiatorial combat, a whisper of a different time.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "He drove to meet Harper, his only credible lead so far.",
+      "about": "Harper",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "As Winston pulled up in front of Harper’s residence, her neighbours had only warm greetings for her. 'Ms.",
+      "about": "Harper",
+      "kind": "alibi"
+    },
+    {
+      "id": 8,
+      "text": "Olivia is so well-mannered, a real beacon to our community,' one old man mused with a smile.",
+      "about": "Harper",
+      "kind": "alibi"
+    },
+    {
+      "id": 9,
+      "text": "“Ms. Olivia?” Winston asked, stepping forward with an extended hand, deciding to go straight to the point, “Did you hear about Isabelle?”",
+      "about": "Harper",
+      "kind": "alibi"
+    },
+    {
+      "id": 10,
+      "text": "“Yes, a tragedy…” Harper replied, her eyes dodging his, evasively looking around, \"Isabelle... She threatened to uncover something...\"",
+      "about": "Harper",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "It was clear that Harper was terrified of Isabelle's threat to expose her.",
+      "about": "Harper",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "“You were part of a local gladiator reenactment group, weren’t you?”",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Winston probed, aware from his sources that the group required serious physical preparation and training.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "Winston glanced at Harper’s tough physique; it made sense.",
+      "about": "Harper",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "He then gazed at the array of replica gladiatorial weapons displayed on the shelves behind Harper.",
+      "about": "Harper",
+      "kind": "means"
+    },
+    {
+      "id": 18,
+      "text": "Winston, changing the topic, asked, “I hear your fascination with crime stretches beyond just books?”",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "After a pause, Harper admitted, “Yes, I enjoy books about crime – a morbid fascination, you could say.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "The bookstore clerk sees me often, buying many crime novels.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "The members of my book club and I often have lively debates on forensics too.”",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "Upon consultation with the local bookstore clerk, it was confirmed that Harper was a frequenter.",
+      "about": "Harper",
+      "kind": "evidence"
+    },
+    {
+      "id": 24,
+      "text": "She had been spotted buying novels from the true crime section multiple times.",
+      "about": "Harper",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "According to his sources, Isabelle knew Harper had been involved in some kind of illegal activities.",
+      "about": "Harper",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "In fact, the twisted secret that Isabelle threatened to reveal involved Harper’s clandestine dealings.",
+      "about": "Harper",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "Before leaving, he remembered Harper rolling up her sleeves to shake his hand, and a retrospective glimpse of her physique leaving no doubt about the extensive physical conditioning she must undergo for her stash of staged battles, yet another piece of potential insight into the power and strength that Harper wielded.",
+      "about": "Harper",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "The pieces were beginning to fit into place, scattered fragments of a life lived under the radar.",
+      "about": "Harper",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "His mind kept coming back to one name: Lance.",
+      "about": "Lance",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "Isabelle and this Lance fellow were often seen together with Lance referring to her as his wife.",
+      "about": "Lance",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "But according to what several sources corroborated, Isabelle had mentioned to a close friend, while in earshot of Lance, that she was planning on divorcing him.",
+      "about": "Lance",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Winston's weary eyes moved towards the photos of the crime scene.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "The wrestling ring, normally throbbing with life, seemed void in the ominous light of the flash.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Isabelle's life had ended here, in the very wrestling ring that was part of the event Lance was directing.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "As he looked closely at a photo of the bloodied mat, his eyes drifted to a piece of prop laying just out of the boundary of the ring.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 38,
+      "text": "Lance and his crew handled these props, and Lance himself had been seen practicing with props similar to the one near the crime scene - a trident.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 39,
+      "text": "He knew Lance had a penchant for ancient weapons, often seen studying or collecting them.",
+      "about": "Lance",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "It seemed these props were more than just set dressing to Lance.",
+      "about": "Lance",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "Winston scratched his chin, pondering. Lance's life revolved around his shows. He loved directing them.",
+      "about": "Lance",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "This wrestling match, the scene of the crime, was one such event he was in charge of.",
+      "about": "Lance",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Soon after, he found himself in the production area of the show, meeting with Lance.",
+      "about": "Lance",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"Lance, I presume?\" Winston asked, offering a hand.",
+      "about": "Lance",
+      "kind": "alibi"
+    },
+    {
+      "id": 47,
+      "text": "The man nodded, taking Winston's hand into a firm grip.",
+      "about": "Lance",
+      "kind": "alibi"
+    },
+    {
+      "id": 48,
+      "text": "\"Winston. I'm... I'm here about your wife, Isabelle.\"",
+      "about": "Lance",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,323 @@
+{
+  "case_id": "mm_007",
+  "suspects_order": [
+    "Terrance",
+    "Nelson"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Serenity",
+  "weapon": "chainsaw",
+  "crime_scene": "wrestling ring stained with blood",
+  "police_report": "In the grim spectacle of the wrestling ring stained with blood, Detective Winston embarks on a chilling manhunt for Serenity's chainsaw-wielding murderer, revolving around two main suspects: Terrance and Nelson. Serenity was found dead at the wrestling ring stained with blood; the weapon was chainsaw.",
+  "suspects": [
+    {
+      "name": "Terrance",
+      "role": "Terrance",
+      "public_statement": "Hiya, detective, heard you were at the wrestling ring during the match.",
+      "alibi_claim": "Yep, I was there. Half the town was there. Good match.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The news was running in the background, a constant source of information for the socially inept rancher.",
+        "\"Hiya, detective,\" Terrance greeted him with a friendly pat.",
+        "\"Heard you were at the wrestling ring during the match.\"",
+        "\"Yep, I was,\" he said cheerfully. \"Half the town was there. Good match.\"",
+        "I got Cole always telling me to try out social media, but I can't be arsed to,\" Terrance said, shaking his head with a chuckle.",
+        "\"He even sent me screenshots of how to set up a Facebook account. Can you believe that?\""
+      ],
+      "secrets": [
+        "Terrance was Winston's main point of interest.",
+        "A local rancher and sponsor of the wrestling matches, he had been cheering loudly in the crowd during that fatal match.",
+        "Connecting the dots, Winston knew he had to speak to Terrance.",
+        "Approaching the ranch, Winston noticed Terrance ear-deep in a chainsaw, his broad shoulders turning to reveal a modern television flickering in the living room.",
+        "\"Nice TV you got there,\" he said casually, eyeing the flickering screen tuned to the local news.",
+        "\"Your chainsaw, I heard you've been working on it.\"",
+        "Can't go too far without needing a chainsaw.",
+        "Even took some classes on how to operate it.",
+        "Can't just wing those things, y'know what I mean?\""
+      ],
+      "refs": {
+        "knowledge": [
+          8,
+          9,
+          12,
+          13,
+          17,
+          18
+        ],
+        "secrets": [
+          4,
+          5,
+          6,
+          7,
+          15,
+          20,
+          22,
+          23,
+          24
+        ]
+      }
+    },
+    {
+      "name": "Nelson",
+      "role": "Nelson",
+      "public_statement": "Morning Detective, it's my pleasure to finally meet ya. I assure you, I had no involvement in Miss Serenity's unfortunate passing. I was at home working on my latest painting all day.",
+      "alibi_claim": "I can confirm that my neighbor, Mrs. Thompson, was here to drop off some supplies around midday and stayed for a while. She can vouch for me being at home the entire day.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Winston was a practical man, but he couldn't deny that Nelson's paintings – mostly featuring wood cut in intricate details – were anything less than art.",
+        "\"Morning Detective, it's my pleasure to finally meet ya,\" Nelson greeted him as he entered the studio.",
+        "Nelson indeed had a keen interest in wrestling, having both attended and participated in past wrestling events."
+      ],
+      "secrets": [
+        "An old Art-dealer turned painter named Nelson, rumored to want the land where the wrestling territory lay for his next project, was his next interviewee.",
+        "There in the corner stood a chainsaw, paint splattered and well used.",
+        "Noticing Winston's gaze, Nelson explained, \"I've been practicing with it almost daily.\"",
+        "It was part of an artist’s kit and Nelson voiced the same, \"Yes sir, that there helps me with these intricate designs, ya see?\"",
+        "\"Most of them,\" Nelson replied, \"It gives 'em character.\"",
+        "\"I see... and it looks like you've had quite a bit of practice with it,\" Winston said nonchalantly, earning a nod from Nelson.",
+        "\"Oh yes, it's part of the job, you know?\" Nelson replied.",
+        "\"Yes. Terrible thing, what happened. She was a great talent,\" Nelson replied with an almost convincing sadness, leaving Winston to consider the motives of a man who could potentially gain from her demise.",
+        "Winston thanked him for his time and, as he walked away, he glanced one last time at the chainsaw and Nelson’s paintings."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          39
+        ],
+        "secrets": [
+          27,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          42,
+          43
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The autopsy report he had been waiting on arrived.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "During his investigation, Winston caught sight of a miniature wrestling ring and ticket stubs from various wrestling matches.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Nelson",
+      "description": "\"I'm sure you heard about what happened to Serenity at the wrestling match - the same one you were present at?\" Winston asked.",
+      "implicates": "Nelson",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 41
+    }
+  ],
+  "case_notes": [],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The autopsy report he had been waiting on arrived.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 3,
+      "text": "The time of death was the same as the time when a wrestling match was taking place.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 4,
+      "text": "Terrance was Winston's main point of interest.",
+      "about": "Terrance",
+      "kind": "motive"
+    },
+    {
+      "id": 5,
+      "text": "A local rancher and sponsor of the wrestling matches, he had been cheering loudly in the crowd during that fatal match.",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "Connecting the dots, Winston knew he had to speak to Terrance.",
+      "about": "Terrance",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Approaching the ranch, Winston noticed Terrance ear-deep in a chainsaw, his broad shoulders turning to reveal a modern television flickering in the living room.",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "The news was running in the background, a constant source of information for the socially inept rancher.",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "\"Hiya, detective,\" Terrance greeted him with a friendly pat.",
+      "about": "Terrance",
+      "kind": "alibi"
+    },
+    {
+      "id": 12,
+      "text": "\"Heard you were at the wrestling ring during the match.\"",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "\"Yep, I was,\" he said cheerfully. \"Half the town was there. Good match.\"",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "\"Nice TV you got there,\" he said casually, eyeing the flickering screen tuned to the local news.",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "I got Cole always telling me to try out social media, but I can't be arsed to,\" Terrance said, shaking his head with a chuckle.",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "\"He even sent me screenshots of how to set up a Facebook account. Can you believe that?\"",
+      "about": "Terrance",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"Your chainsaw, I heard you've been working on it.\"",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "Can't go too far without needing a chainsaw.",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 23,
+      "text": "Even took some classes on how to operate it.",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 24,
+      "text": "Can't just wing those things, y'know what I mean?\"",
+      "about": "Terrance",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "An old Art-dealer turned painter named Nelson, rumored to want the land where the wrestling territory lay for his next project, was his next interviewee.",
+      "about": "Nelson",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Winston was a practical man, but he couldn't deny that Nelson's paintings – mostly featuring wood cut in intricate details – were anything less than art.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "\"Morning Detective, it's my pleasure to finally meet ya,\" Nelson greeted him as he entered the studio.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "There in the corner stood a chainsaw, paint splattered and well used.",
+      "about": "Nelson",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "Noticing Winston's gaze, Nelson explained, \"I've been practicing with it almost daily.\"",
+      "about": "Nelson",
+      "kind": "means"
+    },
+    {
+      "id": 33,
+      "text": "It was part of an artist’s kit and Nelson voiced the same, \"Yes sir, that there helps me with these intricate designs, ya see?\"",
+      "about": "Nelson",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "\"Most of them,\" Nelson replied, \"It gives 'em character.\"",
+      "about": "Nelson",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "\"I see... and it looks like you've had quite a bit of practice with it,\" Winston said nonchalantly, earning a nod from Nelson.",
+      "about": "Nelson",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "\"Oh yes, it's part of the job, you know?\" Nelson replied.",
+      "about": "Nelson",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "During his investigation, Winston caught sight of a miniature wrestling ring and ticket stubs from various wrestling matches.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "Nelson indeed had a keen interest in wrestling, having both attended and participated in past wrestling events.",
+      "about": "Nelson",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"I'm sure you heard about what happened to Serenity at the wrestling match - the same one you were present at?\" Winston asked.",
+      "about": "Nelson",
+      "kind": "evidence"
+    },
+    {
+      "id": 42,
+      "text": "\"Yes. Terrible thing, what happened. She was a great talent,\" Nelson replied with an almost convincing sadness, leaving Winston to consider the motives of a man who could potentially gain from her demise.",
+      "about": "Nelson",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "Winston thanked him for his time and, as he walked away, he glanced one last time at the chainsaw and Nelson’s paintings.",
+      "about": "Nelson",
+      "kind": "means"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

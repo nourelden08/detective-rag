@@ -1,0 +1,394 @@
+{
+  "case_id": "mm_224",
+  "suspects_order": [
+    "Lillian",
+    "Kimberly"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jamal",
+  "weapon": "frog poison",
+  "crime_scene": "glitzy",
+  "police_report": "In the glitzy, high-stakes world of casinos, Jamal meets a deadly end by frog poison, leaving Detective Winston to weave through a web of deceit with two prime suspects - Kimberly and Lillian. Jamal was found dead at the glitzy; the weapon was frog poison.",
+  "suspects": [
+    {
+      "name": "Lillian",
+      "role": "Lillian",
+      "public_statement": "I have no idea what you're talking about. I was at the university working on my research the entire evening. I can provide security footage from the lab entrance if needed.",
+      "alibi_claim": "I was at the university's herpetology lab the whole time, conducting my research on amphibians.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The woman before him, a young biologist specializing in amphibians, nodded as she squirmed slightly under his gaze.",
+        "Jamal, the casino mogul; his elusive empire tantalizingly within reach.",
+        "\"Lillian, you're a herpetologist, we gather?\"",
+        "It was a den of decadence, a palace of transient prosperity run by Jamal, the giver of fortunes, who had no other known kin but a science-smitten child drawn to the perilous allure of her amphibian pets."
+      ],
+      "secrets": [
+        "\"Jamal spoke highly of you,\" he said, casting an eye towards her drink. She gulped, but stayed silent.",
+        "\"He trusted you,\" Winston continued, surveying the crime scene with his trained eye.",
+        "\"Even was seen taking a sip from your very drink there.\"",
+        "Lillian straightened in her chair. \"Always giving him advice,\" Winston mused, a thought dancing at the edge of his vision.",
+        "\"And always willing to try something new.\"",
+        "It wasn't hard to guess that Lillian had always desired more.",
+        "The lust for power hung around her like an exotic perfume, intoxicating to those in her proximity. She wanted to be Jamal.",
+        "An interesting pet for a woman so consumed with desire.",
+        "She nodded, a glint appearing in her eyes.",
+        "\"And you've been studying the toxins of this frog for years...\"",
+        "One clear fact remained. Jamal had listened to Lillian and she... well, she was next in line for his throne.",
+        "Lillian, pacing the casino floor, her eyes on Jamal, and Jamal's undying trust in his favored godchild."
+      ],
+      "refs": {
+        "knowledge": [
+          5,
+          13,
+          17,
+          22
+        ],
+        "secrets": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          16,
+          19,
+          20,
+          23,
+          26
+        ]
+      }
+    },
+    {
+      "name": "Kimberly",
+      "role": "Kimberly",
+      "public_statement": "Oh, it causes quite the buzz amongst my grandkids, always eager to hear about my latest adventures and interests.",
+      "alibi_claim": "Tonight, I was at my friend Winston's place, discussing my latest herpetological findings and sharing stories with him. I was there until he dropped me off at home around 9 PM.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Tonight, that meant paying a visit to one Kimberly, a spry octogenarian with a fascination for amphibians one wouldn't normally associate with a grandma.",
+        "There, Kimberly was found, hunched over a substantial amount of research papers sprawled across the room.",
+        "She was sprightly, yes, but he noted the careful, controlled movements as she moved.",
+        "\"Oh, it causes quite the buzz amongst my grandkids,\" Kimberly chuckled, her eyes twinkling with mirth.",
+        "\"They're scattered in different cities, all of which I've been to at least once, you see.",
+        "Every time I visit, they share stories about their friends also believing in these new identities I seem to be adopting.",
+        "First a globetrotter, and now a herpetologist.",
+        "Quite the adventurous granny I am!\"",
+        "Winston smiled politely, musing over Kimberly's statement and looking at a family picture, recalling his information about her visits to her grandkids' residences in the different cities.",
+        "The conversation switched topics from frogs to Jamal, a man who Kimberly had a trusted relationship with, and the victim in this case.",
+        "Kimberly just nodded, neither denying nor admitting to more than was asked.",
+        "He knew he had to tread lightly; Kimberly was a grandmother, but she was also a woman of interest in a murder case."
+      ],
+      "secrets": [
+        "Knocking gently on the open door, Kimberly straightened, stealthily slipping an exotic-looking frog back into its terrarium, before turning her attention toward the unexpected guest.",
+        "\"I saw you there that night, Kimberly,\" Winston said with a neutral expression.",
+        "He knew he had to come back for another talk, but for now, he headed back to the station."
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          32,
+          36,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          49,
+          51
+        ],
+        "secrets": [
+          34,
+          48,
+          53
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Lillian",
+      "description": "A darting shadow caught Winston's attention - a strange silhouette of a rare species of frog in a glass tank, well-known amongst biologists for its lethal toxins, shimmered in the glow.",
+      "implicates": "Lillian",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 15
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Lillian",
+      "description": "Winston questioned, inclining his head towards the amphibian.",
+      "implicates": "Lillian",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Kimberly",
+      "description": "Winston noticed the frequency of articles related to the extraction and lethality of poison from a particular species of frog.",
+      "implicates": "Kimberly",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Kimberly",
+      "description": "\"I heard about your recent acquisition,\" Winston began, lowering himself onto a lumpen crochet-covered armchair.",
+      "implicates": "Kimberly",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 37
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Kimberly",
+      "description": "He flicked a glance toward the rare frog, one known for having highly toxic qualities.",
+      "implicates": "Kimberly",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    }
+  ],
+  "case_notes": [
+    "Jamal's empty chair, a token of a dangerous gamble.",
+    "Too high of a stake, with a godchild as your appointed dealer."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "Jamal's empty chair, a token of a dangerous gamble.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Too high of a stake, with a godchild as your appointed dealer.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The woman before him, a young biologist specializing in amphibians, nodded as she squirmed slightly under his gaze.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "\"Jamal spoke highly of you,\" he said, casting an eye towards her drink. She gulped, but stayed silent.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 7,
+      "text": "\"He trusted you,\" Winston continued, surveying the crime scene with his trained eye.",
+      "about": "Lillian",
+      "kind": "opportunity"
+    },
+    {
+      "id": 8,
+      "text": "\"Even was seen taking a sip from your very drink there.\"",
+      "about": "Lillian",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Lillian straightened in her chair. \"Always giving him advice,\" Winston mused, a thought dancing at the edge of his vision.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 10,
+      "text": "\"And always willing to try something new.\"",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "It wasn't hard to guess that Lillian had always desired more.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "The lust for power hung around her like an exotic perfume, intoxicating to those in her proximity. She wanted to be Jamal.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "Jamal, the casino mogul; his elusive empire tantalizingly within reach.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 15,
+      "text": "A darting shadow caught Winston's attention - a strange silhouette of a rare species of frog in a glass tank, well-known amongst biologists for its lethal toxins, shimmered in the glow.",
+      "about": "Lillian",
+      "kind": "evidence"
+    },
+    {
+      "id": 16,
+      "text": "An interesting pet for a woman so consumed with desire.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "\"Lillian, you're a herpetologist, we gather?\"",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "Winston questioned, inclining his head towards the amphibian.",
+      "about": "Lillian",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "She nodded, a glint appearing in her eyes.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 20,
+      "text": "\"And you've been studying the toxins of this frog for years...\"",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "It was a den of decadence, a palace of transient prosperity run by Jamal, the giver of fortunes, who had no other known kin but a science-smitten child drawn to the perilous allure of her amphibian pets.",
+      "about": "Lillian",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "One clear fact remained. Jamal had listened to Lillian and she... well, she was next in line for his throne.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 26,
+      "text": "Lillian, pacing the casino floor, her eyes on Jamal, and Jamal's undying trust in his favored godchild.",
+      "about": "Lillian",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "Tonight, that meant paying a visit to one Kimberly, a spry octogenarian with a fascination for amphibians one wouldn't normally associate with a grandma.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "There, Kimberly was found, hunched over a substantial amount of research papers sprawled across the room.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Winston noticed the frequency of articles related to the extraction and lethality of poison from a particular species of frog.",
+      "about": "Kimberly",
+      "kind": "evidence"
+    },
+    {
+      "id": 34,
+      "text": "Knocking gently on the open door, Kimberly straightened, stealthily slipping an exotic-looking frog back into its terrarium, before turning her attention toward the unexpected guest.",
+      "about": "Kimberly",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "She was sprightly, yes, but he noted the careful, controlled movements as she moved.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "\"I heard about your recent acquisition,\" Winston began, lowering himself onto a lumpen crochet-covered armchair.",
+      "about": "Kimberly",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "He flicked a glance toward the rare frog, one known for having highly toxic qualities.",
+      "about": "Kimberly",
+      "kind": "evidence"
+    },
+    {
+      "id": 40,
+      "text": "\"Oh, it causes quite the buzz amongst my grandkids,\" Kimberly chuckled, her eyes twinkling with mirth.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "\"They're scattered in different cities, all of which I've been to at least once, you see.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "Every time I visit, they share stories about their friends also believing in these new identities I seem to be adopting.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "First a globetrotter, and now a herpetologist.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Quite the adventurous granny I am!\"",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Winston smiled politely, musing over Kimberly's statement and looking at a family picture, recalling his information about her visits to her grandkids' residences in the different cities.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "The conversation switched topics from frogs to Jamal, a man who Kimberly had a trusted relationship with, and the victim in this case.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 48,
+      "text": "\"I saw you there that night, Kimberly,\" Winston said with a neutral expression.",
+      "about": "Kimberly",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "Kimberly just nodded, neither denying nor admitting to more than was asked.",
+      "about": "Kimberly",
+      "kind": "alibi"
+    },
+    {
+      "id": 51,
+      "text": "He knew he had to tread lightly; Kimberly was a grandmother, but she was also a woman of interest in a murder case.",
+      "about": "Kimberly",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "He knew he had to come back for another talk, but for now, he headed back to the station.",
+      "about": "Kimberly",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,424 @@
+{
+  "case_id": "mm_161",
+  "suspects_order": [
+    "Serenity",
+    "Naomi"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Bria",
+  "weapon": "hatchet",
+  "crime_scene": "city park",
+  "police_report": "In the quiet tranquility of the city park, Bria's life was abruptly ended with a hatchet, leaving Detective Winston with two prime suspects - Serenity and Naomi. Bria was found dead at the city park; the weapon was hatchet.",
+  "suspects": [
+    {
+      "name": "Serenity",
+      "role": "Serenity",
+      "public_statement": "I was at home all day, cataloging my insect collection. I noticed something unusual about Bria—her fascination with bugs. She visited the library often, particularly the entomology section. I didn't see her today, but I was at home working on my collection.",
+      "alibi_claim": "I can confirm that I was at my home, working on my insect collection, from the morning until the time of the incident.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "He scrawled on the desk all he knew about a woman named Serenity - the prime suspect.",
+        "As he'd approached her home, he'd noticed something unusual about her - her fascination with bugs.",
+        "Every room was filled with display cases containing various insects, some of them rarely seen in their town.",
+        "He'd even observed several of those he recognized to be rare and expensive.",
+        "From what he could see, she had made significant investments to procure and preserve her insect collection, hinting at her large expenses in preserving the rare insects.",
+        "Her routine was also centered around these creatures.",
+        "Apparently, she frequented the library often, particularly the entomology section.",
+        "As he flipped through the pages of notes, he came upon a second revelation about Serenity's newfound predicament.",
+        "The information Bria had was extremely serious, which could lead to dire consequences for Serenity."
+      ],
+      "secrets": [
+        "\"Serenity is always with us.. always got her hatchet in tow.",
+        "We've seen her use it - she knows what she's doing,\" they'd mentioned while sharing tales of their outings.",
+        "Winston had kept the group to the side and decided to pay a visit to Serenity's home.",
+        "It had been addressed to Serenity, with Bria explicitly mentioning her intentions to testify.",
+        "Always in the insect section – with her hatchet, too.",
+        "Sharpens it while reading, she does.\"",
+        "After corroborating with several of Bria's friends, Winston learned that Bria had confided in them about her decision to testify against Serenity."
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          50,
+          52
+        ],
+        "secrets": [
+          33,
+          34,
+          35,
+          44,
+          47,
+          48,
+          51
+        ]
+      }
+    },
+    {
+      "name": "Naomi",
+      "role": "person of interest",
+      "public_statement": "I'm still shocked about what happened to Bria. Ask me what you need to know.",
+      "alibi_claim": "I already told the police where I was.",
+      "voice_source": "neutral_template",
+      "private_knowledge": [
+        "“Hello, Naomi,” Winston said, “I understand that you knew Bria?”",
+        "“Yes,” she said, “We knew each other.",
+        "“I was told she was planning to be here that day, yes.",
+        "On the same day, I was leading an outdoor skills class."
+      ],
+      "secrets": [
+        "He made his way to the office of Naomi, an intern there working specifically with these tools.",
+        "Naomi taught camping skills not only at the center but also at the camps.",
+        "She taught how to swing a hatchet, how to build a fire, and overall, how to survive in the wilderness.",
+        "Winston noticed bandages on her hands.",
+        "She… she was very violent towards me.”",
+        "“Violent how?”",
+        "“She, uhm… she assaulted me. Several times.",
+        "I reported her violent behavior multiple times to the police.",
+        "I was even granted a restraining order against her... at least I had…”",
+        "“I was even hospitalized once because of her.",
+        "“And Bria, she was here the day she was murdered?”",
+        "And it was indeed a strange coincidence, I was teaching people how to use a hatchet for chopping wood.”"
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          12,
+          22,
+          23
+        ],
+        "secrets": [
+          6,
+          7,
+          8,
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          21,
+          24
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "He was investigating the death of a young woman, Bria, found dead—yes, here—in these park grounds days before.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 3
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "The center stored tools such as hatchets for outdoor activities, usually deployed during camping.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Serenity",
+      "description": "In fact, the library's records showed that she had checked out several books on insects.",
+      "implicates": "Serenity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 42
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Serenity",
+      "description": "The letter revealed Bria's possession of damaging information regarding Serenity's singular, and highly illegal, practices in insect collection and preservation.",
+      "implicates": "Serenity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Serenity",
+      "description": "Strengthening his suspicion was one piece of evidence echoing in his mind – a hatchet, freshly used and confiscated from Serenity that eerily matched the deadly weapon at the crime scene.",
+      "implicates": "Serenity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 53
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Serenity",
+      "description": "Forensic reports confirmed that the blood and ridges of the hatchet were an exact match to the murder weapon at park, tightening his grip on Serenity.",
+      "implicates": "Serenity",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "In the quiet tranquility of the city park, Bria's life was abruptly ended with a hatchet, leaving Detective Winston with two prime suspects - Serenity and Naomi.",
+    "But nevertheless he walked through the city park, talking with some locals there on their morning strolls.",
+    "His steps took him to the park’s community center, a hub that also served as a point of supply for the various camps around the city."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the quiet tranquility of the city park, Bria's life was abruptly ended with a hatchet, leaving Detective Winston with two prime suspects - Serenity and Naomi.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "But nevertheless he walked through the city park, talking with some locals there on their morning strolls.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "He was investigating the death of a young woman, Bria, found dead—yes, here—in these park grounds days before.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "His steps took him to the park’s community center, a hub that also served as a point of supply for the various camps around the city.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The center stored tools such as hatchets for outdoor activities, usually deployed during camping.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "He made his way to the office of Naomi, an intern there working specifically with these tools.",
+      "about": "Naomi",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Naomi taught camping skills not only at the center but also at the camps.",
+      "about": "Naomi",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "She taught how to swing a hatchet, how to build a fire, and overall, how to survive in the wilderness.",
+      "about": "Naomi",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "Winston noticed bandages on her hands.",
+      "about": "Naomi",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "“Hello, Naomi,” Winston said, “I understand that you knew Bria?”",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "“Yes,” she said, “We knew each other.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "She… she was very violent towards me.”",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "“Violent how?”",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "“She, uhm… she assaulted me. Several times.",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 16,
+      "text": "I reported her violent behavior multiple times to the police.",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 17,
+      "text": "I was even granted a restraining order against her... at least I had…”",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "“I was even hospitalized once because of her.",
+      "about": "Naomi",
+      "kind": "motive"
+    },
+    {
+      "id": 21,
+      "text": "“And Bria, she was here the day she was murdered?”",
+      "about": "Naomi",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "“I was told she was planning to be here that day, yes.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "On the same day, I was leading an outdoor skills class.",
+      "about": "Naomi",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "And it was indeed a strange coincidence, I was teaching people how to use a hatchet for chopping wood.”",
+      "about": "Naomi",
+      "kind": "means"
+    },
+    {
+      "id": 30,
+      "text": "He scrawled on the desk all he knew about a woman named Serenity - the prime suspect.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "\"Serenity is always with us.. always got her hatchet in tow.",
+      "about": "Serenity",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "We've seen her use it - she knows what she's doing,\" they'd mentioned while sharing tales of their outings.",
+      "about": "Serenity",
+      "kind": "means"
+    },
+    {
+      "id": 35,
+      "text": "Winston had kept the group to the side and decided to pay a visit to Serenity's home.",
+      "about": "Serenity",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "As he'd approached her home, he'd noticed something unusual about her - her fascination with bugs.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Every room was filled with display cases containing various insects, some of them rarely seen in their town.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "He'd even observed several of those he recognized to be rare and expensive.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "From what he could see, she had made significant investments to procure and preserve her insect collection, hinting at her large expenses in preserving the rare insects.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "Her routine was also centered around these creatures.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 41,
+      "text": "Apparently, she frequented the library often, particularly the entomology section.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "In fact, the library's records showed that she had checked out several books on insects.",
+      "about": "Serenity",
+      "kind": "evidence"
+    },
+    {
+      "id": 44,
+      "text": "It had been addressed to Serenity, with Bria explicitly mentioning her intentions to testify.",
+      "about": "Serenity",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "The letter revealed Bria's possession of damaging information regarding Serenity's singular, and highly illegal, practices in insect collection and preservation.",
+      "about": "Serenity",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "Always in the insect section – with her hatchet, too.",
+      "about": "Serenity",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Sharpens it while reading, she does.\"",
+      "about": "Serenity",
+      "kind": "means"
+    },
+    {
+      "id": 50,
+      "text": "As he flipped through the pages of notes, he came upon a second revelation about Serenity's newfound predicament.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 51,
+      "text": "After corroborating with several of Bria's friends, Winston learned that Bria had confided in them about her decision to testify against Serenity.",
+      "about": "Serenity",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "The information Bria had was extremely serious, which could lead to dire consequences for Serenity.",
+      "about": "Serenity",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "Strengthening his suspicion was one piece of evidence echoing in his mind – a hatchet, freshly used and confiscated from Serenity that eerily matched the deadly weapon at the crime scene.",
+      "about": "Serenity",
+      "kind": "evidence"
+    },
+    {
+      "id": 54,
+      "text": "Forensic reports confirmed that the blood and ridges of the hatchet were an exact match to the murder weapon at park, tightening his grip on Serenity.",
+      "about": "Serenity",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

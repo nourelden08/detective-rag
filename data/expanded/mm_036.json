@@ -1,0 +1,339 @@
+{
+  "case_id": "mm_036",
+  "suspects_order": [
+    "Jay",
+    "Karl"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Johnny",
+  "weapon": "trident",
+  "crime_scene": "bustling Times Square",
+  "police_report": "In the heart of bustling Times Square, Johnny's life was abruptly ended with an unlikely weapon—a trident—and now, Detective Winston must unravel the murky truths hidden behind suspects Jay and Karl. Johnny was found dead at the bustling Times Square; the weapon was trident.",
+  "suspects": [
+    {
+      "name": "Jay",
+      "role": "Jay",
+      "public_statement": "I can assure you, Detective, that I was at the Times Square celebration with Johnny. We were there enjoying the festivities, just like many others. There's no way I could have been involved in anything like this.",
+      "alibi_claim": "I have hotel confirmation for the night of the incident, booked under my name. We were both there, celebrating New Year's together. Johnny was overjoyed, as he always is during these events.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Jay, the regular local of the square, had made another one of his notorious catches, or so he seemed to be trying to.",
+        "Jay, a man who loved his adopted son, Johnny, as deeply as his own blood.",
+        "Unmistakably, he treated him with undying affection.",
+        "Winston lit another cigarette, his eyes tracing the hotel reservation confirmation in Jay’s name at a nearby hotel; Jay was also at Times Square for New Year's celebrations.",
+        "Now, that wasn’t unusual. After all, many locals booked rooms not far to be around the electric New Year’s celebration.",
+        "Johnny, too, was part of the cacophony that night, showering in the confetti rain and the bursts of fireworks.",
+        "Johnny had officially registered himself under Jay’s guardianship quite a while ago, and now his disclosure had ignited an unexpected storm.",
+        "Winston dropped his gaze onto the pictures of Jay's house.",
+        "A noticeable collection caught his eyes.",
+        "Already, the investigation looked murky, muddled with familial ties and sinister events."
+      ],
+      "secrets": [
+        "This time, however, it wasn't in the joy of celebration.",
+        "Jay was a local fisherman, known to bait his lines and toss his nets in Times Square us with unusual regularity.",
+        "A cold shiver ran down Winston's spine as he recalled a conversation he had picked up where Jay overheard Johnny's intention to expose his illegal fishery.",
+        "A vast array of tridents, carefully displayed and proudly shown off to any guest entering his abode.",
+        "With an uneasiness settling over him, Winston noted that one of the tridents was strikingly similar to the weapon linked to Johnny's murder."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          6,
+          7,
+          11,
+          12,
+          13,
+          16,
+          17,
+          18,
+          22
+        ],
+        "secrets": [
+          4,
+          8,
+          14,
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "name": "Karl",
+      "role": "Karl",
+      "public_statement": "Greetings, Detective, I came into the office this morning as usual, around 9 AM. It was a busy day, but I was just here for a quick meeting with a client. I left around 10 AM to meet them for lunch at the café down the street.",
+      "alibi_claim": "I can confirm that I was at the café from 10 AM to 12 PM, meeting with my client as scheduled.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Karl was known to deal with more than just Wall Street, handling the financial investments of some of the most prominent celebrities.",
+        "Well-known for his connections and unconventional tactics, it was rumored that he often used insider information for personal gain, a decidedly illegal maneuver on the stock market.",
+        "Upon arrival in the heart of Wall Street where Karl had his office, he found a bustling hub of blue suits.",
+        "Amidst this flurry, Karl stood out, impeccably dressed and complete with a cordial smile he typically saved for his high-profile clients.",
+        "His passion for historical warfare had now become the primary focus of the murder investigation."
+      ],
+      "secrets": [
+        "His only solid lead so far was stock broker Karl, whom Johnny had been suspicious of.",
+        "During their final showdown, Johnny had threatened to go to the police with evidence that pointed to Karl's crooked stock manipulations.",
+        "In Karl's luxurious private office, an array of historical weapons adorned the walls, an unusual decorative taste for a corporate figure.",
+        "Winston began the conversation stating the facts he already knew, \"So you're a fan of historical weapons?\"",
+        "\"Not just a fan,\" Karl replied, putting on a proud smile, \"Last summer, I even took lessons in trident fighting.",
+        "Confronting Karl with this latest discovery, Winston noticed a visible strain on Karl's face, his corporate mask slipping momentarily."
+      ],
+      "refs": {
+        "knowledge": [
+          28,
+          29,
+          34,
+          35,
+          53
+        ],
+        "secrets": [
+          27,
+          30,
+          39,
+          40,
+          41,
+          51
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Jay",
+      "description": "Winston viewed the stark crime scene photos of Johnny's brutal murder in Times Square.",
+      "implicates": "Jay",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 25
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Karl",
+      "description": "Winston, however, continued to press on, bringing up Johnny and the documents he had left behind before his death - evidence of Karl's illegal stock manipulation.",
+      "implicates": "Karl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Karl",
+      "description": "Then a call came to Winston's phone; it was his assistant informing him of the result of the search at Karl's house.",
+      "implicates": "Karl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Karl",
+      "description": "Among the collection of historical artifacts and weapons, a trident was found - a chilling answer to the choice of murder weapon.",
+      "implicates": "Karl",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 50
+    }
+  ],
+  "case_notes": [
+    "In the heart of bustling Times Square, Johnny's life was abruptly ended with an unlikely weapon—a trident—and now, Detective Winston must unravel the murky truths hidden behind suspects Jay and Karl.",
+    "The dynamics between a father and son duo is a complex bond."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the heart of bustling Times Square, Johnny's life was abruptly ended with an unlikely weapon—a trident—and now, Detective Winston must unravel the murky truths hidden behind suspects Jay and Karl.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Jay, the regular local of the square, had made another one of his notorious catches, or so he seemed to be trying to.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "This time, however, it wasn't in the joy of celebration.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 6,
+      "text": "Jay, a man who loved his adopted son, Johnny, as deeply as his own blood.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 7,
+      "text": "Unmistakably, he treated him with undying affection.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Jay was a local fisherman, known to bait his lines and toss his nets in Times Square us with unusual regularity.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 11,
+      "text": "Winston lit another cigarette, his eyes tracing the hotel reservation confirmation in Jay’s name at a nearby hotel; Jay was also at Times Square for New Year's celebrations.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "Now, that wasn’t unusual. After all, many locals booked rooms not far to be around the electric New Year’s celebration.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Johnny, too, was part of the cacophony that night, showering in the confetti rain and the bursts of fireworks.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "A cold shiver ran down Winston's spine as he recalled a conversation he had picked up where Jay overheard Johnny's intention to expose his illegal fishery.",
+      "about": "Jay",
+      "kind": "motive"
+    },
+    {
+      "id": 15,
+      "text": "The dynamics between a father and son duo is a complex bond.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Johnny had officially registered himself under Jay’s guardianship quite a while ago, and now his disclosure had ignited an unexpected storm.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Winston dropped his gaze onto the pictures of Jay's house.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 18,
+      "text": "A noticeable collection caught his eyes.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "A vast array of tridents, carefully displayed and proudly shown off to any guest entering his abode.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "With an uneasiness settling over him, Winston noted that one of the tridents was strikingly similar to the weapon linked to Johnny's murder.",
+      "about": "Jay",
+      "kind": "means"
+    },
+    {
+      "id": 22,
+      "text": "Already, the investigation looked murky, muddled with familial ties and sinister events.",
+      "about": "Jay",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "Winston viewed the stark crime scene photos of Johnny's brutal murder in Times Square.",
+      "about": "Jay",
+      "kind": "evidence"
+    },
+    {
+      "id": 27,
+      "text": "His only solid lead so far was stock broker Karl, whom Johnny had been suspicious of.",
+      "about": "Karl",
+      "kind": "motive"
+    },
+    {
+      "id": 28,
+      "text": "Karl was known to deal with more than just Wall Street, handling the financial investments of some of the most prominent celebrities.",
+      "about": "Karl",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Well-known for his connections and unconventional tactics, it was rumored that he often used insider information for personal gain, a decidedly illegal maneuver on the stock market.",
+      "about": "Karl",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "During their final showdown, Johnny had threatened to go to the police with evidence that pointed to Karl's crooked stock manipulations.",
+      "about": "Karl",
+      "kind": "motive"
+    },
+    {
+      "id": 34,
+      "text": "Upon arrival in the heart of Wall Street where Karl had his office, he found a bustling hub of blue suits.",
+      "about": "Karl",
+      "kind": "background"
+    },
+    {
+      "id": 35,
+      "text": "Amidst this flurry, Karl stood out, impeccably dressed and complete with a cordial smile he typically saved for his high-profile clients.",
+      "about": "Karl",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "In Karl's luxurious private office, an array of historical weapons adorned the walls, an unusual decorative taste for a corporate figure.",
+      "about": "Karl",
+      "kind": "means"
+    },
+    {
+      "id": 40,
+      "text": "Winston began the conversation stating the facts he already knew, \"So you're a fan of historical weapons?\"",
+      "about": "Karl",
+      "kind": "means"
+    },
+    {
+      "id": 41,
+      "text": "\"Not just a fan,\" Karl replied, putting on a proud smile, \"Last summer, I even took lessons in trident fighting.",
+      "about": "Karl",
+      "kind": "means"
+    },
+    {
+      "id": 46,
+      "text": "Winston, however, continued to press on, bringing up Johnny and the documents he had left behind before his death - evidence of Karl's illegal stock manipulation.",
+      "about": "Karl",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "Then a call came to Winston's phone; it was his assistant informing him of the result of the search at Karl's house.",
+      "about": "Karl",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "Among the collection of historical artifacts and weapons, a trident was found - a chilling answer to the choice of murder weapon.",
+      "about": "Karl",
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "Confronting Karl with this latest discovery, Winston noticed a visible strain on Karl's face, his corporate mask slipping momentarily.",
+      "about": "Karl",
+      "kind": "opportunity"
+    },
+    {
+      "id": 53,
+      "text": "His passion for historical warfare had now become the primary focus of the murder investigation.",
+      "about": "Karl",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

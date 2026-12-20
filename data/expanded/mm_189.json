@@ -1,0 +1,285 @@
+{
+  "case_id": "mm_189",
+  "suspects_order": [
+    "Zelda",
+    "Autumn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Gustavo",
+  "weapon": "sickle",
+  "crime_scene": "deceit",
+  "police_report": "In the eerie darkness of the swamp, Gustavo was found lifeless, seemingly killed by a sickle, leaving Detective Winston in a suspenseful game of deceit with two prime suspects, Zelda and Autumn. Gustavo was found dead at the deceit; the weapon was sickle.",
+  "suspects": [
+    {
+      "name": "Zelda",
+      "role": "Zelda",
+      "public_statement": "I was in the swamp conducting research on the day of Gustavo's death. I had several trips planned to document the unique archival items there.",
+      "alibi_claim": "I was last seen leaving the swamp around noon and did not return until late evening. My notes and equipment confirm my whereabouts.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The first name on his list, Zelda, seemed to have more going on than what met the eye.",
+        "It was jarring to see that side of Zelda, a stark contrast to her otherwise serene occupation.",
+        "Always busy with research trips to the swamp as it housed a rich collection of archival items, Zelda rarely fit in.",
+        "Her eccentricity set her apart from the local swamp residents and provided locals with ample reason to remember her presence, especially on the day of Gustavo's unfortunate demise."
+      ],
+      "secrets": [
+        "As a museum curator, her knowledge of age-old weaponry was extensive.",
+        "That same bar Zelda was known to frequent, and where she was seen starting a heated argument a few days ago.",
+        "A local bystander, alarmed by the ruckus, had been the one to call the police.",
+        "Still, Gustavo was spotted meeting with Zelda on the day he was killed, traced back to the swamp- an important detail that gave Winston pause.",
+        "The apparent lack of a connection between Gustavo and Zelda left Winston puzzled."
+      ],
+      "refs": {
+        "knowledge": [
+          3,
+          11,
+          15,
+          16
+        ],
+        "secrets": [
+          4,
+          8,
+          9,
+          14,
+          17
+        ]
+      }
+    },
+    {
+      "name": "Autumn",
+      "role": "Autumn",
+      "public_statement": "I've always been a hard worker, and I can't believe this is happening. I was at the restaurant all night, helping out with the late shift. I can vouch for that.",
+      "alibi_claim": "I was at the Bayou Bistro from 9 PM until closing time around midnight. I was helping the regulars with their orders and making sure everyone had what they needed.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Autumn was known to the cops as a waitress, always ready with a smile, but her reputation held something darker.",
+        "A fact, which though unrelated, intrigued him due to the choice of the murder weapon.",
+        "Passing by the marsh's edge, he spotted a decrepit wooden sign etched with the name of the swamp-side restaurant Autumn worked at.",
+        "Something nobody else could vouch for.",
+        "Gang feuds, public humiliation, skills with a sickle, an intimate understanding of the marsh...",
+        "As a detective, his role was, as always, laying down the path for others to tread."
+      ],
+      "secrets": [
+        "As he continued, his thoughts turned to his lead suspect, Autumn.",
+        "She knew the marsh more than an average city dweller had any reason to.",
+        "Her affiliations hinted at a troubled past, connections with a gang not so well-disposed towards Gustavo' gang.",
+        "They'd often spoken of striking back at Gustavo and his colleagues, the feud between them a public knowledge.",
+        "Gustavo was publicly rude to Autumn at her workplace, an act that gained notoriety when it happened amid a crowd full of fervent gangsters.",
+        "The insult wasn't just personal but had the veneer of public humiliation too.",
+        "When he inquired about Autumn's history, he was told Autumn had once been a farmgirl, that she knew her way around a sickle as well as she did with serving plates.",
+        "It was there Gustavo had his dinner last night, all while directing contemptuous remarks at Autumn, as witnesses reported.",
+        "And it was from there, Autumn saw Gustavo enter the swamp that treacherous night, alone."
+      ],
+      "refs": {
+        "knowledge": [
+          24,
+          32,
+          33,
+          36,
+          38,
+          40
+        ],
+        "secrets": [
+          23,
+          25,
+          26,
+          27,
+          29,
+          30,
+          31,
+          34,
+          35
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Zelda",
+      "description": "It wasn't just coincidence that a sickle, an ancient weapon she had access to and handled regularly, was found at the crime scene.",
+      "implicates": "Zelda",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    }
+  ],
+  "case_notes": [
+    "No one expects a death in a quiet town like this, especially not in the vicinity of a swamp.",
+    "The victim, Gustavo, was an uncomplicated man who found his daily pleasure in wandering the swamp.",
+    "The marsh was treacherous, and from what he knew, it wasn't a place Gustavo was familiar with."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "No one expects a death in a quiet town like this, especially not in the vicinity of a swamp.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "The first name on his list, Zelda, seemed to have more going on than what met the eye.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "As a museum curator, her knowledge of age-old weaponry was extensive.",
+      "about": "Zelda",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "It wasn't just coincidence that a sickle, an ancient weapon she had access to and handled regularly, was found at the crime scene.",
+      "about": "Zelda",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "That same bar Zelda was known to frequent, and where she was seen starting a heated argument a few days ago.",
+      "about": "Zelda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "A local bystander, alarmed by the ruckus, had been the one to call the police.",
+      "about": "Zelda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 11,
+      "text": "It was jarring to see that side of Zelda, a stark contrast to her otherwise serene occupation.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "The victim, Gustavo, was an uncomplicated man who found his daily pleasure in wandering the swamp.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 14,
+      "text": "Still, Gustavo was spotted meeting with Zelda on the day he was killed, traced back to the swamp- an important detail that gave Winston pause.",
+      "about": "Zelda",
+      "kind": "opportunity"
+    },
+    {
+      "id": 15,
+      "text": "Always busy with research trips to the swamp as it housed a rich collection of archival items, Zelda rarely fit in.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 16,
+      "text": "Her eccentricity set her apart from the local swamp residents and provided locals with ample reason to remember her presence, especially on the day of Gustavo's unfortunate demise.",
+      "about": "Zelda",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "The apparent lack of a connection between Gustavo and Zelda left Winston puzzled.",
+      "about": "Zelda",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "The marsh was treacherous, and from what he knew, it wasn't a place Gustavo was familiar with.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 23,
+      "text": "As he continued, his thoughts turned to his lead suspect, Autumn.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 24,
+      "text": "Autumn was known to the cops as a waitress, always ready with a smile, but her reputation held something darker.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "She knew the marsh more than an average city dweller had any reason to.",
+      "about": "Autumn",
+      "kind": "means"
+    },
+    {
+      "id": 26,
+      "text": "Her affiliations hinted at a troubled past, connections with a gang not so well-disposed towards Gustavo' gang.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 27,
+      "text": "They'd often spoken of striking back at Gustavo and his colleagues, the feud between them a public knowledge.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 29,
+      "text": "Gustavo was publicly rude to Autumn at her workplace, an act that gained notoriety when it happened amid a crowd full of fervent gangsters.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 30,
+      "text": "The insult wasn't just personal but had the veneer of public humiliation too.",
+      "about": "Autumn",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "When he inquired about Autumn's history, he was told Autumn had once been a farmgirl, that she knew her way around a sickle as well as she did with serving plates.",
+      "about": "Autumn",
+      "kind": "means"
+    },
+    {
+      "id": 32,
+      "text": "A fact, which though unrelated, intrigued him due to the choice of the murder weapon.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Passing by the marsh's edge, he spotted a decrepit wooden sign etched with the name of the swamp-side restaurant Autumn worked at.",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "It was there Gustavo had his dinner last night, all while directing contemptuous remarks at Autumn, as witnesses reported.",
+      "about": "Autumn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 35,
+      "text": "And it was from there, Autumn saw Gustavo enter the swamp that treacherous night, alone.",
+      "about": "Autumn",
+      "kind": "opportunity"
+    },
+    {
+      "id": 36,
+      "text": "Something nobody else could vouch for.",
+      "about": "Autumn",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "Gang feuds, public humiliation, skills with a sickle, an intimate understanding of the marsh...",
+      "about": "Autumn",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "As a detective, his role was, as always, laying down the path for others to tread.",
+      "about": "Autumn",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

@@ -1,0 +1,349 @@
+{
+  "case_id": "mm_085",
+  "suspects_order": [
+    "Russell",
+    "Travis"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Isabella",
+  "weapon": "frog poison",
+  "crime_scene": "bewildering labyrinth",
+  "police_report": "In the heart of a bewildering labyrinth, Isabella met her untimely death from a lethal frog poison; now, it's up to the sharp-witted Detective Winston to unravel a deadly mystery, with Russell and Travis at the centre of his investigation. Isabella was found dead at the bewildering labyrinth; the weapon was frog poison.",
+  "suspects": [
+    {
+      "name": "Russell",
+      "role": "Suspect",
+      "public_statement": "The diversity this world offers, there's nothing like it, detective. Plenty of inspiration for my work during my extensive travels... I was packing my car for a three-week camping trip, getting ready to explore and find new ideas for my projects.",
+      "alibi_claim": "I was preparing for a big trip to go camping for three weeks. I was at home, packing and organizing everything I needed for the journey.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Russell had animatedly talked with them about his big shopping for the trip.",
+        "\"Seems you're setting up for a long journey\" Winston gestured towards the packed car, recalling what his colleagues had told him, \"Three weeks of no work, off to a camping trip, I've heard.\"",
+        "\"The diversity this world offers, there's nothing like it, detective,\" Russell replied as if finding his footing again, \"Plenty of inspiration for my work during my extensive travels..."
+      ],
+      "secrets": [
+        "It was in that argument she had threatened to go to the police with Russell's secrets.",
+        "Picking up his hat from the rack, he fastened it low on his brow before stepping out onto the streets.",
+        "It was time to meet Russell.",
+        "Russell's colleagues had mentioned seeing his car fully loaded earlier when he was leaving.",
+        "Winston’s rendezvous took him to a quaint little house tucked away down the street.",
+        "As he pulled up, he could indeed see the station wagon parked outside, already loaded up for a trip.",
+        "As he approached Russell, who was furiously packing more supplies into the car - products of his extensive shopping, he noted, Winston called out.",
+        "Russell had seemed similarly distressed after their argument over Isabella, a thin man, with spectacles which gave an almost scholarly texture to his otherwise weary face.",
+        "She had expressed concern about Russell's exotic interests and had even threatened to reveal Russell's secrets, potentially to the police.",
+        "\"Mighty fine creatures you got here\" Winston pointed to the cage of poison-arrow frogs, his piercing gaze fixed at Russell.",
+        "\"I've heard they pack quite a punch.",
+        "And a few rare species for my collection too.\"",
+        "As Winston took his leave, he reiterated, \"I see you're off to a pretty isolated campsite.",
+        "Remember, the constant peace comes at the cost of no cell service for the entirety of the trip.\"",
+        "Russell accompanied the detective out, his face looking slightly more worn, \"Yes, I am prepared... just need some time alone.\"",
+        "Vexation etched across Winston’s face. The puzzling connection between Russell and Isabella's death only grew stronger with every passing moment."
+      ],
+      "refs": {
+        "knowledge": [
+          7,
+          14,
+          25
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          13,
+          18,
+          19,
+          20,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "name": "Travis",
+      "role": "Travis",
+      "public_statement": "I can't believe this is happening. I was at the parlor all evening, working on some intricate designs. The hum of the tattoo gun was constant and hypnotic, my eyes drawn to the swarming rainbow of ink bottles across the counter. I helped build that masterpiece, used to wander around in it during construction, you know. That nosy lady Isabella, she was digging too deep into my affairs, even had the guts to expose some illegal activities. Gave my shop a bad rep among straightlaced customers.",
+      "alibi_claim": "I was at the parlor all evening, helping with some intricate designs. The parlor was quieter than usual, but I was seen entering and leaving with Isabella. I always make sure to go whenever it's open.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The hum of the tattoo gun was constant and hypnotic, his eyes drawn to the swarming rainbow of ink bottles across the counter - Travis's impressive collection of exotic animal-based inks.",
+        "Detective Winston glanced over at the meticulously drawn out labyrinth on the parlor's wall, an intricacy of lines and curves.",
+        "Noticing his gaze, Travis stated proudly, \"I helped build that masterpiece, used to wander around in it during construction, you know.",
+        "I always make sure to go whenever it's open and am either seen entering or leaving it with Isabella.\"",
+        "The parlor was indeed quieter than usual, he noted, only a couple of dedicated patrons waiting their turn."
+      ],
+      "secrets": [
+        "\"Business been slow lately, Travis?\" Winston asked, eyeing the worrying lack of customers in the parlor.",
+        "Travis continued to pack away his ink vials, \"She was revealing stuff about those 'activities' that put my reputation on the line.\"",
+        "\"But here you are, and where was you the day Isabella met her unfortunate end, Travis?\"",
+        "\"The labyrinth...I was there most of the day, nobody else but me,\" Travis admitted, going back to his work on his next client. \"And Isabella was there too.\"",
+        "\"That day...were you close to her, by any chance?\"",
+        "\"You could say that,\" Travis replied, \"We were pretty much the only ones around.\""
+      ],
+      "refs": {
+        "knowledge": [
+          32,
+          36,
+          37,
+          38,
+          41
+        ],
+        "secrets": [
+          42,
+          45,
+          48,
+          49,
+          50,
+          52
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston could recall Isabella's threats during their heated argument before her untimely death.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Russell",
+      "description": "Isabella mentioned something about you researching how to extract poison from them?\"",
+      "implicates": "Russell",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 21
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Travis",
+      "description": "One bottle stood out in particular to Winston, a cloudy toxin from a poison dart frog - Travis's signature choice.",
+      "implicates": "Travis",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 33
+    }
+  ],
+  "case_notes": [
+    "He finally allowed himself a sigh, memories of his recent argument with Isabella echoing in his mind."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "He finally allowed himself a sigh, memories of his recent argument with Isabella echoing in his mind.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "It was in that argument she had threatened to go to the police with Russell's secrets.",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "Picking up his hat from the rack, he fastened it low on his brow before stepping out onto the streets.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "It was time to meet Russell.",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 6,
+      "text": "Russell's colleagues had mentioned seeing his car fully loaded earlier when he was leaving.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Russell had animatedly talked with them about his big shopping for the trip.",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 8,
+      "text": "Winston’s rendezvous took him to a quaint little house tucked away down the street.",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 9,
+      "text": "As he pulled up, he could indeed see the station wagon parked outside, already loaded up for a trip.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 10,
+      "text": "As he approached Russell, who was furiously packing more supplies into the car - products of his extensive shopping, he noted, Winston called out.",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 13,
+      "text": "Russell had seemed similarly distressed after their argument over Isabella, a thin man, with spectacles which gave an almost scholarly texture to his otherwise weary face.",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "\"Seems you're setting up for a long journey\" Winston gestured towards the packed car, recalling what his colleagues had told him, \"Three weeks of no work, off to a camping trip, I've heard.\"",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 17,
+      "text": "Winston could recall Isabella's threats during their heated argument before her untimely death.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "She had expressed concern about Russell's exotic interests and had even threatened to reveal Russell's secrets, potentially to the police.",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 19,
+      "text": "\"Mighty fine creatures you got here\" Winston pointed to the cage of poison-arrow frogs, his piercing gaze fixed at Russell.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "\"I've heard they pack quite a punch.",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 21,
+      "text": "Isabella mentioned something about you researching how to extract poison from them?\"",
+      "about": "Russell",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "\"The diversity this world offers, there's nothing like it, detective,\" Russell replied as if finding his footing again, \"Plenty of inspiration for my work during my extensive travels...",
+      "about": "Russell",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "And a few rare species for my collection too.\"",
+      "about": "Russell",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "As Winston took his leave, he reiterated, \"I see you're off to a pretty isolated campsite.",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 28,
+      "text": "Remember, the constant peace comes at the cost of no cell service for the entirety of the trip.\"",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "Russell accompanied the detective out, his face looking slightly more worn, \"Yes, I am prepared... just need some time alone.\"",
+      "about": "Russell",
+      "kind": "opportunity"
+    },
+    {
+      "id": 30,
+      "text": "Vexation etched across Winston’s face. The puzzling connection between Russell and Isabella's death only grew stronger with every passing moment.",
+      "about": "Russell",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "The hum of the tattoo gun was constant and hypnotic, his eyes drawn to the swarming rainbow of ink bottles across the counter - Travis's impressive collection of exotic animal-based inks.",
+      "about": "Travis",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "One bottle stood out in particular to Winston, a cloudy toxin from a poison dart frog - Travis's signature choice.",
+      "about": "Travis",
+      "kind": "evidence"
+    },
+    {
+      "id": 36,
+      "text": "Detective Winston glanced over at the meticulously drawn out labyrinth on the parlor's wall, an intricacy of lines and curves.",
+      "about": "Travis",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Noticing his gaze, Travis stated proudly, \"I helped build that masterpiece, used to wander around in it during construction, you know.",
+      "about": "Travis",
+      "kind": "background"
+    },
+    {
+      "id": 38,
+      "text": "I always make sure to go whenever it's open and am either seen entering or leaving it with Isabella.\"",
+      "about": "Travis",
+      "kind": "alibi"
+    },
+    {
+      "id": 41,
+      "text": "The parlor was indeed quieter than usual, he noted, only a couple of dedicated patrons waiting their turn.",
+      "about": "Travis",
+      "kind": "background"
+    },
+    {
+      "id": 42,
+      "text": "\"Business been slow lately, Travis?\" Winston asked, eyeing the worrying lack of customers in the parlor.",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "Travis continued to pack away his ink vials, \"She was revealing stuff about those 'activities' that put my reputation on the line.\"",
+      "about": "Travis",
+      "kind": "motive"
+    },
+    {
+      "id": 48,
+      "text": "\"But here you are, and where was you the day Isabella met her unfortunate end, Travis?\"",
+      "about": "Travis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "\"The labyrinth...I was there most of the day, nobody else but me,\" Travis admitted, going back to his work on his next client. \"And Isabella was there too.\"",
+      "about": "Travis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "\"That day...were you close to her, by any chance?\"",
+      "about": "Travis",
+      "kind": "opportunity"
+    },
+    {
+      "id": 52,
+      "text": "\"You could say that,\" Travis replied, \"We were pretty much the only ones around.\"",
+      "about": "Travis",
+      "kind": "opportunity"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

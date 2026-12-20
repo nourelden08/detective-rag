@@ -1,0 +1,407 @@
+{
+  "case_id": "mm_087",
+  "suspects_order": [
+    "Gregory",
+    "Madelyn"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Abigail",
+  "weapon": "dagger",
+  "crime_scene": "local jazz club",
+  "police_report": "In the neon-lit labyrinth of a local jazz club, the melody of intrigue rises as Detective Winston interrogates Gregory and Madelyn following the fatal twist of a dagger finding home in Abigail's heart. Abigail was found dead at the local jazz club; the weapon was dagger.",
+  "suspects": [
+    {
+      "name": "Gregory",
+      "role": "Gregory",
+      "public_statement": "Mister Gregory, can I have a word with you?",
+      "alibi_claim": "I was at the jazz club, just around the corner, between the shadowy saxophone player and the smoky haze. The club was bustling, but I can confirm I was there until closing time, keeping the job exciting.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "\"Mister Gregory, can I have a word with you?\"",
+        "\"Must be nice, being an auctioneer, seeing all sorts of precious things come and go.\"",
+        "\"And the jazz club, just around the corner. Convenient, isn't it?”",
+        "The jazz club was bustling, alive with music, laughter, and the chatter of living souls.",
+        "Between the shadowy saxophone player and the wisps of smoky haze, the rolling melodies echoed cries for the one lost – Abigail."
+      ],
+      "secrets": [
+        "Gregory often found solace in the live music after a long day of auctioneering.",
+        "It was a trendy hair salon, where Gregory was seen frequently, the very place where he picked up the hottest hairstyle every week.",
+        "As the auction closed, Gregory was seen stepping out from the auction house appearing somewhat relieved.",
+        "Revenge in the air as Abigail had been on the edge of revealing a secret that would cripple Gregory's career as an auctioneer forever.",
+        "The quiet murmurs of the patrons in the auction hall only escalating the tension.",
+        "As the day turned into evening, Gregory arrived carrying a small bag.",
+        "So, Gregory indeed had access to the auction house and its collections after hours.",
+        "Gregory had auctioned a similar one on the night of the murder.",
+        "Looking at the CCTV footage, Winston recognized Gregory purchasing some colored contacts at the store.",
+        "As the evening deepened, Gregory was seen leaving the auction house and stepping into the jazz club.",
+        "The same sequence of events that had taken place on the night of Abigail's murder.",
+        "Winston approached the auctioneer later that night, finding him in the dimly lit jazz club. Gregory accepted with a nod."
+      ],
+      "refs": {
+        "knowledge": [
+          22,
+          27,
+          29,
+          33,
+          34
+        ],
+        "secrets": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          10,
+          12,
+          15,
+          18,
+          20,
+          21,
+          23
+        ]
+      }
+    },
+    {
+      "name": "Madelyn",
+      "role": "Madelyn",
+      "public_statement": "I was at my office late into the night, working on a high-conflict case. I packed up my files and left shortly after Abigail returned from a late-night meeting. I can hear the office sometimes when I work late, or when I return from late-night meetings.",
+      "alibi_claim": "I was in my office until around 11 PM, working on a case. I left after Abigail returned with her briefcase, and I can confirm that I was there the entire time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "With an imminent late-night visit to the scene, he prepared for his encounter with Madelyn.",
+        "Arriving at Madelyn's office after her return from a late-night meeting across town, he waited patiently as she packed her files into a briefcase, still working after a long day.",
+        "\"Busy day?\" He asked, glancing at her overflowing case.",
+        "\"Always is, Detective - high-conflict cases aren't known for their simplicity.",
+        "The fine lines creasing her forehead and the dull tiredness in her eyes spoke volumes of late nights in the office and constant travelling.",
+        "Some kind of sick joke, I suppose.\"",
+        "\"History unfolds with every piece from the past – it's actually quite intriguing if you take the time to dive in,\" she replied, looking beyond Winston into her past with a distant gaze.",
+        "I can hear them sometimes when I work late, or when I return from late-night meetings.\" Madelyn said, almost wistful."
+      ],
+      "secrets": [
+        "It's an antique from my collection.",
+        "Madelyn bitterly explained how the two of them used to be good friends until they fell out over a huge debt she unfortunately borrowed from Abigail.",
+        "\"She was threatening to drag me to the court and make my debt public...",
+        "Just imagine the public humiliation, \" she confessed with a shake of the head, her eyes reflecting a mixture of resentment and fear.",
+        "\"And let’s not forget that winning lawsuit could’ve spelled financial ruin for me. It terrified me.\""
+      ],
+      "refs": {
+        "knowledge": [
+          37,
+          38,
+          39,
+          40,
+          43,
+          48,
+          50,
+          61
+        ],
+        "secrets": [
+          47,
+          52,
+          53,
+          54,
+          55
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "Winston found himself hovering around the dagger collection.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 13
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Scene finding",
+      "description": "One in particular caught his eye, it was remarkably similar to the one used to murder Abigail.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 14
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Scene finding",
+      "description": "It was a small shop selling colored contacts.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 17
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Gregory",
+      "description": "Winston turned the crime scene photos over and over in his mind.",
+      "implicates": "Gregory",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 32
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "In one corner of the crime scene picture, a glimmering dagger caught his eye, a seemingly misplaced relic amidst the modern jazz club surroundings.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 36
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Madelyn",
+      "description": "\"On that dagger incident, you mean?",
+      "implicates": "Madelyn",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    }
+  ],
+  "case_notes": [
+    "This was the last place Abigail had been alive, an exciting and lively jazz club just around the block from the auction house.",
+    "This was not exactly how Winston had pictured an auctioneer — the eccentric hairstyles and the ever-changing eye color almost seemed out of place."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the neon-lit labyrinth of a local jazz club, the melody of intrigue rises as Detective Winston interrogates Gregory and Madelyn following the fatal twist of a dagger finding home in Abigail's heart.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 2,
+      "text": "This was the last place Abigail had been alive, an exciting and lively jazz club just around the block from the auction house.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "Gregory often found solace in the live music after a long day of auctioneering.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 4,
+      "text": "This was not exactly how Winston had pictured an auctioneer — the eccentric hairstyles and the ever-changing eye color almost seemed out of place.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "It was a trendy hair salon, where Gregory was seen frequently, the very place where he picked up the hottest hairstyle every week.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "As the auction closed, Gregory was seen stepping out from the auction house appearing somewhat relieved.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "Revenge in the air as Abigail had been on the edge of revealing a secret that would cripple Gregory's career as an auctioneer forever.",
+      "about": "Gregory",
+      "kind": "motive"
+    },
+    {
+      "id": 8,
+      "text": "The quiet murmurs of the patrons in the auction hall only escalating the tension.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "As the day turned into evening, Gregory arrived carrying a small bag.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 12,
+      "text": "So, Gregory indeed had access to the auction house and its collections after hours.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 13,
+      "text": "Winston found himself hovering around the dagger collection.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 14,
+      "text": "One in particular caught his eye, it was remarkably similar to the one used to murder Abigail.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 15,
+      "text": "Gregory had auctioned a similar one on the night of the murder.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 17,
+      "text": "It was a small shop selling colored contacts.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 18,
+      "text": "Looking at the CCTV footage, Winston recognized Gregory purchasing some colored contacts at the store.",
+      "about": "Gregory",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "As the evening deepened, Gregory was seen leaving the auction house and stepping into the jazz club.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 21,
+      "text": "The same sequence of events that had taken place on the night of Abigail's murder.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "\"Mister Gregory, can I have a word with you?\"",
+      "about": "Gregory",
+      "kind": "alibi"
+    },
+    {
+      "id": 23,
+      "text": "Winston approached the auctioneer later that night, finding him in the dimly lit jazz club. Gregory accepted with a nod.",
+      "about": "Gregory",
+      "kind": "opportunity"
+    },
+    {
+      "id": 27,
+      "text": "\"Must be nice, being an auctioneer, seeing all sorts of precious things come and go.\"",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "\"And the jazz club, just around the corner. Convenient, isn't it?”",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "Winston turned the crime scene photos over and over in his mind.",
+      "about": "Gregory",
+      "kind": "evidence"
+    },
+    {
+      "id": 33,
+      "text": "The jazz club was bustling, alive with music, laughter, and the chatter of living souls.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "Between the shadowy saxophone player and the wisps of smoky haze, the rolling melodies echoed cries for the one lost – Abigail.",
+      "about": "Gregory",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "In one corner of the crime scene picture, a glimmering dagger caught his eye, a seemingly misplaced relic amidst the modern jazz club surroundings.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 37,
+      "text": "With an imminent late-night visit to the scene, he prepared for his encounter with Madelyn.",
+      "about": "Madelyn",
+      "kind": "alibi"
+    },
+    {
+      "id": 38,
+      "text": "Arriving at Madelyn's office after her return from a late-night meeting across town, he waited patiently as she packed her files into a briefcase, still working after a long day.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "\"Busy day?\" He asked, glancing at her overflowing case.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Always is, Detective - high-conflict cases aren't known for their simplicity.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "The fine lines creasing her forehead and the dull tiredness in her eyes spoke volumes of late nights in the office and constant travelling.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "\"On that dagger incident, you mean?",
+      "about": "Madelyn",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "It's an antique from my collection.",
+      "about": "Madelyn",
+      "kind": "means"
+    },
+    {
+      "id": 48,
+      "text": "Some kind of sick joke, I suppose.\"",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 50,
+      "text": "\"History unfolds with every piece from the past – it's actually quite intriguing if you take the time to dive in,\" she replied, looking beyond Winston into her past with a distant gaze.",
+      "about": "Madelyn",
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Madelyn bitterly explained how the two of them used to be good friends until they fell out over a huge debt she unfortunately borrowed from Abigail.",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 53,
+      "text": "\"She was threatening to drag me to the court and make my debt public...",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 54,
+      "text": "Just imagine the public humiliation, \" she confessed with a shake of the head, her eyes reflecting a mixture of resentment and fear.",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 55,
+      "text": "\"And let’s not forget that winning lawsuit could’ve spelled financial ruin for me. It terrified me.\"",
+      "about": "Madelyn",
+      "kind": "motive"
+    },
+    {
+      "id": 61,
+      "text": "I can hear them sometimes when I work late, or when I return from late-night meetings.\" Madelyn said, almost wistful.",
+      "about": "Madelyn",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

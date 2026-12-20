@@ -1,0 +1,362 @@
+{
+  "case_id": "mm_114",
+  "suspects_order": [
+    "Abigail",
+    "Veronica"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Jacqueline",
+  "weapon": "snake venom",
+  "crime_scene": "laser tag arena",
+  "police_report": "In the neon glow of a laser tag arena, Jacqueline's life is abruptly ended by snake venom, leaving Detective Winston with two suspects - Abigail and Veronica - and a most unusual murder mystery to solve. Jacqueline was found dead at the laser tag arena; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Abigail",
+      "role": "Abigail",
+      "public_statement": "I can't believe this is happening. Jacqueline and I were such close friends, always supporting each other in our charity efforts. I was at the laser tag arena all night, just like the rest of the team. I have no idea what could have happened to her there.",
+      "alibi_claim": "I was at the laser tag arena, playing the event with the rest of the team. We had a great time, but I left early to pick up my kids from school. I can confirm I was at the arena, and I have a friend who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Stories were quickly unraveled, intertwining closer than he initially assumed.",
+        "After all, Jacqueline's team had signed up for the charity event at the laser tag arena... the very event that led her to her untimely end."
+      ],
+      "secrets": [
+        "In his hands were the materials concerning a woman named Abigail, who played host to a series of intriguing coincidences.",
+        "She had been present in the very same laser tag room as Jacqueline when the fatal incident occurred, and rightly so - she was a volunteer for the charity event hosted by this venue.",
+        "The fact that no other individuals - other than the unfortunate victim and Abigail - had gained entry to the room at the moment in question did arouse some intrigue.",
+        "It was here that she worked delicately within the reptile exhibit.",
+        "During the conversation, Abigail let slip that she had recently been to a seminar on venom extraction, a fact that aligned ominously well with the fact that the lethal dose of venom involved in the case was sourced from a snake.",
+        "As he delved deeper into Abigail's profile, he discovered previously unknown challenges.",
+        "The lady seemed keen to keep her financial struggle under wraps.",
+        "Her house payments had been consistently late - he quickly connected it to a recent incident wherein she had gone to pawn a valuable family heirloom.",
+        "During a casual digging into Abigail's cyber history, Winston discovered that she had been looking up life insurance policies - how they unfolded, and how they reciprocated after the policy holder's unfortunate demise.",
+        "Once more, a circumstance which had the potential to open up some conjecture: Jacqueline had, indeed, changed her life insurance policy beneficiary a few months back, and the new beneficiary was none other than - you guessed it.",
+        "Just as he was walking away, Abigail called out to him, pointing to a serpent slithering in a terrarium.",
+        "She began to relay some information about snake venom, the extraction process, and how surprisingly easy it would be to perform such an extraction."
+      ],
+      "refs": {
+        "knowledge": [
+          20,
+          22
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "name": "Veronica",
+      "role": "Veronica",
+      "public_statement": "I was at the entrance, waiting to perform. I was nervous, just like always. I didn't know Jacqueline well, and I was there to sing, not to socialize.",
+      "alibi_claim": "I was at the entrance of the venue, waiting to perform my song. I didn't leave the area until the performance was over.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "By the entrance, a young singer by the name of Veronica was nervously waiting, her fingers fiddling with the fringes of her coat as Winston approached.",
+        "There was a peculiar untouchability about her, evident in how she retreated to the corners and refused to attend social events, preferring instead to stay home practicing singing and performing, focusing her waking hours on her career.",
+        "\"Singer, eh?\" Winston began, keen on learning more about this aloof character, \"Must be a very exhausting lifestyle.\"",
+        "\"No time to really get to know anyone, not even a close friend.\"",
+        "Before this occupation though, Winston had learned, Veronica used to work at a snake farm in her younger years.",
+        "This became even more intriguing considering Veronica's unusual interest in snake venom - she had written a research paper on it once.",
+        "Winston nodded. This was a detective's job after all, to uncover the stories behind the stories, regardless of how inexcusable they might sound."
+      ],
+      "secrets": [
+        "Her response reminded Winston of what her friends had reported: Veronica's constant rejection when they tried to deepen their friendship with her.",
+        "It was clear she had no time for love or friendship in her hectic life.",
+        "Intriguingly, she even performed at a show near the snake farm just a week before this murder had occurred.",
+        "Veronica's social encounters were fraught with tension, particularly with Jacqueline.",
+        "Winston recalled hearing about their argument at a party centered around their differing nationalities.",
+        "Veronica had publicly insulted Jacqueline's nationality during a performance too, a clear result of her prejudice which she had made public on more than one occasion.",
+        "Seems like you two had a fallout?\" Winston asked.",
+        "\"She didn’t understand my point of view and…\" her voice trailed off.",
+        "\"Look, my insults were directed at her nationality,” Veronica snapped, her filters slipping."
+      ],
+      "refs": {
+        "knowledge": [
+          25,
+          26,
+          27,
+          29,
+          32,
+          35,
+          47
+        ],
+        "secrets": [
+          30,
+          31,
+          33,
+          36,
+          37,
+          38,
+          40,
+          42,
+          45
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Abigail",
+      "description": "Winston made sure to note in the ledgers that the zoo housed a few snakes famed for packing some notably potent venom.",
+      "implicates": "Abigail",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 9
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Abigail",
+      "description": "The once lively hub of fun and games now secured by crime scene tape, a grim murder mystery looming ominously around every corner.",
+      "implicates": "Abigail",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 24
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Veronica",
+      "description": "The snake farm, he had discovered, reported a missing venomous snake days after Veronica's show.",
+      "implicates": "Veronica",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 34
+    }
+  ],
+  "case_notes": [
+    "The eerie glow of the black light cast long, distorted shadows across the laser tag arena as Winston stepped forward, surveying the peculiar scene of Jacqueline's demise.",
+    "Normally, such places teemed with just the right amount of carefree chaos, but today, it was grimly silent."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 1,
+      "text": "The eerie glow of the black light cast long, distorted shadows across the laser tag arena as Winston stepped forward, surveying the peculiar scene of Jacqueline's demise.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "Normally, such places teemed with just the right amount of carefree chaos, but today, it was grimly silent.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "In his hands were the materials concerning a woman named Abigail, who played host to a series of intriguing coincidences.",
+      "about": "Abigail",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "She had been present in the very same laser tag room as Jacqueline when the fatal incident occurred, and rightly so - she was a volunteer for the charity event hosted by this venue.",
+      "about": "Abigail",
+      "kind": "opportunity"
+    },
+    {
+      "id": 5,
+      "text": "The fact that no other individuals - other than the unfortunate victim and Abigail - had gained entry to the room at the moment in question did arouse some intrigue.",
+      "about": "Abigail",
+      "kind": "opportunity"
+    },
+    {
+      "id": 7,
+      "text": "It was here that she worked delicately within the reptile exhibit.",
+      "about": "Abigail",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "During the conversation, Abigail let slip that she had recently been to a seminar on venom extraction, a fact that aligned ominously well with the fact that the lethal dose of venom involved in the case was sourced from a snake.",
+      "about": "Abigail",
+      "kind": "means"
+    },
+    {
+      "id": 9,
+      "text": "Winston made sure to note in the ledgers that the zoo housed a few snakes famed for packing some notably potent venom.",
+      "about": "Abigail",
+      "kind": "evidence"
+    },
+    {
+      "id": 10,
+      "text": "As he delved deeper into Abigail's profile, he discovered previously unknown challenges.",
+      "about": "Abigail",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "The lady seemed keen to keep her financial struggle under wraps.",
+      "about": "Abigail",
+      "kind": "motive"
+    },
+    {
+      "id": 12,
+      "text": "Her house payments had been consistently late - he quickly connected it to a recent incident wherein she had gone to pawn a valuable family heirloom.",
+      "about": "Abigail",
+      "kind": "motive"
+    },
+    {
+      "id": 13,
+      "text": "During a casual digging into Abigail's cyber history, Winston discovered that she had been looking up life insurance policies - how they unfolded, and how they reciprocated after the policy holder's unfortunate demise.",
+      "about": "Abigail",
+      "kind": "motive"
+    },
+    {
+      "id": 14,
+      "text": "Once more, a circumstance which had the potential to open up some conjecture: Jacqueline had, indeed, changed her life insurance policy beneficiary a few months back, and the new beneficiary was none other than - you guessed it.",
+      "about": "Abigail",
+      "kind": "motive"
+    },
+    {
+      "id": 18,
+      "text": "Just as he was walking away, Abigail called out to him, pointing to a serpent slithering in a terrarium.",
+      "about": "Abigail",
+      "kind": "means"
+    },
+    {
+      "id": 19,
+      "text": "She began to relay some information about snake venom, the extraction process, and how surprisingly easy it would be to perform such an extraction.",
+      "about": "Abigail",
+      "kind": "means"
+    },
+    {
+      "id": 20,
+      "text": "Stories were quickly unraveled, intertwining closer than he initially assumed.",
+      "about": "Abigail",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "After all, Jacqueline's team had signed up for the charity event at the laser tag arena... the very event that led her to her untimely end.",
+      "about": "Abigail",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "The once lively hub of fun and games now secured by crime scene tape, a grim murder mystery looming ominously around every corner.",
+      "about": "Abigail",
+      "kind": "evidence"
+    },
+    {
+      "id": 25,
+      "text": "By the entrance, a young singer by the name of Veronica was nervously waiting, her fingers fiddling with the fringes of her coat as Winston approached.",
+      "about": "Veronica",
+      "kind": "background"
+    },
+    {
+      "id": 26,
+      "text": "There was a peculiar untouchability about her, evident in how she retreated to the corners and refused to attend social events, preferring instead to stay home practicing singing and performing, focusing her waking hours on her career.",
+      "about": "Veronica",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "\"Singer, eh?\" Winston began, keen on learning more about this aloof character, \"Must be a very exhausting lifestyle.\"",
+      "about": "Veronica",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "\"No time to really get to know anyone, not even a close friend.\"",
+      "about": "Veronica",
+      "kind": "background"
+    },
+    {
+      "id": 30,
+      "text": "Her response reminded Winston of what her friends had reported: Veronica's constant rejection when they tried to deepen their friendship with her.",
+      "about": "Veronica",
+      "kind": "motive"
+    },
+    {
+      "id": 31,
+      "text": "It was clear she had no time for love or friendship in her hectic life.",
+      "about": "Veronica",
+      "kind": "motive"
+    },
+    {
+      "id": 32,
+      "text": "Before this occupation though, Winston had learned, Veronica used to work at a snake farm in her younger years.",
+      "about": "Veronica",
+      "kind": "background"
+    },
+    {
+      "id": 33,
+      "text": "Intriguingly, she even performed at a show near the snake farm just a week before this murder had occurred.",
+      "about": "Veronica",
+      "kind": "opportunity"
+    },
+    {
+      "id": 34,
+      "text": "The snake farm, he had discovered, reported a missing venomous snake days after Veronica's show.",
+      "about": "Veronica",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "This became even more intriguing considering Veronica's unusual interest in snake venom - she had written a research paper on it once.",
+      "about": "Veronica",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Veronica's social encounters were fraught with tension, particularly with Jacqueline.",
+      "about": "Veronica",
+      "kind": "motive"
+    },
+    {
+      "id": 37,
+      "text": "Winston recalled hearing about their argument at a party centered around their differing nationalities.",
+      "about": "Veronica",
+      "kind": "motive"
+    },
+    {
+      "id": 38,
+      "text": "Veronica had publicly insulted Jacqueline's nationality during a performance too, a clear result of her prejudice which she had made public on more than one occasion.",
+      "about": "Veronica",
+      "kind": "motive"
+    },
+    {
+      "id": 40,
+      "text": "Seems like you two had a fallout?\" Winston asked.",
+      "about": "Veronica",
+      "kind": "motive"
+    },
+    {
+      "id": 42,
+      "text": "\"She didn’t understand my point of view and…\" her voice trailed off.",
+      "about": "Veronica",
+      "kind": "motive"
+    },
+    {
+      "id": 43,
+      "text": "\"You made it public too, during your performance?\" Winston probed.",
+      "about": null,
+      "kind": "motive"
+    },
+    {
+      "id": 45,
+      "text": "\"Look, my insults were directed at her nationality,” Veronica snapped, her filters slipping.",
+      "about": "Veronica",
+      "kind": "motive"
+    },
+    {
+      "id": 47,
+      "text": "Winston nodded. This was a detective's job after all, to uncover the stories behind the stories, regardless of how inexcusable they might sound.",
+      "about": "Veronica",
+      "kind": "background"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

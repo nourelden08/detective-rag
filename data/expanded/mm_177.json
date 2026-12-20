@@ -1,0 +1,493 @@
+{
+  "case_id": "mm_177",
+  "suspects_order": [
+    "Meredith",
+    "Kinsley"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Frances",
+  "weapon": "shotgun",
+  "crime_scene": "lush yet perilous heart of the rainforest",
+  "police_report": "In the lush yet perilous heart of the rainforest, Frances' life was brutally ended by a shotgun blast, and now, within the deceptive calm, Detective Winston is probing Meredith and Kinsley under the weight of suspicion. Frances was found dead at the lush yet perilous heart of the rainforest; the weapon was shotgun.",
+  "suspects": [
+    {
+      "name": "Meredith",
+      "role": "Meredith",
+      "public_statement": "I have worked with many pets; they scratch and bite sometimes.",
+      "alibi_claim": "I was out in the rainforest collecting natural products for my grooming services. I was there all day, and I can confirm that I was last seen at my shop around noon.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His first hot lead was Meredith, a pet groomer in the heart of the rainforest.",
+        "It was known that she would often hike through the rainforest for her business, gathering natural products for her grooming services.",
+        "As Winston approached Meredith's shop, it was evident Meredith had an odd passion for the rainforest.",
+        "When asked about them, Meredith replied, \"I have worked with many pets; they scratch and bite sometimes.",
+        "That's where I do my hikes and collect the natural products I use for my grooming services,” she said, attempting to hide her uneasiness.",
+        "Winston nodded, \"I see. Do you remember where you got that scar that looks like weasel claws?\" he pointed at her forearm.",
+        "\"This?\" she rubbed her scar, \"Hmm..., it's hard to remember exactly, but this was from such a long time ago.",
+        "A ferocious pet weasel mauled me rather badly once. It was quite nasty.\"",
+        "Winston's eyes quickly glossed over the assortment of ribbons and trophies that were proudly displayed over the cash register.",
+        "\"Well yes,\" she responded with noticeable discomfort, \"hunting was always more than just a hobby for me.",
+        "I was a part of a hunting club.\"",
+        "Her voice sounded steady, but Winston could sense the anxious undercurrent.",
+        "There was something unsettling about Meredith's demeanor, her responses almost too guarded and calculated."
+      ],
+      "secrets": [
+        "She deftly moved from one pet to the other with a rhythm of ease.",
+        "As for most of these,\" she waved her scarred hand, \"I really can't remember exactly how I got each one.\"",
+        "Informed by Meredith's neighbors who had seen a shotgun in her house multiple times, it was clear that she had a tendency to bring it to her pet grooming shop.",
+        "“It's about Frances. Were you in the rainforest the day she was murdered?” Winston began, watching her closely.",
+        "“Yes, I was. I can't avoid the rainforest, detective.",
+        "A moment later, Meredith returned, a steely expression on her face.",
+        "“I was near the area Frances was murdered.",
+        "I recall it was around the same time,” she admitted.",
+        "Flicking away the ashes from his cigarette, Winston sauntered towards the edge of the forest.",
+        "A path ahead of him led straight to the sight of the day’s tragedy."
+      ],
+      "refs": {
+        "knowledge": [
+          2,
+          3,
+          4,
+          9,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25,
+          32,
+          34
+        ],
+        "secrets": [
+          6,
+          10,
+          13,
+          16,
+          17,
+          28,
+          29,
+          31,
+          36,
+          37
+        ]
+      }
+    },
+    {
+      "name": "Kinsley",
+      "role": "Kinsley",
+      "public_statement": "I have no idea what you're talking about. I was at the spiritual meeting in the rainforest that day, just like I always am. I have no connection to the gang, and I certainly didn't hurt anyone.",
+      "alibi_claim": "I was in the rainforest conducting a spiritual meeting on the day of the incident. I have witnesses who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "These gun-related incidents had gained such notoriety, that law enforcement had started taking notice of Kinsley's group activities.",
+        "Winston remembered receiving her detailed report, mapping out the unholy nexus between Kinsley's spiritual group, and the local gang.",
+        "The woman had dedicated herself to bringing down the gang, working closely with local law enforcement to expose their shady deals.",
+        "Coincidentally, Kinsley had recently gone on record, acknowledging connections between her group and the very same gang.",
+        "To make matters more intriguing, Kinsley's group had chosen to conduct their spiritual meeting in the rainforest on the very same day Frances was killed.",
+        "The murder scene was silent apart from the distant hum of wildlife.",
+        "“I'll need to talk to Kinsley personally..”"
+      ],
+      "secrets": [
+        "Kinsley was reportedly seen leading her spiritual group towards the deepest part of the forest earlier that day and later, according to eyewitnesses, she and Frances were alone for a while, disappearing into the thick undergrowth of the rainforest.",
+        "Kinsley had made no secret of the fact that she kept a shotgun for self-protection, even going as far as teaching the rest of her group the ins and outs of gun use during firearms training sessions.",
+        "“Doesn’t mean a thing though…” Winston mumbled to himself, stooping down to inspect the trampled foliage.",
+        "She might’ve just left it behind in a hurry.",
+        "But, the existence of the shotgun posed some troubling implications nonetheless.",
+        "The twisted calculus of crime was about to unravel, with Kinsley at its epicenter."
+      ],
+      "refs": {
+        "knowledge": [
+          43,
+          52,
+          53,
+          54,
+          55,
+          57,
+          59
+        ],
+        "secrets": [
+          41,
+          44,
+          48,
+          49,
+          50,
+          58
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Meredith",
+      "description": "The shop was teeming with an assortment of animals, all appearing in need of grooming.",
+      "implicates": "Meredith",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 5
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Meredith",
+      "description": "Her forearm bore a peculiar scar, dome shaped like weasel claws.",
+      "implicates": "Meredith",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 7
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Meredith",
+      "description": "Multiple scars scattered across her hand made a peculiar sight.",
+      "implicates": "Meredith",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 8
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Intriguingly, Winston could not fail to notice a shotgun that seemed to have made its home in the corner.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 11
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "His eyes fell upon the shotgun resting against the wall of the shop once again.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Meredith",
+      "description": "And just yards away, Frances’ lifeless form laid, crumpled under the towering umbra of the rainforest canopy.",
+      "implicates": "Meredith",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 38
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Meredith",
+      "description": "As he glanced around, old scents of the forest mingling with a distinct evidence of human presence caught his nose.",
+      "implicates": "Meredith",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 39
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Kinsley",
+      "description": "The shotgun retrieved from the murder scene was indeed registered to her, Winston had confirmed as much. Coincidence?",
+      "implicates": "Kinsley",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    }
+  ],
+  "case_notes": [
+    "In the lush yet perilous heart of the rainforest, Frances' life was brutally ended by a shotgun blast, and now, within the deceptive calm, Detective Winston is probing Meredith and Kinsley under the weight of suspicion.",
+    "Noticing how swiftly she hid one of her scars underneath her sleeves, he knew she was a woman who was good at hiding truths.",
+    "Winston wondered about the link between the two women—the one, freshly dead, and the other, a leading figure of a spiritual group already marred by a scandalous past of violent incidents involving firearms.",
+    "Frances was more than a random victim, making her murder all the more suspicious."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the lush yet perilous heart of the rainforest, Frances' life was brutally ended by a shotgun blast, and now, within the deceptive calm, Detective Winston is probing Meredith and Kinsley under the weight of suspicion.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "His first hot lead was Meredith, a pet groomer in the heart of the rainforest.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "It was known that she would often hike through the rainforest for her business, gathering natural products for her grooming services.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 4,
+      "text": "As Winston approached Meredith's shop, it was evident Meredith had an odd passion for the rainforest.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "The shop was teeming with an assortment of animals, all appearing in need of grooming.",
+      "about": "Meredith",
+      "kind": "evidence"
+    },
+    {
+      "id": 6,
+      "text": "She deftly moved from one pet to the other with a rhythm of ease.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "Her forearm bore a peculiar scar, dome shaped like weasel claws.",
+      "about": "Meredith",
+      "kind": "evidence"
+    },
+    {
+      "id": 8,
+      "text": "Multiple scars scattered across her hand made a peculiar sight.",
+      "about": "Meredith",
+      "kind": "evidence"
+    },
+    {
+      "id": 9,
+      "text": "When asked about them, Meredith replied, \"I have worked with many pets; they scratch and bite sometimes.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 10,
+      "text": "As for most of these,\" she waved her scarred hand, \"I really can't remember exactly how I got each one.\"",
+      "about": "Meredith",
+      "kind": "motive"
+    },
+    {
+      "id": 11,
+      "text": "Intriguingly, Winston could not fail to notice a shotgun that seemed to have made its home in the corner.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 12,
+      "text": "Noticing how swiftly she hid one of her scars underneath her sleeves, he knew she was a woman who was good at hiding truths.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 13,
+      "text": "Informed by Meredith's neighbors who had seen a shotgun in her house multiple times, it was clear that she had a tendency to bring it to her pet grooming shop.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 16,
+      "text": "“It's about Frances. Were you in the rainforest the day she was murdered?” Winston began, watching her closely.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 17,
+      "text": "“Yes, I was. I can't avoid the rainforest, detective.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 18,
+      "text": "That's where I do my hikes and collect the natural products I use for my grooming services,” she said, attempting to hide her uneasiness.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "Winston nodded, \"I see. Do you remember where you got that scar that looks like weasel claws?\" he pointed at her forearm.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "\"This?\" she rubbed her scar, \"Hmm..., it's hard to remember exactly, but this was from such a long time ago.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "A ferocious pet weasel mauled me rather badly once. It was quite nasty.\"",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 22,
+      "text": "Winston's eyes quickly glossed over the assortment of ribbons and trophies that were proudly displayed over the cash register.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 24,
+      "text": "\"Well yes,\" she responded with noticeable discomfort, \"hunting was always more than just a hobby for me.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 25,
+      "text": "I was a part of a hunting club.\"",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "His eyes fell upon the shotgun resting against the wall of the shop once again.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "A moment later, Meredith returned, a steely expression on her face.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 29,
+      "text": "“I was near the area Frances was murdered.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 31,
+      "text": "I recall it was around the same time,” she admitted.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 32,
+      "text": "Her voice sounded steady, but Winston could sense the anxious undercurrent.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 34,
+      "text": "There was something unsettling about Meredith's demeanor, her responses almost too guarded and calculated.",
+      "about": "Meredith",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "Flicking away the ashes from his cigarette, Winston sauntered towards the edge of the forest.",
+      "about": "Meredith",
+      "kind": "means"
+    },
+    {
+      "id": 37,
+      "text": "A path ahead of him led straight to the sight of the day’s tragedy.",
+      "about": "Meredith",
+      "kind": "opportunity"
+    },
+    {
+      "id": 38,
+      "text": "And just yards away, Frances’ lifeless form laid, crumpled under the towering umbra of the rainforest canopy.",
+      "about": "Meredith",
+      "kind": "evidence"
+    },
+    {
+      "id": 39,
+      "text": "As he glanced around, old scents of the forest mingling with a distinct evidence of human presence caught his nose.",
+      "about": "Meredith",
+      "kind": "evidence"
+    },
+    {
+      "id": 41,
+      "text": "Kinsley was reportedly seen leading her spiritual group towards the deepest part of the forest earlier that day and later, according to eyewitnesses, she and Frances were alone for a while, disappearing into the thick undergrowth of the rainforest.",
+      "about": "Kinsley",
+      "kind": "opportunity"
+    },
+    {
+      "id": 42,
+      "text": "Winston wondered about the link between the two women—the one, freshly dead, and the other, a leading figure of a spiritual group already marred by a scandalous past of violent incidents involving firearms.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 43,
+      "text": "These gun-related incidents had gained such notoriety, that law enforcement had started taking notice of Kinsley's group activities.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "Kinsley had made no secret of the fact that she kept a shotgun for self-protection, even going as far as teaching the rest of her group the ins and outs of gun use during firearms training sessions.",
+      "about": "Kinsley",
+      "kind": "means"
+    },
+    {
+      "id": 45,
+      "text": "The shotgun retrieved from the murder scene was indeed registered to her, Winston had confirmed as much. Coincidence?",
+      "about": "Kinsley",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "“Doesn’t mean a thing though…” Winston mumbled to himself, stooping down to inspect the trampled foliage.",
+      "about": "Kinsley",
+      "kind": "opportunity"
+    },
+    {
+      "id": 49,
+      "text": "She might’ve just left it behind in a hurry.",
+      "about": "Kinsley",
+      "kind": "opportunity"
+    },
+    {
+      "id": 50,
+      "text": "But, the existence of the shotgun posed some troubling implications nonetheless.",
+      "about": "Kinsley",
+      "kind": "means"
+    },
+    {
+      "id": 51,
+      "text": "Frances was more than a random victim, making her murder all the more suspicious.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 52,
+      "text": "Winston remembered receiving her detailed report, mapping out the unholy nexus between Kinsley's spiritual group, and the local gang.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "The woman had dedicated herself to bringing down the gang, working closely with local law enforcement to expose their shady deals.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 54,
+      "text": "Coincidentally, Kinsley had recently gone on record, acknowledging connections between her group and the very same gang.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 55,
+      "text": "To make matters more intriguing, Kinsley's group had chosen to conduct their spiritual meeting in the rainforest on the very same day Frances was killed.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 57,
+      "text": "The murder scene was silent apart from the distant hum of wildlife.",
+      "about": "Kinsley",
+      "kind": "background"
+    },
+    {
+      "id": 58,
+      "text": "The twisted calculus of crime was about to unravel, with Kinsley at its epicenter.",
+      "about": "Kinsley",
+      "kind": "motive"
+    },
+    {
+      "id": 59,
+      "text": "“I'll need to talk to Kinsley personally..”",
+      "about": "Kinsley",
+      "kind": "alibi"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

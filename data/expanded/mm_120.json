@@ -1,0 +1,366 @@
+{
+  "case_id": "mm_120",
+  "suspects_order": [
+    "Mack",
+    "Taylor"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Clyde",
+  "weapon": "snake venom",
+  "crime_scene": "secluded chalet",
+  "police_report": "In the tranquil solitude of a secluded chalet, Clyde meets an untimely death from snake venom; a case which sees the sharp mind of Detective Winston matching wits with two elusive suspects, Mack and Taylor. Clyde was found dead at the secluded chalet; the weapon was snake venom.",
+  "suspects": [
+    {
+      "name": "Mack",
+      "role": "Mack",
+      "public_statement": "I am here to cooperate fully with the investigation. I did not have any involvement in Clyde's passing, and I have a solid alibi for the day he... passed.",
+      "alibi_claim": "On the day of Clyde's passing, I was at the reptile sanctuary, conducting research for my ongoing project on reptile behavior. I can provide witnesses who can vouch for my presence there.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "An enigma wrapped in exotic scales.",
+        "Studied reptiles quite extensively in college,\" Mack admitted casually.",
+        "\"Clyde's passing was unfortunate.\" Winston nodded solemnly, choosing his words with caution.",
+        "\"You were scheduled to work on his chalet the day he...passed.\""
+      ],
+      "secrets": [
+        "Amidst his routine perusal of the adjoining snake-enthusiast article, Mack's name caught his attention.",
+        "A brief yet impassioned mention of his reptile expertise and his recent acquisition of a venomous snake stood out.",
+        "His hobby including keeping up to date on the latest snake discoveries was all over the article.",
+        "\"I see you've got a fascination with the scaled creatures,\" Winston gestured towards the receipts.",
+        "He asked, \"You worked at Clyde's chalet recently, correct?\"",
+        "I saw him assault her once, it horrified me.\"",
+        "He thanked Mack for his cooperation and moved towards the exit, with his mind etched on the detail that Mack had willingly brought a venomous snake recently."
+      ],
+      "refs": {
+        "knowledge": [
+          29,
+          37,
+          43,
+          44
+        ],
+        "secrets": [
+          26,
+          27,
+          28,
+          35,
+          39,
+          50,
+          53
+        ]
+      }
+    },
+    {
+      "name": "Taylor",
+      "role": "Taylor",
+      "public_statement": "I can confirm that I was at the local café, The Morning Dew, from 2 PM to 4 PM on the day of Clyde’s disappearance. I was there for a meeting with a client for my cleaning business.",
+      "alibi_claim": "I have receipts and witnesses from the café that can verify my presence there during that time.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "The intriguing one was Clyde’s adoptive mother, Taylor.",
+        "Records indicated she owned a cleaning business, which surprisingly, did not require her or anyone else for that matter, to use different names for business operations. Interesting, Winston thought.",
+        "This piqued Winston’s curiosity about Taylor's hobby - her interest in studying and handling snakes.",
+        "Winston then took a drive across town to the café where Taylor often frequented.",
+        "The records showed frequent admissions for different sort of injuries, seeming to be consistent with those of an abuse victim.",
+        "One neighbour, an elderly woman by the name of Gertrude, stated, \"That poor Taylor...she always seemed scared of him.",
+        "Saying how she was worried about keeping up with his violent tendencies.\""
+      ],
+      "secrets": [
+        "The cleaning business, however, brought Taylor in frequent contact with venomous snakes due to the locations she was often required to clean.",
+        "In addition to this, upon further investigation into her past, Winston discovered she had once taken a course on reptile handling and first aid, where she had learned how to administer snake venom.",
+        "Clyde’s neighbours recalled his frequent violent outbursts and admitted that they had worried for Taylor's safety."
+      ],
+      "refs": {
+        "knowledge": [
+          4,
+          5,
+          8,
+          9,
+          19,
+          22,
+          23
+        ],
+        "secrets": [
+          6,
+          7,
+          21
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Scene finding",
+      "description": "The case puzzled him; a man named Clyde was found dead at his chalet, poisoned by snake venom.",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 2
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Taylor",
+      "description": "To get a bit more insight, Winston then took a detour and checked her medical records at the local clinic.",
+      "implicates": "Taylor",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 18
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Mack",
+      "description": "As he entered, Winston's eyes glimpsed over recent store receipts strewn on the countertop — snake food, terrarium equipment, and the marked receipt for the venomous snake purchase formed a large chunk of the billings.",
+      "implicates": "Mack",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 31
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Finding about Mack",
+      "description": "He continued, \"You reported an assault to us a while ago. You called us immediately, right?\"",
+      "implicates": "Mack",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 46
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Finding about Mack",
+      "description": "\"Yes, I did. I didn't waste any time after I saw it,\" Mack replied.",
+      "implicates": "Mack",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 47
+    },
+    {
+      "evidence_id": "E6",
+      "title": "Finding about Mack",
+      "description": "\"I found letters at Clyde's place, threats aimed at my sister in his handwriting.",
+      "implicates": "Mack",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 48
+    },
+    {
+      "evidence_id": "E7",
+      "title": "Finding about Mack",
+      "description": "I confronted him about it, and, surprisingly, he admitted it.",
+      "implicates": "Mack",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    },
+    {
+      "evidence_id": "E8",
+      "title": "Finding about Mack",
+      "description": "The snake-featured article from earlier that day lay folded inside his coat pocket, a puzzle piece found amidst the chaotic symphony of the morning grind.",
+      "implicates": "Mack",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 54
+    }
+  ],
+  "case_notes": [
+    "The final piece in this part of the puzzle was Clyde’s history of domestic violence.",
+    "\"Just a hobby of mine, detective.",
+    "The urgency in his revelation was palpable."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 2,
+      "text": "The case puzzled him; a man named Clyde was found dead at his chalet, poisoned by snake venom.",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 4,
+      "text": "The intriguing one was Clyde’s adoptive mother, Taylor.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 5,
+      "text": "Records indicated she owned a cleaning business, which surprisingly, did not require her or anyone else for that matter, to use different names for business operations. Interesting, Winston thought.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 6,
+      "text": "The cleaning business, however, brought Taylor in frequent contact with venomous snakes due to the locations she was often required to clean.",
+      "about": "Taylor",
+      "kind": "means"
+    },
+    {
+      "id": 7,
+      "text": "In addition to this, upon further investigation into her past, Winston discovered she had once taken a course on reptile handling and first aid, where she had learned how to administer snake venom.",
+      "about": "Taylor",
+      "kind": "means"
+    },
+    {
+      "id": 8,
+      "text": "This piqued Winston’s curiosity about Taylor's hobby - her interest in studying and handling snakes.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 9,
+      "text": "Winston then took a drive across town to the café where Taylor often frequented.",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 18,
+      "text": "To get a bit more insight, Winston then took a detour and checked her medical records at the local clinic.",
+      "about": "Taylor",
+      "kind": "evidence"
+    },
+    {
+      "id": 19,
+      "text": "The records showed frequent admissions for different sort of injuries, seeming to be consistent with those of an abuse victim.",
+      "about": "Taylor",
+      "kind": "background"
+    },
+    {
+      "id": 20,
+      "text": "The final piece in this part of the puzzle was Clyde’s history of domestic violence.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "Clyde’s neighbours recalled his frequent violent outbursts and admitted that they had worried for Taylor's safety.",
+      "about": "Taylor",
+      "kind": "motive"
+    },
+    {
+      "id": 22,
+      "text": "One neighbour, an elderly woman by the name of Gertrude, stated, \"That poor Taylor...she always seemed scared of him.",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 23,
+      "text": "Saying how she was worried about keeping up with his violent tendencies.\"",
+      "about": "Taylor",
+      "kind": "alibi"
+    },
+    {
+      "id": 26,
+      "text": "Amidst his routine perusal of the adjoining snake-enthusiast article, Mack's name caught his attention.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 27,
+      "text": "A brief yet impassioned mention of his reptile expertise and his recent acquisition of a venomous snake stood out.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 28,
+      "text": "His hobby including keeping up to date on the latest snake discoveries was all over the article.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 29,
+      "text": "An enigma wrapped in exotic scales.",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 31,
+      "text": "As he entered, Winston's eyes glimpsed over recent store receipts strewn on the countertop — snake food, terrarium equipment, and the marked receipt for the venomous snake purchase formed a large chunk of the billings.",
+      "about": "Mack",
+      "kind": "evidence"
+    },
+    {
+      "id": 35,
+      "text": "\"I see you've got a fascination with the scaled creatures,\" Winston gestured towards the receipts.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 36,
+      "text": "\"Just a hobby of mine, detective.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "Studied reptiles quite extensively in college,\" Mack admitted casually.",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 39,
+      "text": "He asked, \"You worked at Clyde's chalet recently, correct?\"",
+      "about": "Mack",
+      "kind": "opportunity"
+    },
+    {
+      "id": 43,
+      "text": "\"Clyde's passing was unfortunate.\" Winston nodded solemnly, choosing his words with caution.",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 44,
+      "text": "\"You were scheduled to work on his chalet the day he...passed.\"",
+      "about": "Mack",
+      "kind": "background"
+    },
+    {
+      "id": 46,
+      "text": "He continued, \"You reported an assault to us a while ago. You called us immediately, right?\"",
+      "about": "Mack",
+      "kind": "evidence"
+    },
+    {
+      "id": 47,
+      "text": "\"Yes, I did. I didn't waste any time after I saw it,\" Mack replied.",
+      "about": "Mack",
+      "kind": "evidence"
+    },
+    {
+      "id": 48,
+      "text": "\"I found letters at Clyde's place, threats aimed at my sister in his handwriting.",
+      "about": "Mack",
+      "kind": "evidence"
+    },
+    {
+      "id": 49,
+      "text": "I confronted him about it, and, surprisingly, he admitted it.",
+      "about": "Mack",
+      "kind": "evidence"
+    },
+    {
+      "id": 50,
+      "text": "I saw him assault her once, it horrified me.\"",
+      "about": "Mack",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "The urgency in his revelation was palpable.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 53,
+      "text": "He thanked Mack for his cooperation and moved towards the exit, with his mind etched on the detail that Mack had willingly brought a venomous snake recently.",
+      "about": "Mack",
+      "kind": "means"
+    },
+    {
+      "id": 54,
+      "text": "The snake-featured article from earlier that day lay folded inside his coat pocket, a puzzle piece found amidst the chaotic symphony of the morning grind.",
+      "about": "Mack",
+      "kind": "evidence"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}

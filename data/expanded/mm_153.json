@@ -1,0 +1,335 @@
+{
+  "case_id": "mm_153",
+  "suspects_order": [
+    "Ivy",
+    "Clarence"
+  ],
+  "method": "hybrid_extractive",
+  "victim": "Vanessa",
+  "weapon": "unknown",
+  "crime_scene": "bustling synagogue",
+  "police_report": "In the hushed sanctity of a bustling synagogue, Vanessa's life was abruptly ended with a common tool, and now Detective Winston must unravel the tangled threads of suspicion around Ivy and Clarence.",
+  "suspects": [
+    {
+      "name": "Ivy",
+      "role": "Suspect",
+      "public_statement": "The community is close-knit and Vanessa was part of it. Her murder was devastating.",
+      "alibi_claim": "I was at the synagogue, attending my regular service, when the incident occurred.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "Turning his attention back to Ivy, he asked, “Regular at the synagogue, aren’t you?",
+        "The same one Vanessa used to attend with you every week?\"",
+        "“The community is close-knit and Vanessa was part of it,” Ivy replied. “Her murder was devastating.”",
+        "What were you looking for, Miss Ivy?”",
+        "His gaze eventually settled on an open sign that read, ‘Proud to serve this community since 1995’.",
+        "The office bustled around him as officers ran to-and-fro, but he stayed focused."
+      ],
+      "secrets": [
+        "From afar, he spotted Ivy, her expression soft, as she demonstrated how to properly use a screwdriver to a customer.",
+        "The toolbelt around her hips, full of screwdrivers, signalled her daily routine.",
+        "She handled the tool with such familiarity that it was almost intimidating.",
+        "After a little while, the customer thanked Ivy and left, providing an opportunity for Winston to approach her."
+      ],
+      "refs": {
+        "knowledge": [
+          11,
+          12,
+          19,
+          22,
+          24,
+          28
+        ],
+        "secrets": [
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "name": "Clarence",
+      "role": "Clarence",
+      "public_statement": "I was at the truck stop on Highway 58 around 7 PM. I was just grabbing a quick bite and making sure my rig was in good shape.",
+      "alibi_claim": "I can confirm I was at the truck stop the whole time, speaking with the manager and filling up my fuel tank. There were other truckers there who can vouch for me.",
+      "voice_source": "llm",
+      "private_knowledge": [
+        "His attention moved to his suspect, Clarence.",
+        "The man across from Winston was built like a truck, trucker strong.",
+        "\"Truck driver,\" he answered, a bit more composed.",
+        "\"Yup,\" Clarence admitted, seemingly proud of his trucker life.",
+        "\"You were aware of her regular attendance at the synagogue?”"
+      ],
+      "secrets": [
+        "He patted a hefty toolbox to his side. \"Part of the trade. Us truckers always carry one.\"",
+        "\"Your work takes you near the synagogue, doesn't it?”",
+        "\"Often make deliveries in the area.",
+        "Even do some minor repairs on my truck while I'm waiting for the businesses to open.”",
+        "He watched Clarence's reaction, a thin sheen of sweat forming on his forehead.",
+        "\"Your visitation rights to the children were in danger because of it.",
+        "She reported multiple accounts of domestic violence.\""
+      ],
+      "refs": {
+        "knowledge": [
+          30,
+          32,
+          36,
+          39,
+          47
+        ],
+        "secrets": [
+          37,
+          38,
+          40,
+          41,
+          46,
+          51,
+          52
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "title": "Finding about Ivy",
+      "description": "He turned to see a toolbelt, a mirror image of Ivy's, containing the same make of screwdriver Ivy was demonstrating earlier, hanging near the counter.",
+      "implicates": "Ivy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 10
+    },
+    {
+      "evidence_id": "E2",
+      "title": "Finding about Ivy",
+      "description": "Winston sipped on lukewarm coffee studying the report in his hands.",
+      "implicates": "Ivy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 27
+    },
+    {
+      "evidence_id": "E3",
+      "title": "Finding about Ivy",
+      "description": "Vanessa, a local woman, had been found dead in the synagogue, a screwdriver found near her body.",
+      "implicates": "Ivy",
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 29
+    },
+    {
+      "evidence_id": "E4",
+      "title": "Scene finding",
+      "description": "Winston read it out in a clipped tone, one that showed no emotion, \"Vanessa, your ex was found dead today at the synagogue.”",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 45
+    },
+    {
+      "evidence_id": "E5",
+      "title": "Scene finding",
+      "description": "The detective carried on, \"A restraining order, filed by Vanessa, was found in the report filed against you.\"",
+      "implicates": null,
+      "how_found": "the detective's investigation",
+      "spoiler_level": 1,
+      "ref": 49
+    }
+  ],
+  "case_notes": [
+    "In the hushed sanctity of a bustling synagogue, Vanessa's life was abruptly ended with a common tool, and now Detective Winston must unravel the tangled threads of suspicion around Ivy and Clarence.",
+    "It was a particularly hot day, and the endless rows of hardware supplies inside the store did little to relieve the heat.",
+    "Truck drivers usually carry a heavy-duty toolbox for such repairs."
+  ],
+  "timeline": [],
+  "labels": [
+    {
+      "id": 0,
+      "text": "In the hushed sanctity of a bustling synagogue, Vanessa's life was abruptly ended with a common tool, and now Detective Winston must unravel the tangled threads of suspicion around Ivy and Clarence.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 2,
+      "text": "It was a particularly hot day, and the endless rows of hardware supplies inside the store did little to relieve the heat.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 3,
+      "text": "From afar, he spotted Ivy, her expression soft, as she demonstrated how to properly use a screwdriver to a customer.",
+      "about": "Ivy",
+      "kind": "means"
+    },
+    {
+      "id": 4,
+      "text": "The toolbelt around her hips, full of screwdrivers, signalled her daily routine.",
+      "about": "Ivy",
+      "kind": "means"
+    },
+    {
+      "id": 5,
+      "text": "She handled the tool with such familiarity that it was almost intimidating.",
+      "about": "Ivy",
+      "kind": "means"
+    },
+    {
+      "id": 6,
+      "text": "After a little while, the customer thanked Ivy and left, providing an opportunity for Winston to approach her.",
+      "about": "Ivy",
+      "kind": "opportunity"
+    },
+    {
+      "id": 10,
+      "text": "He turned to see a toolbelt, a mirror image of Ivy's, containing the same make of screwdriver Ivy was demonstrating earlier, hanging near the counter.",
+      "about": "Ivy",
+      "kind": "evidence"
+    },
+    {
+      "id": 11,
+      "text": "Turning his attention back to Ivy, he asked, “Regular at the synagogue, aren’t you?",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 12,
+      "text": "The same one Vanessa used to attend with you every week?\"",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 19,
+      "text": "“The community is close-knit and Vanessa was part of it,” Ivy replied. “Her murder was devastating.”",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 21,
+      "text": "That's when you were observed rummaging through her belongings just after the murder.",
+      "about": null,
+      "kind": "opportunity"
+    },
+    {
+      "id": 22,
+      "text": "What were you looking for, Miss Ivy?”",
+      "about": "Ivy",
+      "kind": "alibi"
+    },
+    {
+      "id": 24,
+      "text": "His gaze eventually settled on an open sign that read, ‘Proud to serve this community since 1995’.",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 27,
+      "text": "Winston sipped on lukewarm coffee studying the report in his hands.",
+      "about": "Ivy",
+      "kind": "evidence"
+    },
+    {
+      "id": 28,
+      "text": "The office bustled around him as officers ran to-and-fro, but he stayed focused.",
+      "about": "Ivy",
+      "kind": "background"
+    },
+    {
+      "id": 29,
+      "text": "Vanessa, a local woman, had been found dead in the synagogue, a screwdriver found near her body.",
+      "about": "Ivy",
+      "kind": "evidence"
+    },
+    {
+      "id": 30,
+      "text": "His attention moved to his suspect, Clarence.",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 32,
+      "text": "The man across from Winston was built like a truck, trucker strong.",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 36,
+      "text": "\"Truck driver,\" he answered, a bit more composed.",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 37,
+      "text": "He patted a hefty toolbox to his side. \"Part of the trade. Us truckers always carry one.\"",
+      "about": "Clarence",
+      "kind": "means"
+    },
+    {
+      "id": 38,
+      "text": "\"Your work takes you near the synagogue, doesn't it?”",
+      "about": "Clarence",
+      "kind": "opportunity"
+    },
+    {
+      "id": 39,
+      "text": "\"Yup,\" Clarence admitted, seemingly proud of his trucker life.",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 40,
+      "text": "\"Often make deliveries in the area.",
+      "about": "Clarence",
+      "kind": "opportunity"
+    },
+    {
+      "id": 41,
+      "text": "Even do some minor repairs on my truck while I'm waiting for the businesses to open.”",
+      "about": "Clarence",
+      "kind": "means"
+    },
+    {
+      "id": 42,
+      "text": "Truck drivers usually carry a heavy-duty toolbox for such repairs.",
+      "about": null,
+      "kind": "background"
+    },
+    {
+      "id": 45,
+      "text": "Winston read it out in a clipped tone, one that showed no emotion, \"Vanessa, your ex was found dead today at the synagogue.”",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 46,
+      "text": "He watched Clarence's reaction, a thin sheen of sweat forming on his forehead.",
+      "about": "Clarence",
+      "kind": "opportunity"
+    },
+    {
+      "id": 47,
+      "text": "\"You were aware of her regular attendance at the synagogue?”",
+      "about": "Clarence",
+      "kind": "background"
+    },
+    {
+      "id": 49,
+      "text": "The detective carried on, \"A restraining order, filed by Vanessa, was found in the report filed against you.\"",
+      "about": null,
+      "kind": "evidence"
+    },
+    {
+      "id": 51,
+      "text": "\"Your visitation rights to the children were in danger because of it.",
+      "about": "Clarence",
+      "kind": "motive"
+    },
+    {
+      "id": 52,
+      "text": "She reported multiple accounts of domestic violence.\"",
+      "about": "Clarence",
+      "kind": "motive"
+    }
+  ],
+  "model": "qwen2.5:7b",
+  "source": "MuSR murder_mysteries (Sprague et al., 2024), CC BY 4.0"
+}
